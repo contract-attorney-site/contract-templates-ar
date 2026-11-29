@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://contract-attorney-site.github.io/contract-templates-ar/sitemap.xml
