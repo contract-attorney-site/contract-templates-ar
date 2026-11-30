@@ -35,4 +35,5 @@ ul.tick{padding:0;list-style:none}ul.tick li{padding-inline-start:26px;position:
 .prev{display:grid;gap:14px;grid-template-columns:1fr 1fr}.prev img{width:100%;border:1px solid #ccc;border-radius:6px}@media(max-width:600px){.prev{grid-template-columns:1fr}.hero h1{font-size:1.6rem}}
 .accept{display:flex;gap:10px;align-items:flex-start;background:#fff8e6;border:1px solid #e3cf95;border-radius:8px;padding:14px;margin:18px 0 10px;cursor:pointer}.accept input{width:20px;height:20px;margin-top:5px;accent-color:var(--navy)}
 .crumbs{font-size:.9rem;margin:18px 0}
+img.zm{position:fixed;inset:2vh 2vw;width:96vw!important;height:96vh!important;object-fit:contain;background:#fff;z-index:50;cursor:zoom-out!important;border:3px solid var(--gold)}
 footer{background:var(--navy);color:#cfd8ea;margin-top:56px;padding:28px 0;font-size:.9rem;border-top:3px solid var(--gold)}footer a{color:#e9d9b4}
