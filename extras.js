@@ -16,7 +16,7 @@ var grid=document.getElementById('grid');
 if(!grid){if(path&&path!='not-fit.html'){var h=document.querySelector('h1');var r=ls(K+'-recent').filter(function(x){return x.u!=path});r.unshift({u:path,t:h?h.textContent:path});ls(K+'-recent',r.slice(0,5))}return}
 var q=document.getElementById('q'),cards=[].slice.call(grid.querySelectorAll('.card'));
 // synonyms appended to the search index of each card
-var SY=AR?[['إيجار','ايجار استئجار استاجار تأجير تاجير ايجارات'],['بيع','شراء تمليك مبايعة'],['عمل','توظيف وظيفة موظف'],['سرية','عدم إفصاح عدم افصاح nda'],['مستقل','فريلانس freelance'],['شراكة','شريك مشاركة'],['وسيط','سمسرة عمولة'],['وكالة','توكيل وكيل تمثيل'],['مقاولات','مقاول مقاولة بناء تشييد إنشاءات']]
+var SY=AR?[['إيجار','ايجار استئجار استاجار تأجير تاجير ايجارات'],['بيع','شراء تمليك مبايعة'],['عمل','توظيف وظيفة موظف'],['سرية','عدم إفصاح عدم افصاح nda'],['مستقل','فريلانس freelance'],['شراكة','شريك مشاركة'],['وسيط','سمسرة عمولة'],['وكالة','توكيل وكيل تمثيل وساطة سمسرة'],['مقاولات','مقاول مقاولة بناء تشييد إنشاءات']]
 :[['rent','lease rental tenant landlord'],['sale','sell buy purchase'],['work','employment job employee'],['non-disclosure','nda confidentiality'],['freelance','freelancer contractor'],['partner','partnership'],['broker','commission agent']];
 cards.forEach(function(c){var o=(c.dataset.s||'')+' '+(c.dataset.syn||''),s=c.dataset.syn||'';SY.forEach(function(p){var g=(p[0]+' '+p[1]).split(' '),add=g.join(' ');if(g.some(function(t){return o.indexOf(t)>-1})&&s.indexOf(add)<0)s=(s?s+' ':'')+add});c.dataset.syn=s});
 // typo tolerance: only when nothing matched
