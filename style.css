@@ -1,6 +1,7 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap');
 
 :root{--navy:#0a234c;--navy2:#16396f;--gold:#ae8b4a;--cream:#faf7f0;--ink:#1c2433;--mut:#5a6479}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:'Noto Naskh Arabic','Segoe UI',Tahoma,serif;color:var(--ink);background:var(--cream);line-height:1.7}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:'IBM Plex Sans Arabic','Noto Naskh Arabic','Segoe UI',Tahoma,serif;color:var(--ink);background:var(--cream);line-height:1.7}
 a{color:var(--navy)}.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
 header.top{background:var(--navy);color:#fff;border-bottom:3px solid var(--gold);position:sticky;top:0;z-index:5}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;flex-wrap:wrap}
@@ -80,3 +81,7 @@ details{border-radius:12px;padding:14px 20px;box-shadow:0 3px 10px rgba(10,35,76
 footer{background:linear-gradient(135deg,#071a3a,#0f2f63);padding:40px 0}
 @media(max-width:600px){.hero{padding:52px 0 64px}.hero h1{font-size:1.85rem}.price{font-size:1.5rem}h2{font-size:1.45rem}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* brand display font */
+.hero h1,.logo,h1,h2{font-family:'Amiri','IBM Plex Sans Arabic','Noto Naskh Arabic',serif}
+.hero h1{font-weight:700;letter-spacing:0}
