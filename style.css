@@ -183,3 +183,11 @@ nav a{display:inline-flex;align-items:center;min-height:40px}
   input,select,textarea{font-size:16px}
   header.top nav a{min-width:44px;text-align:center}
 }
+
+/*mobile-fix r6: tap targets 44px, floating button size and clearance*/
+header.top nav a{min-height:44px;display:inline-flex;align-items:center}
+.popular a{min-height:44px;display:inline-flex;align-items:center}
+.wafloat{min-height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box}
+.favonly{min-height:44px;display:inline-flex;align-items:center;gap:8px}
+.tag,.rev-plat,small{font-size:13px}
+@media (max-width:640px){body{padding-bottom:72px}}
