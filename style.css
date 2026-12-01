@@ -196,3 +196,10 @@ header.top nav a{min-height:44px;display:inline-flex;align-items:center}
 .price small{font-size:13px}
 .sortbar label{min-height:44px}
 .sortbar input[type=checkbox],.favonly input[type=checkbox]{width:24px;height:24px}
+
+/*task65 scroll-reveal: catalog cards fade+rise on scroll (progressive enhancement; translate property keeps hover lift working)*/
+@keyframes cardIn{from{opacity:0;translate:0 18px}to{opacity:1;translate:0 0}}
+@supports (animation-timeline: view()){
+  .card{animation:cardIn .6s cubic-bezier(.2,.7,.3,1) both;animation-timeline:view();animation-range:entry 0% entry 40%}
+}
+@media (prefers-reduced-motion:reduce){.card{animation:none!important}}
