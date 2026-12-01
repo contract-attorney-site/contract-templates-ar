@@ -108,3 +108,78 @@ footer{background:linear-gradient(135deg,#071a3a,#0f2f63);padding:40px 0}
   header.top nav::-webkit-scrollbar{display:none}
   header.top nav a{margin-inline-start:0;margin-inline-end:16px;font-size:.9rem;flex:0 0 auto}
 }
+/* qa-visual-v1 */
+h1{text-wrap:balance}
+.nw{white-space:nowrap}
+.sortbar label{display:inline-flex;align-items:center;gap:.45rem;min-height:36px}
+.sortbar input[type=checkbox]{width:20px;height:20px}
+nav a{display:inline-flex;align-items:center;min-height:40px}
+.panel>h2:first-child{margin-top:14px}
+@media (max-width:640px){
+ .panel .row{flex-direction:column}
+ .panel .row .btn{width:100%;text-align:center;box-sizing:border-box}
+ .wafloat{inset-block-end:10px;padding:.5rem .8rem;font-size:.88rem;opacity:.95}
+ body{padding-bottom:68px}
+  .search{width:100%}.search input{min-width:0;width:100%;box-sizing:border-box}
+ .hero .wrap>.ht,.hero .wrap>.cbn-s{flex:0 0 auto}
+ header nav a{padding-inline:8px}
+ .hero .wrap>*{min-width:0;max-width:100%;box-sizing:border-box}
+}
+
+/*mobile-fix r1: nav wraps instead of hiding links; hero children fit the viewport (360/390px)*/
+@media (max-width:640px){
+  html,body{overflow-x:hidden}
+  header.top .bar{padding-inline:20px}/* root cause: '.bar{padding:8px 0}' in the 640px block removes the .wrap side padding, so logo and nav touch the screen edges */
+  header.top nav{flex-wrap:wrap;overflow-x:visible;white-space:normal;gap:2px 14px;padding:2px 0 6px}
+  header.top nav a{margin-inline-end:0;padding:8px 4px}
+  header.top .bar .logo{min-width:0;max-width:100%}
+  .hero .wrap{align-items:stretch;gap:18px}
+  .hero .wrap>.ht,.hero .wrap>.cbn-s{flex:0 0 auto}
+  .hero .wrap>*{min-width:0;max-width:100%}
+  .hero .ht,.hero .search,.hero .search input,.hero .cbn-s{width:100%;box-sizing:border-box;min-width:0}
+  .hero h1{overflow-wrap:anywhere;word-break:normal}
+  .trust{grid-template-columns:1fr 1fr;gap:10px}
+  .trust div{min-width:0;padding:12px;overflow-wrap:anywhere}
+}
+@media (max-width:360px){
+  .trust{grid-template-columns:1fr}
+  .hero h1{font-size:1.5rem}
+}
+
+/*mobile-fix r2: catalog cards. One primary action (buy) per card, full-width tap targets on phones*/
+.card .row .btn:first-child{background:linear-gradient(135deg,#ae8b4a,#d4b46c);color:#1c1608;box-shadow:0 6px 16px rgba(174,139,74,.4)}
+.card .row .btn.gold:not(:first-child){background:linear-gradient(135deg,#0a234c,#1d4281);color:#fff;box-shadow:0 6px 16px rgba(10,35,76,.28)}
+@media (max-width:640px){
+  .card .row{flex-direction:column;gap:8px}
+  .card .row .btn{display:block;width:100%;box-sizing:border-box;text-align:center;min-height:44px;line-height:1.5}
+  .card .price{margin-top:.4rem}
+}
+
+/*mobile-fix r3: product pages (panel) on phones*/
+@media (max-width:640px){
+  .panel{padding:8px 16px 18px}
+  .panel>h2:first-child{margin-top:14px}
+  .panel .row{flex-direction:column;gap:8px}
+  .panel .row .btn{display:block;width:100%;box-sizing:border-box;text-align:center;min-height:44px;line-height:1.5}
+  .panel ol,.panel ul{text-align:start}
+}
+.panel .row .btn:first-child{background:linear-gradient(135deg,#ae8b4a,#d4b46c);color:#1c1608;box-shadow:0 6px 16px rgba(174,139,74,.4)}
+.panel .row .btn.gold:not(:first-child){background:linear-gradient(135deg,#0a234c,#1d4281);color:#fff;box-shadow:0 6px 16px rgba(10,35,76,.28)}
+
+/*mobile-fix r4: tap targets 44px (FAQ summaries, sort select, save button, logo, footer links, nav links)*/
+@media (max-width:640px){
+  details>summary{min-height:44px;display:flex;align-items:center;cursor:pointer}
+  .sortbar select,select#sort{min-height:44px}
+  .fav{min-height:44px;min-width:44px}
+  header.top .logo{min-height:44px}
+  footer a{min-height:44px;line-height:44px}
+  .favonly input[type=checkbox]{width:22px;height:22px}
+  .chip{min-height:44px}
+}
+
+/*mobile-fix r5: min readable font + iOS no-zoom inputs + nav tap width*/
+.tag,.rev-plat,small{font-size:13px}
+@media (max-width:640px){
+  input,select,textarea{font-size:16px}
+  header.top nav a{min-width:44px;text-align:center}
+}
