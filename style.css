@@ -205,3 +205,7 @@ header.top nav a{min-height:44px;display:inline-flex;align-items:center}
 @media (prefers-reduced-motion:reduce){.card{animation:none!important}}
 
 /*covers*/.hero-flex{display:flex;align-items:center;gap:24px;justify-content:space-between}.hero .cover{width:200px;height:auto;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,.3)}@media (max-width:640px){.hero-flex{flex-direction:column;align-items:flex-start}.hero .cover{width:170px}}
+
+/*d7: unified radii — cards/panels 12px, buttons pill (item 7)*/
+.card,.panel,.offer-col{border-radius:12px}
+.btn{border-radius:999px}
