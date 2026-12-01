@@ -223,3 +223,6 @@ header.top nav a{min-height:44px;display:inline-flex;align-items:center}
 /*d13: preview pages as framed paper — white mat + gold-tinted edge + layered shadow (item 13)*/
 .prev img{box-sizing:border-box;border:1px solid #e0d5b8;border-radius:8px;padding:10px;background:linear-gradient(160deg,#ffffff,#fbf6ea);box-shadow:0 14px 30px rgba(10,35,76,.18),0 2px 6px rgba(10,35,76,.08)}
 .prev img:hover{transform:scale(1.015);box-shadow:0 18px 38px rgba(10,35,76,.22),0 3px 8px rgba(10,35,76,.1)}
+
+/*d13b: review platform chip — darken gold text to WCAG AA on its cream pill (was 4.06)*/
+.rev-plat{color:#7d6230;border-color:#dcc98f}
