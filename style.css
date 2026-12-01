@@ -204,6 +204,4 @@ header.top nav a{min-height:44px;display:inline-flex;align-items:center}
 }
 @media (prefers-reduced-motion:reduce){.card{animation:none!important}}
 
-/*d6: gold buy CTA — warm hover shadow deepens with the lift, press settles back; card/panel first button is the gold buy action*/
-.btn.gold:hover,.card .row .btn:first-child:hover,.panel .row .btn:first-child:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(143,113,54,.52)}
-.btn.gold:active,.card .row .btn:first-child:active,.panel .row .btn:first-child:active{transform:translateY(0);box-shadow:0 4px 10px rgba(143,113,54,.45)}
+/*covers*/.hero-flex{display:flex;align-items:center;gap:24px;justify-content:space-between}.hero .cover{width:200px;height:auto;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,.3)}@media (max-width:640px){.hero-flex{flex-direction:column;align-items:flex-start}.hero .cover{width:170px}}
