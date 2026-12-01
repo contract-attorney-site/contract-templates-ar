@@ -16,15 +16,15 @@ var grid=document.getElementById('grid');
 if(!grid){if(path&&path!='not-fit.html'){var h=document.querySelector('h1');var r=ls(K+'-recent').filter(function(x){return x.u!=path});r.unshift({u:path,t:h?h.textContent:path});ls(K+'-recent',r.slice(0,5))}return}
 var q=document.getElementById('q'),cards=[].slice.call(grid.querySelectorAll('.card'));
 // synonyms appended to the search index of each card
-var SY=AR?[['إيجار','ايجار استئجار استاجار تأجير تاجير ايجارات'],['بيع','شراء تمليك مبايعة'],['عمل','توظيف وظيفة موظف'],['سرية','عدم إفصاح عدم افصاح nda'],['مستقل','فريلانس freelance'],['شراكة','شريك مشاركة'],['وسيط','سمسرة عمولة']]
+var SY=AR?[['إيجار','ايجار استئجار استاجار تأجير تاجير ايجارات'],['بيع','شراء تمليك مبايعة'],['عمل','توظيف وظيفة موظف'],['سرية','عدم إفصاح عدم افصاح nda'],['مستقل','فريلانس freelance'],['شراكة','شريك مشاركة'],['وسيط','سمسرة عمولة'],['وكالة','توكيل وكيل تمثيل'],['مقاولات','مقاول مقاولة بناء تشييد إنشاءات']]
 :[['rent','lease rental tenant landlord'],['sale','sell buy purchase'],['work','employment job employee'],['non-disclosure','nda confidentiality'],['freelance','freelancer contractor'],['partner','partnership'],['broker','commission agent']];
-cards.forEach(function(c){var s=c.dataset.s||'',o=s;SY.forEach(function(p){var g=(p[0]+' '+p[1]).split(' ');if(g.some(function(t){return o.indexOf(t)>-1}))s+=' '+g.join(' ')});c.dataset.s=s});
+cards.forEach(function(c){var o=(c.dataset.s||'')+' '+(c.dataset.syn||''),s=c.dataset.syn||'';SY.forEach(function(p){var g=(p[0]+' '+p[1]).split(' '),add=g.join(' ');if(g.some(function(t){return o.indexOf(t)>-1})&&s.indexOf(add)<0)s=(s?s+' ':'')+add});c.dataset.syn=s});
 // typo tolerance: only when nothing matched
 function lev1(a,w){if(Math.abs(a.length-w.length)>1)return false;if(w.indexOf(a)==0)return true;var i=0,j=0,e=0;while(i<a.length&&j<w.length){if(a[i]==w[j]){i++;j++;continue}if(++e>1)return false;if(a.length>w.length)i++;else if(a.length<w.length)j++;else{i++;j++}}return e+(a.length-i)+(w.length-j)<=1}
 var none=document.getElementById('none');
 q.addEventListener('input',function(){
  var s=q.value.trim().toLowerCase();
- if(s&&cards.every(function(c){return c.hidden})){var tk=s.split(/\s+/).filter(function(t){return t.length>2});if(tk.length){var n=0;cards.forEach(function(c){var ws=(c.dataset.s||'').split(/\s+/);var ok=tk.every(function(t){return ws.some(function(w){return lev1(t,w)})});if(ok&&(c.dataset.cat==cat||cat=='All'||cat=='الكل')){c.hidden=false;n++}});if(n&&none)none.hidden=true}}
+ if(s&&cards.every(function(c){return c.hidden})){var tk=s.split(/\s+/).filter(function(t){return t.length>2});if(tk.length){var n=0;cards.forEach(function(c){var ws=((c.dataset.s||'')+' '+(c.dataset.syn||'')).split(/\s+/);var ok=tk.every(function(t){return ws.some(function(w){return lev1(t,w)})});if(ok&&(c.dataset.cat==cat||cat=='All'||cat=='الكل')){c.hidden=false;n++}});if(n&&none)none.hidden=true}}
  var u=new URL(location);if(s)u.searchParams.set('q',q.value.trim());else u.searchParams.delete('q');history.replaceState(null,'',u)});
 if(q.value)q.dispatchEvent(new Event('input'));
 // favorites
