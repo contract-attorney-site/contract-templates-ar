@@ -234,3 +234,39 @@ header.top nav a{min-height:44px;display:inline-flex;align-items:center}
 
 /*hdr2*/.logo .bn{display:flex;flex-direction:column;line-height:1.25;text-align:start}.logo .bn b{font-size:1.15rem;font-weight:800;color:#fff}.logo .bn small{font-size:.8rem;color:#e9d9b4;font-weight:500;letter-spacing:0}
 @media(max-width:640px){header.top .bar{padding:6px 0!important;gap:4px!important}header.top nav{flex-wrap:nowrap!important;overflow-x:auto!important;white-space:nowrap!important;gap:0!important;padding:0 0 4px!important}header.top nav a{min-height:40px!important;margin-inline-end:14px!important;padding:6px 2px!important;font-size:.9rem!important}.hero{padding:22px 0 30px!important}.hero h1{font-size:1.65rem!important;line-height:1.5!important;margin:0 0 .6rem!important}.hero .wrap{gap:14px!important}.wafloat{min-height:52px!important;font-size:1.1rem!important;padding:.55rem 1rem!important}body{padding-bottom:64px!important}.totop{inset-block-end:64px!important}}
+
+/*prem1*/header.top{background:linear-gradient(180deg,#0c2a5b,#08193a)!important;border-bottom:0!important;box-shadow:0 8px 28px rgba(5,15,40,.45)!important}
+header.top::after{content:"";display:block;height:3px;background:linear-gradient(90deg,transparent,#8f7136 15%,#f0d28a 50%,#8f7136 85%,transparent)}
+.logo i{background:radial-gradient(circle at 30% 25%,#1d4281,#0a234c)!important;border:2px solid #d8b66a!important;color:#f0d28a!important;box-shadow:0 0 0 3px rgba(216,182,106,.18),0 4px 14px rgba(0,0,0,.4)}
+.hero .nw{background:linear-gradient(90deg,#f6dc98,#d2ad5f);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.hero h1{text-shadow:0 2px 18px rgba(0,0,0,.35)}
+.hero .search input{border:2px solid transparent;box-shadow:0 10px 30px rgba(0,0,0,.25);transition:.2s}.hero .search input:focus{border-color:#d8b66a;outline:0}
+.cbn-s{box-shadow:0 0 0 1px rgba(240,210,138,.55),0 24px 60px rgba(0,0,0,.45)!important}
+.cbn-b{background:linear-gradient(135deg,#d8b66a,#a8843e)!important;color:#0a1d3f!important;box-shadow:0 8px 20px rgba(143,113,54,.45)}
+h2{position:relative}
+.card{border-radius:18px!important}.card:hover{box-shadow:0 26px 54px rgba(10,35,76,.2),0 0 0 1px #d8b66a!important}
+.card .price{background:linear-gradient(90deg,#0a234c,#1d4281);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.card .row .btn:first-child{background:linear-gradient(135deg,#d8b66a,#a8843e)!important;color:#1a1204!important}
+.trust div b{font-size:1.02rem}
+footer{background:linear-gradient(180deg,#0c2a5b,#07162f)!important}
+@media(max-width:640px){
+ .chips,.popular ul{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none;margin-inline:-20px!important;padding:2px 20px 8px!important;-webkit-overflow-scrolling:touch}
+ .chips::-webkit-scrollbar,.popular ul::-webkit-scrollbar{display:none}
+ .chip,.popular a{flex:none;white-space:nowrap}
+ .popular ul{display:flex!important}
+ .grid{gap:12px!important}
+ .card{display:grid!important;grid-template-columns:40px 1fr;column-gap:12px;row-gap:3px;padding:14px!important;align-items:center;border-top-width:4px!important}
+ .card:before{grid-row:1/4;width:34px!important;height:42px!important;margin:0!important;align-self:start}
+ .card .tag{grid-column:2;justify-self:start;font-size:.7rem!important;padding:1px 8px!important}
+ .card h3{grid-column:2;font-size:1.05rem!important;margin:0}
+ .card>p{display:none!important}
+ .card .price{grid-column:2;margin:0!important;font-size:1.2rem!important}
+ .card .row{grid-column:1/-1;flex-direction:row!important;gap:8px!important;margin-top:8px!important}
+ .card .row .btn{flex:1 1 0;width:auto!important;min-height:44px!important;padding:10px 6px!important;font-size:.92rem!important;display:block}
+ .card .row .btn.lite{display:none!important}
+ .card .fav{position:absolute;inset-block-start:10px;inset-inline-end:10px;margin:0;min-height:36px;min-width:36px;padding:.2rem .55rem}
+ .trust{grid-template-columns:1fr 1fr!important;gap:10px!important}
+ .trust div{padding:12px!important}
+ .sortbar{margin:.4rem 0!important}
+}
+@media(max-width:640px){header.top nav a{margin-inline-end:10px!important;font-size:.84rem!important}header.top nav{justify-content:flex-start}}
