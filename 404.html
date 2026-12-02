@@ -1,6 +1,17 @@
 <!doctype html><html dir="rtl" lang="ar"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>الصفحة غير موجودة | متجر نماذج العقود</title>
 <meta name="robots" content="noindex">
+<script>
+(function(){
+  var p = location.pathname;
+  if (p.indexOf('/contract-templates-en/') === 0) {
+    location.replace('https://en.arabiccontracts.com/' + p.slice(23) + location.search + location.hash);
+  } else if (p.indexOf('/contract-templates-ar/') === 0) {
+    location.replace('https://arabiccontracts.com/' + p.slice(23) + location.search + location.hash);
+  }
+})();
+</script>
+
 <link rel="stylesheet" href="/style.css?v=20261202b">
 <style>
 .nf{max-width:720px;margin:70px auto;text-align:center}
