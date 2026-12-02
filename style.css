@@ -227,6 +227,5 @@ header.top nav a{min-height:44px;display:inline-flex;align-items:center}
 /*d13b: review platform chip — darken gold text to WCAG AA on its cream pill (was 4.06)*/
 .rev-plat{color:#7d6230;border-color:#dcc98f}
 
-/*cod*/.cod{margin:1rem 0;padding:1rem 1.1rem;border:1px solid #1f7a4d;border-radius:12px;background:#f1f8f4;color:#0a234c}.cod strong{display:block;font-size:1.05rem;margin-bottom:.3rem}.cod p{margin:.2rem 0 .8rem;line-height:1.8}.cod .btn.cod-b{background:#1f7a4d;color:#fff;box-shadow:none;border-radius:999px}.cod .btn.cod-b:focus-visible{outline:3px solid #a08030}@media(max-width:640px){.cod .btn.cod-b{display:block;width:100%;box-sizing:border-box;text-align:center;min-height:44px;line-height:1.5}}
 
 /*paym*/.paym{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin:.8rem 0;color:#0a234c;font-size:.95rem}.paym b{font-weight:700}.paym span{display:inline-block;padding:.25rem .8rem;border:1px solid #0a234c;border-radius:999px;background:#fff;font-weight:600}
