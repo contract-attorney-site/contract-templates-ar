@@ -270,3 +270,18 @@ footer{background:linear-gradient(180deg,#0c2a5b,#07162f)!important}
  .sortbar{margin:.4rem 0!important}
 }
 @media(max-width:640px){header.top nav a{margin-inline-end:10px!important;font-size:.84rem!important}header.top nav{justify-content:flex-start}}
+/*prem2*/
+details{border-inline-start:4px solid #b3924f;position:relative}
+details>summary{list-style:none;justify-content:space-between;gap:12px}
+details>summary::-webkit-details-marker{display:none}
+details>summary::after{content:"+";flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:#f4ecd6;color:#8f7136;font-weight:700;font-size:1.2rem;transition:.2s}
+details[open]>summary::after{content:"\2212";background:#8f7136;color:#fff}
+footer .wrap>p:last-child{font-size:0;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:18px}
+footer .wrap>p:last-child a{font-size:.88rem;display:inline-flex;align-items:center;justify-content:center;min-height:44px;line-height:1.2;padding:6px 14px;border:1px solid rgba(216,182,106,.45);border-radius:999px;background:rgba(255,255,255,.04);text-decoration:none;color:#f1e3bd}
+footer .wrap>p:not(:last-child){text-align:center}
+@media(max-width:640px){
+.steps{gap:12px;grid-template-columns:1fr}
+.steps div{display:grid;grid-template-columns:44px 1fr;column-gap:14px;align-items:center;padding:14px 16px!important;border-radius:14px!important}
+.steps em{grid-row:1/3;margin:0!important;width:44px!important;height:44px!important}
+.steps div p{margin:2px 0 0;font-size:.92rem}
+}
