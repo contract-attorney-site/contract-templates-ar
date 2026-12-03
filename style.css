@@ -340,3 +340,6 @@ radial-gradient(700px 360px at 50% 115%,rgba(233,198,94,.30),transparent 65%),ra
 footer{background:radial-gradient(600px 200px at 50% 0,rgba(233,198,94,.16),transparent 70%),linear-gradient(180deg,#0a234c,#050f24);border-top:0;position:relative}
 footer::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,transparent,#8f7136 12%,#f6dc86 30%,#fff6cf 50%,#f6dc86 70%,#8f7136 88%,transparent);box-shadow:0 0 14px rgba(240,210,138,.5)}
 @media(prefers-reduced-motion:reduce){header.top::after{animation:none}.btn.gold::after{display:none}}
+/* ornament: symmetrical gold rule with bead (replaces the offset second line) */
+h2:after{width:116px;height:10px;bottom:-6px;border-radius:0;box-shadow:none;background:linear-gradient(90deg,#8f7136,#f6dc86) 0 50%/46px 2px no-repeat,linear-gradient(270deg,#8f7136,#f6dc86) 100% 50%/46px 2px no-repeat,radial-gradient(circle,#fff3bd 0,#e3bf55 3px,transparent 4.5px) 50% 50%/10px 10px no-repeat}
+.hero h1:after{width:150px;height:12px;margin-top:14px;border-radius:0;box-shadow:none;background:linear-gradient(90deg,#8f7136,#f6dc86) 0 50%/62px 3px no-repeat,linear-gradient(270deg,#8f7136,#f6dc86) 100% 50%/62px 3px no-repeat,radial-gradient(circle,#fff6cf 0,#e3bf55 3.5px,transparent 5.5px) 50% 50%/12px 12px no-repeat}
