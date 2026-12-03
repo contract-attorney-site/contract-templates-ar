@@ -285,3 +285,32 @@ footer .wrap>p:not(:last-child){text-align:center}
 .steps em{grid-row:1/3;margin:0!important;width:44px!important;height:44px!important}
 .steps div p{margin:2px 0 0;font-size:.92rem}
 }
+
+/* v3 DLL identity: Amiri display, gold ornaments, deep navy */
+:root{--gold3:#C9A227;--gold4:#e6cf94}
+h1,h2,h3,.hero h1,.logo b{font-family:'Amiri','IBM Plex Sans Arabic',serif;letter-spacing:0}
+h2{font-size:1.85rem}
+h2:after{width:64px;height:3px;background:linear-gradient(90deg,var(--gold3),var(--gold4));box-shadow:68px 0 0 -1px var(--gold3)}
+.logo i{border-color:var(--gold3);color:var(--gold4);box-shadow:0 0 0 3px rgba(201,162,39,.28),inset 0 0 8px rgba(201,162,39,.35)}
+header.top{border-bottom:3px solid var(--gold3);box-shadow:0 1px 0 rgba(230,207,148,.5),0 6px 24px rgba(10,35,76,.25)}
+nav a{color:#ecd9a8}
+.hero{background:radial-gradient(900px 400px at 85% -10%,rgba(201,162,39,.30),transparent 60%),radial-gradient(700px 400px at 0% 110%,rgba(80,130,220,.22),transparent 60%),linear-gradient(135deg,#06162f,#0a234c 55%,#14356b)}
+.hero h1{text-shadow:0 2px 18px rgba(0,0,0,.3)}
+.hero h1:after{background:linear-gradient(90deg,var(--gold3),var(--gold4));box-shadow:92px 1px 0 -1px var(--gold3)}
+.hero .wrap:before,.hero .wrap:after{content:"";position:absolute;width:88px;height:88px;pointer-events:none;opacity:.5;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='88' viewBox='0 0 88 88'%3E%3Cg fill='none' stroke='%23C9A227' stroke-width='2'%3E%3Cpath d='M4 84 V30 Q4 4 30 4 H84'/%3E%3Cpath d='M14 84 V36 Q14 14 36 14 H84' opacity='.55'/%3E%3C/g%3E%3Cpath d='M19 19 l6 6 -6 6 -6 -6 z' fill='%23C9A227'/%3E%3C/svg%3E");
+ background-size:contain;background-repeat:no-repeat}
+.hero .wrap:before{top:-38px;inset-inline-start:-6px}
+.hero .wrap:after{bottom:-44px;inset-inline-end:-6px;transform:rotate(180deg)}
+.card{border-top:5px solid var(--gold3)}
+.card:hover{border-top-color:var(--gold4)}
+.card h3{font-size:1.28rem;line-height:1.5}
+.price{font-family:'Amiri',serif;color:var(--navy)}
+.btn.gold{background:linear-gradient(135deg,#C9A227,#8f7136);color:#14100a}
+.btn.gold:hover{background:linear-gradient(135deg,#d9b94a,#9a7c3c)}
+.chip.on{background:var(--navy)}
+.trust div{border-top:4px solid var(--gold3)}
+.steps em{background:linear-gradient(135deg,#C9A227,#8f7136)}
+footer{border-top:3px solid var(--gold3);background:linear-gradient(135deg,#06162f,#0f2f63)}
+footer a{color:#ecd9a8}
+@media(max-width:600px){h2{font-size:1.55rem}.hero .wrap:before,.hero .wrap:after{width:64px;height:64px}}
