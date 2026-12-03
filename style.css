@@ -390,3 +390,58 @@ h2:after{width:116px;height:10px;bottom:-6px;border-radius:0;box-shadow:none;bac
 .card[data-k="gift"]{--art:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22 fill=%22none%22 stroke=%22%23E9C65E%22 stroke-width=%222.2%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Crect x=%2212%22 y=%2226%22 width=%2240%22 height=%2210%22/%3E%3Cpath d=%22M16 36v16h32V36M32 26v26M32 26c-8 0-12-10-4-10 5 0 4 10 4 10zM32 26c8 0 12-10 4-10-5 0-4 10-4 10z%22/%3E%3C/svg%3E")}
 .card[data-k="gear"]{--art:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22 fill=%22none%22 stroke=%22%23E9C65E%22 stroke-width=%222.2%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%228%22/%3E%3Cpath d=%22M32 12v8M32 44v8M12 32h8M44 32h8M18 18l6 6M40 40l6 6M46 18l-6 6M24 40l-6 6%22/%3E%3C/svg%3E")}
 @media(min-width:641px){.card .row .btn{flex:1 1 100%!important;border-radius:12px!important;min-height:44px!important;display:flex!important;align-items:center;justify-content:center;white-space:nowrap}.card .row .btn.lite{min-height:34px!important}}
+/*img-art*/
+.card[data-i="10-s_14806"]:before{background-image:url(assets/art/10-s_14806.webp)!important}
+.card[data-i="11-s_15213b"]:before{background-image:url(assets/art/11-s_15213b.webp)!important}
+.card[data-i="17-s_15218"]:before{background-image:url(assets/art/17-s_15218.webp)!important}
+.card[data-i="5-s_14786"]:before{background-image:url(assets/art/5-s_14786.webp)!important}
+.card[data-i="6-s_14784"]:before{background-image:url(assets/art/6-s_14784.webp)!important}
+.card[data-i="7-s_14787"]:before{background-image:url(assets/art/7-s_14787.webp)!important}
+.card[data-i="8-s_14788"]:before{background-image:url(assets/art/8-s_14788.webp)!important}
+.card[data-i="cat_1-c_draft"]:before{background-image:url(assets/art/cat_1-c_draft.webp)!important}
+.card[data-i="cat_2-c_agree"]:before{background-image:url(assets/art/cat_2-c_agree.webp)!important}
+.card[data-i="cat_3-c_review"]:before{background-image:url(assets/art/cat_3-c_review.webp)!important}
+.card[data-i="cat_4-c_letters"]:before{background-image:url(assets/art/cat_4-c_letters.webp)!important}
+.card[data-i="t2-agency"]:before{background-image:url(assets/art/t2-agency.webp)!important}
+.card[data-i="t2-barter"]:before{background-image:url(assets/art/t2-barter.webp)!important}
+.card[data-i="t2-car-sale"]:before{background-image:url(assets/art/t2-car-sale.webp)!important}
+.card[data-i="t2-cleaning"]:before{background-image:url(assets/art/t2-cleaning.webp)!important}
+.card[data-i="t2-consulting"]:before{background-image:url(assets/art/t2-consulting.webp)!important}
+.card[data-i="t2-contracting"]:before{background-image:url(assets/art/t2-contracting.webp)!important}
+.card[data-i="t2-deposit"]:before{background-image:url(assets/art/t2-deposit.webp)!important}
+.card[data-i="t2-distribution"]:before{background-image:url(assets/art/t2-distribution.webp)!important}
+.card[data-i="t2-employment"]:before{background-image:url(assets/art/t2-employment.webp)!important}
+.card[data-i="t2-equipment-lease"]:before{background-image:url(assets/art/t2-equipment-lease.webp)!important}
+.card[data-i="t2-events"]:before{background-image:url(assets/art/t2-events.webp)!important}
+.card[data-i="t2-founding"]:before{background-image:url(assets/art/t2-founding.webp)!important}
+.card[data-i="t2-freelance"]:before{background-image:url(assets/art/t2-freelance.webp)!important}
+.card[data-i="t2-juala"]:before{background-image:url(assets/art/t2-juala.webp)!important}
+.card[data-i="t2-lease"]:before{background-image:url(assets/art/t2-lease.webp)!important}
+.card[data-i="t2-loan-use"]:before{background-image:url(assets/art/t2-loan-use.webp)!important}
+.card[data-i="t2-maintenance"]:before{background-image:url(assets/art/t2-maintenance.webp)!important}
+.card[data-i="t2-manpower"]:before{background-image:url(assets/art/t2-manpower.webp)!important}
+.card[data-i="t2-nda"]:before{background-image:url(assets/art/t2-nda.webp)!important}
+.card[data-i="t2-partition"]:before{background-image:url(assets/art/t2-partition.webp)!important}
+.card[data-i="t2-partnership"]:before{background-image:url(assets/art/t2-partnership.webp)!important}
+.card[data-i="t2-saas"]:before{background-image:url(assets/art/t2-saas.webp)!important}
+.card[data-i="t2-sale"]:before{background-image:url(assets/art/t2-sale.webp)!important}
+.card[data-i="t2-security"]:before{background-image:url(assets/art/t2-security.webp)!important}
+.card[data-i="t2-services"]:before{background-image:url(assets/art/t2-services.webp)!important}
+.card[data-i="t2-sponsorship"]:before{background-image:url(assets/art/t2-sponsorship.webp)!important}
+.card[data-i="t2-trademark"]:before{background-image:url(assets/art/t2-trademark.webp)!important}
+.card[data-i="t2-training"]:before{background-image:url(assets/art/t2-training.webp)!important}
+.card[data-i="t2-transport"]:before{background-image:url(assets/art/t2-transport.webp)!important}
+.card[data-i="type-franchise"]:before{background-image:url(assets/art/type-franchise.webp)!important}
+.card[data-i="type-gift"]:before{background-image:url(assets/art/type-gift.webp)!important}
+.card[data-i="type-guarantee"]:before{background-image:url(assets/art/type-guarantee.webp)!important}
+.card[data-i="type-it"]:before{background-image:url(assets/art/type-it.webp)!important}
+.card[data-i="type-loan"]:before{background-image:url(assets/art/type-loan.webp)!important}
+.card[data-i="type-marketing"]:before{background-image:url(assets/art/type-marketing.webp)!important}
+.card[data-i="type-mortgage"]:before{background-image:url(assets/art/type-mortgage.webp)!important}
+.card[data-i="type-mou"]:before{background-image:url(assets/art/type-mou.webp)!important}
+.card[data-i="type-settlement"]:before{background-image:url(assets/art/type-settlement.webp)!important}
+.card[data-i="type-supply"]:before{background-image:url(assets/art/type-supply.webp)!important}
+@media(min-width:641px){.card[data-i]:before{height:190px!important;background-color:#fff!important;background-size:contain!important;background-repeat:no-repeat!important;background-position:center!important;border:1px solid rgba(201,162,39,.55)!important;box-shadow:inset 0 0 0 3px #fff,inset 0 0 0 4px rgba(201,162,39,.4),0 4px 12px rgba(10,35,76,.15)!important}}
+@media(max-width:640px){.card[data-i]:before{width:64px!important;height:64px!important;background-color:#fff!important;background-size:cover!important;background-repeat:no-repeat!important}.card{grid-template-columns:64px 1fr!important}}
+.card{content-visibility:auto;contain-intrinsic-size:auto 460px}
+/*hero-art*/.hero{position:relative}.hero-art{position:absolute;left:5%;top:50%;transform:translateY(-50%);width:190px;height:190px;object-fit:contain;background:#fff;border-radius:14px;border:2px solid #C9A227;box-shadow:0 0 0 4px rgba(10,35,76,.6),0 10px 28px rgba(0,0,0,.45)}@media(max-width:700px){.hero-art{position:static;transform:none;display:block;margin:14px auto 0;width:120px;height:120px}}
