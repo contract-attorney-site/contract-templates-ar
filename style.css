@@ -830,3 +830,37 @@ h2:after{width:116px;height:10px;bottom:-6px;border-radius:0;box-shadow:none;bac
 .card .row .btn.gold{min-height:17px!important;font-size:.62rem!important}
 .card .dlink{font-size:.62rem!important;padding:0 2px!important}
 }
+/*sa-3col*/
+@media(min-width:900px){
+.grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.card[data-i]:before{height:72px!important}
+.card h3{font-size:.85rem!important;min-height:2.3em!important}
+.card .price{font-size:.78rem!important}
+.card .row .btn.gold{min-height:23px!important;font-size:.74rem!important}
+.card .dlink{font-size:.72rem!important}
+}
+@media(min-width:900px) and (max-width:1199px){
+.card[data-i]:before{height:48px!important}
+.card h3{font-size:.74rem!important;min-height:2.2em!important}
+.card .row .btn.gold{min-height:18px!important;font-size:.64rem!important}
+.card .dlink{font-size:.64rem!important}
+.card .row .btn.lite{display:block!important}
+.card .fav{display:inline-flex!important}
+}
+/*sa-3fit*/
+@media(min-width:900px){
+.grid{gap:4px!important}
+.card[data-i]{padding:4px 5px!important}
+.card[data-i]:before{height:58px!important;margin:0 0 2px!important}
+.card h3{font-size:.82rem!important;min-height:2.2em!important}
+.card .price{font-size:.76rem!important;margin:0!important}
+.card .row .btn.gold{min-height:20px!important;font-size:.72rem!important}
+.card .dlink{padding:1px 2px 0!important;font-size:.7rem!important}
+}
+@media(min-width:900px) and (max-width:1199px){
+.card[data-i]{padding:3px 4px!important}
+.card[data-i]:before{height:42px!important}
+.card h3{font-size:.72rem!important;min-height:2.15em!important}
+.card .row .btn.gold{min-height:17px!important;font-size:.62rem!important}
+.card .dlink{font-size:.62rem!important;padding:0 2px!important}
+}
