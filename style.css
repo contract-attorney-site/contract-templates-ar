@@ -876,3 +876,4 @@ h2:after{width:116px;height:10px;bottom:-6px;border-radius:0;box-shadow:none;bac
 @media(max-width:640px){
 .card[data-i]:before{height:88px!important}
 }
+.card[data-i="t2-car-rental"]:before{background-image:url(assets/art/t2-car-rental.webp)!important}
