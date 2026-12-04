@@ -49,7 +49,7 @@ header{
   color:var(--ac-navy);font-weight:700;font-size:14px;padding:8px 16px;
   border-radius:var(--ac-radius-sm);
 }
-.nav{display:flex;align-items:center}
+.nav{display:flex;align-items:center;flex-wrap:wrap}
 .nav a{color:var(--ac-on-navy);font-size:14px;font-weight:500;padding:8px 12px;border-radius:var(--ac-radius-sm);margin-inline-start:4px}
 .nav a:hover{color:#fff;background:rgba(255,255,255,.08)}
 
@@ -131,6 +131,8 @@ ul.check li:before{content:"✓";position:absolute;right:0;top:12px;color:var(--
   background:var(--ac-card);border:1px solid var(--ac-border);
   border-radius:var(--ac-radius);box-shadow:var(--ac-shadow);padding:24px;margin-top:20px;
 }
+.card>ul.check:first-child{margin-top:0}
+.card:has(>ul.check:first-child){padding-top:0}
 .card h3{margin:0 0 8px;font-size:17px}
 .card p{margin:0;color:#4b5563;font-size:14px;line-height:1.7}
 
@@ -264,3 +266,14 @@ footer a:hover{color:#fff}
 /* --- overrides for inline styles carried over from the old page --- */
 :root{--muted:#5b6270}
 .paynote{color:var(--ac-gold-text)!important;font-weight:700!important;font-size:14px!important;margin-top:12px!important}
+
+/* long-form section on the older pages */
+.seo-more p,.seo-more li{font-size:15px;line-height:1.9;color:#374151}
+.seo-more h2{font-size:clamp(1.2rem,2vw,1.4rem);margin-top:32px}
+.seo-more ul,.seo-more ol{padding-inline-start:1.4rem;margin:8px 0 0}
+.seo-more a{text-decoration:underline;text-underline-offset:3px}
+/* six-link nav on small screens */
+@media (max-width:560px){
+  .nav{gap:0;line-height:1.4}
+  .nav a{padding:5px 6px;font-size:12px}
+}
