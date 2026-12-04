@@ -963,3 +963,6 @@ html body :not(#z):not(#z):is(.steps2 .st2){font-size:17px!important;font-weight
 html body .ts-list{display:flex!important;flex-wrap:wrap!important;gap:14px!important}
 html body .ts-list>*{flex:1 1 230px!important;max-width:none!important;min-width:0!important;width:auto!important}
 @media(max-width:600px){html body .ts-list>*{flex:1 1 100%!important}html body .cgrid2>*{flex:1 1 100%!important}}
+
+/* form fields never wider than their box */
+html body :not(#z):not(#z):is(input,select,textarea){max-width:100%!important;box-sizing:border-box!important;width:100%!important}
