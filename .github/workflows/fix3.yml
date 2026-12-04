@@ -1,0 +1,20 @@
+name: fix3
+on:
+  push:
+    paths: ['.github/workflows/fix3.yml']
+permissions:
+  contents: write
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          echo 'aW1wb3J0IGdsb2IKQ1NTPScnJwovKiB1bmlmeSBnb2xkLCBtaW4gZm9udCBzaXplLCBvbmUgcHJpbWFyeSBidXR0b24gcGVyIGNhcmQgKi8KaHRtbCBib2R5IDpub3QoI3opOm5vdCgjeik6aXMoLmhlcm8yIC5jdGEyKXtiYWNrZ3JvdW5kOnZhcigtLWdtZXRhbCkhaW1wb3J0YW50O2NvbG9yOiMyYTFkMDQhaW1wb3J0YW50O2JvcmRlcjoxcHggc29saWQgI2ZmZjBiMCFpbXBvcnRhbnQ7Ym94LXNoYWRvdzowIDZweCAxOHB4IHJnYmEoMjAxLDE2MiwzOSwuNDUpLGluc2V0IDAgMXB4IDAgcmdiYSgyNTUsMjU1LDI1NSwuNykhaW1wb3J0YW50fQpodG1sIGJvZHkgOm5vdCgjeik6bm90KCN6KTppcyguaGVybzIpe2JvcmRlci1jb2xvcjojYzlhMjI3IWltcG9ydGFudH0KaHRtbCBib2R5IDpub3QoI3opOm5vdCgjeik6aXMoLmhlcm8yIC5zY2FsZXMyKXtjb2xvcjojYzlhMjI3IWltcG9ydGFudDtvcGFjaXR5Oi45IWltcG9ydGFudH0KaHRtbCBib2R5IDpub3QoI3opOm5vdCgjeik6aXMoLmNhcmQgLnJvdyAuYnRuLmxpdGUpe2Rpc3BsYXk6bm9uZSFpbXBvcnRhbnR9Cmh0bWwgYm9keSA6bm90KCN6KTpub3QoI3opOmlzKC5jYXJkIC5yb3cgLmJ0bi5nb2xkLC5jYXJkIC5yb3cgLmJ0bjpmaXJzdC1jaGlsZCl7YmFja2dyb3VuZDp2YXIoLS1nbWV0YWwpIWltcG9ydGFudDtjb2xvcjojMmExZDA0IWltcG9ydGFudDtmb250LXdlaWdodDo3MDAhaW1wb3J0YW50fQpodG1sIGJvZHkgOm5vdCgjeik6bm90KCN6KTppcyguY2FyZCAucm93IC5kbGluaywuY2FyZCAuZmF2LC5jYXJkIC50YWcsLnBheW0gc3BhbiwucmVmbCwucmVjZW50IGxpIGEsI2dyaWQubGlzdHMgLmxnIGxpIGEpe2ZvbnQtc2l6ZTouODVyZW0haW1wb3J0YW50O3doaXRlLXNwYWNlOm5vcm1hbCFpbXBvcnRhbnQ7bGV0dGVyLXNwYWNpbmc6MCFpbXBvcnRhbnR9CicnJwpzPW9wZW4oJ3N0eWxlLmNzcycsZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCmlmICd1bmlmeSBnb2xkJyBub3QgaW4gczogb3Blbignc3R5bGUuY3NzJywnYScsZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUoQ1NTKQpmb3IgZiBpbiBnbG9iLmdsb2IoJyoqLyouaHRtbCcscmVjdXJzaXZlPVRydWUpOgogICAgdD1vcGVuKGYsZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCiAgICB1PXQucmVwbGFjZSgnc3R5bGUuY3NzP3Y9MjAyNjEyMDRqJywnc3R5bGUuY3NzP3Y9MjAyNjEyMDRrJykKICAgIGlmIHUhPXQ6IG9wZW4oZiwndycsZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUodSkK' | base64 -d > /tmp/f.py
+          python3 /tmp/f.py
+      - run: |
+          git config user.name bot
+          git config user.email bot@users.noreply.github.com
+          git add -A
+          git commit -m "unify gold, min font, one primary button" || true
+          git push
