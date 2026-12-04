@@ -966,3 +966,11 @@ html body .ts-list>*{flex:1 1 230px!important;max-width:none!important;min-width
 
 /* form fields never wider than their box */
 html body :not(#z):not(#z):is(input,select,textarea){max-width:100%!important;box-sizing:border-box!important;width:100%!important}
+
+/* unify gold, min font size, one primary button per card */
+html body :not(#z):not(#z):is(.hero2 .cta2){background:var(--gmetal)!important;color:#2a1d04!important;border:1px solid #fff0b0!important;box-shadow:0 6px 18px rgba(201,162,39,.45),inset 0 1px 0 rgba(255,255,255,.7)!important}
+html body :not(#z):not(#z):is(.hero2){border-color:#c9a227!important}
+html body :not(#z):not(#z):is(.hero2 .scales2){color:#c9a227!important;opacity:.9!important}
+html body :not(#z):not(#z):is(.card .row .btn.lite){display:none!important}
+html body :not(#z):not(#z):is(.card .row .btn.gold,.card .row .btn:first-child){background:var(--gmetal)!important;color:#2a1d04!important;font-weight:700!important}
+html body :not(#z):not(#z):is(.card .row .dlink,.card .fav,.card .tag,.paym span,.refl,.recent li a,#grid.lists .lg li a){font-size:.85rem!important;white-space:normal!important;letter-spacing:0!important}
