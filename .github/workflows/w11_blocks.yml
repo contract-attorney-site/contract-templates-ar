@@ -1,0 +1,23 @@
+name: w11rb
+on:
+  push:
+    paths:
+      - '.github/workflows/w11_blocks.yml'
+permissions:
+  contents: write
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: write
+        run: |
+          echo 'eyJjb25zdWx0aW5nLWNvbnRyYWN0IjogWyJjb25zdWx0aW5nLXNlcnZpY2VzLWNvbnRyYWN0LWVzc2VudGlhbHMiLCAi2LnZgtivINiq2YLYr9mK2YUg2K7Yr9mF2KfYqiDYp9iz2KrYtNin2LHZitipOiDZhti32KfZgiDYp9mE2KfYs9iq2LTYp9ix2Kkg2YjYp9mE2KPYqti52KfYqCDZiNit2K/ZiNivINin2YTZhdiz2KTZiNmE2YrYqSJdLCAibWFpbnRlbmFuY2UtY29udHJhY3QiOiBbIm1haW50ZW5hbmNlLWFuZC1vcGVyYXRpb24tY29udHJhY3QtZXNzZW50aWFscyIsICLYudmC2K8g2LXZitin2YbYqSDZiNiq2LTYutmK2YQ6INiy2YXZhiDYp9mE2KfYs9iq2KzYp9io2Kkg2YjZgti32Lkg2KfZhNi62YrYp9ixINmI2KfZhNmF2LPYpNmI2YTZitipIl0sICJhZ2VuY3ktY29udHJhY3QiOiBbInNwZWNpYWwtYWdlbmN5LWNvbnRyYWN0LWVzc2VudGlhbHMiLCAi2LnZgtivINmI2YPYp9mE2Kkg2K7Yp9i12Kk6INmD2YrZgSDYqtit2K/YryDYtdmE2KfYrdmK2KfYqiDYp9mE2YjZg9mK2YQg2YjYqtit2YXZiiDYp9mE2YXZiNmD2ZDZkdmE2J8iXSwgInZlaGljbGUtc2FsZS1jb250cmFjdCI6IFsidmVoaWNsZS1zYWxlLWNvbnRyYWN0LWVzc2VudGlhbHMiLCAi2LnZgtivINio2YrYuSDZhdix2YPYqNipOiDYqNmG2YjYryDYrdmF2KfZitipINin2YTYqNin2KbYuSDZiNin2YTZhdi02KrYsdmKINmI2YbZgtmEINin2YTZhdmE2YPZitipIl19' | base64 -d > /tmp/a11.json
+          echo 'aW1wb3J0IGpzb24sb3MKQT1qc29uLmxvYWRzKG9wZW4oIi90bXAvYTExLmpzb24iLGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKSkKZm9yIHNsdWcsKGFydCx0aXRsZSkgaW4gQS5pdGVtcygpOgogICAgZj1zbHVnKyIuaHRtbCI7IHM9b3BlbihmLGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQogICAgaWYgInJlYWQtYmVmb3JlIiBpbiBzOiBjb250aW51ZQogICAgYmxrPScgIDxzZWN0aW9uIGNsYXNzPSJzZW8tbW9yZSByZWFkLWJlZm9yZSI+PGgyIHN0eWxlPSJtYXJnaW4tdG9wOjAiPtin2YLYsdijINmC2KjZhCDYp9mE2LTYsdin2KE8L2gyPlxuICAgIDxwPjxhIGhyZWY9Ii9hcnRpY2xlcy8lcy5odG1sIj4lczwvYT48L3A+PC9zZWN0aW9uPlxuJyUoYXJ0LHRpdGxlKQogICAgYXNzZXJ0IHMuY291bnQoIjwvbWFpbj4iKT09MQogICAgb3BlbihmLCJ3IixlbmNvZGluZz0idXRmLTgiKS53cml0ZShzLnJlcGxhY2UoIjwvbWFpbj4iLGJsaysiPC9tYWluPiIpKQo=' | base64 -d > /tmp/rb.py
+          python3 /tmp/rb.py
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git commit -m "read before buy blocks on four contract pages" || echo nothing
+          git pull --rebase
+          git push
