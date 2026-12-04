@@ -1,0 +1,23 @@
+name: w27b
+on:
+  push:
+    paths:
+      - '.github/workflows/w27_blocks.yml'
+permissions:
+  contents: write
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: write
+        run: |
+          echo 'eyJwZXJzb25hbC1ndWFyYW50ZWUtY29udHJhY3QiOiBbInBlcnNvbmFsLWd1YXJhbnRlZS1jb250cmFjdC1lc3NlbnRpYWxzIiwgIti52YLYryDZg9mB2KfZhNipINi02K7YtdmK2Kk6INmF2Kcg2KfZhNiw2Yog2YrZiNmC2ZHYuSDYudmE2YrZhyDYp9mE2YPZgdmK2YQg2YHYudmE2YvYp9ifIl0sICJzb2Z0d2FyZS1saWNlbmNlLWNvbnRyYWN0IjogWyJzb2Z0d2FyZS1saWNlbmNlLWNvbnRyYWN0LWVzc2VudGlhbHMiLCAi2LnZgtivINiq2LHYrtmK2LUg2KjYsdmF2KzZitin2Kog2YjYp9iz2KrYrtiv2KfZhSDZhti42KfZhTog2KfZhNmG2LfYp9mCINmI2KfZhNmC2YrZiNivINmI2KfZhNix2LPZiNmFIl0sICJkYXRhLXByb2Nlc3NpbmctYWdyZWVtZW50IjogWyJkYXRhLXByb2Nlc3NpbmctYWdyZWVtZW50LWVzc2VudGlhbHMiLCAi2KfYqtmB2KfZgtmK2Kkg2YXYudin2YTYrNipINio2YrYp9mG2KfYqiDYtNiu2LXZitipOiDZhdiq2Ykg2KrYrdiq2KfYrNmH2Kcg2YjZhdin2LDYpyDYqtmD2KrYqCDZgdmK2YfYpyJdLCAic2hhcmUtc2FsZS1jb250cmFjdCI6IFsic2hhcmUtc2FsZS1jb250cmFjdC1lc3NlbnRpYWxzIiwgIti52YLYryDYqNmK2Lkg2K3YtdipINmB2Yog2LTYsdmD2Kk6INin2YTYq9mF2YYg2YjYp9mE2KrYtdix2YrYrdin2Kog2YjZhtmC2YQg2KfZhNmF2YTZg9mK2KkiXX0=' | base64 -d > /tmp/a19.json
+          echo 'aW1wb3J0IGpzb24scmUKQT1qc29uLmxvYWRzKG9wZW4oIi90bXAvYTE5Lmpzb24iLGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKSkKZm9yIHNsdWcsKGFydCx0aXRsZSkgaW4gQS5pdGVtcygpOgogICAgZj1zbHVnKyIuaHRtbCI7IHM9b3BlbihmLGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQogICAgYmxrPScgIDxzZWN0aW9uIGNsYXNzPSJzZW8tbW9yZSByZWFkLWJlZm9yZSI+PGgyIHN0eWxlPSJtYXJnaW4tdG9wOjAiPtin2YLYsdijINmC2KjZhCDYp9mE2LTYsdin2KE8L2gyPlxuICAgIDxwPjxhIGhyZWY9Ii9hcnRpY2xlcy8lcy5odG1sIj4lczwvYT48L3A+PC9zZWN0aW9uPlxuJyUoYXJ0LHRpdGxlKQogICAgaWYgInJlYWQtYmVmb3JlIiBpbiBzOgogICAgICAgIHM9cmUuc3ViKHInICA8c2VjdGlvbiBjbGFzcz0ic2VvLW1vcmUgcmVhZC1iZWZvcmUiPi4qPzwvc2VjdGlvbj5cbicsbGFtYmRhIG06YmxrLHMsY291bnQ9MSxmbGFncz1yZS5TKQogICAgZWxzZToKICAgICAgICBhc3NlcnQgcy5jb3VudCgiPC9tYWluPiIpPT0xCiAgICAgICAgcz1zLnJlcGxhY2UoIjwvbWFpbj4iLGJsaysiPC9tYWluPiIpCiAgICBvcGVuKGYsInciLGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHMpCg==' | base64 -d > /tmp/rb19.py
+          python3 /tmp/rb19.py
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git commit -m "read before buy blocks on four pages" || echo nothing
+          git pull --rebase
+          git push
