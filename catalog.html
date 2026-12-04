@@ -146,7 +146,7 @@ html body #grid.lists .card:not(.hx) h3 a{display:block;padding:9px 4px;color:#0
 html body #grid.lists .card:not(.hx) h3 a:hover,html body #grid.lists .card:not(.hx) h3 a:focus{color:#8a6d2b;text-decoration:underline}
 html body #grid.lists .card.hx{display:none!important}
 .sortbar,#more,.favonly{display:none!important}
-#grid.lists .lg ul{columns:1!important}#grid.lists{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;align-items:start}#grid.lists .lg{margin:0}@media(max-width:900px){#grid.lists{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){#grid.lists{grid-template-columns:1fr;gap:14px}}
+#grid.lists .lg ul{columns:1!important}html body #grid.lists{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:22px!important;align-items:start!important;margin-top:8px!important}html body #grid.lists .lg{margin:0}@media(max-width:900px){html body #grid.lists{grid-template-columns:repeat(2,minmax(0,1fr))!important}}@media(max-width:560px){html body #grid.lists{grid-template-columns:1fr!important;gap:14px!important}}
 </style>
 <script id="lists-js">(function(){var g=document.getElementById('grid');if(!g||g.classList.contains('lists'))return;
 var FULL=/catalog/.test(location.pathname),N=5;
