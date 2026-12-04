@@ -27,7 +27,7 @@ header.top nav a{color:var(--onnavy);text-decoration:none;font-size:.92rem;font-
 header.top nav a:hover{color:var(--gold-l)}
 /* search */
 #topsearch{padding-block:24px 0}
-.search input{width:100%;max-width:560px;min-height:48px;padding:10px 16px;border:1px solid var(--bd);border-radius:var(--r8);background:#fff;font:inherit;color:var(--navy)}
+.search{position:relative}.search::before{content:'';position:absolute;inset-inline-start:16px;top:50%;width:18px;height:18px;transform:translateY(-50%);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236b7280' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E") no-repeat center/contain;pointer-events:none}.search input{width:100%;padding-inline-start:44px!important;min-height:48px;padding:10px 16px;border:1px solid var(--bd);border-radius:var(--r8);background:#fff;font:inherit;color:var(--navy)}
 .search input:focus{border-color:var(--gold);outline:2px solid var(--gold);outline-offset:0}
 /* hero */
 .hero2{position:relative;margin:24px 0 0;padding:112px max(24px,calc((100% - var(--max))/2 + 24px)) 96px;background:var(--navy);color:#fff;text-align:start;overflow:hidden}
@@ -96,7 +96,7 @@ main.wrap{padding-block:64px}
 .card{display:flex;flex-direction:column;height:100%;overflow:hidden;background:#fff;border:1px solid var(--bd);border-radius:var(--r12);box-shadow:var(--sh);transition:transform .2s,box-shadow .2s}
 .card:hover{transform:translateY(-4px);box-shadow:var(--shh)}
 .card .thumb{display:block;background:var(--bg);border-bottom:1px solid var(--bd)}
-.card .thumb img{display:block;width:100%;height:12rem;object-fit:cover;object-position:top center}
+.card .thumb img{display:block;width:100%;height:auto;aspect-ratio:910/1286;object-fit:cover;object-position:top center;border-radius:12px 12px 0 0}
 .card .tag,.card>p,.card .fav{display:none}
 .card h3{margin:0;padding:24px 24px 0;font-size:18px;font-weight:700}
 .card h3 a{color:var(--navy);text-decoration:none}
@@ -131,6 +131,7 @@ body>p[style]{color:var(--meta);margin:0!important;padding:16px;background:var(-
 .totop{position:fixed;inset-block-end:76px;inset-inline-end:16px;z-index:49;min-width:48px;min-height:48px;padding:8px 14px;border:0;border-radius:9999px;background:var(--navy);color:#fff;cursor:pointer}
 @media(max-width:1100px){header.top nav{gap:14px}header.top nav a{font-size:.85rem}#grid.lists .lg ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:860px){header.top{height:auto;position:sticky}header.top .bar{height:auto;flex-direction:column;align-items:flex-start;gap:8px;padding-block:10px}header.top nav{flex-wrap:wrap;gap:4px 14px}.steps2,.stats2{grid-template-columns:repeat(2,1fr)}.cgrid{grid-template-columns:1fr}#briefForm{grid-template-columns:1fr}#articles~ul{grid-template-columns:1fr}footer .wrap{grid-template-columns:1fr}footer p:nth-child(n){grid-column:auto}footer p:nth-child(4){grid-column:auto}.hero2{padding-block:64px}.hero2 .scales2{display:none}}
-@media(max-width:600px){.wrap,.sec2,.stats2,main.wrap{padding-inline:16px}.hero2,.cust2{padding-inline:16px}#grid.lists .lg ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card h3{padding:16px 12px 0;font-size:16px}.card .price{padding:6px 12px 12px}.card .row{padding:0 12px 16px}.card .thumb img{height:9rem}.steps2,.stats2{gap:12px}.stat2,.steps2 li{padding:16px}html{scroll-padding-top:120px}}
+@media(max-width:600px){.wrap,.sec2,.stats2,main.wrap{padding-inline:16px}.hero2,.cust2{padding-inline:16px}#grid.lists .lg ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card h3{padding:16px 12px 0;font-size:16px}.card .price{padding:6px 12px 12px}.card .row{padding:0 12px 16px}.steps2,.stats2{gap:12px}.stat2,.steps2 li{padding:16px}html{scroll-padding-top:120px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.card:hover,#articles~ul a:hover{transform:none}}
-.card .thumb img[src*="/og/"]{object-fit:contain;object-position:center;background:var(--navy)}
+.card .thumb img[src*="/og/"]{aspect-ratio:16/9;object-fit:contain;object-position:center;background:var(--navy)}
+@media(max-width:600px){header.top nav{gap:2px 12px}header.top nav a{font-size:.78rem;line-height:1.5}header.top .bar{padding-block:8px;gap:4px}}
