@@ -36,7 +36,7 @@ var sb=document.querySelector('.sortbar');(sb||grid.parentNode).insertBefore(lab
 function filt(){cards.forEach(function(c){var a=c.querySelector('a.btn');if(fo.checked&&(!a||fv.indexOf(a.getAttribute('href'))<0))c.hidden=true});if(!fo.checked)q.dispatchEvent(new Event('input'))}
 fo.onchange=function(){if(fo.checked)filt();else{var ch=document.querySelector('.chip.on');if(ch)ch.click()}};
 // recently viewed
-var rv=ls(K+'-recent');if(rv.length){var s=document.createElement('section');s.className='recent';s.innerHTML='<h2></h2><ul></ul>';s.querySelector('h2').textContent=T.recent;rv.forEach(function(x){var li=document.createElement('li'),a=document.createElement('a');a.href=x.u;a.textContent=x.t;li.appendChild(a);s.querySelector('ul').appendChild(li)});grid.parentNode.insertBefore(s,grid.nextSibling)}
+var vis=[].map.call(document.querySelectorAll('.card:not(.hx) .dlink'),function(a){return a.getAttribute('href')});var rv=ls(K+'-recent').filter(function(x){return vis.indexOf(x.u)>-1});if(rv.length){var s=document.createElement('section');s.className='recent';s.innerHTML='<h2></h2><ul></ul>';s.querySelector('h2').textContent=T.recent;rv.forEach(function(x){var li=document.createElement('li'),a=document.createElement('a');a.href=x.u;a.textContent=x.t;li.appendChild(a);s.querySelector('ul').appendChild(li)});grid.parentNode.insertBefore(s,grid.nextSibling)}
 })();
 
 /* sticky buy bar (mobile) + refund line style */
