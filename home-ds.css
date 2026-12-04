@@ -148,3 +148,5 @@ body>p[style]{color:var(--meta);margin:0!important;padding:16px;background:var(-
 
 /* coming-soon state (not yet through the legal gate) */
 .btn.soon,.btn.soon:hover,.btn.soon:disabled{background:#e9edf2;color:#5b6675;border:1px solid #d6dce4;box-shadow:none;filter:none;cursor:not-allowed;text-align:center}
+.card .cd{display:block;margin:0;padding:8px 24px 0;font-size:13px;line-height:1.7;color:#4b5563}.card .cd span{display:block}.card .cd span+span{color:#6b7280;margin-top:2px}
+@media(max-width:600px){.card .cd{padding:6px 12px 0;font-size:12px}}
