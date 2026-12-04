@@ -10,11 +10,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: bump
+      - name: rename label
         run: |
-          grep -rlE 'style\.css\?v=' --include='*.html' . | xargs sed -i -E 's/style\.css\?v=[A-Za-z0-9]+/style.css?v=20261204m/g'
+          grep -rl 'الكتالوج' --include='*.html' . | xargs sed -i 's/الكتالوج/العقود المتاحة للتحميل والشراء/g'
           git config user.name "site-bot"
           git config user.email "site-bot@users.noreply.github.com"
           git add -A
-          git commit -m "bump style.css version" || echo nothing
+          git commit -m "Rename catalog label to العقود المتاحة للتحميل والشراء across all pages" || echo nothing
           git push
