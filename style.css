@@ -890,3 +890,28 @@ h2:after{width:116px;height:10px;bottom:-6px;border-radius:0;box-shadow:none;bac
 .card .dlink{font-size:.66rem!important;padding:1px 2px 0!important}
 .card .row .btn{min-height:20px!important;font-size:.66rem!important;padding:2px 6px!important}
 }
+/*clean-catalog-cards: #grid only, no :before art*/
+#grid .card:not(.hx){display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:8px!important;padding:16px 14px 14px!important;border-radius:14px!important;border:1px solid #e6dcc0!important;border-top:4px solid #c9a24a!important;background:#fff!important;box-shadow:0 4px 14px rgba(10,35,76,.07)!important;overflow:visible!important}
+#grid .card:not(.hx)[data-i]:before,#grid .card:not(.hx):before{content:attr(data-cat)!important;display:inline-block!important;align-self:flex-start!important;width:auto!important;height:auto!important;float:none!important;margin:0 0 2px!important;padding:3px 10px!important;border:0!important;border-radius:999px!important;background:#f6efd9!important;background-image:none!important;box-shadow:none!important;color:#7a5c12!important;font-size:.76rem!important;font-weight:700!important;line-height:1.5!important}
+#grid .card:not(.hx)>p,#grid .card:not(.hx)>.tag{display:none!important}
+#grid .card:not(.hx) h3{grid-column:auto!important;margin:0!important;font-size:1.08rem!important;line-height:1.5!important;min-height:3em!important;color:#0a234c!important}
+#grid .card:not(.hx) .price{grid-column:auto!important;margin:0!important;font-size:1.25rem!important;font-weight:800!important}
+#grid .card:not(.hx) .row{grid-column:auto!important;display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:8px!important;margin:4px 0 0!important}
+#grid .card:not(.hx) .row .btn.gold{flex:1 1 100%!important;order:1!important;display:block!important;text-align:center!important;min-height:42px!important;line-height:1.7!important;font-size:.98rem!important}
+#grid .card:not(.hx) .row .dlink{order:2!important;flex:1 1 auto!important;font-size:.88rem!important;padding:0!important}
+#grid .card:not(.hx) .row .btn.lite{order:3!important;display:inline-block!important;flex:0 0 auto!important;font-size:.84rem!important;min-height:30px!important;padding:3px 14px!important;color:#0a234c!important;background:#fff!important;border:1px solid #c9bd9a!important;box-shadow:none!important}
+#grid .card:not(.hx) .fav{inset-block-start:12px!important;inset-inline-end:12px!important;font-size:.76rem!important;min-height:28px!important;min-width:0!important;padding:2px 10px!important}
+@media(max-width:640px){
+#grid .card:not(.hx){padding:9px 7px 8px!important;gap:5px!important;border-radius:11px!important}
+#grid .card:not(.hx)[data-i]:before,#grid .card:not(.hx):before{font-size:.6rem!important;padding:1px 6px!important}
+#grid .card:not(.hx) h3{font-size:.8rem!important;min-height:3.9em!important;line-height:1.35!important}
+#grid .card:not(.hx) .price{font-size:.9rem!important}
+#grid .card:not(.hx) .row .btn.gold{min-height:32px!important;font-size:.78rem!important;padding:3px 4px!important}
+#grid .card:not(.hx) .row .dlink{font-size:.68rem!important;flex:1 1 100%!important;text-align:center}
+#grid .card:not(.hx) .row .btn.lite{display:none!important}
+#grid .card:not(.hx) .fav{position:static!important;align-self:flex-start;font-size:.62rem!important;min-height:22px!important;padding:0 6px!important;order:-1}
+}
+@media(max-width:640px){
+#grid .card:not(.hx) .row .dlink{white-space:nowrap!important;font-size:.62rem!important;letter-spacing:-.2px}
+#grid .card:not(.hx) .fav{display:inline-block!important;position:static!important;inset:auto!important;width:auto!important;margin:0!important;line-height:1.6!important;order:-1!important}
+}
