@@ -12,7 +12,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: bump
         run: |
-          grep -rlE 'style\.css\?v=' --include='*.html' . | xargs sed -i -E 's/style\.css\?v=[A-Za-z0-9]+/style.css?v=20261204j/g'
+          grep -rlE 'style\.css\?v=' --include='*.html' . | xargs sed -i -E 's/style\.css\?v=[A-Za-z0-9]+/style.css?v=20261204m/g'
           git config user.name "site-bot"
           git config user.email "site-bot@users.noreply.github.com"
           git add -A
