@@ -38,3 +38,18 @@ fo.onchange=function(){if(fo.checked)filt();else{var ch=document.querySelector('
 // recently viewed
 var rv=ls(K+'-recent');if(rv.length){var s=document.createElement('section');s.className='recent';s.innerHTML='<h2></h2><ul></ul>';s.querySelector('h2').textContent=T.recent;rv.forEach(function(x){var li=document.createElement('li'),a=document.createElement('a');a.href=x.u;a.textContent=x.t;li.appendChild(a);s.querySelector('ul').appendChild(li)});grid.parentNode.insertBefore(s,grid.nextSibling)}
 })();
+
+/* sticky buy bar (mobile) + refund line style */
+(function(){
+  var st=document.createElement('style');
+  st.textContent='.refl{font-size:.88rem;color:#4a4a4a;margin:.6rem 0 0;line-height:1.7}.refl a{color:#0a234c;text-decoration:underline}.prevtop{margin:.4rem 0 1rem}'+
+  '.sbuy{display:none}@media(max-width:640px){.sbuy{position:fixed;inset-inline:0;bottom:64px;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#0a234c;color:#fff;padding:8px 14px;border-top:2px solid #c9a227;transform:translateY(140%);transition:transform .2s}.sbuy.on{transform:none}.sbuy b{font-size:1.1rem}.sbuy a{background:#c9a227;color:#0a234c;font-weight:800;text-decoration:none;padding:.55rem 1.3rem;border-radius:10px}}';
+  document.head.appendChild(st);
+  var panel=document.querySelector('.panel .row .btn[href*="payhip.com"]');
+  if(!panel)return;
+  var bar=document.createElement('div');bar.className='sbuy';bar.setAttribute('aria-hidden','true');
+  bar.innerHTML='<b>5 دولار</b><a href="'+panel.getAttribute('href')+'" rel="noopener" tabindex="-1">اشترِ الآن</a>';
+  document.body.appendChild(bar);
+  function chk(){var r=panel.getBoundingClientRect();bar.classList.toggle('on',r.bottom<0)}
+  addEventListener('scroll',chk,{passive:true});chk();
+})();
