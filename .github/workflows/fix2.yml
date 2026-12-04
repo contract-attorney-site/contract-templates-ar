@@ -1,0 +1,20 @@
+name: fix2
+on:
+  push:
+    paths: ['.github/workflows/fix2.yml']
+permissions:
+  contents: write
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          echo 'aW1wb3J0IHJlCmRlZiByZChwKTogcmV0dXJuIG9wZW4ocCxlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKZGVmIHdyKHAscyk6IG9wZW4ocCwndycsZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKZT1yZCgnZXh0cmFzLmpzJykKb2xkPSJ2YXIgcnY9bHMoSysnLXJlY2VudCcpO2lmKHJ2Lmxlbmd0aCkiCm5ldz0idmFyIHZpcz1bXS5tYXAuY2FsbChkb2N1bWVudC5xdWVyeVNlbGVjdG9yQWxsKCcuY2FyZDpub3QoLmh4KSAuZGxpbmsnKSxmdW5jdGlvbihhKXtyZXR1cm4gYS5nZXRBdHRyaWJ1dGUoJ2hyZWYnKX0pO3ZhciBydj1scyhLKyctcmVjZW50JykuZmlsdGVyKGZ1bmN0aW9uKHgpe3JldHVybiB2aXMuaW5kZXhPZih4LnUpPi0xfSk7aWYocnYubGVuZ3RoKSIKaWYgb2xkIGluIGU6IHdyKCdleHRyYXMuanMnLGUucmVwbGFjZShvbGQsbmV3LDEpKQpDU1M9JzxzdHlsZSBpZD0iZmV3Ij5odG1sIGJvZHkgI2dyaWQubGlzdHN7Z3JpZC10ZW1wbGF0ZS1jb2x1bW5zOnJlcGVhdChhdXRvLWZpdCxtaW5tYXgoMjQwcHgsMzIwcHgpKSFpbXBvcnRhbnQ7anVzdGlmeS1jb250ZW50OnN0YXJ0IWltcG9ydGFudH1AbWVkaWEobWF4LXdpZHRoOjYwMHB4KXtodG1sIGJvZHkgI2dyaWQubGlzdHN7Z3JpZC10ZW1wbGF0ZS1jb2x1bW5zOjFmciFpbXBvcnRhbnR9fTwvc3R5bGU+Jwpmb3IgZiBpbiAoJ2luZGV4Lmh0bWwnLCdjYXRhbG9nLmh0bWwnKToKICAgIHQ9cmQoZikKICAgIGlmICdpZD0iZmV3Iicgbm90IGluIHQ6CiAgICAgICAgdD10LnJlcGxhY2UoJzwvaGVhZD4nLENTUysnPC9oZWFkPicsMSkKICAgIHQ9dC5yZXBsYWNlKCdleHRyYXMuanM/dj0yMDI2MTIwNGYnLCdleHRyYXMuanM/dj0yMDI2MTIwNGcnKQogICAgd3IoZix0KQo=' | base64 -d > /tmp/f.py
+          python3 /tmp/f.py
+      - run: |
+          git config user.name bot
+          git config user.email bot@users.noreply.github.com
+          git add -A
+          git commit -m "list layout and recent filter" || true
+          git push
