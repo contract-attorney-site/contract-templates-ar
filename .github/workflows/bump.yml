@@ -1,0 +1,20 @@
+name: bump css version
+on:
+  push:
+    paths:
+      - '.github/workflows/bump.yml'
+permissions:
+  contents: write
+jobs:
+  bump:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: bump
+        run: |
+          grep -rlE 'style\.css\?v=' --include='*.html' . | xargs sed -i -E 's/style\.css\?v=[A-Za-z0-9]+/style.css?v=20261204j/g'
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git commit -m "bump style.css version" || echo nothing
+          git push
