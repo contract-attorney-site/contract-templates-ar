@@ -1068,3 +1068,7 @@ html,body{max-width:100%;overflow-x:hidden}
  html body .hero .wrap{padding-inline:34px!important}
  html body .hero h1{font-size:clamp(1.2rem,5.6vw,1.5rem)!important}
 }
+
+/* ===== Headings, prices and logo text in Noto Kufi Arabic; body stays Tajawal (2026-12-04) ===== */
+html body :not(#z):not(#z):not(#z):not(svg):not(svg *):is(h1,h1 *,h2,h2 *,h3,h3 *,h4,.price,.pr,.cbn-p,.stat2 b,.stats b){font-family:"Noto Kufi Arabic","Tajawal",Tahoma,sans-serif!important}
+html body header .logo .bn b,html body .logo b{font-family:"Noto Kufi Arabic","Tajawal",Tahoma,sans-serif!important}
