@@ -289,3 +289,7 @@ footer a:hover{color:#fff}
   .cta-row .save{padding:14px 8px;font-size:15px}
   .cta-row .wa{grid-column:1 / -1}
 }
+
+/* coming-soon state (not yet through the legal gate) */
+.cta.soon,.cta.soon:hover,.cta.soon:disabled{background:#e9edf2;color:#5b6675;border:1px solid #d6dce4;box-shadow:none;transform:none;cursor:not-allowed;justify-content:center;font-family:inherit}
+.soon-note{margin:12px 0 0;font-size:14px;color:var(--ac-muted)}
