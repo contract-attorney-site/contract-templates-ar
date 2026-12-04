@@ -1,0 +1,54 @@
+name: lettersoff
+on:
+  push:
+    paths:
+      - '.github/workflows/lettersoff.yml'
+permissions:
+  contents: write
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: letters off
+        run: |
+          cat > /tmp/lo.py <<'PYEOF'
+          import re,json
+          NA='<button type="button" class="cta soon" disabled aria-disabled="true">غير متاح حاليًا</button>'
+          def rd(f): return open(f,encoding='utf-8').read()
+          def wr(f,s): open(f,'w',encoding='utf-8').write(s)
+          for f in ['index.html','catalog.html']:
+              s=rd(f)
+              for k in ['tpl-resignation-acceptance.html','tpl-payment-delay-notice.html']:
+                  s,n=re.subn(r'<article class="card"(?:(?!</article>).)*?href="'+re.escape(k)+r'".*?</article>','',s,flags=re.S)
+                  print(f,k,n)
+              def fix(m):
+                  d=json.loads(m.group(1))
+                  if d.get('@type')=='ItemList':
+                      L=[e for e in d['itemListElement'] if not e['url'].endswith(('tpl-resignation-acceptance.html','tpl-payment-delay-notice.html'))]
+                      for i,e in enumerate(L,1): e['position']=i
+                      d['itemListElement']=L; d['numberOfItems']=len(L)
+                      return '<script type="application/ld+json">'+json.dumps(d,ensure_ascii=False,separators=(',',':'))+'</script>'
+                  return m.group(0)
+              s=re.sub(r'<script type="application/ld\+json">(.*?)</script>',fix,s,flags=re.S)
+              wr(f,s)
+          f='tpl-resignation-acceptance.html'; s=rd(f)
+          s,n=re.subn(r'<a class="cta" href="https://payhip.com/b/RrZz3" rel="nofollow">اشترِ الآن</a>',NA,s); print(f,'btn',n)
+          s=s.replace('"availability":"https://schema.org/InStock"','"availability":"https://schema.org/OutOfStock"')
+          s=re.sub(r'"url":"https://payhip.com/b/RrZz3",?','',s)
+          wr(f,s)
+          f='tpl-payment-delay-notice.html'; s=rd(f)
+          s,n=re.subn(r'(<button type="button" class="cta soon"[^>]*>)قريبًا</button>',lambda m:m.group(1)+'غير متاح حاليًا</button>',s); print(f,'btn',n)
+          s=s.replace('"availability":"https://schema.org/PreOrder"','"availability":"https://schema.org/OutOfStock"')
+          wr(f,s)
+          f='tpl-payment-delay-notice.html'; s=rd(f)
+          s,n=re.subn(r'(<p class="soon-note" role="status">)[^<]*(</p>)',r'\1غير متاح حاليًا.\2',s); print('note',n)
+          wr(f,s)
+          PYEOF
+          python3 /tmp/lo.py
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git commit -m "letters products unavailable and removed from lists" || echo nothing
+          git pull --rebase
+          git push
