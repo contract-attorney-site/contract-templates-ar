@@ -870,3 +870,23 @@ h2:after{width:116px;height:10px;bottom:-6px;border-radius:0;box-shadow:none;bac
 @font-face{font-family:'TjLogo';font-style:normal;font-weight:800;font-display:swap;src:url('/fonts/tajawal-arabic-800.woff2') format('woff2')}
 .logo .bn b,.logo b{font-family:'TjLogo','Tajawal','Noto Kufi Arabic','Segoe UI',Tahoma,sans-serif!important;font-weight:800;font-size:1.1rem}
 .logo .bn small{font-family:'TjLogo','Tajawal',Tahoma,sans-serif;font-weight:800;font-size:.72rem}
+
+/*cat-cards*/
+.cgrid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.cimg2{display:block;border-radius:14px;overflow:hidden;background:#fff;text-decoration:none;border:1px solid #e4d8c4;box-shadow:0 1px 6px rgba(10,35,76,.10)}
+.cimg2 img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
+.cimg2 .cn2{display:block;padding:8px 10px 0;color:#0a234c;font-weight:800;font-size:.92rem;line-height:1.35;min-height:2.7em}
+.cimg2 small{display:block;padding:0 10px 9px;color:#8a6d2b;font-size:.76rem}
+@media(min-width:700px){.cgrid2{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}}
+@media(min-width:1000px){.cgrid2{grid-template-columns:repeat(5,minmax(0,1fr))}}
+
+/*phone-3col*/
+@media(max-width:640px){
+.grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:5px!important}
+.card[data-i]{padding:4px 5px!important}
+.card h3{font-size:.74rem!important;min-height:2.3em!important;line-height:1.3!important}
+.card p{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:.66rem!important}
+.card .price{font-size:.74rem!important;margin:0!important}
+.card .dlink{font-size:.66rem!important;padding:1px 2px 0!important}
+.card .row .btn{min-height:20px!important;font-size:.66rem!important;padding:2px 6px!important}
+}
