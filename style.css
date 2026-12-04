@@ -958,3 +958,8 @@ html body :not(#z):not(#z):is(.steps2 li){padding:40px 10px 12px!important;text-
 html body :not(#z):not(#z):is(.steps2 li p){display:block!important;font-size:15px!important;line-height:1.6!important}
 html body :not(#z):not(#z):is(.steps2 .st2){font-size:17px!important;font-weight:700!important}
 }
+
+/* top sellers: no holes, one column on phones */
+html body .ts-list{display:flex!important;flex-wrap:wrap!important;gap:14px!important}
+html body .ts-list>*{flex:1 1 230px!important;max-width:none!important;min-width:0!important;width:auto!important}
+@media(max-width:600px){html body .ts-list>*{flex:1 1 100%!important}html body .cgrid2>*{flex:1 1 100%!important}}
