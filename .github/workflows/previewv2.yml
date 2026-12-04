@@ -1,0 +1,23 @@
+name: previewv2
+on:
+  push:
+    paths:
+      - '.github/workflows/previewv2.yml'
+permissions:
+  contents: write
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: versioned previews
+        run: |
+          N="marketing-contract-cover marketing-contract-page1 company-mgmt-contract-cover company-mgmt-contract-page1 institution-mgmt-contract-cover institution-mgmt-contract-page1 store-mgmt-contract-cover store-mgmt-contract-page1 rent-cover rent-page1 services-cover services-page1 freelance-cover freelance-page1 smm-cover smm-page1"
+          for n in $N; do cp assets/preview/$n.webp assets/preview/$n-v2.webp; done
+          find . -path ./.git -prune -o -path ./.github -prune -o -type f \( -name '*.html' -o -name '*.xml' -o -name '*.json' -o -name '*.txt' -o -name '*.webmanifest' \) -print0 | xargs -0 perl -CSD -pi -e 'for $n (qw(marketing-contract-cover marketing-contract-page1 company-mgmt-contract-cover company-mgmt-contract-page1 institution-mgmt-contract-cover institution-mgmt-contract-page1 store-mgmt-contract-cover store-mgmt-contract-page1 rent-cover rent-page1 services-cover services-page1 freelance-cover freelance-page1 smm-cover smm-page1)){ s{assets/preview/\Q$n\E\.webp}{assets/preview/$n-v2.webp}g }'
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git commit -m "versioned preview image names v2" || echo nothing
+          git pull --rebase
+          git push
