@@ -1,0 +1,23 @@
+name: w21b
+on:
+  push:
+    paths:
+      - '.github/workflows/w21_blocks.yml'
+permissions:
+  contents: write
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: write
+        run: |
+          echo 'eyJtYW51ZmFjdHVyaW5nLWNvbnRyYWN0IjogWyJjb250cmFjdC1tYW51ZmFjdHVyaW5nLWFncmVlbWVudC1lc3NlbnRpYWxzIiwgIti52YLYryDYqti12YbZiti5INio2LbYp9i52Kkg2YTYtdin2YTYrSDYp9mE2LrZitixOiDYp9mE2YXZiNin2LXZgdin2Kog2YjYp9mE2KzZiNiv2Kkg2YjYp9mE2YXZhNmD2YrYqSJdLCAibWFya2V0aW5nLWFkcy1jb250cmFjdCI6IFsibWFya2V0aW5nLWNhbXBhaWducy1hbmQtYWQtYnVkZ2V0LWNvbnRyYWN0IiwgIti52YLYryDYqtiz2YjZitmCINmI2KXYudmE2KfZhjog2YXZitiy2KfZhtmK2Kkg2KfZhNit2YXZhNin2Kog2YjYp9i52KrZhdin2K8g2KfZhNmF2K3YqtmI2Ykg2YjZgtmK2KfYsyDYp9mE2YbYqtin2KbYrCJdLCAic3RvcmUtbWdtdC1jb250cmFjdCI6IFsic3RvcmUtbWFuYWdlbWVudC1jb250cmFjdC1lc3NlbnRpYWxzIiwgIti52YLYryDYpdiv2KfYsdipINmF2KrYrNixINil2YTZg9iq2LHZiNmG2Yo6INin2YTYtdmE2KfYrdmK2KfYqiDZiNio2YrYp9mG2KfYqiDYp9mE2K/YrtmI2YQg2YjYp9mE2YXZgtin2KjZhCJdLCAiY29tcGFueS1tZ210LWNvbnRyYWN0IjogWyJjb21wYW55LW1hbmFnZW1lbnQtY29udHJhY3QtZXNzZW50aWFscyIsICLYudmC2K8g2KXYr9in2LHYqSDYtNix2YPYqTog2KfZhNi12YTYp9it2YrYp9iqINmI2KfZhNi12YTYp9it2YrYp9iqINin2YTZhdit2KzZiNiy2Kkg2YjYp9mE2KrZgtin2LHZitixIl0sICJpbnN0aXR1dGlvbi1tZ210LWNvbnRyYWN0IjogWyJpbnN0aXR1dGlvbi1tYW5hZ2VtZW50LWNvbnRyYWN0LWVzc2VudGlhbHMiLCAi2LnZgtivINil2K/Yp9ix2Kkg2YXYpNiz2LPYqSDYo9mIINmI2YLZgSDYo9mIINis2YXYudmK2Kk6INin2YTYo9mF2YjYp9mEINmI2KfZhNiq2KjYsdi52KfYqiDZiNin2YTYsdmC2KfYqNipIl19' | base64 -d > /tmp/a19.json
+          echo 'aW1wb3J0IGpzb24scmUKQT1qc29uLmxvYWRzKG9wZW4oIi90bXAvYTE5Lmpzb24iLGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKSkKZm9yIHNsdWcsKGFydCx0aXRsZSkgaW4gQS5pdGVtcygpOgogICAgZj1zbHVnKyIuaHRtbCI7IHM9b3BlbihmLGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQogICAgYmxrPScgIDxzZWN0aW9uIGNsYXNzPSJzZW8tbW9yZSByZWFkLWJlZm9yZSI+PGgyIHN0eWxlPSJtYXJnaW4tdG9wOjAiPtin2YLYsdijINmC2KjZhCDYp9mE2LTYsdin2KE8L2gyPlxuICAgIDxwPjxhIGhyZWY9Ii9hcnRpY2xlcy8lcy5odG1sIj4lczwvYT48L3A+PC9zZWN0aW9uPlxuJyUoYXJ0LHRpdGxlKQogICAgaWYgInJlYWQtYmVmb3JlIiBpbiBzOgogICAgICAgIHM9cmUuc3ViKHInICA8c2VjdGlvbiBjbGFzcz0ic2VvLW1vcmUgcmVhZC1iZWZvcmUiPi4qPzwvc2VjdGlvbj5cbicsbGFtYmRhIG06YmxrLHMsY291bnQ9MSxmbGFncz1yZS5TKQogICAgZWxzZToKICAgICAgICBhc3NlcnQgcy5jb3VudCgiPC9tYWluPiIpPT0xCiAgICAgICAgcz1zLnJlcGxhY2UoIjwvbWFpbj4iLGJsaysiPC9tYWluPiIpCiAgICBvcGVuKGYsInciLGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHMpCg==' | base64 -d > /tmp/rb19.py
+          python3 /tmp/rb19.py
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git commit -m "read before buy blocks on last five pages" || echo nothing
+          git pull --rebase
+          git push
