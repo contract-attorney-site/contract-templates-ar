@@ -1,0 +1,22 @@
+name: w18ren
+on:
+  push:
+    paths:
+      - '.github/workflows/w18_rename.yml'
+permissions:
+  contents: write
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: write
+        run: |
+          echo 'QT0n2KfYqtmB2KfZgtmK2Kkg2LTYsdin2YPYqSDYqNmK2YYg2YXYpNiz2LPZitmGJzsgQj0n2LnZgtivINi02LHYp9mD2Kkg2KjZitmGINmF2KTYs9iz2YrZhicKZm9yIGYgaW4gWydmb3VuZGVycy1wYXJ0bmVyc2hpcC1hZ3JlZW1lbnQuaHRtbCcsJ2luZGV4Lmh0bWwnLCdjYXRhbG9nLmh0bWwnXToKICAgIHM9b3BlbihmLGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKTsgbj1zLmNvdW50KEEpCiAgICBvcGVuKGYsJ3cnLGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKHMucmVwbGFjZShBLEIpKTsgcHJpbnQoZixuKQo=' | base64 -d > /tmp/ren.py
+          python3 /tmp/ren.py
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git commit -m "rename founders partnership to contract wording" || echo nothing
+          git pull --rebase
+          git push
