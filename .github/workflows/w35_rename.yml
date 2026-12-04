@@ -1,0 +1,22 @@
+name: w35r
+on:
+  push:
+    paths:
+      - '.github/workflows/w35_rename.yml'
+permissions:
+  contents: write
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: write
+        run: |
+          echo 'Uj1bKCLYudmC2K8g2K7Yr9mF2KfYqiDYp9mE2KfYs9iq2YLYt9in2Kgg2YjYp9mE2KrZiNi42YrZgSIsIti52YLYryDYp9iz2KrZgtiv2KfZhSDYudmF2KfZhNipIiksKCLYudmC2K8g2K7Yr9mF2KfYqiDYp9mE2KPZhdmGINin2YTYs9mK2KjYsdin2YbZiiIsIti52YLYryDYrtiv2YXYp9iqINij2YXZhiDYs9mK2KjYsdin2YbZiiDZiNit2YXYp9mK2Kkg2KjZitin2YbYp9iqIildCmZvciBmIGluIFsicmVjcnVpdG1lbnQtY29udHJhY3QuaHRtbCIsImN5YmVyc2VjdXJpdHktY29udHJhY3QuaHRtbCIsImluZGV4Lmh0bWwiLCJjYXRhbG9nLmh0bWwiXToKICAgIHM9b3BlbihmLGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKTsgbz1zCiAgICBmb3IgYSxiIGluIFI6IHM9cy5yZXBsYWNlKGEsYikKICAgIGlmIHMhPW86IG9wZW4oZiwidyIsZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUocyk7IHByaW50KCJjaGFuZ2VkIixmKQo=' | base64 -d > /tmp/rn.py
+          python3 /tmp/rn.py
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git commit -m "align two contract names with sold file titles" || echo nothing
+          git pull --rebase
+          git push
