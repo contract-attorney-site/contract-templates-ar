@@ -193,3 +193,22 @@ header .bar{padding-inline:16px}
 .hero-banner{padding:0!important}
 .hbanner{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 18px 40px rgba(18,38,58,.18)}
 @media (max-width:600px){.hbanner{border-radius:12px}}
+
+/* ===== مكمّلات من حزمة التصميم (دور 54) ===== */
+html.is-locked{overflow:hidden}
+@media (max-width:860px){
+  header{--hdr:64px}
+  .sticky-bar{height:72px;padding-block:10px}
+  .sticky-bar .cta{min-height:44px;display:inline-flex;align-items:center}
+  body{padding-block-end:calc(72px + env(safe-area-inset-bottom))}
+  .hero .cta-row .cta:first-child{display:none}   /* زر واحد فقط: الشريط الثابت */
+  .card .thumb{background:linear-gradient(160deg,#1c3a56,#0d1b2b);border:1px solid rgba(176,141,87,.45);display:grid;place-items:center}
+  .card .thumb img{object-fit:cover}
+  .card .thumb .cover-fallback{color:#D4B483;font:700 13px/1.5 "Noto Kufi Arabic",Tajawal,sans-serif;text-align:center;padding:8px}
+  .card{min-height:0}
+  .dlink,.card .btn.lite,.save{min-height:44px}
+}
+@media (max-width:600px){
+  .card .row{display:grid!important;grid-template-columns:1fr auto auto;gap:8px;align-items:center}
+  .card .btn.gold{min-height:44px;padding:0 16px;display:inline-flex;align-items:center;justify-content:center}
+}
