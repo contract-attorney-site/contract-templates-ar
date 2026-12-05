@@ -1,0 +1,21 @@
+/* هيرو جديد: رسم توضيحي + نص HTML (لا نص محروق داخل صورة) */
+.hero-art{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:36px;align-items:center;padding-block:64px}
+.hero-art .hart{justify-self:center;width:100%;max-width:400px}
+.hero-art .hart img{display:block;width:100%;height:auto}
+.hero-art h1{margin:0;font-size:clamp(1.6rem,3vw,2.5rem);line-height:1.4}
+.hero-art .hsub{margin-top:14px;max-width:34rem;color:var(--onnavy);font-size:1.05rem}
+.hero-art .hprice{margin:18px 0 0;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.hero-art .hprice b{font-family:"Noto Kufi Arabic",Tajawal,sans-serif;font-size:2rem;line-height:1.2;color:var(--gold-l)}
+.hero-art .hprice span{color:var(--onnavy);font-size:.95rem}
+.hero-art .cta2{margin-top:22px}
+.hero-art .hnote{margin-top:14px;color:rgba(255,255,255,.55);font-size:.8rem}
+.hero-art .hguide{margin:14px 0 0;font-size:15px}
+.hero-art .hguide a{color:var(--gold-l)}
+@media(max-width:860px){
+  .hero-art{grid-template-columns:minmax(0,1fr);gap:16px;padding-block:28px 36px;text-align:center}
+  .hero-art .hart{max-width:200px;order:-1}
+  .hero-art h1{font-size:1.45rem}
+  .hero-art .hsub{font-size:.95rem}
+  .hero-art .hprice,.hero-art .hchips{justify-content:center}
+  .hero-art .cta2{width:100%}
+}
