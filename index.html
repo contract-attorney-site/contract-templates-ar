@@ -81,4 +81,4 @@ count();
 fc.addEventListener('click',function(){window.__favOnly=!window.__favOnly;fc.setAttribute('aria-pressed',window.__favOnly?'true':'false');fc.classList.toggle('on',!!window.__favOnly);refilter()});
 document.querySelectorAll('.chip[data-c]').forEach(function(b){if(b===fc)return;b.addEventListener('click',function(){if(b.dataset.c=='الكل'&&window.__favOnly){window.__favOnly=false;fc.setAttribute('aria-pressed','false');fc.classList.remove('on');refilter()}})});
 window.addEventListener('storage',function(){document.querySelectorAll('.save').forEach(paint);count();if(window.__favOnly)refilter()});
-})();</script></body></html>
+})();</script><script>(function(){function t(){var n=document.getElementById("favn"),c=document.getElementById("favchip");if(!n||!c)return;var v=parseInt((n.textContent||"").replace(/\D/g,""),10)||0;c.style.display=v>0?"":"none";}t();new MutationObserver(t).observe(document.body,{subtree:true,childList:true,characterData:true});})();</script></body></html>
