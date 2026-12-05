@@ -223,3 +223,19 @@ html.is-locked{overflow:hidden}
   .price b{font-size:30px}
   h1{font-size:1.55rem}
 }
+
+/* ===== منع التمرير الأفقي (قياس: scrollWidth = clientWidth) ===== */
+html{overflow-x:clip;max-width:100%}
+body{overflow-x:clip;max-width:100%}
+.skip{position:absolute!important;inset-inline-start:auto!important;left:0!important;top:0!important;
+  width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;padding:0!important}
+.skip:focus{width:auto;height:auto;clip-path:none;padding:.6rem 1rem!important;z-index:200;background:#fff;color:#000}
+img,svg,video,table{max-width:100%}
+pre,code{overflow-x:auto;max-width:100%}
+/* قائمة الجوال مغلقة افتراضيًا حتى لو .nav لها display من ملف آخر */
+@media (max-width:860px){
+  header nav,header .nav,.nav{display:none!important}
+  header nav[data-open="true"],header .nav[data-open="true"]{display:flex!important}
+  /* أهداف لمس إضافية */
+  a.logo,.logo,button.chip,.chip,.favchip,a.allpages,.allpages{min-height:44px;display:inline-flex;align-items:center}
+}
