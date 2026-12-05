@@ -1,0 +1,21 @@
+name: enredir1
+on:
+  push:
+    paths:
+      - '.github/workflows/enredir1.yml'
+permissions:
+  contents: write
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: |
+          printf '%s' 'CmltcG9ydCBvcywgaW8sIHJlCk9MRCA9ICJodHRwczovL2VuLmFyYWJpY2NvbnRyYWN0cy5jb20vIgpORVcgPSAiL2VuLyIKY2hhbmdlZCA9IDAKZm9yIHJvb3QsIGRpcnMsIGZpbGVzIGluIG9zLndhbGsoIi4iKToKICAgIGlmICIuZ2l0IiBpbiByb290IG9yICIvZW4iID09IHJvb3RbOjNdIG9yIHJvb3Quc3RhcnRzd2l0aCgiLi9lbiIpOgogICAgICAgIGNvbnRpbnVlCiAgICBmb3IgZiBpbiBmaWxlczoKICAgICAgICBpZiBub3QgZi5lbmRzd2l0aCgiLmh0bWwiKToKICAgICAgICAgICAgY29udGludWUKICAgICAgICBwID0gb3MucGF0aC5qb2luKHJvb3QsIGYpCiAgICAgICAgaCA9IGlvLm9wZW4ocCwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpCiAgICAgICAgaWYgT0xEIGluIGg6CiAgICAgICAgICAgIG4gPSBoLnJlcGxhY2UoT0xELCBORVcpCiAgICAgICAgICAgIGlvLm9wZW4ocCwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZShuKQogICAgICAgICAgICBjaGFuZ2VkICs9IDEKcHJpbnQoImZpbGVzIGNoYW5nZWQiLCBjaGFuZ2VkKQpzdHViID0gIiIiPCFkb2N0eXBlIGh0bWw+PGh0bWwgbGFuZz0iZW4iIGRpcj0ibHRyIj48aGVhZD48bWV0YSBjaGFyc2V0PSJ1dGYtOCI+PHRpdGxlPk1vdmVkIHRvIHRoZSBFbmdsaXNoIHN0b3JlPC90aXRsZT48bGluayByZWw9ImNhbm9uaWNhbCIgaHJlZj0iaHR0cHM6Ly9hcmFiaWNjb250cmFjdHMuY29tL2VuLyI+PG1ldGEgbmFtZT0icm9ib3RzIiBjb250ZW50PSJub2luZGV4Ij48bWV0YSBodHRwLWVxdWl2PSJyZWZyZXNoIiBjb250ZW50PSIwO3VybD0vZW4vIj48c2NyaXB0PmxvY2F0aW9uLnJlcGxhY2UoIi9lbi8iKTwvc2NyaXB0PjwvaGVhZD48Ym9keT48cD5UaGlzIHN0b3JlIGhhcyBtb3ZlZCB0byA8YSBocmVmPSIvZW4vIj5hcmFiaWNjb250cmFjdHMuY29tL2VuLzwvYT4uPC9wPjwvYm9keT48L2h0bWw+CiIiIgppby5vcGVuKCJjb250cmFjdC10ZW1wbGF0ZXMtZW4vaW5kZXguaHRtbCIsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUoc3R1YikKcmVkID0gaW8ub3BlbigiX3JlZGlyZWN0cyIsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQppZiAiL2NvbnRyYWN0LXRlbXBsYXRlcy1lbiIgbm90IGluIHJlZDoKICAgIGlmIG5vdCByZWQuZW5kc3dpdGgoIlxuIik6IHJlZCArPSAiXG4iCiAgICByZWQgKz0gIi9jb250cmFjdC10ZW1wbGF0ZXMtZW4gL2VuLyAzMDFcbi9jb250cmFjdC10ZW1wbGF0ZXMtZW4vKiAvZW4vIDMwMVxuIgogICAgaW8ub3BlbigiX3JlZGlyZWN0cyIsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUocmVkKQpwcmludCgiZG9uZSIpCg==' | base64 -d > /tmp/r.py
+          python3 /tmp/r.py
+          git config user.name bot
+          git config user.email bot@example.com
+          git add -A
+          git commit -m 'en: point English Store links and /contract-templates-en/ to /en/' || true
+          for t in 1 2 3 4; do git pull --rebase --autostash && git push && break || sleep 8; done
