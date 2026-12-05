@@ -1,0 +1,21 @@
+name: enlang1
+on:
+  push:
+    paths:
+      - '.github/workflows/enlang1.yml'
+permissions:
+  contents: write
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: |
+          printf '%s' 'CmltcG9ydCBvcywgaW8KTUFQID0gewogImluZGV4Lmh0bWwiOiAiL2VuLyIsCiAiY2F0YWxvZy5odG1sIjogIi9lbi8iLAogImRpc2NsYWltZXIvaW5kZXguaHRtbCI6ICIvZW4vZGlzY2xhaW1lci8iLAogInRlcm1zL2luZGV4Lmh0bWwiOiAiL2VuL3Rlcm1zLyIsCiAicHJpdmFjeS9pbmRleC5odG1sIjogIi9lbi9wcml2YWN5LyIsCiAicmVmdW5kL2luZGV4Lmh0bWwiOiAiL2VuL3JlZnVuZC8iLAogImNvb2tpZXMvaW5kZXguaHRtbCI6ICIvZW4vY29va2llcy8iLAp9CmNoYW5nZWQgPSAwCmZvciByb290LCBkaXJzLCBmaWxlcyBpbiBvcy53YWxrKCIuIik6CiAgICBpZiAiLmdpdCIgaW4gcm9vdDogY29udGludWUKICAgIHJlbF9yb290ID0gb3MucGF0aC5yZWxwYXRoKHJvb3QsICIuIikucmVwbGFjZSgiXFwiLCAiLyIpCiAgICBpZiByZWxfcm9vdCA9PSAiZW4iIG9yIHJlbF9yb290LnN0YXJ0c3dpdGgoImVuLyIpOiBjb250aW51ZQogICAgZm9yIGYgaW4gZmlsZXM6CiAgICAgICAgaWYgbm90IGYuZW5kc3dpdGgoIi5odG1sIik6IGNvbnRpbnVlCiAgICAgICAgcCA9IG9zLnBhdGguam9pbihyb290LCBmKQogICAgICAgIHJlbCA9IG9zLnBhdGgucmVscGF0aChwLCAiLiIpLnJlcGxhY2UoIlxcIiwgIi8iKQogICAgICAgIHRndCA9IE1BUC5nZXQocmVsLCAiL2VuLyIpCiAgICAgICAgaCA9IGlvLm9wZW4ocCwgZW5jb2Rpbmc9InV0Zi04IikucmVhZCgpCiAgICAgICAgbiA9IGgKICAgICAgICBmb290ID0gJzxzcGFuIGNsYXNzPSJsYW5nc3ctY3VyIiBsYW5nPSJhciI+2KfZhNi52LHYqNmK2Kk8L3NwYW4+ICZtaWRkb3Q7IDxhIGNsYXNzPSJsYW5nc3ciIGhyZWY9IiVzIiBocmVmbGFuZz0iZW4iIGxhbmc9ImVuIj5FbmdsaXNoPC9hPicgJSB0Z3QKICAgICAgICBuID0gbi5yZXBsYWNlKCc8YSBocmVmPSIvZW4vIj5FbmdsaXNoIFN0b3JlPC9hPicsIGZvb3QpCiAgICAgICAgbiA9IG4ucmVwbGFjZSgnPGEgaHJlZj0iaHR0cHM6Ly9lbi5hcmFiaWNjb250cmFjdHMuY29tLyI+RW5nbGlzaCBTdG9yZTwvYT4nLCBmb290KQogICAgICAgIG4gPSBuLnJlcGxhY2UoJz5FbmdsaXNoIFN0b3JlPC9hPicsICc+RW5nbGlzaDwvYT4nKQogICAgICAgIGlmIG4gIT0gaDoKICAgICAgICAgICAgaW8ub3BlbihwLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKG4pCiAgICAgICAgICAgIGNoYW5nZWQgKz0gMQpwcmludCgiZmlsZXMgY2hhbmdlZCIsIGNoYW5nZWQpCg==' | base64 -d > /tmp/r.py
+          python3 /tmp/r.py
+          git config user.name bot
+          git config user.email bot@example.com
+          git add -A
+          git commit -m 'i18n: language switcher on Arabic pages' || true
+          for t in 1 2 3 4; do git pull --rebase --autostash && git push && break || sleep 8; done
