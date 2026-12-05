@@ -1,0 +1,22 @@
+name: c5asmF
+on:
+  push:
+    paths:
+      - '.github/workflows/c5asmF.yml'
+permissions:
+  contents: write
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: assemble
+        run: |
+          echo 'aW1wb3J0IGdsb2IsIGd6aXAsIGlvCnBhcnRzID0gc29ydGVkKGdsb2IuZ2xvYigiZmlsZXMvX2NodW5rcy9hZ2VuY3ktY29udHJhY3QucGRmLioiKSkKcHJpbnQoInBhcnRzIiwgbGVuKHBhcnRzKSkKZGF0YSA9IGIiIgpmb3IgcCBpbiBwYXJ0czoKICAgIGRhdGEgKz0gaW8ub3BlbihwLCAicmIiKS5yZWFkKCkKcmF3ID0gZ3ppcC5kZWNvbXByZXNzKGRhdGEpCmlvLm9wZW4oImZpbGVzL2FnZW5jeS1jb250cmFjdC5wZGYiLCAid2IiKS53cml0ZShyYXcpCnByaW50KCJzaXplIiwgbGVuKHJhdykpCg==' | base64 -d > /tmp/a.py
+          python3 /tmp/a.py
+          git config user.name bot
+          git config user.email bot@example.com
+          git add -A
+          git commit -m 'agency: assembled pdf' || true
+          git pull --rebase --autostash
+          git push
