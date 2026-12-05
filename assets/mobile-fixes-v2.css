@@ -293,3 +293,4 @@ pre,code{overflow-x:auto;max-width:100%}
 /* التصنيفات: إخفاء الصفر نهائيًا + الأيقونة أول العنصر (يمين) */
 .chip.emptychip{display:none!important}
 .chip svg{order:-1}
+.chip.hx.emptychip{display:none!important}
