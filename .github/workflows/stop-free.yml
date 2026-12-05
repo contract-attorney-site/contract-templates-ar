@@ -1,0 +1,56 @@
+name: stop-free-wording
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  stop:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Remove free-download wording
+        run: |
+          python3 - <<'PYCODE'
+          # -*- coding: utf-8 -*-
+          import io, glob
+          
+          PAIRS = [
+              ('<div class="panel"><h2>مجانًا</h2>', '<div class="panel"><h2>غير متاح مؤقتًا</h2>'),
+              ('اضغط «حمّل مجانًا» لتفتح صفحة النموذج على Payhip', 'التحميل متوقف مؤقتًا حاليًا'),
+              ('التحميل مجاني من صفحة المنتج على Payhip', 'التحميل متوقف مؤقتًا'),
+              ('التحميل: مجاني عبر صفحة المنتج', 'التحميل: متوقف مؤقتًا'),
+              ('التحميل مجاني.', 'التحميل متوقف مؤقتًا.'),
+              ('التحميل مجاني', 'التحميل متوقف مؤقتًا'),
+              ('العقود المتاحة للتحميل المجاني', 'العقود المتاحة'),
+              ('تصلك ملفات Word و PDF مجانًا.', 'تُسلَّم ملفات Word و PDF بعد استلام العقد، والتحميل متوقف مؤقتًا.'),
+              ('نماذجنا تُحمَّل مجانًا', 'نماذجنا كانت تُحمَّل مجانًا'),
+              ('حمّل مجانًا', 'التحميل متوقف مؤقتًا'),
+              ('تحميل مجاني', 'التحميل متوقف مؤقتًا'),
+              ('Free download', 'Downloads are temporarily unavailable'),
+              ('free download', 'downloads are temporarily unavailable'),
+              ('Download free', 'Downloads are temporarily unavailable'),
+          ]
+          
+          total = 0
+          files = 0
+          for f in sorted(glob.glob("*.html")) + sorted(glob.glob("*/*.html")) + sorted(glob.glob("*/*/*.html")):
+              s = io.open(f, encoding="utf-8").read()
+              orig = s
+              for old, new in PAIRS:
+                  if old in s:
+                      total += s.count(old)
+                      s = s.replace(old, new)
+              if s != orig:
+                  io.open(f, "w", encoding="utf-8").write(s)
+                  files += 1
+          print("free-wording replacements", total, "in", files, "files")
+          PYCODE
+      - name: Drop the public shutdown record
+        run: |
+          git rm -q shutdown-record.md || true
+      - name: Commit
+        run: |
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git commit -m "temporarily drop free-download wording; keep the shutdown record in history only"
+          git push
