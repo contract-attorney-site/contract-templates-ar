@@ -22,3 +22,4 @@
 /* أيقونات التصنيفات داخل أزرار الفلترة */
 .chip svg{width:18px;height:18px;flex:none;margin-inline-end:6px}
 .chip{display:inline-flex;align-items:center}
+.chip.emptychip{opacity:.45;cursor:not-allowed}
