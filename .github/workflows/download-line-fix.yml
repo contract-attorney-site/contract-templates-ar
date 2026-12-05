@@ -1,0 +1,31 @@
+name: download-line-fix
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Mark the download line as paused
+        run: |
+          python3 - <<'PYEOF'
+          import re,glob,os
+          OLD='<b>التحميل:</b><span>عبر صفحة المنتج على Payhip</span>'
+          NEW='<b>التحميل:</b><span>متوقف مؤقتًا</span>'
+          n=0
+          for p in glob.glob('**/*.html',recursive=True):
+              s=open(p,encoding='utf-8').read()
+              if OLD in s:
+                  open(p,'w',encoding='utf-8').write(s.replace(OLD,NEW)); n+=1
+          print('files changed',n)
+          PYEOF
+      - name: Commit and delete this workflow
+        run: |
+          git config user.name "site"
+          git config user.email "site@local"
+          git rm -q .github/workflows/download-line-fix.yml
+          git add -A
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "download line: mark downloads paused instead of pointing at Payhip"
+          git push
