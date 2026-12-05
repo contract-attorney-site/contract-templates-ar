@@ -311,3 +311,18 @@ pre,code{overflow-x:auto;max-width:100%}
   header.top .menu-btn,header .menu-btn{flex:0 0 44px!important;width:44px!important;height:44px!important;
     min-width:44px!important;min-height:44px!important;margin:0!important;align-self:center!important}
 }
+
+/* keep the floating WhatsApp button off the last lines of the page (small screens) */
+@media (max-width:600px){
+  body{padding-bottom:84px!important}
+  footer{padding-bottom:84px!important}
+}
+/* refund line: readable on the cream background */
+.refund-line{color:#3a4557!important;font-weight:600!important}
+.refund-line::before{content:"\2713";color:#1f7a4d;font-weight:700;margin-inline-end:6px}
+/* one-line trust note under the price on product pages */
+.trust-line{display:flex;align-items:center;gap:6px;font-size:14px;color:#3a4557;margin:8px 0 14px}
+.trust-line svg{flex:none;width:16px;height:16px;fill:#a08030}
+/* floating WhatsApp button yields to the buy area */
+.wafloat{transition:opacity .18s ease,transform .18s ease}
+.wafloat.wa-hide{opacity:0!important;pointer-events:none!important;transform:translateY(10px)}
