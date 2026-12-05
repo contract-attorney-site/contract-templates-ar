@@ -1,0 +1,19 @@
+name: zclean
+on:
+  push:
+    paths:
+      - '.github/workflows/zclean.yml'
+permissions:
+  contents: write
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: remove
+        run: |
+          git config user.name bot
+          git config user.email bot@example.com
+          git rm -q -r .github/workflows || true
+          git commit -m 'chore: remove all leftover workflow files' || true
+          for t in 1 2 3 4; do git pull --rebase --autostash && git push && break || sleep 8; done
