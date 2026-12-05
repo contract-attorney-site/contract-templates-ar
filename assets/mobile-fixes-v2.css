@@ -290,3 +290,6 @@ pre,code{overflow-x:auto;max-width:100%}
 /* التصنيفات: أظهر الأزرار (home-ds.css كان بيخفيها بـ.hx) */
 .chip.hx{display:inline-flex!important}
 .chip.hx.emptychip{display:inline-flex!important;opacity:.45;cursor:not-allowed}
+/* التصنيفات: إخفاء الصفر نهائيًا + الأيقونة أول العنصر (يمين) */
+.chip.emptychip{display:none!important}
+.chip svg{order:-1}
