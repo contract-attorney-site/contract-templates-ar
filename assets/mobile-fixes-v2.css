@@ -380,3 +380,9 @@ pre,code{overflow-x:auto;max-width:100%}
 .shots .allpages{flex:0 0 100%!important;order:99!important;justify-content:center!important;text-align:center;
   margin-top:8px;text-decoration:none}
 @media (max-width:600px){ .shots img{height:210px!important} }
+
+/* preview link pinned in its own strip below the images */
+.shots{position:relative!important;padding-bottom:50px!important}
+.shots .allpages{position:absolute!important;bottom:0!important;inset-inline-start:0!important;inset-inline-end:0!important;
+  width:100%!important;justify-content:center!important;text-align:center!important;text-decoration:none;
+  background:transparent!important;border:0!important}
