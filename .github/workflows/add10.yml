@@ -1,0 +1,50 @@
+name: add10
+on:
+  push:
+    paths:
+      - '.github/workflows/add10.yml'
+permissions:
+  contents: write
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: patch
+        run: |
+          python3 - <<'PY'
+          entries = [
+              ("mou-agreement-essentials.html", "نموذج مذكرة تفاهم بين شركتين: ما تلزم به وما لا تلزم"),
+              ("delivery-agent-contract-essentials.html", "نموذج عقد مندوب توصيل طلبات: الأجر والمسؤولية"),
+              ("flexible-work-contract-essentials.html", "نموذج عقد عمل مرن: الساعات المتغيرة والأجر"),
+              ("seasonal-work-contract-essentials.html", "نموذج عقد عمل موسمي: المدة والمستحقات"),
+              ("travel-agency-contract-essentials.html", "نموذج عقد وكالة سفر: العمولة والتفويض"),
+              ("social-media-accounts-contract-essentials.html", "نموذج عقد إدارة حسابات التواصل الاجتماعي"),
+              ("freight-transport-contract-essentials.html", "نموذج عقد نقل بضائع: التلف والتأخير والتعويض"),
+              ("digital-campaign-contract-essentials.html", "نموذج عقد إدارة حملات إعلانية: الميزانية والحساب"),
+              ("ready-contract-templates-guide.html", "نماذج عقود جاهزة Word و PDF: كيف تختار وتعدّل"),
+              ("custom-contract-drafting-when.html", "صياغة عقد خاص: متى تحتاجه بدل نموذج جاهز"),
+          ]
+          p = 'articles/index.html'
+          s = open(p, encoding='utf-8').read()
+          assert s.count('</ul></section>') == 1, ('marker', s.count('</ul></section>'))
+          add = ''.join('<li><a href="%s">%s</a></li>' % (h, t) for h, t in entries if h not in s)
+          s = s.replace('</ul></section>', add + '</ul></section>', 1)
+          open(p, 'w', encoding='utf-8').write(s)
+          q = 'sitemap.xml'
+          x = open(q, encoding='utf-8').read()
+          assert x.count('</urlset>') == 1
+          addx = ''.join('<url><loc>https://arabiccontracts.com/articles/%s</loc><lastmod>2026-12-05</lastmod></url>\n' % h for h, t in entries if 'articles/' + h not in x)
+          x = x.replace('</urlset>', addx + '</urlset>', 1)
+          open(q, 'w', encoding='utf-8').write(x)
+          print('patched index and sitemap')
+          PY
+      - name: commit
+        run: |
+          git config user.name contract-attorney-site
+          git config user.email actions@users.noreply.github.com
+          git add -A
+          git commit -m "articles: add 10 new articles to index and sitemap" || echo nothing
+          for i in 1 2 3; do
+            git pull --rebase --autostash && git push && break || sleep 5
+          done
