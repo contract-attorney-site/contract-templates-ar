@@ -269,3 +269,21 @@ pre,code{overflow-x:auto;max-width:100%}
   .price b{font-size:26px}
   .hero h1{font-size:1.35rem}
 }
+
+/* ===== v3: الإصلاح المقيس بالتحديد (Main) ===== */
+@media (max-width:999px){
+  .hero{grid-template-columns:minmax(0,1fr)!important}
+  .preview-col{min-width:0}
+  .preview{max-width:100%}
+  .shots{overflow-x:auto;scroll-snap-type:x mandatory;max-width:100%}
+  .shots img{flex:0 1 auto!important;min-width:0;max-width:100%}
+}
+@media (max-width:860px){
+  #grid.lists .lg ul{grid-template-columns:minmax(0,1fr)!important}
+  #grid.lists .lg ul>li,#grid ul>li,#grid .card{min-width:0}
+  footer .wrap{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  footer .wrap>*{min-width:0;overflow-wrap:anywhere}
+  header .nav,header nav,.nav{display:none!important}
+  header .nav[data-open="true"],header nav[data-open="true"]{display:flex!important}
+  .menu-btn svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+}
