@@ -1,0 +1,56 @@
+name: stop-payments
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  stop:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Replace payment links
+        run: |
+          python3 - <<'PYCODE'
+          # -*- coding: utf-8 -*-
+          import io, re, glob, collections
+          
+          AR_OFF = "التحميل متوقف مؤقتًا"
+          EN_OFF = "Downloads are temporarily unavailable"
+          
+          link = re.compile(r'<a\b[^>]*href="(https?://payhip\.com/[^"]*)"[^>]*>(.*?)</a>', re.S)
+          
+          removed = collections.Counter()
+          total = 0
+          files = 0
+          for f in sorted(glob.glob("*.html")) + sorted(glob.glob("*/*.html")) + sorted(glob.glob("*/*/*.html")):
+              s = io.open(f, encoding="utf-8").read()
+              if "payhip.com" not in s:
+                  continue
+              off = EN_OFF if f.startswith("en/") else AR_OFF
+              hits = link.findall(s)
+              if not hits:
+                  continue
+              for url, _ in hits:
+                  removed[url] += 1
+              s2, n = link.subn('<span class="cta off" style="opacity:.55;pointer-events:none;cursor:default">' + off + '</span>', s)
+              io.open(f, "w", encoding="utf-8").write(s2)
+              total += n
+              files += 1
+          
+          lines = ["# Download and payment shutdown record", "",
+                   "Taken 2026-12-05. Every Payhip link below was replaced on the site with a neutral",
+                   "temporary notice. To restore, put the anchor back on the page listed in the site's",
+                   "git history (commit before this one).", "",
+                   "Total anchors replaced: %d in %d files" % (total, files), "",
+                   "| Payhip URL | times replaced |", "| --- | --- |"]
+          for url, n in sorted(removed.items()):
+              lines.append("| %s | %d |" % (url, n))
+          io.open("shutdown-record.md", "w", encoding="utf-8").write("\n".join(lines) + "\n")
+          print("payhip anchors replaced", total, "in", files, "files; unique urls", len(removed))
+          PYCODE
+      - name: Commit
+        run: |
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git commit -m "temporarily remove every payment link from both stores"
+          git push
