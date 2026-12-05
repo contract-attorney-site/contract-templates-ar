@@ -19,3 +19,6 @@
   .hero-art .hprice,.hero-art .hchips{justify-content:center}
   .hero-art .cta2{width:100%}
 }
+/* أيقونات التصنيفات داخل أزرار الفلترة */
+.chip svg{width:18px;height:18px;flex:none;margin-inline-end:6px}
+.chip{display:inline-flex;align-items:center}
