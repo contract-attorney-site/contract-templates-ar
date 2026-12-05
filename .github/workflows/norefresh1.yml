@@ -1,0 +1,22 @@
+name: norefresh1
+on:
+  push:
+    paths:
+      - '.github/workflows/norefresh1.yml'
+permissions:
+  contents: write
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: patch
+        run: |
+          echo 'aW1wb3J0IGlvLCBnbG9iLCByZQpwYXQgPSByZS5jb21waWxlKHInPG1ldGEgaHR0cC1lcXVpdj0icmVmcmVzaCIgY29udGVudD0iMDt1cmw9aHR0cHM6Ly9wYXloaXBcLmNvbS9iL1tBLVphLXowLTldezV9Ij4nKQpwYWdlcyA9IDA7IG4gPSAwCmZvciBmIGluIGdsb2IuZ2xvYigiKi5odG1sIik6CiAgICBzID0gaW8ub3BlbihmLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKICAgIGlmICJub2luZGV4IiBub3QgaW4gczoKICAgICAgICBjb250aW51ZQogICAgZm91bmQgPSBwYXQuZmluZGFsbChzKQogICAgaWYgbm90IGZvdW5kOgogICAgICAgIGNvbnRpbnVlCiAgICBpby5vcGVuKGYsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUocGF0LnN1YigiIiwgcykpCiAgICBwYWdlcyArPSAxOyBuICs9IGxlbihmb3VuZCkKcHJpbnQoInBhZ2VzIiwgcGFnZXMsICJyZWZyZXNoIHJlbW92ZWQiLCBuKQo=' | base64 -d > /tmp/nr.py
+          python3 /tmp/nr.py
+          git config user.name bot
+          git config user.email bot@example.com
+          git add -A
+          git commit -m 'hidden pages: remove meta refresh redirects' || true
+          git pull --rebase --autostash
+          git push
