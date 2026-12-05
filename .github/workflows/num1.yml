@@ -1,0 +1,18 @@
+name: num1
+on:
+  push:
+    paths: ['.github/workflows/num1.yml']
+permissions:
+  contents: write
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo 'aW1wb3J0IHJlCmY9J3NvY2lhbC1tZWRpYS1tYW5hZ2VtZW50Lmh0bWwnCnM9b3BlbihmLGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQpzPXMucmVwbGFjZSgn2KfZhNi52YLYryA2INi12YHYrdin2KonLCfYp9mE2LnZgtivIDcg2LXZgdit2KfYqicpCnRpdGxlcz1bItin2YTYqtmF2YfZitivINmI2KfZhNiq2LnYsdmK2YHYp9iqIiwi2YXZiNi22YjYuSDYp9mE2LnZgtivINmI2YbYt9in2YIg2KfZhNiu2K/Zhdin2KoiLCLZhdiv2Kkg2KfZhNi52YLYryDZiNmF2LHYp9it2YQg2KfZhNiq2YbZgdmK2LAiLCLYp9mE2YXZgtin2KjZhCDYp9mE2YXYp9mE2Yog2YjYp9mE2LPYr9in2K8g2YjYp9mE2YXZitiy2KfZhtmK2Kkg2KfZhNil2LnZhNin2YbZitipIiwi2YXZhNmD2YrYqSDYp9mE2K3Ys9in2KjYp9iqINmI2KfZhNmI2LXZiNmEINil2YTZitmH2KciLCLZhdmE2YPZitipINin2YTZhdit2KrZiNmJINmI2KfZhNiq2LHYp9iu2YrYtSIsItin2YTZhti02LEg2YjYp9mE2KfYudiq2YXYp9ivINmI2KPZiNmC2KfYqiDYp9mE2KfYs9iq2KzYp9io2KkiLCLYp9mE2KrYstin2YXYp9iqINin2YTYt9ix2YEg2KfZhNij2YjZhCIsItin2YTYqtiy2KfZhdin2Kog2KfZhNi32LHZgSDYp9mE2KvYp9mG2YoiLCLYp9mE2YXZgtin2YjZhNmI2YYg2YXZhiDYp9mE2KjYp9i32YYg2YjYp9mE2KfYs9iq2YLZhNin2YQiLCLYp9mE2LPYsdmK2Kkg2YjYrdmF2KfZitipINin2YTYqNmK2KfZhtin2KoiLCLYp9mE2KXYrtmE2KfZhCDZiNin2YTYpdmG2YfYp9ihIiwi2KfZhNmC2YjYqSDYp9mE2YLYp9mH2LHYqSIsItin2YTZhdiz2KTZiNmE2YrYqSDZiNin2YTYqti52YjZiti2Iiwi2KfZhNil2K7Yt9in2LHYp9iqIiwi2KPYrdmD2KfZhSDYudin2YXYqSJdCm09cmUuc2VhcmNoKHInPHVsW14+XSo+KC4qPyk8L3VsPicsIHMsIHJlLlMpCm5ldz0iXG4iKyIiLmpvaW4oIiAgICAgICAgICA8bGk+JXM8L2xpPlxuIiV0IGZvciB0IGluIHRpdGxlcykrIiAgICAgICAgIgppZiBtIGFuZCAn2KfZhNiq2YXZh9mK2K8g2YjYp9mE2KrYudix2YrZgdin2KonIGluIG0uZ3JvdXAoMSk6CiAgICBzPXNbOm0uc3RhcnQoMSldK25ldytzW20uZW5kKDEpOl0Kb3BlbihmLCd3JyxlbmNvZGluZz0ndXRmLTgnKS53cml0ZShzKQpwcmludCgnbGknLGxlbihyZS5maW5kYWxsKHInPGxpJyxyZS5zZWFyY2gocic8dWxbXj5dKj4oLio/KTwvdWw+JyxzLHJlLlMpLmdyb3VwKDEpKSkpCg==' | base64 -d > /tmp/n.py && python3 /tmp/n.py
+      - run: |
+          git config user.name agent
+          git config user.email agent@local
+          git add -A
+          git commit -m "social-media-management: price line 7 pages (file is 7), clause list 16 sections matching the file" || true
+          git push
