@@ -287,3 +287,6 @@ pre,code{overflow-x:auto;max-width:100%}
   header .nav[data-open="true"],header nav[data-open="true"]{display:flex!important}
   .menu-btn svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 }
+/* التصنيفات: أظهر الأزرار (home-ds.css كان بيخفيها بـ.hx) */
+.chip.hx{display:inline-flex!important}
+.chip.hx.emptychip{display:inline-flex!important;opacity:.45;cursor:not-allowed}
