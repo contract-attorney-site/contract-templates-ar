@@ -1,0 +1,99 @@
+# Download and payment shutdown record
+
+Taken 2026-12-05. Every Payhip link below was replaced on the site with a neutral
+temporary notice. To restore, put the anchor back on the page listed in the site's
+git history (commit before this one).
+
+Total anchors replaced: 424 in 169 files
+
+| Payhip URL | times replaced |
+| --- | --- |
+| https://payhip.com/b/0DyYT | 4 |
+| https://payhip.com/b/0QupY | 5 |
+| https://payhip.com/b/2MYdS | 6 |
+| https://payhip.com/b/2w0PO | 5 |
+| https://payhip.com/b/2x1by | 2 |
+| https://payhip.com/b/35Ejr | 6 |
+| https://payhip.com/b/3L12K | 5 |
+| https://payhip.com/b/4HZr0 | 5 |
+| https://payhip.com/b/4kHsI | 8 |
+| https://payhip.com/b/5Rn1c | 4 |
+| https://payhip.com/b/5ng0X | 7 |
+| https://payhip.com/b/6v15j | 4 |
+| https://payhip.com/b/7qL9e | 6 |
+| https://payhip.com/b/8FZwj | 4 |
+| https://payhip.com/b/8smgZ | 5 |
+| https://payhip.com/b/9s3XJ | 4 |
+| https://payhip.com/b/9x48B | 1 |
+| https://payhip.com/b/AC57v | 5 |
+| https://payhip.com/b/AeUMV | 4 |
+| https://payhip.com/b/B0GJd | 5 |
+| https://payhip.com/b/BCtOo | 5 |
+| https://payhip.com/b/BPfaK | 5 |
+| https://payhip.com/b/BmH3v | 5 |
+| https://payhip.com/b/Bwodg | 4 |
+| https://payhip.com/b/CThSs | 5 |
+| https://payhip.com/b/CdGry | 6 |
+| https://payhip.com/b/DiXh9 | 6 |
+| https://payhip.com/b/DwbkW | 6 |
+| https://payhip.com/b/F2JIC | 5 |
+| https://payhip.com/b/HOwxh | 6 |
+| https://payhip.com/b/HToUE | 6 |
+| https://payhip.com/b/J4b32 | 5 |
+| https://payhip.com/b/Kbkmt | 5 |
+| https://payhip.com/b/Lmx2f | 2 |
+| https://payhip.com/b/M7uvD | 5 |
+| https://payhip.com/b/N19AO | 6 |
+| https://payhip.com/b/NFHm5 | 5 |
+| https://payhip.com/b/NmrFP | 4 |
+| https://payhip.com/b/O8Cjo | 5 |
+| https://payhip.com/b/OjGew | 4 |
+| https://payhip.com/b/R03xo | 1 |
+| https://payhip.com/b/R0gO5 | 6 |
+| https://payhip.com/b/R4N9u | 6 |
+| https://payhip.com/b/RMxCN | 4 |
+| https://payhip.com/b/SGUj9 | 1 |
+| https://payhip.com/b/Sj4uw | 6 |
+| https://payhip.com/b/TnS9H | 4 |
+| https://payhip.com/b/V5pqZ | 6 |
+| https://payhip.com/b/VSXNY | 4 |
+| https://payhip.com/b/VlSRI | 6 |
+| https://payhip.com/b/XRPEh | 5 |
+| https://payhip.com/b/XsTip | 4 |
+| https://payhip.com/b/Yo5gn | 5 |
+| https://payhip.com/b/aAZQW | 5 |
+| https://payhip.com/b/aTzly | 4 |
+| https://payhip.com/b/aUlQ0 | 5 |
+| https://payhip.com/b/cYJL2 | 4 |
+| https://payhip.com/b/cjld8 | 5 |
+| https://payhip.com/b/d0Vvz | 5 |
+| https://payhip.com/b/e18wb | 6 |
+| https://payhip.com/b/ePz2l | 4 |
+| https://payhip.com/b/ek3Qx | 4 |
+| https://payhip.com/b/f8z0H | 4 |
+| https://payhip.com/b/fIFgz | 5 |
+| https://payhip.com/b/faytI | 5 |
+| https://payhip.com/b/gJoh9 | 6 |
+| https://payhip.com/b/gm3JU | 4 |
+| https://payhip.com/b/j93dL | 5 |
+| https://payhip.com/b/jIUaM | 5 |
+| https://payhip.com/b/jtX3Q | 8 |
+| https://payhip.com/b/kAHI8 | 5 |
+| https://payhip.com/b/kJFw6 | 4 |
+| https://payhip.com/b/kO46l | 4 |
+| https://payhip.com/b/nbsWG | 4 |
+| https://payhip.com/b/o2mp1 | 6 |
+| https://payhip.com/b/oBNxt | 6 |
+| https://payhip.com/b/qf69Z | 5 |
+| https://payhip.com/b/rSc4U | 5 |
+| https://payhip.com/b/uHN7W | 5 |
+| https://payhip.com/b/uYGMe | 4 |
+| https://payhip.com/b/upTKS | 5 |
+| https://payhip.com/b/vFzp3 | 5 |
+| https://payhip.com/b/vY7Xr | 4 |
+| https://payhip.com/b/vfjpw | 5 |
+| https://payhip.com/b/w8atP | 5 |
+| https://payhip.com/b/wKMYP | 5 |
+| https://payhip.com/b/yAmz3 | 4 |
+| https://payhip.com/b/zbqa1 | 4 |
+| https://payhip.com/buy?link=JcaRr | 2 |
