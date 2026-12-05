@@ -212,3 +212,14 @@ html.is-locked{overflow:hidden}
   .card .row{display:grid!important;grid-template-columns:1fr auto auto;gap:8px;align-items:center}
   .card .btn.gold{min-height:44px;padding:0 16px;display:inline-flex;align-items:center;justify-content:center}
 }
+
+/* شاشات 320–359: زر الشراء بعرض السطر والأيقونتان تحته */
+@media (max-width:359px){
+  .cta-row{display:grid!important;grid-template-columns:1fr 1fr;gap:8px}
+  .cta-row .cta:first-child,.cta-row .cta.ghost{grid-column:1/-1}
+  .cta-row .save,.cta-row .wa{grid-column:auto}
+  .card .row{grid-template-columns:1fr!important}
+  .card .btn.gold{width:100%}
+  .price b{font-size:30px}
+  h1{font-size:1.55rem}
+}
