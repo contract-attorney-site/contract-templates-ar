@@ -1,0 +1,22 @@
+name: commercial-lease-contractasmB
+on:
+  push:
+    paths:
+      - '.github/workflows/commercial-lease-contractasmB.yml'
+permissions:
+  contents: write
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: assemble
+        run: |
+          echo 'aW1wb3J0IGdsb2IsIGd6aXAsIGlvCnBhcnRzID0gc29ydGVkKGdsb2IuZ2xvYigiZmlsZXMvX2NodW5rcy9jb21tZXJjaWFsLWxlYXNlLWNvbnRyYWN0LnBkZi4qIikpCnByaW50KCJwYXJ0cyIsIHBhcnRzKQpkYXRhID0gYiIiCmZvciBwIGluIHBhcnRzOgogICAgZGF0YSArPSBpby5vcGVuKHAsICJyYiIpLnJlYWQoKQpyYXcgPSBnemlwLmRlY29tcHJlc3MoZGF0YSkKaW8ub3BlbigiZmlsZXMvY29tbWVyY2lhbC1sZWFzZS1jb250cmFjdC5wZGYiLCAid2IiKS53cml0ZShyYXcpCnByaW50KCJzaXplIiwgbGVuKHJhdykpCg==' | base64 -d > /tmp/a.py
+          python3 /tmp/a.py
+          git config user.name bot
+          git config user.email bot@example.com
+          git add -A
+          git commit -m 'commercial-lease-contract: assembled pdf' || true
+          git pull --rebase --autostash
+          git push
