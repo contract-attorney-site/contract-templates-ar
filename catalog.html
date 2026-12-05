@@ -47,8 +47,8 @@ document.querySelectorAll('.chip').forEach(function(b){b.onclick=function(){docu
 <script id="lists-js">(function(){var g=document.getElementById('grid');if(!g||g.classList.contains('lists'))return;
 var FULL=/catalog/.test(location.pathname),N=30;
 var cards=[].slice.call(g.querySelectorAll('.card:not(.hx)'));var order=[],map={};
-['المتاح الآن'].forEach(function(c){map[c]=[];order.push(c)});
-cards.forEach(function(c){var t0=(c.querySelector('h3')||c).textContent.trim();var k=c.querySelector('.btn.gold.soon')?'قريبًا':'المتاح الآن';map[k].push(c);var h=c.querySelector('h3'),d=c.querySelector('a.dlink');if(h&&d&&!h.querySelector('a')){var a=document.createElement('a');a.href=d.getAttribute('href');a.textContent=h.textContent;h.textContent='';h.appendChild(a)}});
+['المتاح الآن','قيد التحديث'].forEach(function(c){map[c]=[];order.push(c)});
+cards.forEach(function(c){var t0=(c.querySelector('h3')||c).textContent.trim();var k=c.querySelector('.btn.gold')?'المتاح الآن':'قيد التحديث';map[k].push(c);var h=c.querySelector('h3'),d=c.querySelector('a.dlink');if(h&&d&&!h.querySelector('a')){var a=document.createElement('a');a.href=d.getAttribute('href');a.textContent=h.textContent;h.textContent='';h.appendChild(a)}});
 var frag=document.createDocumentFragment();
 order.forEach(function(k){if(!map[k].length)return;var s=document.createElement('section');s.className='lg';s.dataset.cat=k;var h=document.createElement('h2');h.textContent=k+' ('+map[k].length+')';var u=document.createElement('ul');map[k].forEach(function(c){var li=document.createElement('li');li.appendChild(c);u.appendChild(li)});s.appendChild(h);s.appendChild(u);if(!FULL){var p=document.createElement('p');p.className='all';var a=document.createElement('a');a.href='catalog.html#'+encodeURIComponent(k);a.textContent='عرض الكل ('+map[k].length+') ←';p.appendChild(a);s.appendChild(p)}frag.appendChild(s)});
 var hx=[].slice.call(g.querySelectorAll('.card.hx'));g.appendChild(frag);hx.forEach(function(e){g.appendChild(e)});g.classList.add('lists');
