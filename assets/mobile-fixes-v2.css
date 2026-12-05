@@ -374,3 +374,9 @@ pre,code{overflow-x:auto;max-width:100%}
     overflow-wrap:normal!important;word-break:normal!important;max-width:100%}
   footer .wrap>p:nth-child(2) a,footer .wrap>p:nth-child(3) a{font-size:12px!important}
 }
+
+/* preview link on its own row under the images, never on top of them */
+.shots{flex-wrap:wrap!important}
+.shots .allpages{flex:0 0 100%!important;order:99!important;justify-content:center!important;text-align:center;
+  margin-top:8px;text-decoration:none}
+@media (max-width:600px){ .shots img{height:210px!important} }
