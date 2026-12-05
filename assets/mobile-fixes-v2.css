@@ -326,3 +326,19 @@ pre,code{overflow-x:auto;max-width:100%}
 /* floating WhatsApp button yields to the buy area */
 .wafloat{transition:opacity .18s ease,transform .18s ease}
 .wafloat.wa-hide{opacity:0!important;pointer-events:none!important;transform:translateY(10px)}
+
+/* mobile footer: compact wrapped links instead of one pill per line, and the views line stays with the footer */
+@media (max-width:600px){
+  footer{padding:22px 0 16px!important}
+  body{padding-bottom:56px!important}
+  footer .wrap>p{margin:7px 0!important;font-size:13px!important;line-height:1.8!important;text-align:center!important}
+  footer .wrap>p:first-child{font-size:12px!important;opacity:.8}
+  footer .wrap>p:last-child{display:block!important;font-size:0!important;margin-top:8px!important;text-align:center!important}
+  footer .wrap>p:last-child a{display:inline!important;font-size:13px!important;min-height:0!important;line-height:2.1!important;
+    padding:1px 4px!important;border:0!important;background:none!important;border-radius:0!important;
+    text-decoration:underline!important;text-underline-offset:3px;color:#f1e3bd!important}
+  footer .wrap>p:last-child a+a::before{content:"\00b7";text-decoration:none;margin-inline-end:8px;color:rgba(241,227,189,.45)}
+  footer a{min-height:0!important;line-height:1.8!important}
+  body>p:last-of-type{font-size:12px!important;color:#6b7280!important;text-align:center!important;margin:10px 0 0!important;padding:0 12px;line-height:1.6}
+  .totop{bottom:66px!important}
+}
