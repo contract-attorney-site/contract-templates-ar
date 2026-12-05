@@ -342,3 +342,15 @@ pre,code{overflow-x:auto;max-width:100%}
   body>p:last-of-type{font-size:12px!important;color:#6b7280!important;text-align:center!important;margin:10px 0 0!important;padding:0 12px;line-height:1.6}
   .totop{bottom:66px!important}
 }
+
+/* mobile footer links: two clean columns instead of an inline run */
+@media (max-width:600px){
+  footer .wrap>p:last-child{display:grid!important;grid-template-columns:1fr 1fr;gap:2px 10px!important;
+    font-size:0!important;margin-top:10px!important;text-align:center!important}
+  footer .wrap>p:last-child a{display:block!important;font-size:12.5px!important;line-height:1.9!important;
+    padding:1px 2px!important;border:0!important;background:none!important;text-decoration:underline!important;
+    text-underline-offset:3px;color:#f1e3bd!important;overflow-wrap:anywhere}
+  footer .wrap>p:last-child a+a::before{content:none!important}
+  footer .wrap>p{padding:0 10px}
+  footer{padding-bottom:22px!important}
+}
