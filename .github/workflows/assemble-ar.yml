@@ -1,0 +1,24 @@
+name: assemble-ar
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: assemble
+        run: |
+          set -e
+          for s in employment-contract accounting-services-contract commercial-lease-contract partnership-contract agency-contract; do
+            cat .chunks/$s.[0-9][0-9].b64 | tr -d '\n' | base64 -d > files/en/$s.pdf
+            tr -d '\n' < .chunks/$s.docx.b64 | base64 -d > files/en/$s.docx
+            ls -l files/en/$s.pdf files/en/$s.docx
+          done
+          rm -rf .chunks
+          git config user.name bot
+          git config user.email bot@example.com
+          git add -A
+          git commit -m 'ar: 5 contract files with the disclaimer line' || true
+          for t in 1 2 3 4; do git pull --rebase --autostash && git push && break || sleep 8; done
