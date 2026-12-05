@@ -1,0 +1,22 @@
+name: dlcount
+on:
+  push:
+    paths:
+      - '.github/workflows/dlcount.yml'
+permissions:
+  contents: write
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: patch
+        run: |
+          echo 'aW1wb3J0IGdsb2IsIHJlCk9OQ0xJQ0sgPSAiIG9uY2xpY2s9XCJpZih3aW5kb3cuZ29hdGNvdW50ZXImJndpbmRvdy5nb2F0Y291bnRlci5jb3VudCl7Z29hdGNvdW50ZXIuY291bnQoe3BhdGg6Jy9zdG9yZS1hci9kb3dubG9hZCcrbG9jYXRpb24ucGF0aG5hbWUsZXZlbnQ6dHJ1ZX0pfVwiIgpTTklQID0gJzxzY3JpcHQgZGF0YS1nb2F0Y291bnRlcj0iaHR0cHM6Ly9tYXNocm9vMS5nb2F0Y291bnRlci5jb20vY291bnQiIGFzeW5jIHNyYz0iLy9nYy56Z28uYXQvY291bnQuanMiPjwvc2NyaXB0PicKY2ZnID0gJzxzY3JpcHQ+d2luZG93LmdvYXRjb3VudGVyPXtwYXRoOmZ1bmN0aW9uKHApe3JldHVybiAiL3N0b3JlLWFyIitwfX08L3NjcmlwdD4nCm5fY3RhID0gMDsgbl9zbmlwID0gMApmb3IgZiBpbiBnbG9iLmdsb2IoJyoqLyouaHRtbCcsIHJlY3Vyc2l2ZT1UcnVlKToKICAgIHMgPSBvcGVuKGYsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQogICAgbyA9IHMKICAgIGlmICdwYXloaXAuY29tL2IvJyBpbiBzOgogICAgICAgIGRlZiBhZGQobSk6CiAgICAgICAgICAgIHRhZyA9IG0uZ3JvdXAoMCkKICAgICAgICAgICAgaWYgJ2dvYXRjb3VudGVyLmNvdW50JyBpbiB0YWcgb3IgJ29uY2xpY2snIGluIHRhZzoKICAgICAgICAgICAgICAgIHJldHVybiB0YWcKICAgICAgICAgICAgcmV0dXJuIHRhZ1s6LTFdICsgT05DTElDSyArICc+JwogICAgICAgIHMgPSByZS5zdWIocic8YVtePl0qcGF5aGlwXC5jb20vYi9bXj5dKj4nLCBhZGQsIHMpCiAgICAgICAgaWYgcyAhPSBvOgogICAgICAgICAgICBuX2N0YSArPSAxCiAgICBpZiAncGF5aGlwLmNvbS9iLycgaW4gcyBhbmQgJ2djLnpnby5hdC9jb3VudC5qcycgbm90IGluIHM6CiAgICAgICAgaWYgJzwvYm9keT4nIGluIHM6CiAgICAgICAgICAgIHMgPSBzLnJlcGxhY2UoJzwvYm9keT4nLCBjZmcgKyBTTklQICsgJzwvYm9keT4nLCAxKQogICAgICAgICAgICBuX3NuaXAgKz0gMQogICAgaWYgcyAhPSBvOgogICAgICAgIG9wZW4oZiwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZShzKQpwcmludCgnZmlsZXMgd2l0aCBjdGEgcGF0Y2hlZCcsIG5fY3RhLCAnY291bnRlciBpbmplY3RlZCcsIG5fc25pcCkK' | base64 -d > /tmp/p.py
+          python3 /tmp/p.py
+          git config user.name bot
+          git config user.email bot@example.com
+          git add -A
+          git commit -m 'download events: count clicks on download buttons' || true
+          git pull --rebase --autostash
+          git push
