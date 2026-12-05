@@ -293,3 +293,7 @@ footer a:hover{color:#fff}
 /* coming-soon state (not yet through the legal gate) */
 .cta.soon,.cta.soon:hover,.cta.soon:disabled{background:#e9edf2;color:#5b6675;border:1px solid #d6dce4;box-shadow:none;transform:none;cursor:not-allowed;justify-content:center;font-family:inherit}
 .soon-note{margin:12px 0 0;font-size:14px;color:var(--ac-muted)}
+
+/* ad slots: hidden until an ad unit is placed inside */
+.ad-slot{display:none;margin:1.6rem auto;max-width:728px;text-align:center}
+.ad-slot.active{display:block}
