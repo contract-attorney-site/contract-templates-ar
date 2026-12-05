@@ -1,0 +1,18 @@
+name: fix200
+on:
+  push:
+    paths: ['.github/workflows/fix200.yml']
+permissions:
+  contents: write
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo 'aW1wb3J0IHJlCgojIDEuIGNsb3NlZCBwYWdlOiBub2luZGV4LGZvbGxvdwpmID0gJ2dyYXBoaWMtZGVzaWduLWNvbnRyYWN0Lmh0bWwnCnMgPSBvcGVuKGYsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQppZiAnbmFtZT0icm9ib3RzIicgbm90IGluIHM6CiAgICBpZiAnPG1ldGEgbmFtZT0idmlld3BvcnQiJyBpbiBzOgogICAgICAgIHMgPSBzLnJlcGxhY2UoJzxtZXRhIG5hbWU9InZpZXdwb3J0IicsICc8bWV0YSBuYW1lPSJyb2JvdHMiIGNvbnRlbnQ9Im5vaW5kZXgsZm9sbG93Ij5cbjxtZXRhIG5hbWU9InZpZXdwb3J0IicsIDEpCiAgICBlbHNlOgogICAgICAgIHMgPSBzLnJlcGxhY2UoJzxoZWFkPicsICc8aGVhZD5cbjxtZXRhIG5hbWU9InJvYm90cyIgY29udGVudD0ibm9pbmRleCxmb2xsb3ciPicsIDEpCiAgICBvcGVuKGYsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUocykKcHJpbnQoJ3BhZ2Ugbm9pbmRleDonLCAnbm9pbmRleCxmb2xsb3cnIGluIG9wZW4oZiwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpKQoKIyAyLiBkcm9wIGl0IGZyb20gdGhlIHNpdGVtYXAKc20gPSBvcGVuKCdzaXRlbWFwLnhtbCcsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQpiZWZvcmUgPSBzbS5jb3VudCgnZ3JhcGhpYy1kZXNpZ24tY29udHJhY3QuaHRtbCcpCnNtMiA9IHJlLnN1YihyJzx1cmw+XHMqPGxvYz5odHRwczovL2FyYWJpY2NvbnRyYWN0c1wuY29tL2dyYXBoaWMtZGVzaWduLWNvbnRyYWN0XC5odG1sPC9sb2M+Lio/PC91cmw+JywgJycsIHNtLCBmbGFncz1yZS5TKQpvcGVuKCdzaXRlbWFwLnhtbCcsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUoc20yKQphZnRlciA9IG9wZW4oJ3NpdGVtYXAueG1sJywgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCnByaW50KCdzaXRlbWFwIGVudHJpZXMgYmVmb3JlJywgYmVmb3JlLCAnYWZ0ZXInLCBhZnRlci5jb3VudCgnZ3JhcGhpYy1kZXNpZ24tY29udHJhY3QuaHRtbCcpLAogICAgICAnfCB1cmxzIG5vdycsIGFmdGVyLmNvdW50KCc8dXJsPicpKQo=' | base64 -d > /tmp/n.py && python3 /tmp/n.py
+      - run: |
+          git config user.name agent
+          git config user.email agent@local
+          git add -A
+          git commit -m "graphic-design page: noindex,follow and removed from sitemap (closed page, no buy path)" || true
+          for i in 1 2 3 4 5; do git pull --rebase --autostash origin main && git push && break || sleep 5; done
