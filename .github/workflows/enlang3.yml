@@ -1,0 +1,21 @@
+name: enlang3
+on:
+  push:
+    paths:
+      - '.github/workflows/enlang3.yml'
+permissions:
+  contents: write
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: run
+        run: |
+          printf '%s' 'CmltcG9ydCBvcywgaW8KU0tJUCA9IHNldChbImNvbnRyYWN0LXRlbXBsYXRlcy1lbi9pbmRleC5odG1sIl0pCkNIID0gJzxwIGNsYXNzPSJsYW5nc3ctd3JhcCI+PHNwYW4gY2xhc3M9Imxhbmdzdy1jdXIiIGxhbmc9ImFyIj7Yp9mE2LnYsdio2YrYqTwvc3Bhbj4gJm1pZGRvdDsgPGEgY2xhc3M9ImxhbmdzdyIgaHJlZj0iL2VuLyIgaHJlZmxhbmc9ImVuIiBsYW5nPSJlbiI+RW5nbGlzaDwvYT48L3A+JwpuID0gMApmb3Igcm9vdCwgZGlycywgZmlsZXMgaW4gb3Mud2FsaygiLiIpOgogICAgaWYgIi5naXQiIGluIHJvb3Q6IGNvbnRpbnVlCiAgICByZWxfcm9vdCA9IG9zLnBhdGgucmVscGF0aChyb290LCAiLiIpLnJlcGxhY2UoIlxcIiwgIi8iKQogICAgaWYgcmVsX3Jvb3QgPT0gImVuIiBvciByZWxfcm9vdC5zdGFydHN3aXRoKCJlbi8iKTogY29udGludWUKICAgIGZvciBmIGluIGZpbGVzOgogICAgICAgIGlmIG5vdCBmLmVuZHN3aXRoKCIuaHRtbCIpOiBjb250aW51ZQogICAgICAgIHAgPSBvcy5wYXRoLmpvaW4ocm9vdCwgZikKICAgICAgICByZWwgPSBvcy5wYXRoLnJlbHBhdGgocCwgIi4iKS5yZXBsYWNlKCJcXCIsICIvIikKICAgICAgICBpZiByZWwgaW4gU0tJUCBvciByZWwuc3RhcnRzd2l0aCgiZ29vZ2xlZCIpOiBjb250aW51ZQogICAgICAgIGggPSBpby5vcGVuKHAsIGVuY29kaW5nPSJ1dGYtOCIpLnJlYWQoKQogICAgICAgIGlmICJsYW5nc3ciIGluIGg6IGNvbnRpbnVlCiAgICAgICAgaWYgIjwvZm9vdGVyPiIgaW4gaDoKICAgICAgICAgICAgaCA9IGgucmVwbGFjZSgiPC9mb290ZXI+IiwgQ0ggKyAiPC9mb290ZXI+IiwgMSkKICAgICAgICBlbHNlOgogICAgICAgICAgICBoID0gaC5yZXBsYWNlKCI8L2JvZHk+IiwgQ0ggKyAiPC9ib2R5PiIsIDEpCiAgICAgICAgaW8ub3BlbihwLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKGgpCiAgICAgICAgbiArPSAxCnByaW50KCJwYWdlcyB1cGRhdGVkIiwgbikK' | base64 -d > /tmp/r.py
+          python3 /tmp/r.py
+          git config user.name bot
+          git config user.email bot@example.com
+          git add -A
+          git commit -m 'i18n: switcher on remaining Arabic pages' || true
+          for t in 1 2 3 4; do git pull --rebase --autostash && git push && break || sleep 8; done
