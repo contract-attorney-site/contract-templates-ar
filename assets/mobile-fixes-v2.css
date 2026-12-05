@@ -294,3 +294,4 @@ pre,code{overflow-x:auto;max-width:100%}
 .chip.emptychip{display:none!important}
 .chip svg{order:-1}
 .chip.hx.emptychip{display:none!important}
+.chip.hx{flex-direction:row-reverse}
