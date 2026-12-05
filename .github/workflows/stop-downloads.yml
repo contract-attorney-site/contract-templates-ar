@@ -1,0 +1,43 @@
+name: stop-downloads
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  stop:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Disable download buttons
+        run: |
+          python3 - <<'PYCODE'
+          # -*- coding: utf-8 -*-
+          import io, re, glob
+          
+          AR_OFF = "التحميل متوقف مؤقتًا"
+          EN_OFF = "Downloads are temporarily unavailable"
+          
+          anchor = re.compile(r'<a\b[^>]*href="/files/[^"]*"[^>]*>(.*?)</a>', re.S)
+          contenturl = re.compile(r',?\s*"contentUrl"\s*:\s*"https://arabiccontracts\.com/files/[^"]*"')
+          
+          total_a = total_c = 0
+          for f in sorted(glob.glob("*.html")) + sorted(glob.glob("*/*.html")) + sorted(glob.glob("*/*/*.html")):
+              s = io.open(f, encoding="utf-8").read()
+              off = EN_OFF if f.startswith("en/") else AR_OFF
+              s2, n1 = anchor.subn('<span class="cta off" style="opacity:.55;pointer-events:none;cursor:default">' + off + '</span>', s)
+              s2, n2 = contenturl.subn('', s2)
+              if n1 or n2:
+                  io.open(f, "w", encoding="utf-8").write(s2)
+                  total_a += n1
+                  total_c += n2
+          print("buttons disabled", total_a, "contentUrl removed", total_c)
+          PYCODE
+      - name: Remove published files
+        run: |
+          git rm -r -q files || true
+      - name: Commit
+        run: |
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git commit -m "temporarily stop all downloads: disable buttons and unpublish files"
+          git push
