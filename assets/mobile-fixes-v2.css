@@ -368,3 +368,9 @@ pre,code{overflow-x:auto;max-width:100%}
     background:rgba(7,22,47,.9)!important;color:#f1e3bd!important;border:1px solid rgba(216,182,106,.45)!important;
     border-radius:8px!important;padding:4px 10px!important;font-size:12px!important}
 }
+
+@media (max-width:600px){
+  footer a[href^="https://x.com/"],footer a[href^="mailto:"]{white-space:nowrap!important;display:inline-block!important;
+    overflow-wrap:normal!important;word-break:normal!important;max-width:100%}
+  footer .wrap>p:nth-child(2) a,footer .wrap>p:nth-child(3) a{font-size:12px!important}
+}
