@@ -11,20 +11,26 @@
     btn.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>';
     var bar=hdr.querySelector('.bar')||hdr.firstElementChild||hdr;
     bar.appendChild(btn);
+    // إغلاق القائمة افتراضيًا بشكل قاطع (inline !important يتغلب على أي ورقة أنماط)
+    var MQ=window.matchMedia('(max-width:860px)');
+    function shut(){if(MQ.matches){nav.style.setProperty('display','none','important');nav.setAttribute('data-open','false');}else{nav.style.removeProperty('display');nav.removeAttribute('data-open');}}
+    function open(){nav.style.setProperty('display','flex','important');nav.setAttribute('data-open','true');}
+    shut(); MQ.addEventListener?MQ.addEventListener('change',shut):window.addEventListener('resize',shut);
     function setH(){document.documentElement.style.setProperty('--hdr-h',hdr.offsetHeight+'px');}
     setH(); window.addEventListener('resize',setH);
     btn.addEventListener('click',function(e){
       e.stopPropagation();
-      var open=nav.getAttribute('data-open')==='true';
-      nav.setAttribute('data-open',open?'false':'true'); lock(!open);
-      btn.setAttribute('aria-expanded',open?'false':'true');
+      var isOpen=nav.getAttribute('data-open')==='true';
+      if(isOpen){shut();}else{open();}
+      lock(!isOpen);
+      btn.setAttribute('aria-expanded',isOpen?'false':'true');
       setH();
     });
     nav.addEventListener('click',function(e){
-      if(e.target.tagName==='A'){nav.setAttribute('data-open','false');btn.setAttribute('aria-expanded','false');lock(false);}
+      if(e.target.tagName==='A'){shut();btn.setAttribute('aria-expanded','false');lock(false);}
     });
     document.addEventListener('click',function(e){
-      if(nav.getAttribute('data-open')==='true'&&!nav.contains(e.target)&&e.target!==btn){nav.setAttribute('data-open','false');btn.setAttribute('aria-expanded','false');lock(false);}
+      if(nav.getAttribute('data-open')==='true'&&!nav.contains(e.target)&&e.target!==btn){shut();btn.setAttribute('aria-expanded','false');lock(false);}
     });
   }
 
