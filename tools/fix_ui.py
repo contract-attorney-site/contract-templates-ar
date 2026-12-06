@@ -159,6 +159,22 @@ def reorder_sections(s):
     return s
 
 
+
+AR_NAME = {'social-media-management': '\u0639\u0642\u062f \u0625\u062f\u0627\u0631\u0629 \u062d\u0633\u0627\u0628\u0627\u062a \u0627\u0644\u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0627\u062c\u062a\u0645\u0627\u0639\u064a'}
+
+
+def arabic_download_name(s):
+    """Rule 25: the downloaded Word file carries the contract's Arabic name."""
+    import re as _re
+    name = AR_NAME.get(SLUG)
+    if not name:
+        return s
+    want = 'download="%s.docx"' % name
+    s = _re.sub(r'download="[^"]*\.docx"', want, s)
+    assert want in s, 'arabic download name not applied'
+    return s
+
+
 def main():
     root = os.getcwd()
     page = os.path.join(root, SLUG + '.html')
@@ -167,7 +183,7 @@ def main():
     t2 = fix_lightbox(t)
     t3 = reorder_sections(t2)
     assert t3.find('\u0623\u0633\u0626\u0644\u0629 \u0645\u062a\u0643\u0631\u0631\u0629') > t3.find('id="contract-fulltext"'), 'faq not after contract text'
-    t2 = t3
+    t2 = arabic_download_name(t3)
     assert t2 != t or 'lb-fix' in t, 'lightbox fix not applied'
     open(page, 'w', encoding='utf-8').write(t2)
     fix_catalog(os.path.join(root, 'catalog.html'))
