@@ -28,6 +28,7 @@ def fix_page(path):
     s = open(path, encoding='utf-8').read()
     s = strip_download_and_preview(s)
     s = clean_chrome(s)
+    s = arabic_download_names(s)
     s = protect(s)
     s, n = OFF.subn(DL_PAGE, s); log.append('cta: %d' % n)
     # الوصف (lede + meta) يتكتب من بيانات الملف في build_pages.py — مش هنا
@@ -273,6 +274,19 @@ def clean_chrome(s):
     s = re.sub(r'\s*onclick="zoom\(this\)"', '', s)
     s = re.sub(r'<a class="allpages".*?</a>', '', s, flags=re.S)
     return s
+
+
+def arabic_download_names(s):
+    """أمر 42: اسم ملف التحميل = عنوان العقد العربي بالظبط."""
+    def card(m):
+        block = m.group(0)
+        h = re.search(r'<h3>(.*?)</h3>', block, re.S)
+        if not h:
+            return block
+        title = re.sub(r'<[^>]+>', '', h.group(1)).strip()
+        block = re.sub(r'download="[^"]*"', 'download="%s.docx"' % title, block)
+        return block
+    return re.sub(r'<article class="card".*?</article>', card, s, flags=re.S)
 
 COPY = '<p class="rights">جميع الحقوق محفوظة — arabiccontracts.com — يُمنع النسخ أو إعادة النشر.</p>'
 

@@ -213,10 +213,14 @@ def heading(doc, text, size=14):
     r = p.add_run(text)
     r.bold = True; r.font.size = Pt(size); r.font.name = FONT
     r.font.color.rgb = RGBColor(0x12, 0x20, 0x3A)
-    p.style = doc.styles['Heading 2']
+    p.style = doc.styles['Normal']
     p.paragraph_format.space_before = Pt(10); p.paragraph_format.space_after = Pt(4)
     p.paragraph_format.keep_with_next = True
     rtl(p)
+    p.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
+    p.paragraph_format.left_indent = Cm(0)
+    p.paragraph_format.right_indent = Cm(0)
+    p.paragraph_format.first_line_indent = Cm(0)
     bottom_gold_border(p)
     return p
 

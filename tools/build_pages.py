@@ -175,8 +175,7 @@ def refresh_copy(page_path, d, docx_path):
         m = _re.search(r'العقد (\d+) صفحات', s)
         pages = int(m.group(1)) if m else ''
     name = d['title']
-    lede = ('%s — %s بندًا مرقّمًا في %s قسمًا، والنص كامل على هذه الصفحة للقراءة، '
-            'وللاسترشاد وليس استشارة قانونية.' % (name, arts, secs))
+    lede = ('%s — النص كامل على هذه الصفحة للقراءة والاسترشاد، وليس استشارة قانونية.' % name)
     s = _re.sub(r'<p class="lede">.*?</p>', '<p class="lede">%s</p>' % lede, s, count=1, flags=_re.S)
     s = _re.sub(r'name="description" content="[^"]*"', 'name="description" content="%s"' % lede, s, count=1)
     s = _re.sub(r'property="og:description" content="[^"]*"', 'property="og:description" content="%s"' % lede, s, count=1)
