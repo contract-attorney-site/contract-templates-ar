@@ -2,6 +2,7 @@
 import json, os, sys
 from docx import Document
 from docx.shared import Pt, Cm, RGBColor
+from docx.enum.section import WD_SECTION
 from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.enum.table import WD_TABLE_ALIGNMENT
 from docx.oxml.ns import qn
@@ -11,6 +12,7 @@ NAVY = RGBColor(0x12, 0x20, 0x3A)
 GOLD = RGBColor(0xB0, 0x8D, 0x3F)
 NAVY_HEX = '12203A'
 GOLD_HEX = 'B08D3F'
+FONT = 'Amiri'
 
 
 def shade(cell, hexcolor):
@@ -59,23 +61,27 @@ def header_title(section, title):
     bdr.append(b); pPr.append(bdr)
 
 
-def footer_page_numbers(section):
+def footer_page_numbers(section, total_pages=None):
     f = section.footer
     p = f.paragraphs[0] if f.paragraphs else f.add_paragraph()
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    lead = p.add_run('\u0635\u0641\u062d\u0629 ')
-    lead.font.size = Pt(9); lead.font.name = FONT; lead.font.color.rgb = NAVY
-    fld = OxmlElement('w:fldSimple'); fld.set(qn('w:instr'), ' PAGE ')
-    inner = OxmlElement('w:r'); t = OxmlElement('w:t'); t.text = '1'
-    inner.append(t); fld.append(inner); p._p.append(fld)
+    _pPr = p._p.get_or_add_pPr()
+    if _pPr.find(qn('w:bidi')) is None:
+        _pPr.append(OxmlElement('w:bidi'))
+    def _run(t):
+        r = p.add_run(t); r.font.size = Pt(9); r.font.name = FONT; r.font.color.rgb = NAVY; r.font.rtl = True
+    def _fld(instr):
+        fld = OxmlElement('w:fldSimple'); fld.set(qn('w:instr'), instr)
+        run = OxmlElement('w:r'); t = OxmlElement('w:t'); t.text = '1'; run.append(t); fld.append(run)
+        p._p.append(fld)
+    _run('صفحة ')
+    _fld(' PAGE ')
+    _run(' من ')
+    if total_pages:
+        _run(str(total_pages))
+    else:
+        _fld(' SECTIONPAGES ')
 
-
-
-FONT = "Arial"
-AR_ORD = ['الأولى','الثانية','الثالثة','الرابعة','الخامسة','السادسة','السابعة','الثامنة','التاسعة','العاشرة',
-          'الحادية عشرة','الثانية عشرة','الثالثة عشرة','الرابعة عشرة','الخامسة عشرة','السادسة عشرة',
-          'السابعة عشرة','الثامنة عشرة','التاسعة عشرة','العشرون','الحادية والعشرون','الثانية والعشرون',
-          'الثالثة والعشرون','الرابعة والعشرون','الخامسة والعشرون']
 
 def ar_num(i):
     return AR_ORD[i-1] if i <= len(AR_ORD) else str(i)
@@ -94,15 +100,18 @@ def rtl(p):
         r.font.name = FONT
 
 
-def add(doc, text, bold=False, size=12, space_after=6, align='right'):
+def add(doc, text, bold=False, size=12.5, space_after=8, align='right'):
     p = doc.add_paragraph()
     r = p.add_run(text)
     r.bold = bold; r.font.size = Pt(size); r.font.name = FONT
     p.paragraph_format.space_after = Pt(space_after)
-    p.paragraph_format.line_spacing = 1.5
+    p.paragraph_format.line_spacing = 1.45
+    p.paragraph_format.keep_together = True
     rtl(p)
     if align == 'center':
         p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    else:
+        p.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
     return p
 
 def add_table(doc, rows, size=11):
@@ -121,10 +130,18 @@ def add_table(doc, rows, size=11):
         borders.append(el)
     tblPr.append(borders)
     for ri, row in enumerate(rows):
-        cells = t.add_row().cells
+        rowobj = t.add_row(); cells = rowobj.cells
+        nonempty = [c for c in row if str(c).strip()]
+        if len(nonempty) == 1 and str(row[0]).strip() and cols > 1:
+            merged = cells[0]
+            for c in cells[1:]:
+                merged = merged.merge(c)
+            cells = [merged] + [None] * (cols - 1)
         for ci in range(cols):
             txt = row[ci] if ci < len(row) else ''
             cell = cells[ci]
+            if cell is None:
+                continue
             p = cell.paragraphs[0]
             r = p.add_run(txt)
             r.bold = (ri == 0)
@@ -203,7 +220,7 @@ def heading(doc, text, size=14):
     bottom_gold_border(p)
     return p
 
-def build(src, out):
+def build(src, out, total_pages=None):
     d = json.load(open(src, encoding='utf-8'))
     slug = os.path.splitext(os.path.basename(src))[0]
     cover_img = os.path.join('assets', 'preview', '%s-cover-v2.png' % slug)
@@ -226,34 +243,44 @@ def build(src, out):
         _h1.font.name = FONT
     except Exception:
         pass
-    for sec in doc.sections:
-        sec.page_width = Cm(21.0); sec.page_height = Cm(29.7)
-        sec.top_margin = Cm(2.2); sec.bottom_margin = Cm(2.2)
-        sec.left_margin = Cm(2.2); sec.right_margin = Cm(2.2)
-        try:
-            sec.different_first_page_header_footer = True
-        except Exception:
-            pass
-        _sectPr = sec._sectPr
-        _pg = OxmlElement('w:pgNumType'); _pg.set(qn('w:start'), '0')
-        _sectPr.append(_pg)
-        footer_page_numbers(sec)
-        header_title(sec, d['title'])
     if os.path.exists(cover_img):
         from docx.shared import Cm as _Cm
         doc.add_picture(cover_img, width=_Cm(16.5))
         doc.paragraphs[-1].alignment = WD_ALIGN_PARAGRAPH.CENTER
     else:
         cover_page(doc, d)
+
+    def _page(sec):
+        sec.page_width = Cm(21.0); sec.page_height = Cm(29.7)
+        sec.top_margin = Cm(2.2); sec.bottom_margin = Cm(2.2)
+        sec.left_margin = Cm(2.2); sec.right_margin = Cm(2.2)
+
+    sec1 = doc.sections[0]
+    _page(sec1)
+    sec1.footer.is_linked_to_previous = False
+    sec1.header.is_linked_to_previous = False
+    for _p in list(sec1.footer.paragraphs):
+        for _r in list(_p.runs):
+            _r._r.getparent().remove(_r._r)
+
+    sec2 = doc.add_section(WD_SECTION.NEW_PAGE)
+    _page(sec2)
+    sec2.header.is_linked_to_previous = False
+    sec2.footer.is_linked_to_previous = False
+    _pg = OxmlElement('w:pgNumType'); _pg.set(qn('w:start'), '1')
+    sec2._sectPr.append(_pg)
+    header_title(sec2, d['title'])
+    footer_page_numbers(sec2, total_pages)
+
     p = doc.add_paragraph()
     r = p.add_run(d['title'])
-    r.bold = True; r.font.size = Pt(22); r.font.name = FONT
+    r.bold = True; r.font.size = Pt(20); r.font.name = FONT
     r.font.color.rgb = NAVY
     p.style = doc.styles['Normal']
     r.font.rtl = True
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    p.paragraph_format.page_break_before = True
     p.paragraph_format.space_after = Pt(14)
+    p.paragraph_format.keep_with_next = True
     bottom_gold_border(p)
     for b in d.get('blocks', []):
         if 'h' in b:

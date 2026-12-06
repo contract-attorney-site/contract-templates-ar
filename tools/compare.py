@@ -27,7 +27,9 @@ class PageText(HTMLParser):
             self.skip = max(0, self.skip - 1)
         elif tag in ('td', 'th'):
             if self.row is not None and self.cell is not None:
-                self.row.append(' '.join(''.join(self.cell).split()))
+                _c = ' '.join(''.join(self.cell).split())
+                if _c and (not self.row or self.row[-1] != _c):
+                    self.row.append(_c)
             self.cell = None
         elif tag == 'tr':
             if self.row:
@@ -73,7 +75,11 @@ def docx_lines(path):
             tb = Table(child, doc)
             for row in tb.rows:
                 cells = [' '.join(c.text.split()) for c in row.cells]
-                out.append(' | '.join(cells))
+                ded = []
+                for c in cells:
+                    if c and (not ded or ded[-1] != c):
+                        ded.append(c)
+                out.append(' | '.join(ded))
     return out
 
 def main():

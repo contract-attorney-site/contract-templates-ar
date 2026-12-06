@@ -161,6 +161,9 @@ def main():
         d = json.load(open(os.path.join(SRC, f), encoding='utf-8'))
         docx_path = os.path.join(FILES, slug + '.docx')
         build_docx(os.path.join(SRC, f), docx_path)
+        _pg = _measure_pages(docx_path)
+        if _pg:
+            build_docx(os.path.join(SRC, f), docx_path, total_pages=_pg - 1)
         import hashlib
         digest = hashlib.sha256(open(docx_path, 'rb').read()).hexdigest()
         page = os.path.join(ROOT, slug + '.html')
