@@ -42,8 +42,11 @@ def fix_page(path):
     log.append('steps: %d/%d' % (k, k2))
     s = s.replace('التحميل متوقف مؤقتًا، بدون تسجيل حساب', 'تحميل مباشر بدون تسجيل حساب')
     s = re.sub(r'>\s*، بدون تسجيل حساب<', '>تحميل مباشر بدون تسجيل حساب<', s)
-    if 'hero h1{overflow-wrap' not in s:
-        s = s.replace('</head>', '<style>.hero h1{overflow-wrap:anywhere;word-break:break-word;max-width:100%}</style>\n</head>', 1)
+    if 'id="smm-fix"' not in s:
+        st = ('<style id="smm-fix">.hero h1{overflow-wrap:anywhere;word-break:break-word;max-width:100%}'
+              '@media(max-width:700px){.cta-row a.cta{display:inline-flex !important}.cta-row .save{max-width:42px}}'
+              '</style>\n</head>')
+        s = s.replace('</head>', st, 1)
     s = re.sub(r'\s*·\s*العقد\s*\d+\s*صفحات?', '', s)
     s = re.sub(r',\s*"offers":\s*\{[^{}]*\}', '', s)
     s = re.sub(r'<meta property="product:currency"[^>]*>', '', s)
