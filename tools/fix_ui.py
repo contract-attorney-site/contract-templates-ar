@@ -138,12 +138,36 @@ def fix_lightbox(s):
     return s
 
 
+
+REORDER = True
+
+
+def reorder_sections(s):
+    """Contract text first, then FAQ, then related contracts, then footer."""
+    import re as _re
+    m_faq = _re.search(r'<section>\s*<h2>\u0623\u0633\u0626\u0644\u0629 \u0645\u062a\u0643\u0631\u0631\u0629</h2>.*?</section>', s, _re.S)
+    m_rel = _re.search(r'<section class="seo-more related-contracts">.*?</section>', s, _re.S)
+    if not (m_faq and m_rel):
+        return s
+    faq = m_faq.group(0)
+    rel = m_rel.group(0)
+    s = s.replace(faq, '', 1).replace(rel, '', 1)
+    i = s.find('<footer>')
+    if i < 0:
+        return s
+    s = s[:i] + faq + '\n' + rel + '\n' + s[i:]
+    return s
+
+
 def main():
     root = os.getcwd()
     page = os.path.join(root, SLUG + '.html')
     fix_page(page)
     t = open(page, encoding='utf-8').read()
     t2 = fix_lightbox(t)
+    t3 = reorder_sections(t2)
+    assert t3.find('\u0623\u0633\u0626\u0644\u0629 \u0645\u062a\u0643\u0631\u0631\u0629') > t3.find('id="contract-fulltext"'), 'faq not after contract text'
+    t2 = t3
     assert t2 != t or 'lb-fix' in t, 'lightbox fix not applied'
     open(page, 'w', encoding='utf-8').write(t2)
     fix_catalog(os.path.join(root, 'catalog.html'))
