@@ -73,7 +73,6 @@ def block(d):
         elif 'p' in b:
             out.append('<p>%s</p>' % H.escape(b['p']))
     out.append('</div>')
-    out.append('<p class="copy-note">%s</p>' % NOTE)
     return '\n'.join(out)
 
 
