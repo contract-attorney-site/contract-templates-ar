@@ -1,0 +1,47 @@
+name: site-fix2
+on:
+  push:
+    paths:
+      - '.github/workflows/site-fix2.yml'
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: neutral law + remove delivery block
+        run: |
+          python3 - <<'PY'
+          import os, re
+          NEW = 'يخضع هذا العقد وتفسيره لأحكام القانون المعمول به في بلد إقامة الطرفين، وتختص محاكمه بالنظر في أي نزاع ينشأ عنه.'
+          pats = [
+            (r'<section[^>]*>\s*<h2[^>]*>كيف تستلم النموذج</h2>.*?</section>', ''),
+            (r'يخضع هذا العقد[^<]{0,400}?(?:السعودية|المملكة)[^<]{0,200}?\.', NEW),
+            (r'المملكة العربية السعودية', 'بلد إقامة الطرفين'),
+            (r'المحاكم السعودية', 'المحاكم المختصة'),
+            (r'التحميل متوقف مؤقتًا', ''),
+            (r'قيد التحديث', ''),
+          ]
+          n = 0
+          for dp, _, fs in os.walk('.'):
+            if '.git' in dp:
+              continue
+            for f in fs:
+              if not f.endswith('.html'):
+                continue
+              p = os.path.join(dp, f)
+              s = open(p, encoding='utf-8', errors='surrogateescape').read()
+              o = s
+              for pat, rep in pats:
+                s = re.sub(pat, rep, s, flags=re.S)
+              if s != o:
+                open(p, 'w', encoding='utf-8', errors='surrogateescape').write(s)
+                n += 1
+          print('changed', n)
+          PY
+          git config user.name "site-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "صياغة عامة لقانون الحكم وإزالة بلوك الاستلام ونصوص التوقف"
+          git push
