@@ -106,10 +106,46 @@ def ensure_home(root):
     open(os.path.join(root, 'index.html'), 'w', encoding='utf-8').write(home)
     log.append('home rebuilt from catalog: %d bytes' % len(home))
 
+
+LB_CSS = """
+<style id="lb-fix">
+.lightbox{display:none;position:fixed;inset:0;z-index:99999;background:rgba(6,14,28,.96);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:56px 16px 32px;text-align:center}
+.lightbox.on{display:block}
+.lightbox img{display:block;width:min(92vw,820px);height:auto;margin:0 auto;border-radius:10px;background:#fff;box-shadow:0 24px 70px rgba(0,0,0,.65)}
+.lbclose{position:fixed;top:12px;left:12px;width:46px;height:46px;border:0;border-radius:50%;background:#fff;color:#12203A;font-size:26px;line-height:44px;cursor:pointer;z-index:100000;box-shadow:0 8px 22px rgba(0,0,0,.4);padding:0}
+body.lbopen{overflow:hidden}
+@media(max-width:700px){.lightbox{padding:52px 4vw 28px}.lightbox img{width:92vw;border-radius:8px}.lbclose{top:8px;left:8px;width:42px;height:42px;line-height:40px;font-size:24px}}
+</style>
+"""
+
+LB_HTML = '<div class="lightbox" id="lb" role="dialog" aria-modal="true" aria-label="\u0645\u0639\u0627\u064a\u0646\u0629 \u0645\u0643\u0628\u0631\u0629" onclick="if(event.target===this)closeLb()"><button class="lbclose" type="button" aria-label="\u0625\u063a\u0644\u0627\u0642" onclick="closeLb()">\u00d7</button><img id="lbimg" alt="\u0645\u0639\u0627\u064a\u0646\u0629 \u0645\u0643\u0628\u0631\u0629"></div>'
+
+LB_JS = """<script id="lb-fix-js">
+function zoom(el){var lb=document.getElementById('lb');var im=document.getElementById('lbimg');if(!lb||!im)return;im.src=el.src;lb.classList.add('on');document.body.classList.add('lbopen');lb.scrollTop=0;return false;}
+function closeLb(){var lb=document.getElementById('lb');if(lb)lb.classList.remove('on');document.body.classList.remove('lbopen');}
+document.addEventListener('keydown',function(e){if(e.key==='Escape'||e.keyCode===27)closeLb();});
+</script>"""
+
+
+def fix_lightbox(s):
+    import re as _re
+    if 'lb-fix' in s:
+        return s
+    s = s.replace('</head>', LB_CSS + '\n</head>', 1)
+    s = _re.sub(r'<div class="lightbox" id="lb"[^>]*>.*?</div>', LB_HTML, s, flags=_re.S)
+    s = _re.sub(r'function zoom\(el\)\{[^}]*\}', '', s)
+    s = s.replace('</body>', LB_JS + '\n</body>', 1)
+    return s
+
+
 def main():
     root = os.getcwd()
     page = os.path.join(root, SLUG + '.html')
     fix_page(page)
+    t = open(page, encoding='utf-8').read()
+    t2 = fix_lightbox(t)
+    assert t2 != t or 'lb-fix' in t, 'lightbox fix not applied'
+    open(page, 'w', encoding='utf-8').write(t2)
     fix_catalog(os.path.join(root, 'catalog.html'))
     ensure_home(root)
     print('\n'.join(log))
