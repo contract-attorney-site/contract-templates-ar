@@ -50,7 +50,11 @@ def table_html(rows):
     head = rows[0]
     body = rows[1:]
     out = ['<table class="ft-table" dir="rtl">']
-    out.append('<thead><tr>' + ''.join('<th>%s</th>' % H.escape(str(c)) for c in head) + '</tr></thead>')
+    ne = [c for c in head if str(c).strip()]
+    if len(ne) == 1 and len(head) > 1:
+        out.append('<thead><tr><th colspan="%d">%s</th></tr></thead>' % (len(head), H.escape(str(ne[0]))))
+    else:
+        out.append('<thead><tr>' + ''.join('<th>%s</th>' % H.escape(str(c)) for c in head) + '</tr></thead>')
     if body:
         out.append('<tbody>')
         for r in body:
