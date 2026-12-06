@@ -256,8 +256,24 @@ def build(src, out, total_pages=None):
         pass
     if os.path.exists(cover_img):
         from docx.shared import Cm as _Cm
-        doc.add_picture(cover_img, height=_Cm(29.7))
-        doc.paragraphs[-1].alignment = WD_ALIGN_PARAGRAPH.CENTER
+        doc.add_picture(cover_img, width=_Cm(21.0), height=_Cm(29.7))
+        _cp = doc.paragraphs[-1]
+        _cp.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        _pf = _cp.paragraph_format
+        _pf.space_before = Pt(0); _pf.space_after = Pt(0)
+        _pf.line_spacing = 1.0
+        _pf.left_indent = _Cm(0); _pf.right_indent = _Cm(0)
+        _pf.first_line_indent = _Cm(0)
+        # full-bleed: rewrite the inline picture as a page-anchored floating image at 0,0
+        from docx.oxml import parse_xml
+        _inline = doc.inline_shapes[-1]._inline
+        _xml = _inline.xml
+        _xml = _xml.replace('<wp:inline ', '<wp:anchor distT="0" distB="0" distL="0" distR="0" simplePos="0" relativeHeight="1" behindDoc="1" locked="0" layoutInCell="1" allowOverlap="1" ', 1)
+        _xml = _xml.replace('</wp:inline>', '</wp:anchor>', 1)
+        _xml = _xml.replace('<wp:extent', '<wp:simplePos x="0" y="0"/><wp:positionH relativeFrom="page"><wp:posOffset>0</wp:posOffset></wp:positionH><wp:positionV relativeFrom="page"><wp:posOffset>0</wp:posOffset></wp:positionV><wp:extent', 1)
+        _xml = _xml.replace('/><wp:docPr', '/><wp:wrapNone/><wp:docPr', 1)
+        _anchor = parse_xml(_xml)
+        _inline.getparent().replace(_inline, _anchor)
     else:
         cover_page(doc, d)
 
@@ -270,6 +286,7 @@ def build(src, out, total_pages=None):
     _page(sec1)
     sec1.top_margin = Cm(0); sec1.bottom_margin = Cm(0)
     sec1.left_margin = Cm(0); sec1.right_margin = Cm(0)
+    sec1.header_distance = Cm(0); sec1.footer_distance = Cm(0)
     sec1.footer.is_linked_to_previous = False
     sec1.header.is_linked_to_previous = False
     for _p in list(sec1.footer.paragraphs):
