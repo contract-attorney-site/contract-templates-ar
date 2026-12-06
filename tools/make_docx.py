@@ -41,6 +41,24 @@ def bottom_gold_border(p):
         pPr.append(bdr)
 
 
+def header_title(section, title):
+    """Small navy running head with a thin gold rule under it, on every page but the cover."""
+    h = section.header
+    p = h.paragraphs[0] if h.paragraphs else h.add_paragraph()
+    for r in list(p.runs):
+        r._r.getparent().remove(r._r)
+    p.alignment = WD_ALIGN_PARAGRAPH.RIGHT
+    pPr = p._p.get_or_add_pPr()
+    if pPr.find(qn('w:bidi')) is None:
+        pPr.append(OxmlElement('w:bidi'))
+    run = p.add_run(title)
+    run.font.size = Pt(8.5); run.font.name = FONT; run.font.color.rgb = RGBColor(0x5B, 0x64, 0x77)
+    run.font.rtl = True
+    bdr = OxmlElement('w:pBdr'); b = OxmlElement('w:bottom')
+    b.set(qn('w:val'), 'single'); b.set(qn('w:sz'), '6'); b.set(qn('w:space'), '2'); b.set(qn('w:color'), GOLD_HEX)
+    bdr.append(b); pPr.append(bdr)
+
+
 def footer_page_numbers(section):
     f = section.footer
     p = f.paragraphs[0] if f.paragraphs else f.add_paragraph()
@@ -180,7 +198,9 @@ def heading(doc, text, size=14):
     r.font.color.rgb = RGBColor(0x12, 0x20, 0x3A)
     p.style = doc.styles['Heading 2']
     p.paragraph_format.space_before = Pt(10); p.paragraph_format.space_after = Pt(4)
+    p.paragraph_format.keep_with_next = True
     rtl(p)
+    bottom_gold_border(p)
     return p
 
 def build(src, out):
@@ -210,7 +230,12 @@ def build(src, out):
         sec.page_width = Cm(21.0); sec.page_height = Cm(29.7)
         sec.top_margin = Cm(2.2); sec.bottom_margin = Cm(2.2)
         sec.left_margin = Cm(2.2); sec.right_margin = Cm(2.2)
+        try:
+            sec.different_first_page_header_footer = True
+        except Exception:
+            pass
         footer_page_numbers(sec)
+        header_title(sec, d['title'])
     if os.path.exists(cover_img):
         from docx.shared import Cm as _Cm
         doc.add_picture(cover_img, width=_Cm(16.5))

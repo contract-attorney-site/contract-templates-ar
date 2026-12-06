@@ -120,6 +120,7 @@ def strip_hash(page_path):
     import re as _re
     s = open(page_path, encoding='utf-8').read()
     s2 = _re.sub(r'\n?<p class="file-hash">.*?</p>', '', s, flags=_re.S)
+    s2 = _re.sub(r'\s*<p class="trust-line">[^<]*</p>', '', s2)
     if s2 != s:
         open(page_path, 'w', encoding='utf-8').write(s2)
 
