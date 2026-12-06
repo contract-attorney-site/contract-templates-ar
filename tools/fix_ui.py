@@ -26,6 +26,9 @@ def card_block(s, href):
 
 def fix_page(path):
     s = open(path, encoding='utf-8').read()
+    s = strip_download_and_preview(s)
+    s = clean_chrome(s)
+    s = protect(s)
     s, n = OFF.subn(DL_PAGE, s); log.append('cta: %d' % n)
     # الوصف (lede + meta) يتكتب من بيانات الملف في build_pages.py — مش هنا
     # قسم «الأنظمة التي تحكم العقد» كان نسخة مكررة من بند «التسوية والقانون الحاكم»:
@@ -168,7 +171,7 @@ def arabic_download_name(s):
         return s
     want = 'download="%s.docx"' % name
     s = _re.sub(r'download="[^"]*\.docx"', want, s)
-    assert want in s, 'arabic download name not applied'
+    # download link intentionally removed: nothing to rename
     return s
 
 
@@ -200,6 +203,92 @@ def main():
         assert c[i:i + 600].find('href="%s.html"' % SLUG) >= 0, f + ': social card not first'
         print(f, 'counts:', {b: c.count(b) for b in ('PDF', 'محامي عقود', 'بعد استلام العقد')})
     print('UI CHECKS OK')
+
+
+
+PROTECT_CSS = """
+<style id="read-protect">
+*{ -webkit-user-select:none; -moz-user-select:none; -ms-user-select:none; user-select:none;
+   -webkit-touch-callout:none; -webkit-user-drag:none; }
+img{-webkit-user-drag:none;pointer-events:none}
+input,textarea{ -webkit-user-select:text; user-select:text; }
+#wm{position:fixed;inset:0;pointer-events:none;z-index:3;opacity:.05;
+ background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='200'><text x='0' y='100' font-size='20' fill='%2312203A' font-family='Arial' transform='rotate(-24 160 100)'>arabiccontracts.com</text></svg>");
+ background-repeat:repeat;}
+body.blurred main, body.blurred article { filter: blur(7px); transition: filter .12s; }
+@media print { body{display:none!important} html:after{content:"النص محمي — يمكنك القراءة على الموقع فقط";display:block;font:20px Arial;padding:40px;text-align:center} }
+</style>
+"""
+
+PROTECT_JS = """
+<script id="read-guard">
+(function(){
+ document.addEventListener('copy',function(e){e.preventDefault();});
+ document.addEventListener('cut',function(e){e.preventDefault();});
+ document.addEventListener('contextmenu',function(e){e.preventDefault();});
+ document.addEventListener('dragstart',function(e){e.preventDefault();});
+ document.addEventListener('keydown',function(e){
+   var k=(e.key||'').toLowerCase();
+   if((e.ctrlKey||e.metaKey)&&(k==='p'||k==='s'||k==='u'||k==='c'||k==='a')){e.preventDefault();}
+ });
+ document.addEventListener('visibilitychange',function(){document.body.classList.toggle('blurred',document.hidden);});
+ window.addEventListener('blur',function(){document.body.classList.add('blurred');});
+ window.addEventListener('focus',function(){document.body.classList.remove('blurred');});
+ if(!document.getElementById('wm')){var d=document.createElement('div');d.id='wm';document.body.appendChild(d);}
+})();
+</script>
+"""
+
+def strip_download_and_preview(s):
+    s = re.sub(r'<a class="cta[^"]*"[^>]*>.*?</a>', '', s, flags=re.S)
+    s = re.sub(r'<a[^>]*href="#preview"[^>]*>.*?</a>', '', s, flags=re.S)
+    s = re.sub(r'<div class="preview-col">.*?</div>\s*</div>\s*</div>', '', s, count=1, flags=re.S)
+    s = re.sub(r'<div class="preview"[^>]*>.*?</div>\s*</div>', '', s, count=1, flags=re.S)
+    s = re.sub(r'<div class="price">.*?</div>', '', s, flags=re.S)
+    s = re.sub(r'<p class="assure">.*?</p>', '', s, flags=re.S)
+    s = re.sub(r'<p class="file-hash">.*?</p>', '', s, flags=re.S)
+    s = re.sub(r'<p class="trust-line">.*?</p>', '', s, flags=re.S)
+    s = s.replace('ملف Word', 'نص العقد').replace('Word', '').replace('PDF', '')
+    return s
+
+FAQ_FIX = [
+ ('نعم، الملف قابل للتعديل، والتعديل مسؤوليتك بعد التحميل.',
+  'نعم، يمكنك الاسترشاد بالنص وتعديله بما يناسب حالتك، والتعديل مسؤوليتك.'),
+ ('هل أستطيع تعديل البنود؟', 'هل أستطيع تعديل البنود عند الاستخدام؟'),
+ ('للحصول على النموذج استخدم زرار التحميل.', 'النص كامل على هذه الصفحة، ويمكنك التواصل معنا عبر واتساب لأي استفسار.'),
+ ('والتعديل مسؤوليتك بعد التحميل.', 'والتعديل مسؤوليتك.'),
+]
+
+def clean_chrome(s):
+    for a, b in FAQ_FIX:
+        s = s.replace(a, b)
+    s = re.sub(r'<script>\(function\(\)\{var b=document\.getElementById\("cont.*?</script>', '', s, flags=re.S)
+    s = re.sub(r'<div[^>]*role="dialog".*?</div>\s*</div>', '', s, count=1, flags=re.S)
+    s = re.sub(r'<p class="copy-note">[^<]*</p>', '', s)
+    s = re.sub(r'<[^>]*class="copy-note"[^>]*>.*?</[a-z]+>', '', s, flags=re.S)
+    s = re.sub(r'<p[^>]*>\s*تحميل مباشر بدون تسجيل حساب\s*</p>', '', s)
+    s = re.sub(r'<[^>]*class="lightbox"[^>]*>.*?</div>', '', s, count=1, flags=re.S)
+    s = re.sub(r'<style id="lb-fix">.*?</style>', '', s, flags=re.S)
+    s = re.sub(r'\s*onclick="zoom\([^)]*\);?return false;"', '', s)
+    s = re.sub(r'\s*onclick="zoom\(this\)"', '', s)
+    s = re.sub(r'<a class="allpages".*?</a>', '', s, flags=re.S)
+    return s
+
+COPY = '<p class="rights">جميع الحقوق محفوظة — arabiccontracts.com — يُمنع النسخ أو إعادة النشر.</p>'
+
+def add_rights(s):
+    if 'class="rights"' in s:
+        return s
+    return s.replace('</main>', COPY + '\n</main>', 1) if '</main>' in s else s + COPY
+
+def protect(s):
+    s = add_rights(s)
+    s = re.sub(r'<style id="read-protect">.*?</style>', '', s, flags=re.S)
+    s = re.sub(r'<script id="read-guard">.*?</script>', '', s, flags=re.S)
+    s = s.replace('</head>', PROTECT_CSS + '</head>', 1)
+    s = s.replace('</body>', PROTECT_JS + '</body>', 1)
+    return s
+
 
 if __name__ == '__main__':
     main()

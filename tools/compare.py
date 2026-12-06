@@ -57,11 +57,15 @@ def page_lines(path):
     s = open(path, encoding='utf-8').read()
     s = _re.sub(r'<p class="file-hash">.*?</p>', '', s, flags=_re.S)
     i = s.find('<div id="contract-fulltext"')
-    j = s.find('<p class="copy-note"', i)
-    if i < 0 or j < 0:
+    if i < 0:
         raise SystemExit('page block not found')
+    j = s.find('<p class="rights"', i)
+    if j < 0:
+        j = s.find('</main>', i)
+    if j < 0:
+        j = len(s)
     p = PageText(); p.feed(s[i:j]); p.flush()
-    return p.lines
+    return [x for x in p.lines if x.strip() != 'نص العقد الكامل']
 
 def docx_lines(path):
     doc = Document(path)

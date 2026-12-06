@@ -72,8 +72,43 @@ def block(d):
     out.append('<p class="copy-note">%s</p>' % NOTE)
     return '\n'.join(out)
 
+
+def _span(s, start=0):
+    import re as _re
+    i = s.find('<div id="contract-fulltext"', start)
+    if i < 0:
+        return None
+    j = i; depth = 0
+    while True:
+        no = s.find('<div', j + 1); nc = s.find('</div>', j + 1)
+        if nc < 0:
+            return (i, len(s))
+        if no != -1 and no < nc:
+            depth += 1; j = no
+        else:
+            if depth == 0:
+                return (i, nc + 6)
+            depth -= 1; j = nc
+
+
+def replace_block(s, blk):
+    sp = _span(s, 0)
+    while sp:
+        s = s[:sp[0]] + s[sp[1]:]
+        sp = _span(s, 0)
+    anchor = s.find('<p class="rights"')
+    if anchor < 0:
+        anchor = s.find('</main>')
+    if anchor < 0:
+        return s + blk
+    return s[:anchor] + blk + '\n' + s[anchor:]
+
 def inject(page_path, blk):
     s = open(page_path, encoding='utf-8').read()
+    s2 = replace_block(s, blk)
+    if s2 != s:
+        open(page_path, 'w', encoding='utf-8').write(s2)
+        return
     s = re.sub(r'<style id="contract-fulltext-css">.*?</style>', '', s, flags=re.S)
     s = re.sub(r'<h2 class="fulltext-h">.*?</h2>', '', s, flags=re.S)
     s = re.sub(r'<style id="contract-fulltext-css">.*?</style>', '', s, flags=re.S)
@@ -136,8 +171,8 @@ def refresh_copy(page_path, d, docx_path):
         m = _re.search(r'العقد (\d+) صفحات', s)
         pages = int(m.group(1)) if m else ''
     name = d['title']
-    lede = ('%s — %s بندًا في %s قسمًا، والملف %s صفحات في Word. جاهز للتعديل على بياناتك، '
-            'وللاسترشاد وليس استشارة قانونية.' % (name, arts, secs, pages))
+    lede = ('%s — %s بندًا مرقّمًا في %s قسمًا، والنص كامل على هذه الصفحة للقراءة، '
+            'وللاسترشاد وليس استشارة قانونية.' % (name, arts, secs))
     s = _re.sub(r'<p class="lede">.*?</p>', '<p class="lede">%s</p>' % lede, s, count=1, flags=_re.S)
     s = _re.sub(r'name="description" content="[^"]*"', 'name="description" content="%s"' % lede, s, count=1)
     s = _re.sub(r'property="og:description" content="[^"]*"', 'property="og:description" content="%s"' % lede, s, count=1)
