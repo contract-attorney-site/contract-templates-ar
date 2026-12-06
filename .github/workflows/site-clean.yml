@@ -1,0 +1,47 @@
+name: site-clean
+on:
+  push:
+    paths:
+      - '.github/workflows/site-clean.yml'
+permissions:
+  contents: write
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: remove personal data
+        run: |
+          python3 - <<'PY'
+          import os, re
+          pats = [
+            r'يقدم المتجر\s*عبدالعزيز محمد[^<]*',
+            r'عبدالعزيز محمد',
+            r'محامٍ?\s*مقيد\s*بنقابة المحامين[^<.]*\.?',
+            r'نقابة المحامين[^<.]*\.?',
+            r'العنوان البريدي والسجل التجاري والبطاقة الضريبية[^<]*',
+            r'السجل التجاري والبطاقة الضريبية[^<]*',
+            r'قيد الاستكمال',
+          ]
+          n = 0
+          for dp, _, fs in os.walk('.'):
+            if '.git' in dp:
+              continue
+            for f in fs:
+              if not f.endswith('.html'):
+                continue
+              p = os.path.join(dp, f)
+              s = open(p, encoding='utf-8', errors='surrogateescape').read()
+              o = s
+              for pat in pats:
+                s = re.sub(pat, '', s)
+              if s != o:
+                open(p, 'w', encoding='utf-8', errors='surrogateescape').write(s)
+                n += 1
+          print('changed', n)
+          PY
+          git config user.name "site-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "إزالة البيانات الشخصية من صفحات الموقع"
+          git push
