@@ -6,42 +6,277 @@ on:
 permissions:
   contents: write
 jobs:
-  clean:
+  build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: remove personal data
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: write sources
         run: |
-          python3 - <<'PY'
-          import os, re
-          pats = [
-            r'يقدم المتجر\s*عبدالعزيز محمد[^<]*',
-            r'عبدالعزيز محمد',
-            r'محامٍ?\s*مقيد\s*بنقابة المحامين[^<.]*\.?',
-            r'نقابة المحامين[^<.]*\.?',
-            r'العنوان البريدي والسجل التجاري والبطاقة الضريبية[^<]*',
-            r'السجل التجاري والبطاقة الضريبية[^<]*',
-            r'قيد الاستكمال',
-          ]
-          n = 0
-          for dp, _, fs in os.walk('.'):
-            if '.git' in dp:
-              continue
-            for f in fs:
-              if not f.endswith('.html'):
-                continue
-              p = os.path.join(dp, f)
-              s = open(p, encoding='utf-8', errors='surrogateescape').read()
-              o = s
-              for pat in pats:
-                s = re.sub(pat, '', s)
-              if s != o:
-                open(p, 'w', encoding='utf-8', errors='surrogateescape').write(s)
-                n += 1
-          print('changed', n)
-          PY
+          mkdir -p src tools files
+          cat > src/social-media-management.json <<'JSONEOF'
+          {
+          "title": "عقد إدارة حسابات التواصل الاجتماعي",
+          "subtitle": "نموذج استرشادي — يُعدَّل بحسب اتفاق الطرفين",
+          "preamble": [
+          "أُبرم هذا العقد في تاريخ ................. بين كل من:",
+          "الطرف الأول (العميل): .................، ويُشار إليه في هذا العقد بـ«العميل».",
+          "الطرف الثاني (المزوّد): .................، ويُشار إليه في هذا العقد بـ«المزوّد».",
+          "وحيث إن العميل يرغب في إسناد إدارة حساباته على منصات التواصل الاجتماعي إلى المزوّد، وحيث إن المزوّد يمتلك الخبرة والوسائل اللازمة لأداء هذه الخدمة، فقد اتفق الطرفان على ما يلي:"
+          ],
+          "articles": [
+          {"title":"التعريفات","clauses":[
+          "الحسابات: الحسابات والصفحات والقنوات المملوكة للعميل على منصات التواصل الاجتماعي والمحددة في الملحق (1).",
+          "المحتوى: كل نص أو صورة أو مقطع مرئي أو صوتي يُنشر على الحسابات.",
+          "خطة المحتوى: الجدول الزمني المعتمد كتابةً لنشر المحتوى وأنواعه وعدد المنشورات.",
+          "بيانات الأداء: المؤشرات المتاحة من المنصة ذاتها، كالوصول والتفاعل وعدد المتابعين.",
+          "يوم العمل: كل يوم عدا أيام العطل الرسمية المعمول بها في دولة ................."
+          ]},
+          {"title":"نطاق الخدمة","clauses":[
+          "يدير المزوّد الحسابات المتفق عليها، ويتولى إعداد خطة المحتوى وتنفيذها ومتابعة التعليقات والرسائل وتقديم تقرير دوري عن الأداء.",
+          "عدد المنشورات الشهرية وأنواعها ومواعيد نشرها تُحدَّد في خطة المحتوى المعتمدة، وأي زيادة عليها تُعدَّل بملحق كتابي.",
+          "لا تشمل الخدمة إدارة الحملات المدفوعة على المنصات إلا باتفاق كتابي منفصل يحدد الميزانية والجهة التي تتحملها.",
+          "يُحدَّد في الملحق (1) نطاق الخدمة تفصيلاً: المنصات، وعدد الحسابات، ولغة المحتوى، ونبرة الخطاب، والفئة المستهدفة."
+          ]},
+          {"title":"التزامات المزوّد","clauses":[
+          "أداء الخدمة بعناية المهني المعتاد في مجاله، ووفق خطة المحتوى المعتمدة.",
+          "عدم نشر أي محتوى دون اعتماد كتابي مسبق من العميل، أو وفق صلاحية اعتماد موثقة يمنحها العميل.",
+          "المحافظة على سرية بيانات الحسابات وكلمات المرور، وعدم استخدامها في غير تنفيذ هذا العقد.",
+          "إبلاغ العميل فورًا بأي تعليق أو رسالة تتضمن تهديدًا أو ادعاءً بحقوق أو شكوى ذات أثر قانوني.",
+          "تقديم تقرير أداء شهري يتضمن ما نشره وما تحقق من مؤشرات، ورفع توصيات التحسين.",
+          "عدم التعاقد من الباطن على أي جزء من الخدمة دون موافقة كتابية من العميل."
+          ]},
+          {"title":"التزامات العميل","clauses":[
+          "تسليم المزوّد صلاحيات الوصول اللازمة إلى الحسابات، وتحديثها عند تغييرها.",
+          "تزويد المزوّد بالمعلومات والمواد اللازمة لإعداد المحتوى، والرد على طلبات الاعتماد خلال مدة معقولة.",
+          "عدم مطالبة المزوّد بنشر محتوى مخالف للأنظمة أو لحقوق الغير أو مضلل.",
+          "سداد المقابل المالي في المواعيد المتفق عليها."
+          ]},
+          {"title":"المقابل المالي","clauses":[
+          "يلتزم العميل بأن يدفع للمزوّد مقابلًا قدره ................. (.................) عن مدة هذا العقد، يُسدد على النحو التالي: .................",
+          "تُسدد الفواتير خلال ................. يومًا من تاريخ إصدارها، وبالطريقة التي يتفق عليها الطرفان كتابةً.",
+          "لا يُعد أي تعديل في نطاق الخدمة ملزمًا قبل توقيع ملحق يحدد أثره المالي."
+          ]},
+          {"title":"المدة والتجديد","clauses":[
+          "مدة هذا العقد ................. تبدأ من تاريخ توقيعه وتنتهي بانقضاء المدة أو بإنهائه وفق أحكامه.",
+          "يُجدد العقد لمدة مماثلة ما لم يخطر أحد الطرفين الآخر كتابةً برغبته في عدم التجديد قبل ................. يومًا من تاريخ الانتهاء."
+          ]},
+          {"title":"الملكية الفكرية والحسابات","clauses":[
+          "تبقى الحسابات وبياناتها ملكًا للعميل، ولا يترتب على هذا العقد أي حق للمزوّد فيها.",
+          "تُؤول إلى العميل حقوق استخدام المحتوى الذي يُنتج بموجب هذا العقد بعد سداد المقابل المتفق عليه، ما لم يُتفق كتابةً على غير ذلك.",
+          "يحق للمزوّد الاحتفاظ بنسخة من أعماله السابقة لأغراض العرض في سجل أعماله بعد إخفاء أي بيانات خاصة بالعميل، ما لم يعترض العميل كتابةً.",
+          "تسليم الحسابات وصلاحياتها عند انتهاء العقد خلال ................. أيام، مع إلغاء أي وصول منح للمزوّد."
+          ]},
+          {"title":"السرية","clauses":[
+          "يلتزم كل طرف بالمحافظة على سرية المعلومات التي اطلع عليها بسبب هذا العقد، وعدم إفشائها للغير أو استخدامها في غير غرض تنفيذه.",
+          "يظل هذا الالتزام قائمًا بعد انتهاء العقد لمدة ................. سنة.",
+          "لا يُعد إفشاءً ما يُلزم به الطرف بموجب نظام أو أمر قضائي، بشرط إخطار الطرف الآخر قبل الإفشاء متى كان ذلك ممكنًا."
+          ]},
+          {"title":"الإقرارات والضمانات","clauses":[
+          "يقر المزوّد بأنه يمتلك الخبرة والوسائل اللازمة لتنفيذ الخدمة، وأنه يلتزم بالأنظمة المعمول بها في نطاق عمله.",
+          "يقر العميل بأنه صاحب الحق في الحسابات وأنه يملك حق إسناد إدارتها للمزوّد.",
+          "لا يضمن المزوّد نتائج تجارية محددة تتعلق بعدد المتابعين أو المبيعات، ما لم يُتفق على ذلك كتابةً في ملحق مستقل."
+          ]},
+          {"title":"الإخلال والإنهاء","clauses":[
+          "إذا أخل أحد الطرفين بأي التزام جوهري ولم يصحح الإخلال خلال ................. يومًا من إخطاره كتابةً، جاز للطرف الآخر إنهاء العقد دون حاجة إلى حكم قضائي، مع حفظ حقه في التعويض عما لحقه من ضرر.",
+          "يجوز لأي من الطرفين إنهاء العقد فورًا بإخطار كتابي في حال إخلال جوهري غير قابل للتصحيح، أو إفلاس الطرف الآخر أو توقفه عن نشاطه.",
+          "ينتهي العقد بقوة القانون إذا فقد أحد الطرفين أهليته أو زالت صفته القانونية اللازمة لتنفيذه.",
+          "لا يؤثر انتهاء العقد على ما نشأ عنه من التزامات مستحقة قبل تاريخ الانتهاء، ولا على الالتزامات التي تبقى بطبيعتها بعد انتهائه كالسرية والملكية الفكرية."
+          ]},
+          {"title":"المسؤولية والتعويض","clauses":[
+          "يلتزم الطرف المخل بتعويض الطرف الآخر عن الضرر المباشر الذي يثبت أنه نشأ عن إخلاله بهذا العقد.",
+          "لا يُسأل أي طرف عن الضرر غير المباشر أو عن فوات الكسب أو خسارة الفرص، إلا في حال التعمد أو الإهمال الجسيم.",
+          "لا تتجاوز مسؤولية المزوّد في مجموعها قيمة المقابل المالي المدفوع عن المدة التي وقع فيها الإخلال، إلا في حال التعمد أو الإهمال الجسيم أو الإخلال بالتزام السرية."
+          ]},
+          {"title":"القوة القاهرة","clauses":[
+          "لا يُعد أي من الطرفين مخلًا إذا تعذر عليه تنفيذ التزاماته بسبب قوة قاهرة خارجة عن إرادته، كالكوارث أو القرارات الحكومية أو انقطاع الخدمات الأساسية.",
+          "على الطرف المتأثر إخطار الطرف الآخر كتابةً خلال ................. أيام من وقوع القوة القاهرة، وبذل ما يمكن بذله لتخفيف آثارها.",
+          "إذا استمرت القوة القاهرة أكثر من ................. يومًا، جاز لأي من الطرفين إنهاء العقد دون تعويض."
+          ]},
+          {"title":"التسوية والقانون الحاكم","clauses":[
+          "يسعى الطرفان إلى تسوية أي نزاع ينشأ عن هذا العقد وديًا خلال ................. يومًا من إخطار أحدهما الآخر كتابةً.",
+          "يخضع هذا العقد وتفسيره وتنفيذه لأحكام الأنظمة المعمول بها في دولة .................، وتختص محاكم دولة ................. وحدها بالنظر في أي نزاع ينشأ عن هذا العقد أو يتصل بتفسيره أو تنفيذه."
+          ]},
+          {"title":"أحكام عامة","clauses":[
+          "هذا العقد والملاحق المرتبطة به تُكوّن الاتفاق الكامل بين الطرفين، وتحل محل كل ما سبقها من مراسلات أو اتفاقات في موضوعه.",
+          "لا يُعد أي تعديل على هذا العقد نافذًا إلا بملحق كتابي موقّع من الطرفين.",
+          "إذا بطل بند من بنود هذا العقد أو تعذر تنفيذه، لا يبطل ما بقى منه، ويُستبدل البند الباطل بما يحقق غرضه في حدود ما تسمح به الأنظمة المعمول بها.",
+          "تكون المراسلات بين الطرفين باللغة العربية، ويُعد البريد الإلكتروني المذكور قرينًا لكل منهما وسيلة معتمدة للإخطار، ما لم يُتفق على غيرها كتابةً.",
+          "لا يجوز لأي طرف التنازل عن هذا العقد أو عن أي حق من حقوقه فيه للغير دون موافقة كتابية من الطرف الآخر.",
+          "يُعد التوقيع الإلكتروني المستوفي لشروط النظام المعمول به بديلًا عن التوقيع الخطي، وله آثاره ذاتها."
+          ]},
+          {"title":"التوقيعات","clauses":[
+          "الطرف الأول (العميل): الاسم ................. التوقيع ................. التاريخ .................",
+          "الطرف الثاني (المزوّد): الاسم ................. التوقيع ................. التاريخ .................",
+          "الملاحق: (1) الحسابات ونطاق الخدمة، (2) خطة المحتوى، (3) أي ملاحق إضافية."
+          ]}
+          ],
+          "disclaimer": "تنويه: هذا القالب نموذج استرشادي أُعدّ للاستخدام العام، وليس استشارة قانونية. تختلف آثاره بحسب وقائع الحالة والنظام المعمول به، ويبقى على مستخدمه مراجعة بنوده مع محامٍ مختص قبل التوقيع."
+          }
+
+          JSONEOF
+          cat > tools/make_docx.py <<'PYEOF'
+          #!/usr/bin/env python3
+          import json, sys
+          from docx import Document
+          from docx.shared import Pt, Cm
+          from docx.enum.text import WD_ALIGN_PARAGRAPH
+          from docx.oxml.ns import qn
+          from docx.oxml import OxmlElement
+
+          FONT = "Arial"
+
+          def rtl(p):
+              pPr = p._p.get_or_add_pPr()
+              pPr.append(OxmlElement('w:bidi'))
+              p.alignment = WD_ALIGN_PARAGRAPH.RIGHT
+              for r in p.runs:
+                  rPr = r._element.get_or_add_rPr()
+                  rPr.append(OxmlElement('w:rtl'))
+                  rf = OxmlElement('w:rFonts')
+                  rf.set(qn('w:cs'), FONT); rf.set(qn('w:ascii'), FONT); rf.set(qn('w:hAnsi'), FONT)
+                  rPr.append(rf)
+
+          def add(doc, text, bold=False, size=12, space_after=6, align='right'):
+              p = doc.add_paragraph()
+              r = p.add_run(text)
+              r.bold = bold; r.font.size = Pt(size); r.font.name = FONT
+              p.paragraph_format.space_after = Pt(space_after)
+              p.paragraph_format.line_spacing = 1.5
+              rtl(p)
+              if align == 'center':
+                  p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+              return p
+
+          def build(src, out):
+              d = json.load(open(src, encoding='utf-8'))
+              doc = Document()
+              for s in doc.sections:
+                  s.top_margin = Cm(2.2); s.bottom_margin = Cm(2.2)
+                  s.left_margin = Cm(2.2); s.right_margin = Cm(2.2)
+              add(doc, d['title'], bold=True, size=18, space_after=4, align='center')
+              if d.get('subtitle'):
+                  add(doc, d['subtitle'], size=11, space_after=14, align='center')
+              for para in d.get('preamble', []):
+                  add(doc, para, space_after=8)
+              for i, art in enumerate(d.get('articles', []), 1):
+                  add(doc, "المادة (%d): %s" % (i, art['title']), bold=True, size=13, space_after=4)
+                  for cl in art['clauses']:
+                      add(doc, cl, space_after=4)
+              if d.get('signatures'):
+                  add(doc, "التوقيعات", bold=True, size=13, space_after=6)
+                  for line in d['signatures']:
+                      add(doc, line, space_after=4)
+              if d.get('disclaimer'):
+                  add(doc, d['disclaimer'], size=10, space_after=0)
+              doc.save(out)
+              print("saved", out)
+
+          if __name__ == '__main__':
+              build(sys.argv[1], sys.argv[2])
+
+          PYEOF
+          cat > tools/build_pages.py <<'PYEOF'
+          #!/usr/bin/env python3
+          """يبني من src/<slug>.json :
+             - ملف Word في files/<slug>.docx
+             - بلوك نص العقد الكامل داخل <slug>.html
+          """
+          import json, os, re, sys, html as H
+          sys.path.insert(0, os.path.dirname(__file__))
+          from make_docx import build as build_docx
+
+          ROOT = os.getcwd()
+          SRC = os.path.join(ROOT, 'src')
+          FILES = os.path.join(ROOT, 'files')
+          NOTE = 'النسخ ممنوع. لتحميل النموذج استخدم زرار التحميل.'
+
+          CSS = ('<style id="contract-fulltext-css">'
+           '#contract-fulltext{background:#fff;border:1px solid #e2ddd3;border-radius:12px;'
+           'padding:22px 20px;margin:26px auto;max-width:75ch;text-align:right;'
+           '-webkit-user-select:none;-moz-user-select:none;user-select:none;line-height:2}'
+           '#contract-fulltext h2{font-size:22px;margin:0 0 6px;font-weight:800}'
+           '#contract-fulltext .art{margin:20px 0 0}'
+           '#contract-fulltext .art h3{font-size:16px;margin:0 0 6px;font-weight:800;color:#12203a}'
+           '#contract-fulltext .art p{margin:0 0 8px;font-size:16px;color:#1c1c1c}'
+           '#contract-fulltext .copy-note{margin-top:18px;padding-top:12px;border-top:1px solid #eee;'
+           'font-size:13px;color:#8a6d3b;font-weight:700}'
+           '</style>')
+
+          GUARD = ('<script>(function(){var b=document.getElementById("contract-fulltext");if(!b)return;'
+           '["copy","cut","contextmenu","dragstart","selectstart"].forEach(function(t){'
+           'b.addEventListener(t,function(e){e.preventDefault();return false})});'
+           'document.addEventListener("keydown",function(e){var k=(e.key||"").toLowerCase();'
+           'if((e.ctrlKey||e.metaKey)&&(k==="c"||k==="x"||k==="u"||k==="s"||k==="a")){'
+           'var t=e.target;if(b.contains(t)||t===document.body){e.preventDefault()}}})})();</script>')
+
+          def block(d):
+              out = ['<div id="contract-fulltext" dir="rtl">', '<h2>نص العقد الكامل</h2>']
+              for p in d.get('preamble', []):
+                  out.append('<p>%s</p>' % H.escape(p))
+              for i, art in enumerate(d.get('articles', []), 1):
+                  out.append('<div class="art"><h3>المادة %s – %s</h3>' % (H.escape(art['title']), ''))
+                  out[-1] = '<div class="art"><h3>المادة %s – %s</h3>' % (ARABIC_NUM(i), H.escape(art['title']))
+                  for cl in art['clauses']:
+                      out.append('<p>%s</p>' % H.escape(cl))
+                  out.append('</div>')
+              if d.get('disclaimer'):
+                  out.append('<p style="font-size:13px;color:#555;margin-top:16px">%s</p>' % H.escape(d['disclaimer']))
+              out.append('<p class="copy-note">%s</p>' % NOTE)
+              out.append('</div>')
+              return '\n'.join(out)
+
+          AR_ORD = ['الأولى','الثانية','الثالثة','الرابعة','الخامسة','السادسة','السابعة','الثامنة','التاسعة','العاشرة',
+                    'الحادية عشرة','الثانية عشرة','الثالثة عشرة','الرابعة عشرة','الخامسة عشرة','السادسة عشرة',
+                    'السابعة عشرة','الثامنة عشرة','التاسعة عشرة','العشرون','الحادية والعشرون','الثانية والعشرون']
+          def ARABIC_NUM(i):
+              return AR_ORD[i-1] if i <= len(AR_ORD) else str(i)
+
+          def inject(page_path, blk):
+              s = open(page_path, encoding='utf-8').read()
+              s = re.sub(r'<style id="contract-fulltext-css">.*?</style>', '', s, flags=re.S)
+              s = re.sub(r'<div id="contract-fulltext".*?</div>\s*(?=<)', '', s, flags=re.S)
+              s = re.sub(r'<script>\(function\(\)\{var b=document\.getElementById\("contract-fulltext"\).*?</script>', '', s, flags=re.S)
+              anchor = re.search(r'<section[^>]*>(?:(?!</section>).)*?الأنظمة التي تحكم العقد', s, flags=re.S)
+              ins = CSS + blk + GUARD
+              if anchor:
+                  s = s[:anchor.start()] + ins + s[anchor.start():]
+              elif '</main>' in s:
+                  s = s.replace('</main>', ins + '</main>', 1)
+              else:
+                  s = s.replace('</body>', ins + '</body>', 1)
+              open(page_path, 'w', encoding='utf-8').write(s)
+
+          def main():
+              os.makedirs(FILES, exist_ok=True)
+              for f in sorted(os.listdir(SRC)):
+                  if not f.endswith('.json') or f.startswith('_'):
+                      continue
+                  slug = f[:-5]
+                  d = json.load(open(os.path.join(SRC, f), encoding='utf-8'))
+                  docx_path = os.path.join(FILES, slug + '.docx')
+                  build_docx(os.path.join(SRC, f), docx_path)
+                  page = os.path.join(ROOT, slug + '.html')
+                  if os.path.exists(page):
+                      inject(page, block(d))
+                      print('page', slug)
+                  else:
+                      print('no page for', slug)
+
+          if __name__ == '__main__':
+              main()
+
+          PYEOF
+      - name: build docx and inject page block
+        run: |
+          pip install python-docx
+          python3 tools/build_pages.py
+      - name: commit
+        run: |
           git config user.name "site-bot"
           git config user.email "actions@users.noreply.github.com"
           git add -A
-          git diff --cached --quiet || git commit -m "إزالة البيانات الشخصية من صفحات الموقع"
+          git diff --cached --quiet || git commit -m "نص العقد الكامل في الصفحة + ملف Word"
           git push
