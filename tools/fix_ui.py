@@ -109,7 +109,7 @@ def ensure_home(root):
 
 LB_CSS = """
 <style id="lb-fix">
-.lightbox{display:none;position:fixed;inset:0;z-index:99999;background:rgba(6,14,28,.96);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:56px 16px 32px;text-align:center}
+.lightbox{display:none;position:fixed;inset:0;z-index:99999;background:#060e1c;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:56px 16px 32px;text-align:center}
 .lightbox.on{display:block}
 .lightbox img{display:block;width:min(92vw,820px);height:auto;margin:0 auto;border-radius:10px;background:#fff;box-shadow:0 24px 70px rgba(0,0,0,.65)}
 .lbclose{position:fixed;top:12px;left:12px;width:46px;height:46px;border:0;border-radius:50%;background:#fff;color:#12203A;font-size:26px;line-height:44px;cursor:pointer;z-index:100000;box-shadow:0 8px 22px rgba(0,0,0,.4);padding:0}
@@ -129,8 +129,8 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'||e.keyCode==
 
 def fix_lightbox(s):
     import re as _re
-    if 'lb-fix' in s:
-        return s
+    s = _re.sub(r'<style id="lb-fix">.*?</style>', '', s, flags=_re.S)
+    s = _re.sub(r'<script id="lb-fix-js">.*?</script>', '', s, flags=_re.S)
     s = s.replace('</head>', LB_CSS + '\n</head>', 1)
     s = _re.sub(r'<div class="lightbox" id="lb"[^>]*>.*?</div>', LB_HTML, s, flags=_re.S)
     s = _re.sub(r'function zoom\(el\)\{[^}]*\}', '', s)
