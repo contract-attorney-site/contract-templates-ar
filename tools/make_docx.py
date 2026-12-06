@@ -234,6 +234,9 @@ def build(src, out):
             sec.different_first_page_header_footer = True
         except Exception:
             pass
+        _sectPr = sec._sectPr
+        _pg = OxmlElement('w:pgNumType'); _pg.set(qn('w:start'), '0')
+        _sectPr.append(_pg)
         footer_page_numbers(sec)
         header_title(sec, d['title'])
     if os.path.exists(cover_img):
