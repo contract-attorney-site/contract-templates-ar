@@ -80,7 +80,14 @@ def footer_page_numbers(section, total_pages=None):
     if total_pages:
         _run(str(total_pages))
     else:
-        _fld(' SECTIONPAGES ')
+        import json as _j, os as _o
+        _tp = None
+        try:
+            _src = _j.load(open(_o.path.join('src', _o.environ.get('SLUG', '') + '.json'), encoding='utf-8'))
+            _tp = _src.get('total_pages')
+        except Exception:
+            _tp = None
+        _run(str(_tp or 1))
 
 
 def ar_num(i):
