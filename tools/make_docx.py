@@ -245,7 +245,7 @@ def build(src, out, total_pages=None):
         pass
     if os.path.exists(cover_img):
         from docx.shared import Cm as _Cm
-        doc.add_picture(cover_img, width=_Cm(16.5))
+        doc.add_picture(cover_img, height=_Cm(29.7))
         doc.paragraphs[-1].alignment = WD_ALIGN_PARAGRAPH.CENTER
     else:
         cover_page(doc, d)
@@ -257,6 +257,8 @@ def build(src, out, total_pages=None):
 
     sec1 = doc.sections[0]
     _page(sec1)
+    sec1.top_margin = Cm(0); sec1.bottom_margin = Cm(0)
+    sec1.left_margin = Cm(0); sec1.right_margin = Cm(0)
     sec1.footer.is_linked_to_previous = False
     sec1.header.is_linked_to_previous = False
     for _p in list(sec1.footer.paragraphs):
