@@ -93,6 +93,15 @@ def inject(page_path, blk):
         s = s.replace('</body>', ins + '</body>', 1)
     open(page_path, 'w', encoding='utf-8').write(s)
 
+def set_hash(page_path, slug, digest):
+    s = open(page_path, encoding='utf-8').read()
+    s = re.sub(r'<p class="file-hash">.*?</p>', '', s, flags=re.S)
+    line = ('<p class="file-hash">\u0628\u0635\u0645\u0629 \u0645\u0644\u0641 Word '
+            '(SHA-256): <code>%s</code></p>' % digest)
+    s = s.replace('<a class="cta" href="files/%s.docx"' % slug, line + '\n<a class="cta" href="files/%s.docx"' % slug, 1)
+    open(page_path, 'w', encoding='utf-8').write(s)
+
+
 def main():
     os.makedirs(FILES, exist_ok=True)
     for f in sorted(os.listdir(SRC)):
@@ -102,9 +111,12 @@ def main():
         d = json.load(open(os.path.join(SRC, f), encoding='utf-8'))
         docx_path = os.path.join(FILES, slug + '.docx')
         build_docx(os.path.join(SRC, f), docx_path)
+        import hashlib
+        digest = hashlib.sha256(open(docx_path, 'rb').read()).hexdigest()
         page = os.path.join(ROOT, slug + '.html')
         if os.path.exists(page):
             inject(page, block(d))
+            set_hash(page, slug, digest)
             print('page', slug)
         else:
             print('no page for', slug)

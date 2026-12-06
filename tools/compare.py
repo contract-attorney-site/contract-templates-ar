@@ -51,7 +51,9 @@ class PageText(HTMLParser):
         self.buf = []
 
 def page_lines(path):
+    import re as _re
     s = open(path, encoding='utf-8').read()
+    s = _re.sub(r'<p class="file-hash">.*?</p>', '', s, flags=_re.S)
     i = s.find('<div id="contract-fulltext"')
     j = s.find('<p class="copy-note"', i)
     if i < 0 or j < 0:

@@ -7,6 +7,42 @@ from docx.enum.table import WD_TABLE_ALIGNMENT
 from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
+NAVY = RGBColor(0x12, 0x20, 0x3A)
+GOLD = RGBColor(0xB0, 0x8D, 0x3F)
+NAVY_HEX = '12203A'
+GOLD_HEX = 'B08D3F'
+
+
+def shade(cell, hexcolor):
+    tcPr = cell._tc.get_or_add_tcPr()
+    sh = OxmlElement('w:shd')
+    sh.set(qn('w:val'), 'clear'); sh.set(qn('w:color'), 'auto'); sh.set(qn('w:fill'), hexcolor)
+    try:
+        tcPr.insert_element_before(sh, 'w:noWrap', 'w:tcMar', 'w:vAlign', 'w:hideMark')
+    except Exception:
+        tcPr.append(sh)
+
+
+def bottom_gold_border(p):
+    pPr = p._p.get_or_add_pPr()
+    bdr = OxmlElement('w:pBdr')
+    b = OxmlElement('w:bottom')
+    b.set(qn('w:val'), 'single'); b.set(qn('w:sz'), '8'); b.set(qn('w:space'), '4'); b.set(qn('w:color'), GOLD_HEX)
+    bdr.append(b); pPr.append(bdr)
+
+
+def footer_page_numbers(section):
+    f = section.footer
+    p = f.paragraphs[0] if f.paragraphs else f.add_paragraph()
+    p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    lead = p.add_run('\u0635\u0641\u062d\u0629 ')
+    lead.font.size = Pt(9); lead.font.name = FONT; lead.font.color.rgb = NAVY
+    fld = OxmlElement('w:fldSimple'); fld.set(qn('w:instr'), ' PAGE ')
+    inner = OxmlElement('w:r'); t = OxmlElement('w:t'); t.text = '1'
+    inner.append(t); fld.append(inner); p._p.append(fld)
+
+
+
 FONT = "Arial"
 AR_ORD = ['الأولى','الثانية','الثالثة','الرابعة','الخامسة','السادسة','السابعة','الثامنة','التاسعة','العاشرة',
           'الحادية عشرة','الثانية عشرة','الثالثة عشرة','الرابعة عشرة','الخامسة عشرة','السادسة عشرة',
@@ -43,10 +79,16 @@ def add_table(doc, rows, size=11):
         return
     cols = max(len(r) for r in rows)
     t = doc.add_table(rows=0, cols=cols)
-    t.style = 'Table Grid'
     t.alignment = WD_TABLE_ALIGNMENT.CENTER
     tblPr = t._tbl.tblPr
     tblPr.append(OxmlElement('w:bidiVisual'))
+    borders = OxmlElement('w:tblBorders')
+    for edge in ('top', 'left', 'bottom', 'right', 'insideH', 'insideV'):
+        el = OxmlElement('w:' + edge)
+        el.set(qn('w:val'), 'single'); el.set(qn('w:sz'), '8')
+        el.set(qn('w:space'), '0'); el.set(qn('w:color'), GOLD_HEX)
+        borders.append(el)
+    tblPr.append(borders)
     for ri, row in enumerate(rows):
         cells = t.add_row().cells
         for ci in range(cols):
@@ -57,6 +99,11 @@ def add_table(doc, rows, size=11):
             r.bold = (ri == 0)
             r.font.size = Pt(size); r.font.name = FONT
             rtl(p)
+            if ri == 0:
+                shade(cell, NAVY_HEX)
+                r.font.color.rgb = RGBColor(0xFF, 0xFF, 0xFF)
+            p.paragraph_format.space_before = Pt(3)
+            p.paragraph_format.space_after = Pt(3)
     return t
 
 
@@ -64,7 +111,10 @@ def shade(cell, hexcolor):
     tcPr = cell._tc.get_or_add_tcPr()
     sh = OxmlElement('w:shd')
     sh.set(qn('w:val'), 'clear'); sh.set(qn('w:color'), 'auto'); sh.set(qn('w:fill'), hexcolor)
-    tcPr.append(sh)
+    try:
+        tcPr.insert_element_before(sh, 'w:noWrap', 'w:tcMar', 'w:vAlign', 'w:hideMark')
+    except Exception:
+        tcPr.append(sh)
 
 def borders(table, color='D8B95C', sz=18):
     tblPr = table._tbl.tblPr
@@ -136,13 +186,17 @@ def build(src, out):
     doc = Document()
     try:  # H2STYLE navy headings
         _h2 = doc.styles['Heading 2']
-        _h2.font.color.rgb = RGBColor(0x12, 0x20, 0x3A)
+        _h2.font.color.rgb = NAVY
         _h2.font.name = FONT
+        _h1 = doc.styles['Heading 1']
+        _h1.font.color.rgb = NAVY
+        _h1.font.name = FONT
     except Exception:
         pass
-    for s in doc.sections:
-        s.top_margin = Cm(2.2); s.bottom_margin = Cm(2.2)
-        s.left_margin = Cm(2.2); s.right_margin = Cm(2.2)
+    for sec in doc.sections:
+        sec.top_margin = Cm(2.2); sec.bottom_margin = Cm(2.2)
+        sec.left_margin = Cm(2.2); sec.right_margin = Cm(2.2)
+        footer_page_numbers(sec)
     if os.path.exists(cover_img):
         from docx.shared import Cm as _Cm
         doc.add_picture(cover_img, width=_Cm(16.5))
@@ -151,9 +205,15 @@ def build(src, out):
         cover_page(doc, d)
     p = doc.add_paragraph()
     r = p.add_run(d['title'])
-    r.bold = True; r.font.size = Pt(18); r.font.name = FONT
-    p.style = doc.styles['Heading 1']
+    r.bold = True; r.font.size = Pt(22); r.font.name = FONT
+    r.font.color.rgb = NAVY
+    p.style = doc.styles['Normal']
+    p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    rtl(p)
+    p.alignment = WD_ALIGN_PARAGRAPH.CENTER
     p.paragraph_format.page_break_before = True
+    p.paragraph_format.space_after = Pt(14)
+    bottom_gold_border(p)
     rtl(p)
     for b in d.get('blocks', []):
         if 'h' in b:
