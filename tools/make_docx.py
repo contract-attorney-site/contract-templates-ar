@@ -28,7 +28,17 @@ def bottom_gold_border(p):
     bdr = OxmlElement('w:pBdr')
     b = OxmlElement('w:bottom')
     b.set(qn('w:val'), 'single'); b.set(qn('w:sz'), '8'); b.set(qn('w:space'), '4'); b.set(qn('w:color'), GOLD_HEX)
-    bdr.append(b); pPr.append(bdr)
+    bdr.append(b)
+    try:
+        pPr.insert_element_before(bdr, 'w:shd', 'w:tabs', 'w:suppressAutoHyphens', 'w:kinsoku',
+                                  'w:wordWrap', 'w:overflowPunct', 'w:topLinePunct', 'w:autoSpaceDE',
+                                  'w:autoSpaceDN', 'w:bidi', 'w:adjustRightInd', 'w:snapToGrid',
+                                  'w:spacing', 'w:ind', 'w:contextualSpacing', 'w:mirrorIndents',
+                                  'w:suppressOverlap', 'w:jc', 'w:textDirection', 'w:textAlignment',
+                                  'w:textboxTightWrap', 'w:outlineLvl', 'w:divId', 'w:cnfStyle',
+                                  'w:rPr', 'w:sectPr', 'w:pPrChange')
+    except Exception:
+        pPr.append(bdr)
 
 
 def footer_page_numbers(section):
@@ -54,14 +64,17 @@ def ar_num(i):
 
 def rtl(p):
     pPr = p._p.get_or_add_pPr()
-    pPr.append(OxmlElement('w:bidi'))
-    p.alignment = WD_ALIGN_PARAGRAPH.RIGHT
+    if pPr.find(qn('w:bidi')) is None:
+        pPr.insert_element_before(OxmlElement('w:bidi'), 'w:adjustRightInd', 'w:snapToGrid', 'w:spacing',
+                                  'w:ind', 'w:contextualSpacing', 'w:mirrorIndents', 'w:suppressOverlap',
+                                  'w:jc', 'w:textDirection', 'w:textAlignment', 'w:textboxTightWrap',
+                                  'w:outlineLvl', 'w:divId', 'w:cnfStyle', 'w:rPr', 'w:sectPr', 'w:pPrChange')
+    if p.alignment is None:
+        p.alignment = WD_ALIGN_PARAGRAPH.RIGHT
     for r in p.runs:
-        rPr = r._element.get_or_add_rPr()
-        rPr.append(OxmlElement('w:rtl'))
-        rf = OxmlElement('w:rFonts')
-        rf.set(qn('w:cs'), FONT); rf.set(qn('w:ascii'), FONT); rf.set(qn('w:hAnsi'), FONT)
-        rPr.append(rf)
+        r.font.rtl = True
+        r.font.name = FONT
+
 
 def add(doc, text, bold=False, size=12, space_after=6, align='right'):
     p = doc.add_paragraph()
@@ -210,6 +223,9 @@ def build(src, out):
     p.style = doc.styles['Normal']
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER
     rtl(p)
+    _pPr = p._p.get_or_add_pPr()
+    for _b in _pPr.findall(qn('w:bidi')):
+        _pPr.remove(_b)
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER
     p.paragraph_format.page_break_before = True
     p.paragraph_format.space_after = Pt(14)
