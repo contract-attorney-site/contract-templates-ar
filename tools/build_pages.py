@@ -102,6 +102,55 @@ def set_hash(page_path, slug, digest):
     open(page_path, 'w', encoding='utf-8').write(s)
 
 
+def _measure_pages(docx_path):
+    import subprocess, tempfile, glob, re as _re
+    try:
+        out = tempfile.mkdtemp()
+        subprocess.run(['soffice', '--headless', '--convert-to', 'pdf', '--outdir', out, docx_path],
+                       check=True, capture_output=True, timeout=180)
+        pdf = glob.glob(os.path.join(out, '*.pdf'))[0]
+        r = subprocess.run(['pdfinfo', pdf], capture_output=True, text=True, timeout=60)
+        m = _re.search(r'Pages:\s+(\d+)', r.stdout)
+        return int(m.group(1)) if m else None
+    except Exception:
+        return None
+
+
+def strip_hash(page_path):
+    import re as _re
+    s = open(page_path, encoding='utf-8').read()
+    s2 = _re.sub(r'\n?<p class="file-hash">.*?</p>', '', s, flags=_re.S)
+    if s2 != s:
+        open(page_path, 'w', encoding='utf-8').write(s2)
+
+
+def refresh_copy(page_path, d, docx_path):
+    """Rewrite the page's own description from the built file: counts and page total only."""
+    import re as _re
+    s = open(page_path, encoding='utf-8').read()
+    arts = sum(1 for b in d.get('blocks', []) if 'p' in b and _re.match(r'^\d+-\d+', str(b['p']).strip()))
+    secs = sum(1 for b in d.get('blocks', []) if 'h' in b)
+    pages = _measure_pages(docx_path)
+    if pages is None:
+        m = _re.search(r'العقد (\d+) صفحات', s)
+        pages = int(m.group(1)) if m else ''
+    name = d['title']
+    lede = ('%s — %s بندًا في %s قسمًا، والملف %s صفحات في Word. جاهز للتعديل على بياناتك، '
+            'وللاسترشاد وليس استشارة قانونية.' % (name, arts, secs, pages))
+    s = _re.sub(r'<p class="lede">.*?</p>', '<p class="lede">%s</p>' % lede, s, count=1, flags=_re.S)
+    s = _re.sub(r'name="description" content="[^"]*"', 'name="description" content="%s"' % lede, s, count=1)
+    s = _re.sub(r'property="og:description" content="[^"]*"', 'property="og:description" content="%s"' % lede, s, count=1)
+    s = _re.sub(r'<div class="price"><small>.*?</small></div>',
+                '<div class="price"><small>ملف Word واحد قابل للتعديل &middot; العقد %s صفحات</small></div>' % pages,
+                s, count=1, flags=_re.S)
+    s = _re.sub(r'<p class="assure">.*?</p>',
+                '<p class="assure">يُسلَّم ملف Word من صفحة العقد، والنماذج إرشادية وليست استشارة قانونية.</p>',
+                s, count=1, flags=_re.S)
+    s = _re.sub(r'\(صفحة 1 من \d+\)', '(صفحة 1 من %s)' % pages, s)
+    open(page_path, 'w', encoding='utf-8').write(s)
+    return arts, secs, pages
+
+
 def main():
     os.makedirs(FILES, exist_ok=True)
     for f in sorted(os.listdir(SRC)):
@@ -116,7 +165,9 @@ def main():
         page = os.path.join(ROOT, slug + '.html')
         if os.path.exists(page):
             inject(page, block(d))
-            set_hash(page, slug, digest)
+            strip_hash(page)
+            a_, s_, p_ = refresh_copy(page, d, docx_path)
+            print('copy', slug, 'articles', a_, 'sections', s_, 'pages', p_)
             print('page', slug)
         else:
             print('no page for', slug)

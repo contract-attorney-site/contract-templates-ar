@@ -27,10 +27,7 @@ def card_block(s, href):
 def fix_page(path):
     s = open(path, encoding='utf-8').read()
     s, n = OFF.subn(DL_PAGE, s); log.append('cta: %d' % n)
-    s, k = re.subn(r'<p class="lede">.*?</p>', '<p class="lede">%s</p>' % DESC, s, count=1, flags=re.S)
-    log.append('lede: %d' % k)
-    s, k = re.subn(r'name="description" content="[^"]*"', 'name="description" content="%s"' % DESC, s, count=1)
-    log.append('meta: %d' % k)
+    # الوصف (lede + meta) يتكتب من بيانات الملف في build_pages.py — مش هنا
     # قسم «الأنظمة التي تحكم العقد» كان نسخة مكررة من بند «التسوية والقانون الحاكم»:
     # يتشال من الصفحة فقط، وبند العقد يفضل كامل في نص الصفحة وفي ملف Word.
     s, k = re.subn(r'<section class="seo-more law">.*?</section>\s*', '', s, count=1, flags=re.S)

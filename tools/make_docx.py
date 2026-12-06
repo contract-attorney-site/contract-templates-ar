@@ -207,6 +207,7 @@ def build(src, out):
     except Exception:
         pass
     for sec in doc.sections:
+        sec.page_width = Cm(21.0); sec.page_height = Cm(29.7)
         sec.top_margin = Cm(2.2); sec.bottom_margin = Cm(2.2)
         sec.left_margin = Cm(2.2); sec.right_margin = Cm(2.2)
         footer_page_numbers(sec)
@@ -221,16 +222,11 @@ def build(src, out):
     r.bold = True; r.font.size = Pt(22); r.font.name = FONT
     r.font.color.rgb = NAVY
     p.style = doc.styles['Normal']
-    p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    rtl(p)
-    _pPr = p._p.get_or_add_pPr()
-    for _b in _pPr.findall(qn('w:bidi')):
-        _pPr.remove(_b)
+    r.font.rtl = True
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER
     p.paragraph_format.page_break_before = True
     p.paragraph_format.space_after = Pt(14)
     bottom_gold_border(p)
-    rtl(p)
     for b in d.get('blocks', []):
         if 'h' in b:
             heading(doc, b['h'], size=14)
