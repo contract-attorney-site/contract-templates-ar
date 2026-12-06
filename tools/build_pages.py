@@ -61,23 +61,13 @@ def table_html(rows):
 
 def block(d):
     out = ['<div id="contract-fulltext" dir="rtl">', '<h2>%s</h2>' % H.escape(d['title'])]
-    if d.get('subtitle'):
-        out.append('<p style="color:#555;font-size:15px;margin:0 0 14px">%s</p>' % H.escape(d['subtitle']))
-    for p in d.get('preamble', []):
-        if isinstance(p, dict) and 'table' in p:
-            out.append(table_html(p['table']))
-        else:
-            out.append('<p>%s</p>' % H.escape(p))
-    for i, art in enumerate(d.get('articles', []), 1):
-        out.append('<div class="art"><h3>المادة %s – %s</h3>' % (ARABIC_NUM(i), H.escape(art['title'])))
-        for cl in art['clauses']:
-            if isinstance(cl, dict) and 'table' in cl:
-                out.append(table_html(cl['table']))
-            else:
-                out.append('<p>%s</p>' % H.escape(cl))
-        out.append('</div>')
-    if d.get('disclaimer'):
-        out.append('<p style="font-size:13px;color:#555;margin-top:16px">%s</p>' % H.escape(d['disclaimer']))
+    for b in d.get('blocks', []):
+        if 'h' in b:
+            out.append('<div class="art"><h3>%s</h3></div>' % H.escape(b['h']))
+        elif 'table' in b:
+            out.append(table_html(b['table']))
+        elif 'p' in b:
+            out.append('<p>%s</p>' % H.escape(b['p']))
     out.append('</div>')
     out.append('<p class="copy-note">%s</p>' % NOTE)
     return '\n'.join(out)

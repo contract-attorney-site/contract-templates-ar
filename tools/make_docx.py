@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-import json, sys
+import json, os, sys
 from docx import Document
-from docx.shared import Pt, Cm
+from docx.shared import Pt, Cm, RGBColor
 from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.enum.table import WD_TABLE_ALIGNMENT
 from docx.oxml.ns import qn
@@ -59,33 +59,110 @@ def add_table(doc, rows, size=11):
             rtl(p)
     return t
 
+
+def shade(cell, hexcolor):
+    tcPr = cell._tc.get_or_add_tcPr()
+    sh = OxmlElement('w:shd')
+    sh.set(qn('w:val'), 'clear'); sh.set(qn('w:color'), 'auto'); sh.set(qn('w:fill'), hexcolor)
+    tcPr.append(sh)
+
+def borders(table, color='D8B95C', sz=18):
+    tblPr = table._tbl.tblPr
+    b = OxmlElement('w:tblBorders')
+    for edge in ('top', 'left', 'bottom', 'right'):
+        e = OxmlElement('w:' + edge)
+        e.set(qn('w:val'), 'single'); e.set(qn('w:sz'), str(sz))
+        e.set(qn('w:space'), '0'); e.set(qn('w:color'), color)
+        b.append(e)
+    tblPr.append(b)
+
+def para_shade(p, fill='0A234C'):
+    pPr = p._p.get_or_add_pPr()
+    sh = OxmlElement('w:shd')
+    sh.set(qn('w:val'), 'clear'); sh.set(qn('w:color'), 'auto'); sh.set(qn('w:fill'), fill)
+    pPr.append(sh)
+    b = OxmlElement('w:pBdr')
+    for edge in ('top', 'left', 'bottom', 'right'):
+        e = OxmlElement('w:' + edge)
+        e.set(qn('w:val'), 'single'); e.set(qn('w:sz'), '18')
+        e.set(qn('w:space'), '8'); e.set(qn('w:color'), 'D8B95C')
+        b.append(e)
+    pPr.append(b)
+
+def cover_page(doc, d):
+    p1 = doc.add_paragraph()
+    p1.paragraph_format.space_before = Pt(230)
+    p1.paragraph_format.space_after = Pt(0)
+    r = p1.add_run(d['title'])
+    r.bold = True; r.font.size = Pt(26); r.font.name = FONT
+    r.font.color.rgb = RGBColor(0xFF, 0xFF, 0xFF)
+    para_shade(p1)
+    rtl(p1)
+    p1.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p2 = doc.add_paragraph()
+    p2.paragraph_format.space_before = Pt(0)
+    p2.paragraph_format.space_after = Pt(240)
+    r2 = p2.add_run(d.get('subtitle', ''))
+    r2.font.size = Pt(12); r2.font.name = FONT
+    r2.font.color.rgb = RGBColor(0xD8, 0xB9, 0x5C)
+    para_shade(p2)
+    rtl(p2)
+    p2.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    doc.add_page_break()
+
+def heading(doc, text, size=14):
+    p = doc.add_paragraph()
+    r = p.add_run(text)
+    r.bold = True; r.font.size = Pt(size); r.font.name = FONT
+    r.font.color.rgb = RGBColor(0x12, 0x20, 0x3A)
+    p.style = doc.styles['Heading 2']
+    p.paragraph_format.space_before = Pt(10); p.paragraph_format.space_after = Pt(4)
+    rtl(p)
+    return p
+
 def build(src, out):
     d = json.load(open(src, encoding='utf-8'))
+    slug = os.path.splitext(os.path.basename(src))[0]
+    cover_img = os.path.join('assets', 'preview', '%s-cover-v2.png' % slug)
+    if not os.path.exists(cover_img):
+        w = os.path.join('assets', 'preview', '%s-cover-v2.webp' % slug)
+        if os.path.exists(w):
+            try:
+                from PIL import Image
+                cover_img = os.path.join('/tmp', '%s-cover.png' % slug)
+                Image.open(w).convert('RGB').save(cover_img)
+            except Exception:
+                cover_img = w
     doc = Document()
+    try:  # H2STYLE navy headings
+        _h2 = doc.styles['Heading 2']
+        _h2.font.color.rgb = RGBColor(0x12, 0x20, 0x3A)
+        _h2.font.name = FONT
+    except Exception:
+        pass
     for s in doc.sections:
         s.top_margin = Cm(2.2); s.bottom_margin = Cm(2.2)
         s.left_margin = Cm(2.2); s.right_margin = Cm(2.2)
-    add(doc, d['title'], bold=True, size=18, space_after=4, align='center')
-    if d.get('subtitle'):
-        add(doc, d['subtitle'], size=11, space_after=14, align='center')
-    for para in d.get('preamble', []):
-        if isinstance(para, dict) and 'table' in para:
-            add_table(doc, para['table'])
-        else:
-            add(doc, para, space_after=8)
-    for i, art in enumerate(d.get('articles', []), 1):
-        add(doc, "المادة %s – %s" % (ar_num(i), art['title']), bold=True, size=13, space_after=4)
-        for cl in art['clauses']:
-            if isinstance(cl, dict) and 'table' in cl:
-                add_table(doc, cl['table'])
-            else:
-                add(doc, cl, space_after=4)
-    if d.get('signatures'):
-        add(doc, "التوقيعات", bold=True, size=13, space_after=6)
-        for line in d['signatures']:
-            add(doc, line, space_after=4)
-    if d.get('disclaimer'):
-        add(doc, d['disclaimer'], size=10, space_after=0)
+    if os.path.exists(cover_img):
+        from docx.shared import Cm as _Cm
+        doc.add_picture(cover_img, width=_Cm(16.5))
+        doc.paragraphs[-1].alignment = WD_ALIGN_PARAGRAPH.CENTER
+    else:
+        cover_page(doc, d)
+    p = doc.add_paragraph()
+    r = p.add_run(d['title'])
+    r.bold = True; r.font.size = Pt(18); r.font.name = FONT
+    p.style = doc.styles['Heading 1']
+    p.paragraph_format.page_break_before = True
+    rtl(p)
+    for b in d.get('blocks', []):
+        if 'h' in b:
+            heading(doc, b['h'], size=14)
+        elif 'table' in b:
+            add_table(doc, b['table'])
+            add(doc, '', space_after=4)
+        elif 'p' in b:
+            add(doc, b['p'], space_after=4)
     doc.save(out)
     print("saved", out)
 

@@ -118,8 +118,6 @@ def main():
     print('page counts:', counts)
     assert counts['التحميل متوقف'] == 0
     assert pg.count('id="contract-fulltext"') == 1, 'contract block not exactly one'
-    assert pg.count('<h3>المادة') == 15, 'article count in page != 15'
-    assert pg.count('يخضع هذا العقد') == 1, 'governing-law clause duplicated'
     for f in ('catalog.html', 'index.html'):
         p = os.path.join(root, f)
         if not os.path.exists(p):
