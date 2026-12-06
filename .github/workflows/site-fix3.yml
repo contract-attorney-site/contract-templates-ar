@@ -1,0 +1,44 @@
+name: site-fix3
+on:
+  push:
+    paths:
+      - '.github/workflows/site-fix3.yml'
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: approved governing law wording
+        run: |
+          python3 - <<'PY'
+          import os, re
+          NEW = 'يخضع هذا العقد وتفسيره وتنفيذه لأحكام الأنظمة المعمول بها في دولة .................، وتختص محاكم دولة ................. وحدها بالنظر في أي نزاع ينشأ عن هذا العقد أو يتصل بتفسيره أو تنفيذه.'
+          pats = [
+            (r'يخضع هذا العقد وتفسيره لأحكام القانون المعمول به في بلد إقامة الطرفين[^<.]*\.', NEW),
+            (r'يخضع هذا العقد[^<]{0,400}?بلد إقامة الطرفين[^<]{0,200}?\.', NEW),
+            (r'بلد إقامة الطرفين', 'دولة .................'),
+          ]
+          n = 0
+          for dp, _, fs in os.walk('.'):
+            if '.git' in dp:
+              continue
+            for f in fs:
+              if not f.endswith('.html'):
+                continue
+              p = os.path.join(dp, f)
+              s = open(p, encoding='utf-8', errors='surrogateescape').read()
+              o = s
+              for pat, rep in pats:
+                s = re.sub(pat, rep, s, flags=re.S)
+              if s != o:
+                open(p, 'w', encoding='utf-8', errors='surrogateescape').write(s)
+                n += 1
+          print('changed', n)
+          PY
+          git config user.name "site-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "البند المعتمد للقانون الحاكم في كل القوالب"
+          git push
