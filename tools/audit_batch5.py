@@ -7,6 +7,28 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 W = '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}'
 PHONE = re.compile(r'(?:\+?20|0)?1[0125]\d{8}')
 
+# أي تسمية لطرفين = الطرفين معرّفين. القاعدة القديمة (النص الحرفي «الطرف الأول/الثاني») كانت بتغلط.
+PAIRS = [
+    ('الطرف الأول', 'الطرف الثاني'), ('الطرف الاول', 'الطرف الثانى'),
+    ('الطرف أ', 'الطرف ب'), ('الطرف ١', 'الطرف ٢'),
+    ('الشركة', 'الموظف'), ('صاحب العمل', 'العامل'), ('صاحب العمل', 'المقاول'),
+    ('البائع', 'المشتري'), ('المؤجر', 'المستأجر'), ('المالك', 'المستأجر'),
+    ('المورد', 'العميل'), ('المورد', 'المشتري'), ('مقدم الخدمة', 'العميل'),
+    ('الأستاذ', 'التلميذ'), ('المعلم', 'الطالب'), ('الطرفان', 'الطرفان'),
+    ('الطرف الأول', 'الطرف الثاني'),
+]
+SINGLE = re.compile(r'^(طلب|إقرار|اقرار|كشف|محضر|توكيل|إشعار|اشعار|شهادة|مذكرة|خطاب|نموذج طلب|فاتورة)')
+
+
+def parties_defined(text):
+    t = text.replace('أ', 'ا').replace('إ', 'ا').replace('ى', 'ي')
+    for a, b in PAIRS:
+        aa = a.replace('أ', 'ا').replace('إ', 'ا').replace('ى', 'ي')
+        bb = b.replace('أ', 'ا').replace('إ', 'ا').replace('ى', 'ي')
+        if aa in t and bb in t:
+            return True
+    return False
+
 def info(path):
     d = {'size': os.path.getsize(path)}
     with zipfile.ZipFile(path) as z:
@@ -21,7 +43,7 @@ def info(path):
         text = ''.join(re.findall(r'<w:t[^>]*>([^<]*)</w:t>', xml))
         d['chars'] = len(text)
         d['phone'] = bool(PHONE.search(text.replace(' ', '')))
-        d['has_name'] = ('الطرف الأول' in text) and ('الطرف الثاني' in text)
+        d['has_name'] = parties_defined(text)
         d['has_date'] = ('التاريخ' in text) or ('تاريخ التحرير' in text)
         d['has_sig'] = 'التوقيع' in text
         try:
