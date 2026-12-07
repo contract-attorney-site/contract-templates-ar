@@ -3,7 +3,7 @@
 """Free-note line: no inline colour, colour comes from CSS only (cream on navy)."""
 import re
 PAGES=['legal-fees-contract.html','property-sale-contract.html','agency-contract.html','partnership-contract.html']
-STYLE='<style id="paynote-color">.paynote{color:#F3E3B0!important}</style>'
+STYLE='<style id="paynote-color">.paynote{color:#6B5228}</style>'
 n=0
 for p in PAGES:
     s=open(p,encoding='utf-8').read(); o=s
@@ -16,7 +16,9 @@ for p in PAGES:
     s=re.sub(r'<p class="paynote"[^>]*>', clean, s)
     # 2) replace the old media block, ensure the CSS rule exists once
     s=re.sub(r'<style id="paynote-mobile">.*?</style>', '', s, flags=re.S)
-    if 'id="paynote-color"' not in s:
+    if 'id="paynote-color"' in s:
+        s=re.sub(r'<style id="paynote-color">.*?</style>', STYLE, s, flags=re.S)
+    else:
         s=s.replace('</body>', STYLE+'</body>', 1)
     if s!=o:
         open(p,'w',encoding='utf-8').write(s); n+=1

@@ -113,6 +113,17 @@ try:
 except Exception as e:
     print('WARN og checks skipped:', e)
 
+# كل رابط في الـsitemap لازم يفتح صفحة حقيقية مش noindex
+if os.path.exists('sitemap.xml'):
+    _sm=open('sitemap.xml',encoding='utf-8').read()
+    for _loc in re.findall(r'<loc>([^<]+)</loc>', _sm):
+        _path=_loc.replace('https://arabiccontracts.com/','')
+        if _path=='' or _path.endswith('/'): _path=_path+'index.html'
+        if not os.path.exists(_path):
+            bad('sitemap url has no page: %s'%_loc); continue
+        if 'noindex' in open(_path,encoding='utf-8',errors='ignore').read():
+            bad('sitemap url is noindex: %s'%_loc)
+
 # كل بلوك ld+json لازم يتحل، وكل Product لازم يكون فيه offers (المتجر مجاني)
 for _p in sorted(glob.glob('*.html')):
     _s=open(_p,encoding='utf-8',errors='ignore').read()
