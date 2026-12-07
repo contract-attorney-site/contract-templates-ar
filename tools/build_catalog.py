@@ -10,8 +10,8 @@ import glob, os, re, json
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-AGREEMENTS = {'nda-mutual', 'partnership-contract', 'mutual-termination-agreement'}
-CONTRACTS = {'agency-contract', 'cleaning-services-contract', 'commercial-lease', 'free-work',
+AGREEMENTS = {'nda-mutual', 'mutual-termination-agreement'}
+CONTRACTS = {'partnership-contract','agency-contract', 'cleaning-services-contract', 'commercial-lease', 'free-work',
              'full-time', 'legal-fees-contract', 'marketing-services', 'property-sale-contract',
              'residential-lease', 'social-media-management'}
 FORMS = {'experience-certificate', 'salary-certificate', 'clearance-certificate', 'custody-receipt',
@@ -73,7 +73,7 @@ def inventory():
 
 
 def card(c):
-    if c['cover']:
+    if False and c['cover']:
         thumb = ('<a class="thumb" href="%s.html"><img src="%s" alt="غلاف %s" width="910" height="1286" loading="lazy"></a>'
                  % (c['slug'], c['cover'], c['name']))
     else:
@@ -90,10 +90,7 @@ def card(c):
             % (c['slug'], c['cat'], c['name'], s_attr, thumb, c['name'], c['desc'], c['docx'], c['name_file'], c['slug']))
 
 
-TILE_CSS = """<style id="cat-tile-css">.thumb.tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:linear-gradient(160deg,#0a234c,#16233c);color:#fff;text-align:center;padding:16px;text-decoration:none}
-.thumb.tile .tcat{font-size:12px;font-weight:700;color:#d8b877;letter-spacing:.4px}
-.thumb.tile b{font-size:15px;line-height:1.55;font-weight:800;color:#fff}
-.thumb.tile .tword{font-size:11px;color:#b9c4d6}
+TILE_CSS = """<style id="cat-tile-css">.thumb.tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;overflow:hidden;padding:12px;text-align:center;text-decoration:none;background:linear-gradient(160deg,#0a234c,#16233c)}.thumb.tile .tcat{font-size:11px;font-weight:700;color:#d8b877;letter-spacing:.3px;line-height:1.2}.thumb.tile b{font-size:13.5px;line-height:1.45;font-weight:800;color:#fff;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin:0}.thumb.tile .tword{font-size:10px;color:#b9c4d6;line-height:1.2}.card .thumb{height:190px!important;aspect-ratio:auto!important;overflow:hidden;display:flex}.card .thumb img{width:100%;height:100%;object-fit:cover;display:block}.card .thumb.tile{aspect-ratio:910/1286}
 .card .cd{min-height:3.1em}#grid:not(.lists){display:grid!important;gap:18px!important;align-items:stretch;grid-template-columns:repeat(3,minmax(0,1fr))!important}@media(max-width:1000px){#grid:not(.lists){grid-template-columns:repeat(2,minmax(0,1fr))!important}}@media(max-width:700px){#grid:not(.lists){grid-template-columns:minmax(0,1fr)!important}}</style>"""
 
 ENGINE = """<script id="cat-engine">(function(){
