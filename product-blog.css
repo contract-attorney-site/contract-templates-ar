@@ -296,3 +296,9 @@ footer a:hover{color:#fff}
 /* ad slots: hidden until an ad unit is placed inside */
 .ad-slot{display:none;margin:1.6rem auto;max-width:728px;text-align:center}
 .ad-slot.active{display:block}
+
+/* menu button injected by script: never render as an empty light box */
+.menu-btn{background:transparent!important;border:0!important;box-shadow:none!important;color:#fff!important;padding:2px;cursor:pointer}
+.menu-btn svg{stroke:currentColor!important;fill:none!important}
+.menu-btn svg path,.menu-btn svg line{stroke:currentColor!important}
+@media (min-width:641px){.menu-btn{display:none!important}}
