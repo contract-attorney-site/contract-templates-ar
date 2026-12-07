@@ -3,7 +3,7 @@
 """إخفاء الصفحات الناقصة: شيل كروتها من الكتالوج والرئيسية، وشيلها من الـsitemap، وحط noindex عليها."""
 import os, re
 
-KEEP = ('social-media-management.html', 'full-time.html', 'free-work.html', 'nda-mutual.html', 'marketing-services.html')
+KEEP = ('social-media-management.html', 'full-time.html', 'free-work.html', 'nda-mutual.html', 'marketing-services.html', 'residential-lease.html')
 log = []
 
 def main():
