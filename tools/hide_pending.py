@@ -3,7 +3,7 @@
 """إخفاء الصفحات الناقصة: شيل كروتها من الكتالوج والرئيسية، وشيلها من الـsitemap، وحط noindex عليها."""
 import os, re
 
-KEEP = 'social-media-management.html'
+KEEP = ('social-media-management.html', 'full-time.html', 'free-work.html')
 log = []
 
 def main():
@@ -15,9 +15,9 @@ def main():
             continue
         c = open(p, encoding='utf-8').read()
         cards = re.findall(r'<article class="card[^"]*"[^>]*>.*?</article>', c, flags=re.S)
-        keep = [x for x in cards if KEEP in x]
-        drop = [x for x in cards if KEEP not in x]
-        if len(keep) != 1:
+        keep = [x for x in cards if any(k in x for k in KEEP)]
+        drop = [x for x in cards if not any(k in x for k in KEEP)]
+        if len(keep) < 1:
             log.append('%s: kept=%d skip' % (name, len(keep)))
             continue
         for card in drop:
