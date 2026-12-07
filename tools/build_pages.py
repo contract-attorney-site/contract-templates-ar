@@ -14,6 +14,9 @@ FILES = os.path.join(ROOT, 'files')
 NOTE = 'النسخ ممنوع. لتحميل النموذج استخدم زرار التحميل.'
 
 CSS = ('<style id="contract-fulltext-css">'
+ '.ft-hint{display:block;font-size:12.5px;color:#6b7280;margin:10px 0 6px;line-height:1.7}'
+ '.ft-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0 14px}'
+ '.ft-scroll .ft-table{margin:0;min-width:720px;table-layout:auto;word-break:normal;overflow-wrap:normal}'
  '#contract-fulltext{background:#fff;border:1px solid #e2ddd3;border-radius:12px;'
  'padding:22px 20px;margin:26px auto;max-width:75ch;text-align:right;'
  '-webkit-user-select:none;-moz-user-select:none;user-select:none;line-height:2}'
@@ -79,7 +82,12 @@ def block(d):
             else:
                 out.append('<div class="art"><h3>%s</h3></div>' % H.escape(b['h']))
         elif 'table' in b:
-            out.append(table_html(b['table']))
+            _t = table_html(b['table'])
+            _cols = len([c for c in b['table'][0]]) if b['table'] else 0
+            if _cols >= 4:
+                out.append('<p class="ft-hint">اسحب الجدول أفقيًا لعرض بقية الأعمدة</p><div class="ft-scroll">' + _t + '</div>')
+            else:
+                out.append(_t)
         elif 'p' in b:
             out.append('<p>%s</p>' % H.escape(b['p']))
     out.append('</div>')
