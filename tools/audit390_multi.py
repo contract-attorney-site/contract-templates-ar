@@ -9,13 +9,14 @@ BATCH = int(sys.argv[1]) if len(sys.argv) > 1 else 30
 
 
 def wrap(files):
-    frames = ''.join('<iframe src="%s"></iframe>' % f for f in files)
     return """<!doctype html><html><head><meta charset="utf-8"><style>iframe{width:390px;height:900px;border:0}</style></head>
-<body>%s<pre id="out"></pre><script>
+<body><div id="host"></div><pre id="out"></pre><script>
 var files=%s, i=0, res={};
 function next(){
   if(i>=files.length){document.getElementById('out').textContent=JSON.stringify(res);return;}
-  var f=document.querySelectorAll('iframe')[i], name=files[i];
+  var name=files[i];
+  var f=document.createElement('iframe'); f.width=390; f.height=900;
+  document.getElementById('host').appendChild(f);
   f.addEventListener('load', function(){
     try{
       var d=f.contentDocument, w=390, over=[];
@@ -37,11 +38,12 @@ function next(){
       }
       res[name]={overflow:over.slice(0,5), overflow_n:over.length, min_font:minf, col1_pct:col};
     }catch(err){res[name]={error:String(err).slice(0,60)};}
-    i++; next();
+    i++; setTimeout(next, 30);
   });
+  f.src=name;
 }
 next();
-</script></body></html>""" % (frames, json.dumps(files))
+</script></body></html>""" % (json.dumps(files),)
 
 
 def main():
