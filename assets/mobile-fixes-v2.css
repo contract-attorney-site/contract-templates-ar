@@ -386,3 +386,9 @@ pre,code{overflow-x:auto;max-width:100%}
 .shots .allpages{position:absolute!important;bottom:0!important;inset-inline-start:0!important;inset-inline-end:0!important;
   width:100%!important;justify-content:center!important;text-align:center!important;text-decoration:none;
   background:transparent!important;border:0!important}
+
+/* contrast pass (measured on rendered pixels): lang switch, nav links, footer rights, preview zoom */
+.langsw-cur{color:#F3E3B0!important}
+header.top .nav a,.bar .nav a,.nav a{color:#12263A!important}
+.rights{color:#6B5228!important}
+.shots .allpages{background:#F6F2EA!important;color:#0B1526!important;border-top:1px solid #D8B95C!important}
