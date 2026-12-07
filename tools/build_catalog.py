@@ -67,16 +67,18 @@ def inventory():
         name = re.sub(r'^نموذج\s*', '', t.group(1)).strip() if t else slug
         name = re.sub(r'\s+Word.*$', '', name).strip()
         cover = sorted(glob.glob(os.path.join(ROOT, 'assets', 'preview', slug + '-cover*')))
+        pv = os.path.join(ROOT, 'assets', 'preview', slug + '.png')
         out.append(dict(slug=slug, name=name, docx=docx[0], name_file=name,
+                        preview=('assets/preview/%s.png' % slug) if os.path.exists(pv) else '',
                         cover=os.path.relpath(cover[0], ROOT).replace(os.sep, '/') if cover else '',
                         desc=one_line(slug, s), cat=category(slug)))
     return out
 
 
 def card(c):
-    if False and c['cover']:
-        thumb = ('<a class="thumb" href="%s.html"><img src="%s" alt="غلاف %s" width="910" height="1286" loading="lazy"></a>'
-                 % (c['slug'], c['cover'], c['name']))
+    if c.get('preview'):
+        thumb = ('<a class="thumb" href="%s.html"><img src="%s" alt="معاينة %s" width="390" height="844" loading="lazy" decoding="async"></a>'
+                 % (c['slug'], c['preview'], c['name']))
     else:
         thumb = ('<a class="thumb tile" href="%s.html" style="background:linear-gradient(160deg,#0a234c,#16233c)">'
                  '<span class="tcat" style="color:#d8b877">%s</span>'
