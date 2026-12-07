@@ -198,10 +198,17 @@ def main():
         d = json.load(open(os.path.join(SRC, f), encoding='utf-8'))
         docx_path = os.path.join(FILES, slug + '.docx')
         _json_total = d.get('total_pages')
-        build_docx(os.path.join(SRC, f), docx_path, total_pages=_json_total)
-        _pg = _measure_pages(docx_path)
-        if _pg:
-            build_docx(os.path.join(SRC, f), docx_path, total_pages=_pg - 1)
+        if _json_total:
+            build_docx(os.path.join(SRC, f), docx_path, total_pages=_json_total)
+        else:
+            build_docx(os.path.join(SRC, f), docx_path)
+            _pg = _measure_pages(docx_path)
+            if _pg:
+                build_docx(os.path.join(SRC, f), docx_path, total_pages=_pg - 1)
+        _fv = d.get('file_version')
+        if _fv:
+            import shutil as _sh
+            _sh.copyfile(docx_path, os.path.join(FILES, '%s-%s.docx' % (slug, _fv)))
         import hashlib
         digest = hashlib.sha256(open(docx_path, 'rb').read()).hexdigest()
         page = os.path.join(ROOT, slug + '.html')

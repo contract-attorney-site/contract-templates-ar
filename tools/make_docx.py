@@ -231,6 +231,21 @@ def heading(doc, text, size=14):
     bottom_gold_border(p)
     return p
 
+
+def _deterministic_zip(path):
+    """Rewrite the .docx zip with fixed timestamps and a stable entry order so the bytes are reproducible."""
+    import zipfile, shutil
+    tmp = path + '.tmpzip'
+    with zipfile.ZipFile(path, 'r') as zin:
+        names = sorted(zin.namelist())
+        with zipfile.ZipFile(tmp, 'w', zipfile.ZIP_DEFLATED) as zout:
+            for n in names:
+                zi = zipfile.ZipInfo(n, date_time=(1980, 1, 1, 0, 0, 0))
+                zi.compress_type = zipfile.ZIP_DEFLATED
+                zi.external_attr = 0o600 << 16
+                zout.writestr(zi, zin.read(n))
+    shutil.move(tmp, path)
+
 def build(src, out, total_pages=None):
     d = json.load(open(src, encoding='utf-8'))
     slug = os.path.splitext(os.path.basename(src))[0]
@@ -325,3 +340,5 @@ def build(src, out, total_pages=None):
 
 if __name__ == '__main__':
     build(sys.argv[1], sys.argv[2])
+    _deterministic_zip(out)
+
