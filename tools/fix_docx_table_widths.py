@@ -51,16 +51,19 @@ def fix(path, dry=False):
         tblPr = tbl.find(qn('w:tblPr'))
         if tblPr is None:
             continue
-        tblW = tblPr.find(qn('w:tblW'))
-        if tblW is not None and tblW.get(qn('w:type')) == 'dxa':
-            tw_tbl = max(tw_tbl, int(tblW.get(qn('w:w')) or 0))
+        all_w = tblPr.findall(qn('w:tblW'))
+        for w in all_w:
+            if w.get(qn('w:type')) == 'dxa':
+                tw_tbl = max(tw_tbl, int(w.get(qn('w:w')) or 0))
         if tw_tbl <= limit:
             continue
-        if tblW is None:
-            tblW = tblPr.makeelement(qn('w:tblW'), {})
-            tblPr.insert(0, tblW)
-        tblW.set(qn('w:type'), 'pct')
-        tblW.set(qn('w:w'), '5000')
+        if not all_w:
+            w = tblPr.makeelement(qn('w:tblW'), {})
+            tblPr.insert(0, w)
+            all_w = [w]
+        for w in all_w:
+            w.set(qn('w:type'), 'pct')
+            w.set(qn('w:w'), '5000')
         changed += 1
     # استثناءات خصائص الجدول داخل الصفوف (w:tblPrEx) — بتفرض عرض أوسع من النص
     for ex in d.element.body.iter(qn('w:tblPrEx')):
