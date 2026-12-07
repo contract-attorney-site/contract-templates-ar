@@ -419,3 +419,36 @@ footer,footer p,footer .wrap{min-width:0!important;max-width:100%!important}
 footer a[href^="mailto:"],footer a[href*="email-protection"],footer span.__cf_email__{white-space:normal!important;overflow-wrap:anywhere!important;word-break:break-word!important;display:inline!important;max-width:100%!important}
 /* شارة الكارت: بلا أوفر فلو */
 .card .tag{position:static!important;max-width:100%!important;box-sizing:border-box;white-space:normal!important}
+
+/* ===== الطباعة: العقد يتطبع كامل على ورق ===== */
+@media print{
+  header,.sticky-bar,#lb,.lightbox,.share,.ad-slot,footer,
+  .dlwrap,.note,.cta-row,.preview,.shots,.chips,.filters,.search,
+  .menu-btn,#mnav,.trust-line,.steps,.wafloat,.totop,.revs,.offer,
+  .sortbar,.related,.recent,.fav,.favonly,.skip,.fulltext-h,
+  .share,.seo-more,.preview-col,.paynote,.ft-hint,.steps,.card,details,
+  #review-proof,.note,h1,.lead,.intro,.hero,.crumbs,
+  section:not(:has(#contract-fulltext)){display:none!important}
+  html,body{background:#fff!important;background-image:none!important;color:#000!important;display:block!important}
+  body{display:block!important;padding:0!important;margin:0!important}
+  main.wrap,main{max-width:none!important;margin:0!important;padding:0!important;width:auto!important}
+  #contract-fulltext{background:#fff!important;border:0!important;border-radius:0!important;
+    padding:0!important;margin:0!important;max-width:none!important;
+    font-size:10.5pt!important;line-height:1.62!important;color:#000!important;
+    -webkit-user-select:auto!important;user-select:auto!important}
+  #contract-fulltext h2{font-size:17pt;margin:0 0 8pt}
+  #contract-fulltext h3{font-size:12.5pt;margin:10pt 0 4pt;break-after:avoid;page-break-after:avoid}
+  #contract-fulltext p,#contract-fulltext li{orphans:3;widows:3}
+  #contract-fulltext table{width:100%!important;border-collapse:collapse!important;
+    page-break-inside:auto;break-inside:auto;font-size:9.5pt!important}
+  #contract-fulltext thead{display:table-header-group}
+  #contract-fulltext tr{page-break-inside:avoid;break-inside:avoid}
+  #contract-fulltext th,#contract-fulltext td{border:1px solid #999!important;padding:3pt 4pt!important;background:#fff!important}
+  #contract-fulltext th{background:#f2f2f2!important}
+  a{color:#000!important;text-decoration:none!important}
+  a[href]:after{content:""!important}
+  img{max-width:100%!important;page-break-inside:avoid}
+  @page{margin:16mm 12mm}
+}
+
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
