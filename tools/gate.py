@@ -18,9 +18,10 @@ PAGES = [
     ('partnership-contract.html', 'partnership-contract'),
 ]
 CHROME = os.environ.get('CHROME_BIN') or 'google-chrome-stable'
+WIDTH = int(sys.argv[1]) if len(sys.argv) > 1 else 390
 
 WRAP = """<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0}iframe{border:0;display:block}</style></head>
-<body><iframe id="f" src="%s" style="width:390px;height:900px"></iframe>
+<body><iframe id="f" src="%s" style="width:%dpx;height:900px"></iframe>
 <script>setTimeout(function(){var f=document.getElementById('f'),d=f.contentDocument;
 var as=[].slice.call(d.querySelectorAll('a[href^="/files/"]')),bw=0,bh=0,bg='',href='';
 as.forEach(function(a){var r=a.getBoundingClientRect(),s=getComputedStyle(a);
@@ -52,7 +53,7 @@ def serve(root):
 
 def measure(root, page, port):
     wrap = os.path.join(root, '.gate-frame.html')
-    open(wrap, 'w', encoding='utf-8').write(WRAP % page)
+    open(wrap, 'w', encoding='utf-8').write(WRAP % (page, WIDTH))
     try:
         out = subprocess.run([CHROME, '--headless=new', '--no-sandbox', '--disable-gpu',
                               '--hide-scrollbars', '--user-data-dir=/tmp/gateprof',
@@ -88,7 +89,7 @@ def main():
             file_ok = bool(fname) and os.path.exists(os.path.join(root, 'files', fname))
             bg = (r['bg'] or '').replace(' ', '')
             bg_ok = bg not in ('', 'transparent', 'rgba(0,0,0,0)')
-            ok = r['n'] >= 1 and r['w'] >= 150 and r['h'] >= 40 and bg_ok and file_ok and r['sw'] <= 390
+            ok = r['n'] >= 1 and r['w'] >= 150 and r['h'] >= 40 and bg_ok and file_ok and r['sw'] <= WIDTH
             note = 'OK'
             if not ok:
                 fails.append(page)
@@ -101,15 +102,16 @@ def main():
                     note += ' transparent bg'
                 if not file_ok:
                     note += ' file missing (%s)' % (fname or 'no href')
-                if r['sw'] > 390:
+                if r['sw'] > WIDTH:
                     note += ' overflow=%d' % r['sw']
             rows.append((page, str(r['n']), '%dx%d' % (r['w'], r['h']), bg or '-', note))
     finally:
         httpd.shutdown()
+    print('width %d' % WIDTH)
     print('%-30s %-6s %-9s %-18s %s' % ('page', 'links', 'button', 'background', 'result'))
     for row in rows:
         print('%-30s %-6s %-9s %-18s %s' % row)
-    print(('GATE FAIL: ' + ', '.join(fails)) if fails else 'GATE OK: 8/8')
+    print(('GATE FAIL: ' + ', '.join(fails)) if fails else 'GATE OK: 8/8 @%dpx' % WIDTH)
     return 1 if fails else 0
 
 
