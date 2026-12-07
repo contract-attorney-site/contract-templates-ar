@@ -168,3 +168,7 @@ body>p[style]{color:var(--meta);margin:0!important;padding:16px;background:var(-
 #grid.lists .lg ul .card .cd{font-size:.8rem!important;line-height:1.6!important}
 #grid.lists .lg ul .card .row{grid-template-columns:1fr!important;gap:6px!important;padding:0!important}
 #grid.lists .lg ul .card .row .cta,#grid.lists .lg ul .card .row .dlink,#grid.lists .lg ul .card .row .btn{min-width:0!important;font-size:.78rem!important;padding:8px 6px!important;white-space:normal!important;text-align:center!important;line-height:1.35!important}
+
+/* ===== تباين: نص زر التحميل كحلي على الذهبي، وروابط الهيرو فاتحة ===== */
+#grid .card .row .cta,#grid.lists .lg ul .card .row .cta{color:#12263A!important}
+.hero2 p a,.hero p a{color:#F3E3B0!important}
