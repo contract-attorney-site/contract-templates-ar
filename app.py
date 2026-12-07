@@ -26,7 +26,7 @@ import time
 import urllib.request
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-SRC = os.path.join(ROOT, "src")
+SRC = os.path.join(ROOT, "files") if os.path.isdir(os.path.join(ROOT, "files")) else os.path.join(ROOT, "src")  # المصادر في files/ الأول، وبعدين src/
 BUILD = os.path.join(ROOT, "build")
 TPL = os.path.join(ROOT, "templates")
 SHELL = os.path.join(TPL, "shell.html")
@@ -289,7 +289,7 @@ def gen(only=None, quiet=False):
             "{{ALT}}": esc("معاينة %s" % title),
             "{{CLAUSES}}": clauses,
             "{{BODY}}": r["body"],
-            "{{N_ITEMS}}": str(r["items"]),
+            "{{N_ITEMS}}": str(r["items"] or len([x for x in os.listdir(SRC) if x.endswith(".docx")])),
             "{{N_SECTIONS}}": str(len(heads)),
         }.items():
             page = page.replace(k, v)
