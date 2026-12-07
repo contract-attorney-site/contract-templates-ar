@@ -1,39 +1,72 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""إعادة توليد صور المشاركة (og) من المولّد الواحد — بلا أي سعر."""
-import os, re, sys, json
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from make_og import build
+"""يبني صورة og لكل صفحة عندها og:image، بورقة من معاينة الصفحة نفسها أو أقرب مستند."""
+import os, re, glob, json, sys, importlib.util
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+spec = importlib.util.spec_from_file_location('og', os.path.join(HERE, 'make_og.py'))
+og = importlib.util.module_from_spec(spec); spec.loader.exec_module(og)
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+FALL = {
+ 'nda': 'nda-mutual', 'mutual-nda-agreement': 'nda-mutual', 'mulhaq': 'nda-mutual',
+ 'mou': 'partnership-contract', 'partner': 'partnership-contract',
+ 'tpl-digital-marketing': 'social-media-management',
+ 'custom-contract': 'legal-fees-contract', 'custom-contract-order': 'legal-fees-contract',
+ 'custom-contract-received': 'legal-fees-contract', 'index': 'legal-fees-contract',
+ 'catalog': 'legal-fees-contract', 'sale': 'legal-fees-contract',
+ 'commission': 'legal-fees-contract', 'not-fit': 'legal-fees-contract', '404': 'legal-fees-contract',
+ 'services': 'legal-services-contract', 'freelance': 'legal-services-contract',
+ 'rent': 'residential-lease', 'broker': 'brokerage-contract',
+}
 
-def page_title(src):
-    m = re.search(r'<meta\s+property="og:title"\s+content="([^"]*)"', src)
-    if not m:
-        m = re.search(r'<title>(.*?)</title>', src, re.S)
-    t = (m.group(1) if m else '').strip()
-    t = re.sub(r'\s*[|—]\s*(عقود عربية|محامي عقود).*$', '', t)
-    return t.strip()
+def own_preview(base, en=False):
+    pre = 'en-' if en else ''
+    for v in ('v4', 'v3', 'v2', 'v1'):
+        g = sorted(glob.glob(os.path.join(ROOT, 'assets/preview/%s%s-page1-%s*.webp' % (pre, base, v))))
+        if g:
+            return g[0]
+    return None
 
-def main(slugs):
-    done, skipped, failed = [], [], []
-    files = [s + '.html' for s in slugs] if slugs else [f for f in os.listdir(ROOT) if f.endswith('.html')]
-    for f in files:
-        src = open(os.path.join(ROOT, f), encoding='utf-8', errors='ignore').read()
-        m = re.search(r'<meta\s+property="og:image"\s+content="https://arabiccontracts\.com/([^"]+)"', src)
+def main(pages=None):
+    cat = {}
+    p = '/tmp/cat.json'
+    if os.path.exists(p):
+        cat = json.load(open(p))
+    done, failed, fallback, noprev = [], [], [], []
+    files = pages or sorted(glob.glob(os.path.join(ROOT, '*.html')))
+    for page in files:
+        page = page if os.path.isabs(page) else os.path.join(ROOT, page)
+        base = os.path.basename(page)[:-5]
+        t = open(page, encoding='utf-8').read()
+        m = re.search(r'og:image["\'][^>]*?content=["\']([^"\']+)', t)
         if not m:
-            skipped.append((f, 'مفيش og:image')); continue
-        rel = m.group(1)
-        if not rel.lower().endswith(('.jpg', '.jpeg', '.png')):
-            skipped.append((f, 'صورة مش محلية')); continue
-        out = os.path.join(ROOT, rel)
-        os.makedirs(os.path.dirname(out), exist_ok=True)
+            continue
+        url = m.group(1); out = os.path.join(ROOT, url.replace('https://arabiccontracts.com/', ''))
+        title = re.search(r'<title>([^<]+)', t).group(1)
+        pv = own_preview(base); fb = False
+        if pv is None and base in FALL:
+            pv = own_preview(FALL[base]); fb = pv is not None
+        if pv is None:
+            c = cat.get(base)
+            if c:
+                for s, cc in cat.items():
+                    if cc == c and s != base:
+                        p2 = own_preview(s)
+                        if p2:
+                            pv, fb = p2, True; break
+        if pv is None:
+            noprev.append(base)
         try:
-            build(out, page_title(src) or f.replace('.html', ''))
-            done.append((f, rel))
+            info = og.build(out, title, preview=pv)
+            done.append(base)
+            if fb:
+                fallback.append({'page': base, 'used': os.path.basename(pv)})
         except Exception as e:
-            failed.append((f, str(e)[:100]))
-    print(json.dumps({'generated': len(done), 'skipped': len(skipped), 'skipped_sample': skipped[:10], 'failed': failed[:10]}, ensure_ascii=False, indent=1))
+            failed.append({'page': base, 'error': str(e)[:160]})
+    res = {'generated': len(done), 'failed': len(failed), 'failed_list': failed,
+           'fallback': len(fallback), 'fallback_list': fallback, 'no_preview': noprev}
+    print(json.dumps(res, ensure_ascii=False, indent=1))
+    return res
 
 if __name__ == '__main__':
-    main(sys.argv[1:])
+    main(sys.argv[1:] or None)

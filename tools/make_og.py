@@ -1,7 +1,12 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """One generator for every share image: 1200x630, navy/gold identity, no prices.
-The frame holds a real first-page preview of the document (paper inside a frame)."""
+Rules enforced in code:
+  - every text line keeps a 60px safe margin from all four edges
+  - a long title wraps to two lines instead of shrinking below 32px
+  - after drawing, each line's bounding box is measured and the image is rejected if it leaves the margin
+  - the frame holds a real first-page preview of the document
+"""
 import os, sys, re as _re
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
@@ -9,6 +14,8 @@ F = '/usr/share/fonts/truetype/noto/NotoNaskhArabic-Bold.ttf'
 FEN = '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
 NAVY = (18, 38, 58); GOLD = (216, 185, 92); WHITE = (255, 255, 255)
 W, H = 1200, 630
+MARGIN = 60
+MIN_TITLE = 32
 HERE = os.path.dirname(os.path.abspath(__file__))
 FRAME = os.path.join(HERE, '..', 'assets', 'preview', 'og-frame.png')
 
@@ -37,7 +44,6 @@ _NCACHE = {}
 
 
 def missing_glyphs(text, path=F, rtl=True):
-    """أي حرف مفيهوش شكل في الخط بيرندر مربع — نرجّعه بدل ما نطبع مربعات."""
     if path not in _NCACHE:
         _NCACHE[path] = _glyph_bytes('\ue123', path=path, rtl=rtl)
     nd = _NCACHE[path]
@@ -50,48 +56,87 @@ def missing_glyphs(text, path=F, rtl=True):
     return sorted(bad)
 
 
+def _wrap(text, font, maxw, d, rtl):
+    """تقسيم لسطرين بالكلمات، متوازن، مع الحفاظ على اتجاه النص."""
+    words = text.split()
+    if len(words) < 2:
+        return [text]
+    best = None
+    for i in range(1, len(words)):
+        a, b = ' '.join(words[:i]), ' '.join(words[i:])
+        wa = d.textlength(a, font=font, direction='rtl' if rtl else None)
+        wb = d.textlength(b, font=font, direction='rtl' if rtl else None)
+        if wa <= maxw and wb <= maxw:
+            sc = max(wa, wb)
+            if best is None or sc < best[0]:
+                best = (sc, [a, b])
+    return best[1] if best else [text]
+
+
+def _layout(text, d, maxw, fontpath, rtl, sizes, allow_two=True, floor=MIN_TITLE):
+    """أكبر حجم يدخل في سطر واحد، وإلا سطرين، وإلا خطأ."""
+    for s in sizes:
+        f = ImageFont.truetype(fontpath, s, layout_engine=ImageFont.Layout.RAQM)
+        w = d.textlength(text, font=f, direction='rtl' if rtl else None)
+        if w <= maxw:
+            return [text], f, s
+        if allow_two and s <= 46:
+            lines = _wrap(text, f, maxw, d, rtl)
+            if len(lines) == 2:
+                return lines, f, s
+    f = ImageFont.truetype(fontpath, floor, layout_engine=ImageFont.Layout.RAQM)
+    lines = _wrap(text, f, maxw, d, rtl)
+    if len(lines) == 2:
+        return lines, f, floor
+    raise ValueError('العنوان أطول من المساحة المسموحة حتى بسطرين: %s' % text)
+
+
+def _bbox(d, xy, txt, font, rtl, anchor='rm'):
+    x, y = xy
+    b = d.textbbox((x, y), txt, font=font, anchor=anchor, direction='rtl' if rtl else None)
+    return b
+
+
 def _paper(preview, box_w, box_h):
-    """صفحة الـWord مقصوصة جوّه الإطار، بهامش صغير وظل خفيف."""
     p = Image.open(preview).convert('RGB')
     sc = min(box_w / p.width, box_h / p.height)
-    p = p.resize((max(1, int(p.width * sc)), max(1, int(p.height * sc))), Image.LANCZOS)
-    return p
+    return p.resize((max(1, int(p.width * sc)), max(1, int(p.height * sc))), Image.LANCZOS)
 
 
 def build(out, title, tag=None, preview=None, lang='ar'):
+    rtl = (lang == 'ar')
     if lang == 'en':
-        font = FEN
+        fontpath = FEN
         tag = tag or 'Free editable Word template'
-        line3, line4 = 'Arabic Contracts', 'Free of charge'
+        line3 = 'Arabic Contracts  \u2022  Free of charge'; line3b = None
         title = _re.sub(r'\s*[|]\s*.*$', '', title).strip()
-        bad = missing_glyphs(title, path=font, rtl=False)
+        bad = missing_glyphs(title, path=fontpath, rtl=False)
         if bad:
             raise ValueError('missing glyphs: %s | %s' % (' '.join(bad), title))
     else:
-        font = F
+        fontpath = F
         tag = tag or 'نموذج وورد جاهز للتعديل'
-        line3, line4 = 'عقود عربية', 'مجاني بالكامل'
+        line3, line3b = 'عقود عربية', 'مجاني بالكامل'
         title = sanitize_title(title)
-        bad = missing_glyphs(title)
+        bad = missing_glyphs(title + ' ' + tag + ' ' + line3 + ' ' + (line3b or ''))
         if bad:
             raise ValueError('حروف مفيهاش شكل في الخط: %s | العنوان: %s' % (' '.join(bad), title))
 
     im = Image.new('RGB', (W, H), NAVY); d = ImageDraw.Draw(im)
     d.rectangle([0, 0, W, 8], fill=GOLD); d.rectangle([0, H - 8, W, H], fill=GOLD)
 
-    cover_right = 0
+    frame_right = MARGIN
     if os.path.exists(FRAME):
         ch = 520
         c = Image.open(FRAME).convert('RGB')
         cw = int(c.width * ch / c.height)
         c = c.resize((cw, ch), Image.LANCZOS)
-        fx, fy = 50, (H - ch) // 2
+        fx, fy = MARGIN, (H - ch) // 2
         im.paste(c, (fx, fy))
-        cover_right = fx + cw
+        frame_right = fx + cw
         if preview and os.path.exists(preview):
             inset = 16
-            bw, bh = cw - 2 * inset, ch - 2 * inset
-            p = _paper(preview, bw, bh)
+            p = _paper(preview, cw - 2 * inset, ch - 2 * inset)
             px = fx + (cw - p.width) // 2
             py = fy + (ch - p.height) // 2
             sh = Image.new('RGBA', (p.width + 16, p.height + 16), (0, 0, 0, 0))
@@ -101,43 +146,61 @@ def build(out, title, tag=None, preview=None, lang='ar'):
                      sh.split()[3].point(lambda v: int(v * 0.75)))
             im.paste(p, (px, py))
 
-    x_right = W - 70
+    x_right = W - MARGIN - 8          # 1132: 8px slack inside the 60px margin
+    x_left = max(MARGIN, frame_right + 40)
+    maxw = x_right - x_left
+    if maxw < 320:
+        raise ValueError('مساحة النص ضيقة: %dpx' % maxw)
 
-    def fit(txt, maxw, start):
-        s = start
-        while s > (30 if lang == 'en' else 38):
-            f = ImageFont.truetype(font, s, layout_engine=ImageFont.Layout.RAQM)
-            if d.textlength(txt, font=f, direction='rtl' if lang == 'ar' else None) <= maxw:
-                return f, s
-            s -= 2
-        mn = 30 if lang == 'en' else 38
-        return ImageFont.truetype(font, mn, layout_engine=ImageFont.Layout.RAQM), mn
+    sizes = list(range(74, 31, -2))
+    tlines, tf, ts = _layout(title, d, maxw, fontpath, rtl, sizes)
+    taglines, gf, gs = _layout(tag, d, maxw, fontpath, rtl, [40, 38, 36, 34, 32, 30, 28], floor=26)
 
-    maxw = (x_right - 60 - cover_right - 40) if cover_right else (x_right - 90)
-    kw1 = dict(anchor='rm', fill=WHITE)
-    if lang == 'ar':
-        kw1.update(direction='rtl', language='ar')
-    f1, s1 = fit(title, maxw, 74)
-    f2, s2 = fit(tag, maxw, 40)
-    d.text((x_right, 250), title, font=f1, **kw1)
-    kw2 = dict(anchor='rm', fill=GOLD)
-    if lang == 'ar':
-        kw2.update(direction='rtl', language='ar')
-    d.text((x_right, 340), tag, font=f2, **kw2)
-
-    f3 = ImageFont.truetype(font, 34, layout_engine=ImageFont.Layout.RAQM)
-    kw3 = dict(font=f3, anchor='rm', fill=(200, 205, 215))
-    if lang == 'ar':
-        kw3.update(direction='rtl', language='ar')
-    if lang == 'en':
-        d.text((x_right, 420), '%s  \u2022  %s' % (line3, line4), **kw3)
+    boxes = []
+    if len(tlines) == 1:
+        y0 = 250
+        d.text((x_right, y0), tlines[0], font=tf, fill=WHITE, anchor='rm',
+               direction='rtl' if rtl else None, language='ar' if rtl else None)
+        boxes.append(_bbox(d, (x_right, y0), tlines[0], tf, rtl))
     else:
-        d.text((x_right, 420), line3, **kw3)
+        y0 = 214; y1 = 214 + int(ts * 1.15)
+        for ln, yy in zip(tlines, (y0, y1)):
+            d.text((x_right, yy), ln, font=tf, fill=WHITE, anchor='rm',
+                   direction='rtl' if rtl else None, language='ar' if rtl else None)
+            boxes.append(_bbox(d, (x_right, yy), ln, tf, rtl))
+
+    ty = 352 if len(tlines) == 2 else 340
+    for ln in taglines:
+        d.text((x_right, ty), ln, font=gf, fill=GOLD, anchor='rm',
+               direction='rtl' if rtl else None, language='ar' if rtl else None)
+        boxes.append(_bbox(d, (x_right, ty), ln, gf, rtl))
+        ty += int(gs * 1.2)
+
+    f3 = ImageFont.truetype(fontpath, 32, layout_engine=ImageFont.Layout.RAQM)
+    full = line3 if line3b is None else line3 + '   ' + line3b
+    while d.textlength(full, font=f3, direction='rtl' if rtl else None) > maxw and f3.size > 22:
+        f3 = ImageFont.truetype(fontpath, f3.size - 2, layout_engine=ImageFont.Layout.RAQM)
+    ly = ty + 26
+    if line3b is None:
+        d.text((x_right, ly), line3, font=f3, fill=(200, 205, 215), anchor='rm',
+               direction='rtl' if rtl else None, language='ar' if rtl else None)
+        boxes.append(_bbox(d, (x_right, ly), line3, f3, rtl))
+    else:
+        d.text((x_right, ly), line3, font=f3, fill=(200, 205, 215), anchor='rm',
+               direction='rtl', language='ar')
         w1 = d.textlength(line3, font=f3, direction='rtl')
-        d.ellipse([x_right - w1 - 20, 414, x_right - w1 - 8, 426], fill=GOLD)
-        d.text((x_right - w1 - 30, 420), line4, **kw3)
+        d.ellipse([x_right - w1 - 22, ly - 6, x_right - w1 - 10, ly + 6], fill=GOLD)
+        d.text((x_right - w1 - 32, ly), line3b, font=f3, fill=(200, 205, 215), anchor='rm',
+               direction='rtl', language='ar')
+        boxes.append(_bbox(d, (x_right, ly), line3, f3, rtl))
+        boxes.append(_bbox(d, (x_right - w1 - 32, ly), line3b, f3, rtl))
+
+    for b in boxes:
+        if b[0] < MARGIN or b[2] > W - MARGIN or b[1] < MARGIN or b[3] > H - MARGIN:
+            raise ValueError('نص خارج الهامش %dpx: %s | bbox=%s' % (MARGIN, title, b))
+
     im.save(out, 'JPEG', quality=90)
-    return s1, s2
+    return {'title_px': ts, 'tag_px': gs, 'title_lines': len(tlines)}
 
 
 if __name__ == '__main__':
