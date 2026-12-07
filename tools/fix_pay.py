@@ -77,6 +77,32 @@ def clean(s):
     s, k2 = re.subn(r'<span>\s*متوقف مؤقتًا\s*</span>', '<span>يُحمَّل من صفحة النموذج</span>', s)
     if k2:
         counts['paused'] = counts.get('paused', 0) + k2
+
+    # 9) section.buyhow «تعليمات الشراء»
+    s, k = re.subn(r'<section class="buyhow"[^>]*>\s*<h2>\s*تعليمات الشراء\s*</h2>.*?</section>\s*', '', s, flags=re.S)
+    if k:
+        counts['buyhow'] = counts.get('buyhow', 0) + k
+    # 10) خطوة الدفع من قائمة «طريقك إلى عقدك» + إعادة الترقيم
+    s, k = re.subn(r'<li><em>\d+</em><b>\s*(?:افتح صفحة النموذج)?\s*</b><span>[^<]*(?:بالبطاقة|PayPal|النموذج كامل على صفحته|النص كامل على صفحته)[^<]*</span></li>', '', s)
+    if k:
+        counts['path_step'] = counts.get('path_step', 0) + k
+    def renum(m):
+        body = m.group(0)
+        n = [0]
+        def one(mm):
+            n[0] += 1
+            return '<em>%d</em>' % n[0]
+        return re.sub(r'<em>\d+</em>', one, body)
+    s = re.sub(r'<div class="path">.*?</div>', renum, s, flags=re.S)
+    # 11) سطر «، بدون تسجيل حساب»
+    s, k = re.subn(r'<p class="paynote"([^>]*)>\s*،\s*بدون تسجيل حساب\s*</p>',
+                   r'<p class="paynote"\1>بدون تسجيل حساب</p>', s)
+    if k:
+        counts['paynote'] = counts.get('paynote', 0) + k
+    # 12) سكربت payhip
+    s, k = re.subn(r'<script[^>]*payhip[^>]*></script>\s*', '', s)
+    if k:
+        counts['payhip_js'] = counts.get('payhip_js', 0) + k
     return s, counts
 
 
