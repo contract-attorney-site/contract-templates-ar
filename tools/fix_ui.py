@@ -58,7 +58,6 @@ def fix_page(path):
               '</style>\n</head>')
         s = s.replace('</head>', st, 1)
     s = re.sub(r'\s*·\s*العقد\s*\d+\s*صفحات?', '', s)
-    s = re.sub(r',\s*"offers":\s*\{[^{}]*\}', '', s)
     s = re.sub(r'<meta property="product:currency"[^>]*>', '', s)
     s = s.replace('https://payhip.com/b/kO46l', URL)
     open(path, 'w', encoding='utf-8').write(s)

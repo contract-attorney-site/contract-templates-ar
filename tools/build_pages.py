@@ -68,9 +68,16 @@ def table_html(rows):
 
 def block(d):
     out = ['<div id="contract-fulltext" dir="rtl">', '<h2>%s</h2>' % H.escape(d['title'])]
+    n = 0
     for b in d.get('blocks', []):
         if 'h' in b:
-            out.append('<div class="art"><h3>%s</h3></div>' % H.escape(b['h']))
+            _h = str(b['h']).strip()
+            if _h.startswith('البند'):
+                n += 1
+                # المرساة لازم تتولد مع القسم، وإلا كل لينكات الفهرس بتضغط على لا شيء
+                out.append('<div class="art" id="ft-sec-%d"><h3>%s</h3></div>' % (n, H.escape(b['h'])))
+            else:
+                out.append('<div class="art"><h3>%s</h3></div>' % H.escape(b['h']))
         elif 'table' in b:
             out.append(table_html(b['table']))
         elif 'p' in b:
@@ -193,6 +200,86 @@ def refresh_copy(page_path, d, docx_path):
 
 
 
+TRUST_SVG = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 1.6 3.3-.2 1 3.2 2.6 2-1.4 3 .4 3.3-3.1 1.2L16 19.6l-3.2-.8-2.9 1.6-2.2-2.5-3.2-.9.4-3.3L2.6 11l2.6-2 1-3.2 3.3.2z" opacity=".18"/><path d="M10.6 15.4l-2.9-2.9 1.3-1.3 1.6 1.6 4.4-4.4 1.3 1.3z"/></svg>')
+TRUST_LINE = ('<p class="trust-line">' + TRUST_SVG +
+              'مُعدّ بمعايير صياغة عربية واضحة، ويمكن تعديله قبل الاستخدام.</p>')
+PAYNOTE = ('<p class="paynote" style="font-size:16px; font-weight:700; margin-top:12px">'
+           'مجانًا وبدون تسجيل حساب</p>')
+ASSURE = ('<p class="assure">يُسلَّم ملف Word من صفحة العقد، '
+          'والنماذج إرشادية وليست استشارة قانونية.</p>')
+
+
+def _dspan(s, i):
+    """span of the <div> starting at index i, nesting-aware"""
+    j = i; depth = 0
+    while True:
+        no = s.find('<div', j + 1); nc = s.find('</div>', j + 1)
+        if nc < 0:
+            return (i, len(s))
+        if no != -1 and no < nc:
+            depth += 1; j = no
+        else:
+            if depth == 0:
+                return (i, nc + 6)
+            depth -= 1; j = nc
+
+
+def ensure_hero(page_path):
+    """كل صفحة عقد لازم يبقى فيها هيرو بنفس بنية legal-fees:
+    hero > .wrap (h1 + lede + trust-line + paynote + assure) + .preview-col، والتحميل بعده."""
+    s = open(page_path, encoding='utf-8').read()
+    if 'class="hero"' in s:
+        return False
+    mh = re.search(r'<h1>.*?</h1>', s, flags=re.S)
+    if not mh:
+        return False
+    mp = re.search(r'<div class="preview-col">', s)
+    if not mp or mp.start() < mh.end():
+        return False
+    h1 = mh.group(0)
+    ml = re.search(r'<p class="(?:lede|lead)">.*?</p>', s[:mp.start()], flags=re.S)
+    lede = ml.group(0) if ml else ''
+    if lede:
+        lede = lede.replace('class="lead"', 'class="lede"', 1)
+    md = re.search(r'<div class="dlwrap"[^>]*>', s[:mp.start()])
+    dl = ''
+    if md:
+        a, b = _dspan(s, md.start())
+        dl = s[a:b]
+    pa, pb = _dspan(s, mp.start())
+    preview = s[pa:pb]
+    hero = ('<div class="hero">\n <div class="wrap">\n ' + h1 +
+            ('\n ' + lede if lede else '') + '\n ' + TRUST_LINE + '\n' + PAYNOTE +
+            '\n ' + ASSURE + '\n </div>\n ' + preview + '\n </div>')
+    head_end = pb
+    tail = s[head_end:]
+    new = s[:mh.start()] + hero + ('\n' + dl if dl else '') + tail
+    if new == s:
+        return False
+    open(page_path, 'w', encoding='utf-8').write(new)
+    return True
+
+
+def ensure_sitemap(slug):
+    """كل صفحة عقد لازم تبقى في sitemap.xml، وإلا جوجل مش هيعرفها."""
+    import datetime
+    p = os.path.join(ROOT, 'sitemap.xml')
+    if not os.path.exists(p):
+        return False
+    s = open(p, encoding='utf-8').read()
+    url = 'https://arabiccontracts.com/%s.html' % slug
+    if url in s:
+        return False
+    entry = ('<url><loc>%s</loc><lastmod>%s</lastmod></url>'
+             % (url, datetime.date.today().strftime('%Y-%m-%d')))
+    if '</urlset>' in s:
+        s = s.replace('</urlset>', entry + '</urlset>', 1)
+    else:
+        s = s + entry
+    open(p, 'w', encoding='utf-8').write(s)
+    return True
+
+
 ADS = ('<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js'
        '?client=ca-pub-7169278292124775" crossorigin="anonymous"></script>')
 
@@ -246,11 +333,15 @@ def main():
         page = os.path.join(ROOT, slug + '.html')
         if os.path.exists(page):
             inject(page, block(d))
+            if ensure_hero(page):
+                print('hero added', slug)
             if ensure_ads(page):
                 print('ads added', slug)
             strip_hash(page)
             a_, s_, p_ = refresh_copy(page, d, docx_path)
             print('copy', slug, 'articles', a_, 'sections', s_, 'pages', p_)
+            if ensure_sitemap(slug):
+                print('sitemap added', slug)
             print('page', slug)
         else:
             print('no page for', slug)

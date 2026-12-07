@@ -8,3 +8,7 @@
 }
 /* شيب اللغة العربية في الهيدر: خلفية كحلي عشان النص الفاتح يبان (1.17 → 12.9) */
 .langsw-cur{background:#12263A!important;color:#F3E3B0!important}
+
+/* شبكة المعاينتين على 1280 (نفس شكل legal-fees) */
+#preview .shots{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#preview .shots .allpages{grid-column:1/-1;text-align:center}

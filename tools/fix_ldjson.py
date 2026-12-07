@@ -4,7 +4,7 @@
 import re, json, glob, sys
 
 BLOCK = re.compile(r'(<script type="application/ld\+json">)(.*?)(</script>)', re.S)
-OFFER = {"@type": "Offer", "price": "0", "priceCurrency": "EGP",
+OFFER = {"@type": "Offer", "price": "0", "priceCurrency": "USD",
          "availability": "https://schema.org/InStock"}
 
 def clean(raw):
