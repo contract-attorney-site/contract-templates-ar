@@ -1160,3 +1160,5 @@ p:has(#vc){opacity:1!important;color:#EADFC4!important}
 #grid .card .row,#grid .card .row .btn{padding-inline:0!important;margin-inline:0!important}
 #grid .card .row{width:100%!important;box-sizing:border-box!important}
 html body .stat2,html body .stat2 *,html body .stats2>div,html body .stats2>div *{text-align:start!important}
+
+@media(max-width:900px){.wafloat{bottom:128px!important;z-index:2147483001!important}}
