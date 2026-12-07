@@ -113,6 +113,23 @@ try:
 except Exception as e:
     print('WARN og checks skipped:', e)
 
+# كل بلوك ld+json لازم يتحل، وكل Product لازم يكون فيه offers (المتجر مجاني)
+for _p in sorted(glob.glob('*.html')):
+    _s=open(_p,encoding='utf-8',errors='ignore').read()
+    for _k,_m in enumerate(re.finditer(r'<script type="application/ld\+json">(.*?)</script>', _s, re.S)):
+        try:
+            _d=json.loads(_m.group(1))
+        except Exception as _e:
+            bad('ld+json does not parse: %s block %d (%s)'%(_p,_k,str(_e)[:60])); continue
+        _st=[_d]
+        while _st:
+            _n=_st.pop()
+            if isinstance(_n,dict):
+                if _n.get('@type')=='Product' and 'offers' not in _n:
+                    bad('Product without offers: %s'%_p)
+                _st.extend(_n.values())
+            elif isinstance(_n,list): _st.extend(_n)
+
 if WARN: print('WARN (legacy, not blocking): %d' % len(WARN))
 if FAIL:
     print('BUILD ASSERTIONS FAILED (%d):'%len(FAIL))
