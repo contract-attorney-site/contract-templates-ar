@@ -70,7 +70,7 @@ a:hover{color:#8A6D3B}
 </style>
 
 <style id="read-protect">
-*{ -webkit-user-select:none; -moz-user-select:none; -ms-user-select:none; user-select:none;
+main, main *, article, article *{ -webkit-user-select:none; -moz-user-select:none; -ms-user-select:none; user-select:none;
    -webkit-touch-callout:none; -webkit-user-drag:none; }
 img{-webkit-user-drag:none;pointer-events:none}
 input,textarea{ -webkit-user-select:text; user-select:text; }
@@ -110,6 +110,12 @@ body.lbopen{overflow:hidden}
 a{text-underline-offset:3px;text-decoration-thickness:1px}
 a.thumb,a.thumb.tile,.card a,.cd a,.hero a,.hero p a,p a:not(.cta):not(.btn):not(.dlink),li a:not(.cta):not(.btn):not(.dlink),.note a,.lede a{text-decoration:none!important}
 .hero p a,.cd a,.note a,.lede a,p a:not(.cta):not(.btn):not(.dlink),li a:not(.cta):not(.btn):not(.dlink){font-weight:700}
+</style>
+<style id="print-protect">
+@media print{
+  #contract-fulltext, .fulltext-h, #preview, .sticky-bar, .wafloat{display:none!important}
+  body::before{content:"نص العقد محمي — للقراءة على الموقع فقط: arabiccontracts.com";display:block;font:16px/1.9 Tahoma,sans-serif;color:#12203A;text-align:center;padding:40px 20px}
+}
 </style>
 </head>
 <body>
@@ -356,5 +362,15 @@ function zoom(el){var lb=document.getElementById('lb');var im=document.getElemen
 function closeLb(){var lb=document.getElementById('lb');if(lb)lb.classList.remove('on');document.body.classList.remove('lbopen');}
 document.addEventListener('keydown',function(e){if(e.key==='Escape'||e.keyCode===27)closeLb();});
 </script>
+<script id="blur-protect">(function(){
+var b=document.body;if(!b)return;
+function on(){b.classList.add('blurred')}
+function off(){b.classList.remove('blurred')}
+document.addEventListener('visibilitychange',function(){document.hidden?on():off()});
+window.addEventListener('blur',on);window.addEventListener('focus',off);
+document.addEventListener('click',off,true);
+document.addEventListener('touchstart',off,{capture:true,passive:true});
+document.addEventListener('keydown',off);
+})();</script>
 </body>
 </html>
