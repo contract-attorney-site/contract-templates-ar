@@ -405,3 +405,12 @@ pre,code{overflow-x:auto;max-width:100%}
 /* colours that used to be inline (same values) */
 .cta2{display:inline-block;line-height:22px;padding:12px 22px;border-radius:8px;background:#D8B95C;color:#12203A;font-weight:700;text-decoration:none}
 #review-proof{margin:26px 0;padding:16px 18px;border:1px solid #D8B95C;border-radius:10px;background:#FBF8F1}
+
+/* ===== قواعد المالك ٧ ديسمبر ٨:٢٦ م ===== */
+.logo .bn,.logo span{line-height:1.55!important;overflow:visible!important;padding-block:2px!important}
+@media(max-width:1023px){#grid,#grid.lists .lg ul{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}}
+@media(min-width:1024px){#grid,#grid.lists .lg ul{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:16px!important}}
+@media(min-width:1280px){#grid,#grid.lists .lg ul{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:16px!important}}
+@media(max-width:1023px){html body #grid,html body #grid.lists .lg ul,html body #grid ul{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}}
+@media(min-width:1024px) and (max-width:1279px){html body #grid,html body #grid.lists .lg ul,html body #grid ul{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:16px!important}}
+@media(min-width:1280px){html body #grid,html body #grid.lists .lg ul,html body #grid ul{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:16px!important}}
