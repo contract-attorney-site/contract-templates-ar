@@ -403,10 +403,13 @@ def _fix_empty_counts():
 
 
 def check(pages=None, base=None, extra=()):
-    """يشغّل gate.py على سيرفر محلي يخدم build/ — نفس البوابة، مش أداة تانية."""
+    """يشغّل gate.py على سيرفر محلي. الافتراضي build/، وGATE_SERVE_DIR بيخليه يخدم
+    مجلد تاني — مثلًا جذر الريبو (الملفات المنشورة فعليًا) لما التوليد يكون موقوف."""
+    serve = os.environ.get("GATE_SERVE_DIR") or BUILD
     srvp = os.path.join(BUILD, "_serve.py")
+    os.makedirs(BUILD, exist_ok=True)
     open(srvp, "w", encoding="utf-8").write(PROXY)
-    srv = subprocess.Popen([sys.executable, srvp, BUILD, str(PORT)],
+    srv = subprocess.Popen([sys.executable, srvp, serve, str(PORT)],
                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     try:
         for _ in range(40):
