@@ -52,19 +52,32 @@ class PageText(HTMLParser):
             self.lines.append(t)
         self.buf = []
 
+NOTE = 'This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.'
+
+def _block(s):
+    """the exact slice of <div id="contract-fulltext"> ... matching </div>"""
+    i = s.find('<div id="contract-fulltext"')
+    if i < 0:
+        raise SystemExit('page block not found')
+    depth = 0; k = i
+    while True:
+        nxt_open = s.find('<div', k + 1)
+        nxt_close = s.find('</div>', k + 1)
+        if nxt_close < 0:
+            return s[i:]
+        if 0 <= nxt_open < nxt_close:
+            depth += 1; k = nxt_open
+        elif depth == 0:
+            return s[i:nxt_close + 6]
+        else:
+            depth -= 1; k = nxt_close
+
 def page_lines(path):
     import re as _re
     s = open(path, encoding='utf-8').read()
     s = _re.sub(r'<p class="file-hash">.*?</p>', '', s, flags=_re.S)
-    i = s.find('<div id="contract-fulltext"')
-    if i < 0:
-        raise SystemExit('page block not found')
-    j = s.find('<p class="rights"', i)
-    if j < 0:
-        j = s.find('</main>', i)
-    if j < 0:
-        j = len(s)
-    p = PageText(); p.feed(s[i:j]); p.flush()
+    s = _block(s)
+    p = PageText(); p.feed(s); p.flush()
     return [x for x in p.lines if x.strip() != 'نص العقد الكامل']
 
 def docx_lines(path):
@@ -73,7 +86,7 @@ def docx_lines(path):
     for child in doc.element.body.iterchildren():
         if child.tag.endswith('}p'):
             t = ' '.join(Paragraph(child, doc).text.split())
-            if t:
+            if t and t != NOTE:
                 out.append(t)
         elif child.tag.endswith('}tbl'):
             tb = Table(child, doc)

@@ -19,6 +19,9 @@ PAGES = [
     ('agency-contract.html', 'agency-contract'),
     ('property-sale-contract.html', 'property-sale-contract'),
     ('legal-fees-contract.html', 'legal-fees-contract'),
+    ('en/legal-fees-contract.html', 'en/legal-fees-contract'),
+    ('en/cleaning-services-contract.html', 'en/cleaning-services-contract'),
+    ('en/nda-mutual.html', 'en/nda-mutual'),
 ]
 CHROME = os.environ.get('CHROME_BIN') or 'google-chrome-stable'
 WIDTH = int(sys.argv[1]) if len(sys.argv) > 1 else 390

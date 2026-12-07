@@ -260,6 +260,28 @@ def ensure_hero(page_path):
     return True
 
 
+def ensure_hero_copy(page_path):
+    """سطر الثقة و«مجانًا» وسطر الإرشاد: يتضافوا للهيرو لو ناقصين، إضافة بس من غير أي مساس بنص موجود."""
+    s = open(page_path, encoding='utf-8').read()
+    if 'class="hero"' not in s:
+        return False
+    mh = re.search(r'<h1>.*?</h1>', s, flags=re.S)
+    if not mh:
+        return False
+    ml = re.search(r'<p class="(?:lede|lead)">.*?</p>', s[mh.end():], flags=re.S)
+    pos = mh.end() + (ml.end() if ml else 0)
+    block = ''
+    for marker, html in (('class="trust-line"', TRUST_LINE),
+                         ('class="paynote"', PAYNOTE),
+                         ('class="assure"', ASSURE)):
+        if marker not in s:
+            block += '\n ' + html
+    if not block:
+        return False
+    open(page_path, 'w', encoding='utf-8').write(s[:pos] + block + s[pos:])
+    return True
+
+
 def ensure_sitemap(slug):
     """كل صفحة عقد لازم تبقى في sitemap.xml، وإلا جوجل مش هيعرفها."""
     import datetime
@@ -335,6 +357,8 @@ def main():
             inject(page, block(d))
             if ensure_hero(page):
                 print('hero added', slug)
+            if slug in ('nda-mutual', 'legal-fees-contract', 'cleaning-services-contract') and ensure_hero_copy(page):
+                print('hero copy added', slug)
             if ensure_ads(page):
                 print('ads added', slug)
             strip_hash(page)

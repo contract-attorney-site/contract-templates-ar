@@ -1,9 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-<url><loc>https://arabiccontracts.com/en/</loc><lastmod>2026-12-05</lastmod></url>
-<url><loc>https://arabiccontracts.com/en/disclaimer/</loc><lastmod>2026-12-05</lastmod></url>
-<url><loc>https://arabiccontracts.com/en/terms/</loc><lastmod>2026-12-05</lastmod></url>
-<url><loc>https://arabiccontracts.com/en/privacy/</loc><lastmod>2026-12-05</lastmod></url>
-<url><loc>https://arabiccontracts.com/en/refund/</loc><lastmod>2026-12-05</lastmod></url>
-<url><loc>https://arabiccontracts.com/en/cookies/</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>https://arabiccontracts.com/en/</loc><lastmod>2026-12-07</lastmod></url>
+<url><loc>https://arabiccontracts.com/en/catalog.html</loc><lastmod>2026-12-07</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://arabiccontracts.com/en/catalog.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://arabiccontracts.com/catalog.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://arabiccontracts.com/catalog.html"/></url>
+<url><loc>https://arabiccontracts.com/en/cleaning-services-contract.html</loc><lastmod>2026-12-07</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://arabiccontracts.com/en/cleaning-services-contract.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://arabiccontracts.com/cleaning-services-contract.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://arabiccontracts.com/cleaning-services-contract.html"/></url>
+<url><loc>https://arabiccontracts.com/en/legal-fees-contract.html</loc><lastmod>2026-12-07</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://arabiccontracts.com/en/legal-fees-contract.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://arabiccontracts.com/legal-fees-contract.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://arabiccontracts.com/legal-fees-contract.html"/></url>
+<url><loc>https://arabiccontracts.com/en/nda-mutual.html</loc><lastmod>2026-12-07</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://arabiccontracts.com/en/nda-mutual.html"/><xhtml:link rel="alternate" hreflang="ar" href="https://arabiccontracts.com/nda-mutual.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://arabiccontracts.com/nda-mutual.html"/></url>
 </urlset>
