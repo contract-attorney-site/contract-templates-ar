@@ -15,9 +15,9 @@ og = importlib.util.module_from_spec(spec); spec.loader.exec_module(og)
 
 # سطر تحت العنوان لكل صفحة موقع (مش نموذج)
 SITE_TAG = {
-    '': 'نماذج عقود عربية جاهزة للتعديل',
-    'index': 'نماذج عقود عربية جاهزة للتعديل',
-    'catalog': 'الكتالوج الكامل',
+    '': '١٨٧ نموذج عقد مجاني بالكامل',
+    'index': '١٨٧ نموذج عقد مجاني بالكامل',
+    'catalog': '١٨٧ نموذج عقد جاهز للتحميل',
     'articles': 'مقالات تشرح العقود',
     'terms': 'القواعد التي تحكم استخدام الموقع',
     'privacy': 'كيف نتعامل مع بياناتك',
@@ -34,8 +34,8 @@ SITE_TAG = {
     'not-fit': 'اطلب نموذجًا مخصصًا',
 }
 SITE_TAG_EN = {
-    'en': 'Free Word contract templates',
-    'catalog': 'Full catalogue',
+    'en': '187 free Word templates',
+    'catalog': '187 Word templates',
     'terms': 'How the site may be used',
     'privacy': 'How we handle your data',
     'cookies': 'Cookies on this site',
@@ -152,6 +152,10 @@ def main(only=None):
             else:
                 if page == 'index.html':
                     title = 'عقود عربية جاهزة للتعديل'
+                elif page == 'catalog.html':
+                    title = 'كتالوج النماذج'
+                elif page == 'en/catalog.html':
+                    title = 'Catalogue'
                 og.build_plain(out, title, site_tag(page), lang='en' if en else 'ar')
         except Exception as e:
             failed.append((u, str(e)[:90])); continue
