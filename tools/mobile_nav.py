@@ -27,6 +27,9 @@ JS = '''<script id="mnavjs">(function(){var b=document.querySelector('header .me
 def patch(path):
     s = open(path, encoding='utf-8').read()
     if 'id="mnav"' in s:
+        if 'border-radius:8px;order:9;margin-inline-start:auto' in s:
+            open(path,'w',encoding='utf-8').write(s.replace('border-radius:8px;order:9;margin-inline-start:auto','border-radius:8px;order:2;margin-inline-start:auto'))
+            return True
         return False
     if '<header' not in s or '</head>' not in s:
         return False
