@@ -1,0 +1,10 @@
+/* صفحة عقد خدمات النظافة: قواعد خاصة بالصفحة فقط — الألوان من .cta2 في الـCSS المشترك */
+.dlwrap{margin:22px 0;text-align:center}
+.dlwrap a#dlBtn{display:inline-block;min-width:150px;text-align:center}
+/* الناف المفتوح لازم يبان في كل عرض أقل من 861px (المشترك بيغطي 390 بس) */
+@media(max-width:860px){
+ header nav.open{display:flex!important;flex-direction:column;align-items:stretch;width:100%;order:3}
+ header nav.open a{display:block!important;padding:11px 10px!important;border-bottom:1px solid rgba(255,255,255,.10)}
+}
+/* شيب اللغة العربية في الهيدر: خلفية كحلي عشان النص الفاتح يبان (1.17 → 12.9) */
+.langsw-cur{background:#12263A!important;color:#F3E3B0!important}
