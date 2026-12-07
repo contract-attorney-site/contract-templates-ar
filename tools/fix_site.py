@@ -6,7 +6,7 @@ import os, re, sys
 ROOT = os.getcwd()
 UNAVAILABLE = 'غير متاح مؤقتًا'
 TRUNC = 'تُسلَّم ملفات Word و PDF بعد استلام العقد، و.'
-TRUNC_NEW = 'تُسلَّم ملفات Word و PDF عند إتاحة النموذج على صفحته.'
+TRUNC_NEW = 'الملف متاح للتحميل مباشرة بدون تسجيل حساب.'
 DUPS = {
     'residential-lease-contract.html': 'residential-lease.html',
     'full-time-employment-contract.html': 'full-time.html',

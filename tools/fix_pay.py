@@ -1,0 +1,105 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""تنظيف ادعاءات الدفع من الموقع: الموقع مجاني بالكامل.
+
+يشيل: بلوكات JSON-LD التي تحمل رابط متجر دفع، وسوم product:*، وبلوكات class="price"
+و class="paym"، وخطوة الدفع في «طريقك إلى عقدك»، وأي ذكر لباي بال أو البطاقة.
+يترك روابط الصفحات القانونية في الفوتر كما هي.
+"""
+import os, re, glob
+
+ROOT = os.getcwd()
+APPROVED = ('social-media-management.html', 'free-work.html', 'full-time.html', 'nda-mutual.html',
+            'marketing-services.html', 'residential-lease.html', 'commercial-lease.html')
+SENT_NEW = 'الملف متاح للتحميل مباشرة بدون تسجيل حساب.'
+OLD_SENTS = [
+    'تُسلَّم ملفات Word و PDF بعد استلام العقد، و.',
+    'تُسلَّم ملفات Word و PDF عند إتاحة النموذج على صفحته.',
+]
+log = []
+
+
+def strip_blocks(s, cls):
+    n = 0
+    pat = re.compile(r'<div class="%s"[^>]*>.*?</div>\s*' % cls, re.S)
+    while True:
+        s2, k = pat.subn('', s)
+        if not k:
+            return s, n
+        s, n = s2, n + k
+
+
+def clean(s):
+    counts = {}
+    # 1) JSON-LD يحمل رابط دفع
+    def ld(m):
+        blk = m.group(0)
+        if re.search(r'payhip|"offers"|priceCurrency', blk, re.I):
+            counts['ld'] = counts.get('ld', 0) + 1
+            return ''
+        return blk
+    s = re.sub(r'<script type="application/ld\+json">.*?</script>\s*', ld, s, flags=re.S)
+    # 2) وسوم المنتج والسعر
+    s, k = re.subn(r'<meta property="product:[^"]*"[^>]*>\s*', '', s)
+    if k:
+        counts['meta'] = k
+    # 3) بلوكات السعر والدفع
+    s, k1 = strip_blocks(s, 'price')
+    s, k2 = strip_blocks(s, 'paym')
+    if k1:
+        counts['price'] = k1
+    if k2:
+        counts['paym'] = k2
+    # 4) خطوة الدفع في «طريقك إلى عقدك»
+    for old in ('<li><em>2</em><b></b><span>بالبطاقة أو PayPal</span></li>',
+                '<li><em>2</em><b></b><span>بالبطاقة أو باي بال</span></li>'):
+        if old in s:
+            s = s.replace(old, '<li><em>2</em><b>افتح صفحة النموذج</b><span>النص كامل على صفحته</span></li>')
+            counts['step'] = counts.get('step', 0) + 1
+    # 5) ألفاظ الدفع
+    for pat in ['بالبطاقة أو PayPal', 'بالبطاقة أو باي بال', 'بالكارد أو باي بال', 'باي بال',
+                'PayPal', 'Paypal', 'paypal', 'payhip', 'Payhip']:
+        if pat in s:
+            counts['word'] = counts.get('word', 0) + s.count(pat)
+            s = s.replace(pat, '')
+    # 6) الجملة المقطوعة ← النص المعتمد
+    for old in OLD_SENTS:
+        if old in s:
+            counts['sent'] = counts.get('sent', 0) + s.count(old)
+            s = s.replace(old, SENT_NEW)
+    s = re.sub(r'تُسلَّم ملفات Word و PDF بعد استلام العقد، و\.', SENT_NEW, s)
+    # 7) قسم «السعر والدفع» في صفحات الخدمة المخصّصة
+    s, k = re.subn(r'\s*<section class="sec2">\s*<h2>السعر والدفع</h2>.*?</section>', '', s, flags=re.S)
+    if k:
+        counts['pricing_section'] = counts.get('pricing_section', 0) + k
+    # 8) «التحميل: متوقف مؤقتًا»
+    s, k = re.subn(r'<div class="paym"[^>]*>.*?</div>', '', s, flags=re.S)
+    s, k2 = re.subn(r'<span>\s*متوقف مؤقتًا\s*</span>', '<span>يُحمَّل من صفحة النموذج</span>', s)
+    if k2:
+        counts['paused'] = counts.get('paused', 0) + k2
+    return s, counts
+
+
+def main():
+    total = {}
+    changed = 0
+    for f in glob.glob('**/*.html', recursive=True):
+        if os.path.basename(f) in APPROVED:
+            continue
+        p = os.path.join(ROOT, f)
+        s = open(p, encoding='utf-8', errors='ignore').read()
+        s2, c = clean(s)
+        if s2 != s:
+            open(p, 'w', encoding='utf-8').write(s2)
+            changed += 1
+            for k, v in c.items():
+                total[k] = total.get(k, 0) + v
+    log.append('files changed=%d' % changed)
+    for k in sorted(total):
+        log.append('%s=%d' % (k, total[k]))
+    print('\n'.join(log))
+    print('PAY FIX OK')
+
+
+if __name__ == '__main__':
+    main()
