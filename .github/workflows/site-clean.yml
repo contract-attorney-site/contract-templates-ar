@@ -17,18 +17,21 @@ jobs:
         run: |
           mkdir -p src tools files
           base64 -d <<'B64EOF' | tar xz -C .
-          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
+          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
           B64EOF
       - name: install
         run: pip install python-docx pillow
@@ -49,6 +52,7 @@ jobs:
           python3 tools/fix_site.py
           python3 tools/fix_pay.py
           python3 tools/ensure_dl.py
+          python3 tools/fix_sale_leftovers.py
       - name: hide pending templates
         run: python3 tools/hide_pending.py
       - name: verify approved pages unchanged
@@ -60,5 +64,5 @@ jobs:
           git config user.name "site-bot"
           git config user.email "actions@users.noreply.github.com"
           git add -A
-          git diff --cached --quiet || git commit -m "أزرار تحميل على الصفحات المنشورة الناقصة"
+          git diff --cached --quiet || git commit -m "بقايا بيع: og:type وسطر الاسترجاع"
           git push
