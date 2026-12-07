@@ -26,6 +26,15 @@ for slug,img in MAP.items():
     url=BASE+img
     s=re.sub(r'(<meta\s+property="og:image"\s+content=")[^"]*(")', lambda m: m.group(1)+url+m.group(2), s)
     s=re.sub(r'(<meta\s+name="twitter:image"\s+content=")[^"]*(")', lambda m: m.group(1)+url+m.group(2), s)
+    if 'name="twitter:image"' not in s:
+        s=re.sub(r'(<meta\s+property="og:image"\s+content="[^"]*">)',
+                 lambda m: m.group(1)+'\n<meta name="twitter:image" content="'+url+'">', s, count=1)
+    if 'name="twitter:title"' not in s:
+        s=re.sub(r'(<meta\s+property="og:title"\s+content="[^"]*">)',
+                 lambda m: m.group(1)+'\n<meta name="twitter:title" content="'+re.search(r'property="og:title"\s+content="([^"]*)"',s).group(1)+'">', s, count=1)
+    if 'name="twitter:card"' not in s:
+        s=re.sub(r'(<meta\s+property="og:image"[^>]*>)',
+                 lambda m: m.group(1)+'\n<meta name="twitter:card" content="summary_large_image">', s, count=1)
     if s!=o:
         open(p,'w',encoding='utf-8').write(s); n+=1
 print('og pages updated', n)

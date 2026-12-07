@@ -24,7 +24,7 @@ BTN = ('<button class="menu-btn" type="button" aria-label="القائمة" aria-
 JS = '''<script id="mnavjs">(function(){var b=document.querySelector('header .menu-btn'),n=document.querySelector('header nav');if(!b||!n)return;n.id='sitenav';b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});n.addEventListener('click',function(e){var t=e.target;if(t&&t.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded','false');}});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('open')){n.classList.remove('open');b.setAttribute('aria-expanded','false');b.focus();}});})();</script>
 '''
 
-CSSVER = '24'
+CSSVER = '25'
 
 def bump(path):
     s = open(path, encoding='utf-8').read()

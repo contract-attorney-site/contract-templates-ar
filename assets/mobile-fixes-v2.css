@@ -401,3 +401,8 @@ header.top .nav a,.bar .nav a,.nav a{color:#12263A!important}
   /* روابط القائمة المفتوحة: قاعدة contrast-pass القديمة كانت بتلوّنها #12263A على خلفية #12203A (غير مقروءة) */
   html body :not(#z):not(#z):is(header nav.open a){color:#D1D5DB!important}
 }
+
+/* colours that used to be inline (same values) */
+.cta2{display:inline-block;padding:12px 22px;border-radius:8px;background:#D8B95C;color:#12203A;font-weight:700;text-decoration:none}
+#review-proof{margin:26px 0;padding:16px 18px;border:1px solid #D8B95C;border-radius:10px;background:#FBF8F1}
+.paynote{color:#F3E3B0!important}
