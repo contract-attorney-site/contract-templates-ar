@@ -414,3 +414,8 @@ pre,code{overflow-x:auto;max-width:100%}
 @media(max-width:1023px){html body #grid,html body #grid.lists .lg ul,html body #grid ul{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}}
 @media(min-width:1024px) and (max-width:1279px){html body #grid,html body #grid.lists .lg ul,html body #grid ul{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:16px!important}}
 @media(min-width:1280px){html body #grid,html body #grid.lists .lg ul,html body #grid ul{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:16px!important}}
+/* فوتر: منع قص الإيميل/السكرول الأفقي على ٣٩٠ */
+footer,footer p,footer .wrap{min-width:0!important;max-width:100%!important}
+footer a[href^="mailto:"],footer a[href*="email-protection"],footer span.__cf_email__{white-space:normal!important;overflow-wrap:anywhere!important;word-break:break-word!important;display:inline!important;max-width:100%!important}
+/* شارة الكارت: بلا أوفر فلو */
+.card .tag{position:static!important;max-width:100%!important;box-sizing:border-box;white-space:normal!important}

@@ -13,7 +13,7 @@ import os, re, sys, subprocess, tempfile, shutil
 from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MIN_CHARS = 200
+MIN_CHARS = 500
 W, H = 390, 260
 DPI = 150
 CACHE = '/tmp/preview-pdf'
@@ -35,12 +35,23 @@ def page_chars(pdf, n):
     out = sh(['pdftotext', '-f', str(n), '-l', str(n), pdf, '-']).stdout
     return len(re.sub(r'\s+', '', out))
 
-def first_content_page(pdf, maxp=4):
+def is_flat(png):
+    """صفحة لون واحد (غلاف) = تترفض"""
+    from PIL import Image as I
+    im = I.open(png).convert('RGB').resize((60, 40))
+    cols = im.getcolors(60*40); cols.sort(reverse=True)
+    return cols[0][0] / (60*40) > 0.90
+
+def first_content_page(pdf, maxp=5):
     info = sh(['pdfinfo', pdf]).stdout
     total = int(re.search(r'Pages:\s+(\d+)', info).group(1)) if re.search(r'Pages:\s+(\d+)', info) else 1
     for n in range(1, min(total, maxp) + 1):
-        if page_chars(pdf, n) >= MIN_CHARS:
-            return n
+        if page_chars(pdf, n) < MIN_CHARS:
+            continue
+        probe = render(pdf, n, os.path.join(tempfile.gettempdir(), 'probe-%d' % n))
+        if is_flat(probe + '.png'):
+            continue
+        return n
     return None
 
 def render(pdf, page, out_png):
@@ -90,7 +101,7 @@ def make(slug, verbose=True):
     if not page:
         return (slug, 'كل الصفحات أقل من %d حرف' % MIN_CHARS)
     png = render(pdf, page, os.path.join(tempfile.gettempdir(), 'pv-' + slug))
-    out = os.path.join(ROOT, 'assets', 'preview', slug + '-page1-v3.webp')
+    out = os.path.join(ROOT, 'assets', 'preview', slug + '-page1-v4.webp')
     fullpage(png + '.png', out)
     return (slug, 'صفحة %d -> %s' % (page, os.path.relpath(out, ROOT)))
 
