@@ -192,7 +192,8 @@ def docx_text(path):
 DOM_JS = r"""
 function measure(d){
   var W = d.documentElement.clientWidth;
-  var o = {vw:W, sw:Math.max(d.documentElement.scrollWidth, d.body.scrollWidth),
+  // السكرول الأفقي = المستند نفسه بيسحب. عنصر جواه overflow:hidden/clip مش سكرول صفحة.
+  var o = {vw:(d.defaultView?d.defaultView.innerWidth:W), sw:d.documentElement.scrollWidth,
            sh:Math.max(d.documentElement.scrollHeight, d.body.scrollHeight),
            clip:[], wide:[], btns:[], imgs:[], cards:0, cards_img:0, cards_badimg:0,
            textlen:(d.body.innerText||'').length};
@@ -207,6 +208,15 @@ function measure(d){
     if (Math.abs(r.left)>5000||Math.abs(r.top)>50000) return true;
     return false;
   }
+  function hasClampedDesc(el){
+    var kids=el.querySelectorAll('*');
+    for (var i2=0;i2<kids.length && i2<80;i2++){
+      var c2=getComputedStyle(kids[i2]);
+      var l2=c2.webkitLineClamp||c2.getPropertyValue('-webkit-line-clamp');
+      if ((l2&&l2!=='none')||c2.textOverflow==='ellipsis') return true;
+    }
+    return false;
+  }
   var all = d.querySelectorAll('body *');
   for (var i=0;i<all.length;i++){
     var el=all[i], cs=getComputedStyle(el);
@@ -214,10 +224,16 @@ function measure(d){
     // نص مقطوع: عنصر فيه نص وارتفاع/عرض محتواه أكبر من الصندوق وهو مخفي
     var lc=cs.webkitLineClamp||cs.getPropertyValue('-webkit-line-clamp');
     var clamped=(lc&&lc!=='none')||(cs.textOverflow==='ellipsis');
-    if (own && !clamped && (cs.overflow==='hidden'||cs.overflow==='clip'||cs.overflowY==='hidden'||cs.overflowX==='hidden') && !inScroll(el) && !hid(el,cs)){
+    if (own && !clamped && !hasClampedDesc(el) && (cs.overflow==='hidden'||cs.overflow==='clip'||cs.overflowY==='hidden'||cs.overflowX==='hidden') && !inScroll(el) && !hid(el,cs)){
       var dy=el.scrollHeight-el.clientHeight, dx=el.scrollWidth-el.clientWidth;
       if (dy>2 || dx>2){
-        o.clip.push({sel:(el.tagName.toLowerCase()+(el.id?'#'+el.id:'')+(el.className&&el.className.toString?'.'+el.className.toString().trim().split(/\s+/).slice(0,2).join('.'):'')), dy:dy, dx:dx, t:own.slice(0,60)});
+        var off='';
+        if (dx>2){
+          var k2=el.querySelectorAll('*'), best=0, bo=null;
+          for (var i3=0;i3<k2.length;i3++){ var d2=k2[i3].scrollWidth-k2[i3].clientWidth; if(d2>best){best=d2;bo=k2[i3];} }
+          if (bo){ var bc=(bo.className&&bo.className.toString?bo.className.toString().trim().split(/\s+/)[0]:''); off=' ['+bo.tagName.toLowerCase()+(bc?'.'+bc:'')+' +'+best+'px]'; }
+        }
+        o.clip.push({sel:(el.tagName.toLowerCase()+(el.id?'#'+el.id:'')+(el.className&&el.className.toString?'.'+el.className.toString().trim().split(/\s+/).slice(0,2).join('.'):'')), dy:dy, dx:dx, t:own.slice(0,60)+off});
       }
     }
     // زر نصه مقصوص
@@ -427,16 +443,17 @@ class Gate(object):
     # 2) القطع (من قياس الـDOM)
     def check_trunc(self, key, url, m):
         for c in (m.get("clip") or [])[:6]:
-            self.fail("٢-القطع", key, url, "نص مقطوع في %s (فرق %dpx رأسيا / %dpx أفقيا): %s"
+            self.fail("٢ب-محتوى مقصوص جوه حاوية", key, url, "نص مقطوع في %s (فرق %dpx رأسيا / %dpx أفقيا): %s"
                       % (c["sel"], c["dy"], c["dx"], c["t"]))
         for b in (m.get("btns") or [])[:6]:
-            self.fail("٢-القطع", key, url, "زر نصه مقصوص: «%s» (%dpx من %dpx)"
+            self.fail("٢ب-محتوى مقصوص جوه حاوية", key, url, "زر نصه مقصوص: «%s» (%dpx من %dpx)"
                       % (b["t"], b["cw"], b["sw"]))
         for w in (m.get("wide") or [])[:6]:
-            self.fail("٢-القطع", key, url, "عنصر خارج الشاشة: %s عرضه %dpx، حده %dpx"
+            self.fail("٢ب-محتوى مقصوص جوه حاوية", key, url, "عنصر خارج الشاشة: %s عرضه %dpx، حده %dpx"
                       % (w["sel"], w["w"], w["right"]))
         if m.get("sw") and m.get("vw") and m["sw"] > m["vw"] + 1:
-            self.fail("٢-القطع", key, url, "سكرول أفقي: عرض المحتوى %dpx في شاشة %dpx" % (m["sw"], m["vw"]))
+            self.fail("٢أ-سكرول أفقي", key, url,
+                      "الصفحة بتسحب أفقي: scrollWidth %dpx وinnerWidth %dpx" % (m["sw"], m["vw"]))
 
     # 3) الصور والمعاينات
     def check_images(self, key, url, m, slug=None):
