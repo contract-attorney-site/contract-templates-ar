@@ -243,6 +243,10 @@ def make_preview(docx_path, slug):
 def gen(only=None, quiet=False):
     os.makedirs(BUILD, exist_ok=True)
     os.makedirs(os.path.join(BUILD, "files"), exist_ok=True)
+    # انسخ أصول الموقع (صور المعاينة والأسلوب) للبناء — من غيرها الصور بترجع 404
+    src_assets = os.path.join(ROOT, "assets")
+    if os.path.isdir(src_assets):
+        shutil.copytree(src_assets, os.path.join(BUILD, "assets"), dirs_exist_ok=True)
     if not os.path.exists(SHELL):
         print("مفيش قالب. شغّل: python3 app.py bootstrap")
         return 1

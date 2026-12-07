@@ -587,11 +587,14 @@ class Gate(object):
                 seen.setdefault(h, []).append(src)
                 try:
                     from PIL import Image
-                    imo = Image.open(io.BytesIO(d))
-                    pct = single_color_pct(imo)
-                    if pct > 90:
+                    imo = Image.open(io.BytesIO(d)).convert("RGB")
+                    # الحبر = نسبة البكسلات الغامقة. صفحة نص عادية ≈ ٥-٦٪ حبر، والصفحة الفاضية ≈ ٠٪.
+                    # «٩٣٪ لون واحد» مش دليل فاضي: ورقة بيضاء بنص أسود بتبقى ٩٣٪ أبيض بطبيعتها.
+                    px = list(imo.getdata())
+                    ink = 100.0 * sum(1 for r, g, b in px if (0.299 * r + 0.587 * g + 0.114 * b) < 200) / max(1, len(px))
+                    if ink < 1.0:
                         self.fail("R10-معاينة فاضية", key, url,
-                                  "صورة معاينة %.0f%% لون واحد (غلاف فاضي): %s" % (pct, src))
+                                  "صورة معاينة حبرها %.2f%% بس (صفحة فاضية فعلاً): %s" % (ink, src))
                 except Exception as e:
                     self.fail("R10-معاينة فاضية", key, url, "صورة معاينة مش صالحة: %s (%s)" % (src, e))
             for h, srcs in seen.items():
