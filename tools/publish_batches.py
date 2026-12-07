@@ -66,6 +66,8 @@ def main():
         place(slug, h[0], dx[0], glob.glob(os.path.join(DL, 'assets', 'preview', slug + '*')), out)
 
     subprocess.run(['python3', 'tools/post_batch_fix.py'], cwd=ROOT, capture_output=True, text=True)
+    # خطوة التنضيف: أي حارس طباعة/نسخ يتشال قبل الدفع
+    subprocess.run(['python3', 'tools/clean_guard.py'], cwd=ROOT, capture_output=True, text=True)
 
     # توكن الكاش في رابط الوورد، وتوكن للمعاينة لو الصورة جديدة على الحيّ
     for slug, tok, nprev in out:

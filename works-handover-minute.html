@@ -77,13 +77,8 @@ a:hover{color:#8A6D3B}
 </style>
 
 <style id="read-protect">
-main, main *, article, article *{ -webkit-user-select:none; -moz-user-select:none; -ms-user-select:none; user-select:none;
-   -webkit-touch-callout:none; -webkit-user-drag:none; }
-img{-webkit-user-drag:none;pointer-events:none}
+main, main *, article, article *
 input,textarea{ -webkit-user-select:text; user-select:text; }
-#wm{position:fixed;inset:0;pointer-events:none;z-index:3;opacity:.05;
- background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='200'><text x='0' y='100' font-size='20' fill='%2312203A' font-family='Arial' transform='rotate(-24 160 100)'>arabiccontracts.com</text></svg>");
- background-repeat:repeat;}
 body.blurred main, body.blurred article { filter: blur(7px); transition: filter .12s; }
 </style>
 
@@ -118,7 +113,6 @@ a{text-underline-offset:3px;text-decoration-thickness:1px}
 a.thumb,a.thumb.tile,.card a,.cd a,.hero a,.hero p a,p a:not(.cta):not(.btn):not(.dlink),li a:not(.cta):not(.btn):not(.dlink),.note a,.lede a{text-decoration:none!important}
 .hero p a,.cd a,.note a,.lede a,p a:not(.cta):not(.btn):not(.dlink),li a:not(.cta):not(.btn):not(.dlink){font-weight:700}
 </style>
-<style id="print-protect">
 @media print{
   #contract-fulltext, .fulltext-h, #preview, .sticky-bar, .wafloat{display:none!important}
   body::before{content:"نص العقد محمي — للقراءة على الموقع فقط: arabiccontracts.com";display:block;font:16px/1.9 Tahoma,sans-serif;color:#12203A;text-align:center;padding:40px 20px}
@@ -172,7 +166,7 @@ a.thumb,a.thumb.tile,.card a,.cd a,.hero a,.hero p a,p a:not(.cta):not(.btn):not
 
 
 
-<style id="contract-fulltext-css">#contract-fulltext{background:#fff;border:1px solid #e2ddd3;border-radius:12px;padding:22px 20px;margin:26px auto;max-width:75ch;text-align:right;-webkit-user-select:none;-moz-user-select:none;user-select:none;line-height:2}#contract-fulltext h2{font-size:22px;margin:0 0 6px;font-weight:800}.fulltext-h{max-width:75ch;margin:34px auto 0;text-align:right;font-size:22px}#contract-fulltext .art{margin:20px 0 0}#contract-fulltext .art h3{font-size:16px;margin:0 0 6px;font-weight:800;color:#12203a}#contract-fulltext .art p{margin:0 0 8px;font-size:16px;color:#1c1c1c}#contract-fulltext table.ft-table{width:100%;border-collapse:collapse;margin:10px 0 14px;font-size:15px;line-height:1.8}#contract-fulltext table.ft-table th,#contract-fulltext table.ft-table td{border:1px solid #ddd;padding:8px 10px;text-align:right;vertical-align:top}#contract-fulltext table.ft-table th{background:#f6f2ea;font-weight:800}#contract-fulltext .copy-note{margin-top:18px;padding-top:12px;border-top:1px solid #eee;font-size:13px;color:#8a6d3b;font-weight:700}</style>
+<#contract-fulltext h2{font-size:22px;margin:0 0 6px;font-weight:800}.fulltext-h{max-width:75ch;margin:34px auto 0;text-align:right;font-size:22px}#contract-fulltext .art{margin:20px 0 0}#contract-fulltext .art h3{font-size:16px;margin:0 0 6px;font-weight:800;color:#12203a}#contract-fulltext .art p{margin:0 0 8px;font-size:16px;color:#1c1c1c}#contract-fulltext table.ft-table{width:100%;border-collapse:collapse;margin:10px 0 14px;font-size:15px;line-height:1.8}#contract-fulltext table.ft-table th,#contract-fulltext table.ft-table td{border:1px solid #ddd;padding:8px 10px;text-align:right;vertical-align:top}#contract-fulltext table.ft-table th{background:#f6f2ea;font-weight:800}#contract-fulltext .copy-note{margin-top:18px;padding-top:12px;border-top:1px solid #eee;font-size:13px;color:#8a6d3b;font-weight:700}</style>
 
 
 
@@ -265,8 +259,6 @@ a.thumb,a.thumb.tile,.card a,.cd a,.hero a,.hero p a,p a:not(.cta):not(.btn):not
 <script>(function(){var b=document.getElementById('saveBtn'),a=document.querySelector('.cta-row a.cta'),m=a&&/\/b\/([^\/?#]+)/.exec(a.getAttribute('href')||'');if(!b||!m)return;var K='ca-ar-saved',k=m[1];function get(){try{return JSON.parse(localStorage.getItem(K)||'[]')}catch(e){return[]}}function paint(){var on=get().indexOf(k)>-1;b.setAttribute('aria-pressed',on?'true':'false');b.lastChild.textContent=on?'محفوظ':'حفظ'}paint();b.addEventListener('click',function(e){e.preventDefault();var x=get(),i=x.indexOf(k);if(i>-1)x.splice(i,1);else x.push(k);try{localStorage.setItem(K,JSON.stringify(x))}catch(er){}paint()});window.addEventListener('storage',paint)})();</script><script>window.goatcounter={path:function(p){return "/store-ar"+p}}</script><script data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><a class="wafloat" href="https://wa.me/201094475294" aria-label="تواصل واتساب" title="تواصل واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.5 12.4c-.3-.2-1.7-.9-2-1s-.5-.1-.7.2-.8 1-.9 1.2-.3.2-.6.1a7.9 7.9 0 0 1-2.3-1.4 8.6 8.6 0 0 1-1.6-2c-.2-.3 0-.5.1-.6l.5-.6.3-.5v-.5l-.9-2.1c-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4a3.1 3.1 0 0 0-1 2.3 5.4 5.4 0 0 0 1.1 2.9 12 12 0 0 0 4.6 4.1 15 15 0 0 0 1.5.6 3.7 3.7 0 0 0 1.7.1 2.8 2.8 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3z"/></svg></a>
 
 <script id="mnavjs">(function(){var b=document.querySelector('header .menu-btn'),n=document.querySelector('header nav');if(!b||!n)return;n.id='sitenav';b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});n.addEventListener('click',function(e){var t=e.target;if(t&&t.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded','false');}});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('open')){n.classList.remove('open');b.setAttribute('aria-expanded','false');b.focus();}});})();</script>
-
-<script id="read-guard">
 (function(){
  document.addEventListener('copy',function(e){e.preventDefault();});
  document.addEventListener('cut',function(e){e.preventDefault();});
@@ -286,8 +278,7 @@ a.thumb,a.thumb.tile,.card a,.cd a,.hero a,.hero p a,p a:not(.cta):not(.btn):not
 function zoom(el){var lb=document.getElementById('lb');var im=document.getElementById('lbimg');if(!lb||!im)return;im.src=el.src;lb.classList.add('on');document.body.classList.add('lbopen');lb.scrollTop=0;return false;}
 function closeLb(){var lb=document.getElementById('lb');if(lb)lb.classList.remove('on');document.body.classList.remove('lbopen');}
 document.addEventListener('keydown',function(e){if(e.key==='Escape'||e.keyCode===27)closeLb();});
-</script>
-<script id="blur-protect">(function(){
+</script>(function(){
 var b=document.body;if(!b)return;
 function on(){b.classList.add('blurred')}
 function off(){b.classList.remove('blurred')}
