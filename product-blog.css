@@ -303,3 +303,7 @@ footer a:hover{color:#fff}
 .menu-btn svg{stroke:currentColor!important;fill:none!important;width:22px!important;height:22px!important;display:block}
 .menu-btn svg path,.menu-btn svg line{stroke:currentColor!important}
 @media (min-width:641px){.menu-btn{display:none!important}}
+
+/* زر تحميل العقد: نفس تعريف .cta2 المشترك (بدل الستايل الإنلاين) */
+.cta2{display:inline-block;line-height:22px;padding:12px 22px;border-radius:8px;background:#D8B95C;color:#12203A;font-weight:700;text-decoration:none;min-width:150px;text-align:center}
+.dlwrap{margin:22px 0;text-align:center}

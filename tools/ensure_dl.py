@@ -9,9 +9,10 @@
 import os, re, sys
 
 BTN = ('<div class="dlwrap" style="margin:22px 0;text-align:center">'
-       '<a class="cta2" style="display:inline-block;padding:12px 22px;border-radius:8px;'
-       'background:#D8B95C;color:#12203A;font-weight:700;text-decoration:none" '
-       'href="/files/%s" download="%s">تحميل ملف Word</a></div>')
+       '<a class="cta2" href="/files/%s" download="%s">تحميل ملف Word</a></div>')
+
+# أي زر تحميل قديم بشريط style فيه ألوان: يتشال منه الستايل (الألوان من .cta2 في المشترك)
+CTA_STYLE = re.compile(r'(<a class="cta2")\s+style="[^"]*"')
 
 PAGES = {
     'social-media-management.html': ('social-media-management', 'عقد إدارة حسابات التواصل الاجتماعي'),
@@ -28,6 +29,10 @@ PAGES = {
 }
 
 DLWRAP_RE = re.compile(r'<div class="dlwrap"[^>]*>.*?</div>', re.S)
+
+
+def strip_cta_style(s):
+    return CTA_STYLE.sub(r'\1', s)
 
 
 def fulltext_span(s):
@@ -77,6 +82,11 @@ for page, (slug, title) in PAGES.items():
     outside = (s[:span[0]] + s[span[1]:]) if span else s
     good = re.search(r'<a class="cta2"[^>]*' + link_re, outside)
     if good:
+        s2 = strip_cta_style(s)
+        if s2 != s:
+            open(page, 'w', encoding='utf-8').write(s2)
+            log.append('%s: button OK + inline colour stripped' % page)
+            continue
         if moved:
             open(page, 'w', encoding='utf-8').write(s)
             log.append('%s: moved out of fulltext' % page)
