@@ -36,10 +36,19 @@ def docx_blocks(path):
     return out
 
 def page_blocks(src):
-    m = re.search(r'<div[^>]*id="contract-fulltext"[^>]*>(.*?)</main>', src, re.S)
+    # حدود القياس: ديف العقد نفسه (قفلة متوازنة)، مش لحد </main> — عشان بلوكات
+    # التنقل اللي الموقع بيضيفها بعد العقد (زي «نماذج مرتبطه») متتحسبش نص عقد.
+    m = re.search(r'<div[^>]*id="contract-fulltext"[^>]*>', src)
     if not m:
         return []
-    chunk = m.group(1)
+    i = m.end()
+    depth = 1
+    chunk = src[i:]
+    for t in re.finditer(r'<div\b|</div>', src[i:]):
+        depth += 1 if t.group(0) != '</div>' else -1
+        if depth == 0:
+            chunk = src[i:i + t.start()]
+            break
     blocks = []
     tag = re.compile(r'<(table|p|h[1-6])\b', re.I)
     i = 0
