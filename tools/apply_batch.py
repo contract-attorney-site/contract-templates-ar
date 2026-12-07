@@ -102,6 +102,9 @@ def main():
 
     subprocess.run(['python3', 'tools/post_batch_fix.py'], cwd=ROOT, capture_output=True, text=True)
     r = subprocess.run(['python3', 'tools/clean_guard.py'], cwd=ROOT, capture_output=True, text=True)
+    # إصلاحات لازم تفضل شغالة بعد كل دفعة (الدفعات بترجع نسخ أقدم)
+    for script in ('tools/fix_text_defects.py', 'tools/patch_catalog_q.py', 'tools/inject_clause_ids.py'):
+        subprocess.run(['python3', script], cwd=ROOT, capture_output=True, text=True)
     print('pages %d | contract body kept %d | docx %d | previews %d' % (pages, kept, docxs, prevs))
     print(r.stdout.strip())
     guard = subprocess.run(['bash', '-c', 'grep -l "user-select:none" *.html | wc -l'],
