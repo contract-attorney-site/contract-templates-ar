@@ -116,7 +116,7 @@ def build(out, title, tag=None, preview=None, lang='ar'):
     else:
         fontpath = F
         tag = tag or 'نموذج وورد جاهز للتعديل'
-        line3, line3b = 'عقود عربية', 'مجاني بالكامل'
+        line3, line3b = 'محامي عقود', 'مجاني بالكامل'
         title = sanitize_title(title)
         bad = missing_glyphs(title + ' ' + tag + ' ' + line3 + ' ' + (line3b or ''))
         if bad:
@@ -223,7 +223,7 @@ def build_plain(out, title, tag, lang='ar'):
     else:
         fontpath = F
         title = sanitize_title(_re.sub(r'\s*\|\s*.*$', '', title).strip())
-        brand = 'عقود عربية'
+        brand = 'محامي عقود'
         bad = missing_glyphs(title + ' ' + tag + ' ' + brand)
         if bad:
             raise ValueError('حروف مفيهاش شكل في الخط: %s | %s' % (' '.join(bad), title))

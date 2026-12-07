@@ -103,7 +103,7 @@ def site_tag(page):
         return SITE_TAG['index']
     if page.startswith('articles/') and base != 'index':
         return ARTICLE_TAG
-    return SITE_TAG.get(base, 'نماذج عقود عربية جاهزة للتعديل')
+    return SITE_TAG.get(base, 'عقود ونماذج إدارية جاهزة للتعديل')
 
 
 def preview_slug(slug):
@@ -151,7 +151,7 @@ def main(only=None):
                 og.build(out, title, tag=TAG_OVERRIDE.get(base), preview=pv, lang='en' if en else 'ar')
             else:
                 if page == 'index.html':
-                    title = 'عقود عربية جاهزة للتعديل'
+                    title = 'محامي عقود جاهزة للتعديل'
                 elif page == 'catalog.html':
                     title = 'كتالوج النماذج'
                 elif page == 'en/catalog.html':

@@ -13,7 +13,7 @@ HEAD = """<!doctype html><html lang="ar" dir="rtl"><head>
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="article"><meta property="og:locale" content="ar_AR">
-<meta property="og:site_name" content="عقود عربية">
+<meta property="og:site_name" content="عقود ونماذج إدارية">
 <meta property="og:title" content="{title_tag}">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{url}">
@@ -28,7 +28,7 @@ HEAD = """<!doctype html><html lang="ar" dir="rtl"><head>
 </head><body>
 <header>
  <div class="wrap bar"><button class="menu-btn" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="sitenav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
- <div class="brand"><span class="badge">عقود عربية</span></div>
+ <div class="brand"><span class="badge">محامي عقود</span></div>
  <nav class="nav"><a href="index.html#catalog">العقود المتاحة</a><a href="index.html#how">كيف يعمل</a><a href="index.html#custom">صياغة مخصصة</a><a href="articles/index.html">المقالات</a><a href="index.html#faq">الأسئلة الشائعة</a></nav>
  </div>
 </header>
@@ -46,7 +46,7 @@ HEAD = """<!doctype html><html lang="ar" dir="rtl"><head>
 <div class="share wrap" data-url="{url}" data-title="{share_title}"><a class="sh-wa" href="https://wa.me/?text={share_enc}" target="_blank" rel="noopener">واتساب</a><a class="sh-tg" href="https://t.me/share/url?url={url_enc}&text={share_enc}" target="_blank" rel="noopener">تليجرام</a><a class="sh-x" href="https://twitter.com/intent/tweet?url={url_enc}&text={share_enc}" target="_blank" rel="noopener">إكس</a><a class="sh-fb" href="https://www.facebook.com/sharer/sharer.php?u={url_enc}" target="_blank" rel="noopener">فيسبوك</a><a class="sh-cp" href="#" role="button">نسخ الرابط</a></div>
 </main>
 <footer>
- <div class="wrap">عقود عربية، نماذج وصياغة العقود · <a href="index.html">المتجر</a> · <a href="/privacy/">الخصوصية</a> · <a href="/cookies/">الكوكيز</a> · <a href="/disclaimer/">إخلاء المسؤولية</a> · <a href="/terms/">الشروط</a> · <a href="/refund/">الاسترجاع والتسليم</a> · <a href="/contact/">اتصل بنا</a></div>
+ <div class="wrap">عقود ونماذج إدارية، نماذج وصياغة العقود · <a href="index.html">المتجر</a> · <a href="/privacy/">الخصوصية</a> · <a href="/cookies/">الكوكيز</a> · <a href="/disclaimer/">إخلاء المسؤولية</a> · <a href="/terms/">الشروط</a> · <a href="/refund/">الاسترجاع والتسليم</a> · <a href="/contact/">اتصل بنا</a></div>
 </footer>
 </body></html>"""
 

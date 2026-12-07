@@ -50,7 +50,7 @@ def fix_page(path):
     # ادعاء الخبرة/الرقم
     s = re.sub(r'<p class="trust-line">.*?</p>',
                '<p class="trust-line">صياغة عربية واضحة، جاهزة للتعديل على بياناتك.</p>', s, count=1, flags=re.S)
-    s = s.replace('محامي عقود', 'عقود عربية')
+    s = s.replace('محامي عقود', 'محامي عقود')
     if 'id="smm-fix"' not in s:
         st = ('<style id="smm-fix">.hero h1{overflow-wrap:anywhere;word-break:break-word;max-width:100%}'
               '@media(max-width:700px){.cta-row a.cta{display:inline-flex !important}.cta-row .save{max-width:42px}'
@@ -91,7 +91,7 @@ def fix_catalog(path):
     s = s.replace('Word و PDF', 'Word').replace('و PDF', '').replace('PDF و', '')
     s = re.sub(r'\s*PDF\s*', ' ', s)
     s = re.sub(r'تُسلَّم ملفات Word\s*بعد استلام العقد', 'تحميل مباشر بصيغة Word، بدون تسجيل حساب', s)
-    s = s.replace('محامي عقود', 'عقود عربية')
+    s = s.replace('محامي عقود', 'محامي عقود')
     if 'id="smm-fix"' not in s:
         s = s.replace('</head>', '<style id="smm-fix">@media(max-width:700px){.wa{bottom:96px !important}}</style>\n</head>', 1)
     open(path, 'w', encoding='utf-8').write(s)
