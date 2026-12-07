@@ -32,16 +32,10 @@ a{color:#12203A}
 a:hover{color:#8A6D3B}
 .rights{color:#8A6D3B;border-top:2px solid #D8B95C;padding-top:10px;margin-top:18px;font-size:13px}
 </style>
-<style id="read-protect">
-main, main *, article, article *{ -webkit-user-select:none; -moz-user-select:none; -ms-user-select:none; user-select:none;
-   -webkit-touch-callout:none; -webkit-user-drag:none; }
-img{-webkit-user-drag:none;pointer-events:none}
-input,textarea{ -webkit-user-select:text; user-select:text; }
-#wm{position:fixed;inset:0;pointer-events:none;z-index:3;opacity:.05;
+<style id="read-protect">#wm{position:absolute;inset:0;pointer-events:none;z-index:1;opacity:.05;
  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='200'><text x='0' y='100' font-size='20' fill='%2312203A' font-family='Arial' transform='rotate(-24 160 100)'>arabiccontracts.com</text></svg>");
  background-repeat:repeat;}
-body.blurred main, body.blurred article { filter: blur(7px); transition: filter .12s; }
-</style>
+.fulltext,.contract-text,article{position:relative}</style>
 <style id="lb-fix">
 .lightbox{display:none;position:fixed;inset:0;z-index:99999;background:#060e1c;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:56px 16px 32px;text-align:center}
 .lightbox.on{display:block}
@@ -101,12 +95,7 @@ a{text-underline-offset:3px;text-decoration-thickness:1px}
 a.thumb,a.thumb.tile,.card a,.cd a,.hero a,.hero p a,p a:not(.cta):not(.btn):not(.dlink),li a:not(.cta):not(.btn):not(.dlink),.note a,.lede a{text-decoration:none!important}
 .hero p a,.cd a,.note a,.lede a,p a:not(.cta):not(.btn):not(.dlink),li a:not(.cta):not(.btn):not(.dlink){font-weight:700}
 </style>
-<style id="print-protect">
-@media print{
-  #contract-fulltext, .fulltext-h, #preview, .sticky-bar, .wafloat{display:none!important}
-  body::before{content:"نص العقد محمي — للقراءة على الموقع فقط: arabiccontracts.com";display:block;font:16px/1.9 Tahoma,sans-serif;color:#12203A;text-align:center;padding:40px 20px}
-}
-</style>
+
 </head>
 <body>
 <header class="top">
@@ -129,7 +118,7 @@ a.thumb,a.thumb.tile,.card a,.cd a,.hero a,.hero p a,p a:not(.cta):not(.btn):not
 <p class="paynote" style="font-size:16px; font-weight:700; margin-top:12px">مجانًا وبدون تسجيل حساب</p>
  <p class="assure">يُسلَّم ملف Word من صفحة العقد، والنماذج إرشادية وليست استشارة قانونية.</p>
  </div>
- <div class="preview-col"><div class="preview" id="preview"><div class="label">معاينة النموذج</div><div class="shots"><img src="assets/preview/agency-contract-cover-v3.webp?v=1" width="620" height="877" alt="غلاف عقد وكالة خاصة" loading="lazy" onclick="zoom(this)" oncontextmenu="return false"><img id="p1" src="assets/preview/agency-contract-page1-v3.webp?v=1" width="620" height="877" alt="معاينة الصفحة الأولى من عقد وكالة خاصة" loading="lazy" onclick="zoom(this)" oncontextmenu="return false"><a class="allpages" href="#preview" onclick="zoom(document.getElementById('p1'));return false;">كبّر المعاينة</a></div></div></div>
+ <div class="preview-col"><div class="preview" id="preview"><div class="label">معاينة النموذج</div><div class="shots"><img src="assets/preview/agency-contract-cover-v3.webp?v=1" width="620" height="877" alt="غلاف عقد وكالة خاصة" loading="lazy" onclick="zoom(this)"><img id="p1" src="assets/preview/agency-contract-page1-v3.webp?v=1" width="620" height="877" alt="معاينة الصفحة الأولى من عقد وكالة خاصة" loading="lazy" onclick="zoom(this)"><a class="allpages" href="#preview" onclick="zoom(document.getElementById('p1'));return false;">كبّر المعاينة</a></div></div></div>
  </div>
 <section>
  
@@ -303,16 +292,7 @@ function zoom(el){var lb=document.getElementById('lb');document.getElementById('
 .langsw-cur,html body .langsw-cur,.nav a.langsw-cur{background:#12263A!important;color:#F3E3B0!important;padding:2px 8px;border-radius:6px}
 </style>
 
-<style id="paynote-color">.paynote{color:#6B5228}</style><script id="blur-protect">(function(){
-var b=document.body;if(!b)return;
-function on(){b.classList.add('blurred')}
-function off(){b.classList.remove('blurred')}
-document.addEventListener('visibilitychange',function(){document.hidden?on():off()});
-window.addEventListener('blur',on);window.addEventListener('focus',off);
-document.addEventListener('click',off,true);
-document.addEventListener('touchstart',off,{capture:true,passive:true});
-document.addEventListener('keydown',off);
-})();</script>
+<style id="paynote-color">.paynote{color:#6B5228}</style>
 <style id="dlsticky-css">
 .dlsticky{position:sticky;bottom:0;z-index:2147483000;display:flex;gap:10px;align-items:center;padding:10px 12px;background:#fff;border-top:1px solid #E4E0D6;box-shadow:0 -6px 18px rgba(0,0,0,.18);margin-top:18px;isolation:isolate}
 .dlsticky a{flex:1;display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:10px;background:linear-gradient(135deg,#D8B95C,#C9A94E);color:#12263A;font-weight:800;font-size:15px;text-decoration:none}
@@ -320,6 +300,15 @@ document.addEventListener('keydown',off);
 .dlsticky a.wa svg{width:24px;height:24px;fill:#fff}
 @media(min-width:821px){.dlsticky{display:none}}
 @media print{.dlsticky{display:none!important}}
+</style>
+<style id="b5-head">
+.logo .bn{display:flex!important;flex-direction:column!important;align-items:flex-start!important;line-height:1.2!important;padding-block:0!important}
+.logo .bn b,.logo .bn small{position:static!important;display:block!important;margin:0!important;transform:none!important;float:none!important}
+.logo .bn b{font-size:1rem!important;line-height:1.2!important}
+.logo .bn small{font-size:.74rem!important;line-height:1.25!important;opacity:.8}
+a.skip{position:absolute!important;left:-9999px!important;right:auto!important;top:0!important;width:1px;height:1px;overflow:hidden}
+a.skip:focus{left:8px!important;width:auto;height:auto;overflow:visible;padding:.6rem 1rem;background:#fff;color:#000;z-index:9999}
+@media(max-width:520px){.logo .bn b{font-size:.9rem!important}.logo .bn small{font-size:.68rem!important}}
 </style>
 </body>
 </html>  

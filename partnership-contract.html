@@ -32,16 +32,10 @@ a{color:#12203A}
 a:hover{color:#8A6D3B}
 .rights{color:#8A6D3B;border-top:2px solid #D8B95C;padding-top:10px;margin-top:18px;font-size:13px}
 </style>
-<style id="read-protect">
-main, main *, article, article *{ -webkit-user-select:none; -moz-user-select:none; -ms-user-select:none; user-select:none;
-   -webkit-touch-callout:none; -webkit-user-drag:none; }
-img{-webkit-user-drag:none;pointer-events:none}
-input,textarea{ -webkit-user-select:text; user-select:text; }
-#wm{position:fixed;inset:0;pointer-events:none;z-index:3;opacity:.05;
+<style id="read-protect">#wm{position:absolute;inset:0;pointer-events:none;z-index:1;opacity:.05;
  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='200'><text x='0' y='100' font-size='20' fill='%2312203A' font-family='Arial' transform='rotate(-24 160 100)'>arabiccontracts.com</text></svg>");
  background-repeat:repeat;}
-body.blurred main, body.blurred article { filter: blur(7px); transition: filter .12s; }
-</style>
+.fulltext,.contract-text,article{position:relative}</style>
 <style id="lb-fix">
 .lightbox{display:none;position:fixed;inset:0;z-index:99999;background:#060e1c;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:56px 16px 32px;text-align:center}
 .lightbox.on{display:block}
@@ -54,7 +48,7 @@ body.lbopen{overflow:hidden}
 <style id="navfix">.bar{display:flex!important;align-items:center;gap:18px;height:auto!important;flex-wrap:wrap}.nav{display:flex!important;align-items:center;gap:20px!important;flex-wrap:wrap!important}.nav a{white-space:nowrap!important;display:inline-block}.share{display:flex!important;align-items:center;gap:14px!important;flex-wrap:wrap!important;height:auto!important}.share a{white-space:nowrap!important;display:inline-flex!important;align-items:center;gap:4px}.share svg{width:16px!important;height:16px!important;max-width:16px!important;max-height:16px!important;flex:none}@media(max-width:640px){.bar{gap:10px!important}.nav{gap:12px!important;flex-wrap:wrap!important}.nav a{font-size:14px}.share{gap:10px!important}.hero h1{font-size:26px!important}}</style>
 <style id="spacing">.note{margin-bottom:30px!important;padding-bottom:6px!important}#contract-fulltext{margin-top:30px!important}</style>
 <style>details>*:not(summary){display:none}details[open]>*:not(summary){display:block}#contract-fulltext table.ft-table{max-width:100%;width:100%;table-layout:fixed;word-break:break-word;overflow-wrap:anywhere}#contract-fulltext table.ft-table th,#contract-fulltext table.ft-table td{padding:6px 5px;word-break:break-word;overflow-wrap:anywhere}</style>
-<style id="contract-fulltext-css">#contract-fulltext{background:#fff;border:1px solid #e2ddd3;border-radius:12px;padding:22px 20px;margin:26px auto;max-width:75ch;text-align:right;-webkit-user-select:none;-moz-user-select:none;user-select:none;line-height:2}#contract-fulltext h2{font-size:22px;margin:0 0 6px;font-weight:800}.fulltext-h{max-width:75ch;margin:34px auto 0;text-align:right;font-size:22px}#contract-fulltext .art{margin:20px 0 0}#contract-fulltext .art h3{font-size:16px;margin:0 0 6px;font-weight:800;color:#12203a}#contract-fulltext .art p{margin:0 0 8px;font-size:16px;color:#1c1c1c}#contract-fulltext table.ft-table{width:100%;border-collapse:collapse;margin:10px 0 14px;font-size:15px;line-height:1.8}#contract-fulltext table.ft-table th,#contract-fulltext table.ft-table td{border:1px solid #ddd;padding:8px 10px;text-align:right;vertical-align:top}#contract-fulltext table.ft-table th{background:#f6f2ea;font-weight:800}#contract-fulltext .copy-note{margin-top:18px;padding-top:12px;border-top:1px solid #eee;font-size:13px;color:#8a6d3b;font-weight:700}</style>
+<style id="contract-fulltext-css">#contract-fulltext{background:#fff;border:1px solid #e2ddd3;border-radius:12px;padding:22px 20px;margin:26px auto;max-width:75ch;text-align:right;line-height:2}#contract-fulltext h2{font-size:22px;margin:0 0 6px;font-weight:800}.fulltext-h{max-width:75ch;margin:34px auto 0;text-align:right;font-size:22px}#contract-fulltext .art{margin:20px 0 0}#contract-fulltext .art h3{font-size:16px;margin:0 0 6px;font-weight:800;color:#12203a}#contract-fulltext .art p{margin:0 0 8px;font-size:16px;color:#1c1c1c}#contract-fulltext table.ft-table{width:100%;border-collapse:collapse;margin:10px 0 14px;font-size:15px;line-height:1.8}#contract-fulltext table.ft-table th,#contract-fulltext table.ft-table td{border:1px solid #ddd;padding:8px 10px;text-align:right;vertical-align:top}#contract-fulltext table.ft-table th{background:#f6f2ea;font-weight:800}#contract-fulltext .copy-note{margin-top:18px;padding-top:12px;border-top:1px solid #eee;font-size:13px;color:#8a6d3b;font-weight:700}</style>
 <style id="mnav">
 .bar .menu-btn{display:none;background:transparent;border:0;box-shadow:none;color:#fff;padding:6px;cursor:pointer;align-items:center;justify-content:center;min-width:44px;min-height:44px;border-radius:8px;order:2;margin-inline-start:auto}
 .bar .menu-btn svg{width:26px;height:26px;stroke:#fff;fill:none;stroke-width:2.2;stroke-linecap:round;display:block}
@@ -101,12 +95,7 @@ a{text-underline-offset:3px;text-decoration-thickness:1px}
 a.thumb,a.thumb.tile,.card a,.cd a,.hero a,.hero p a,p a:not(.cta):not(.btn):not(.dlink),li a:not(.cta):not(.btn):not(.dlink),.note a,.lede a{text-decoration:none!important}
 .hero p a,.cd a,.note a,.lede a,p a:not(.cta):not(.btn):not(.dlink),li a:not(.cta):not(.btn):not(.dlink){font-weight:700}
 </style>
-<style id="print-protect">
-@media print{
-  #contract-fulltext, .fulltext-h, #preview, .sticky-bar, .wafloat{display:none!important}
-  body::before{content:"نص العقد محمي — للقراءة على الموقع فقط: arabiccontracts.com";display:block;font:16px/1.9 Tahoma,sans-serif;color:#12203A;text-align:center;padding:40px 20px}
-}
-</style>
+
 </head>
 <body>
 <header class="top">
@@ -127,7 +116,7 @@ a.thumb,a.thumb.tile,.card a,.cd a,.hero a,.hero p a,p a:not(.cta):not(.btn):not
 <p class="paynote" style="font-size:16px; font-weight:700; margin-top:12px">مجانًا وبدون تسجيل حساب</p>
  <p class="assure">يُسلَّم ملف Word من صفحة العقد، والنماذج إرشادية وليست استشارة قانونية.</p>
  </div>
- <div class="preview-col"><div class="preview" id="preview"><div class="label">معاينة النموذج</div><div class="shots"><img src="assets/preview/partnership-contract-cover-v2.webp?v=2" width="620" height="877" alt="غلاف عقد شراكة" loading="lazy" onclick="zoom(this)" oncontextmenu="return false"><img id="p1" src="assets/preview/partnership-contract-page1-v2.webp?v=2" width="620" height="877" alt="معاينة الصفحة الأولى من عقد شراكة" loading="lazy" onclick="zoom(this)" oncontextmenu="return false"><a class="allpages" href="#preview" onclick="zoom(document.getElementById('p1'));return false;">كبّر المعاينة</a></div></div></div>
+ <div class="preview-col"><div class="preview" id="preview"><div class="label">معاينة النموذج</div><div class="shots"><img src="assets/preview/partnership-contract-cover-v2.webp?v=2" width="620" height="877" alt="غلاف عقد شراكة" loading="lazy" onclick="zoom(this)"><img id="p1" src="assets/preview/partnership-contract-page1-v2.webp?v=2" width="620" height="877" alt="معاينة الصفحة الأولى من عقد شراكة" loading="lazy" onclick="zoom(this)"><a class="allpages" href="#preview" onclick="zoom(document.getElementById('p1'));return false;">كبّر المعاينة</a></div></div></div>
  </div>
 <section>
  
@@ -327,16 +316,7 @@ function zoom(el){var lb=document.getElementById('lb');document.getElementById('
 .langsw-cur,html body .langsw-cur,.nav a.langsw-cur{background:#12263A!important;color:#F3E3B0!important;padding:2px 8px;border-radius:6px}
 </style>
 
-<style id="paynote-color">.paynote{color:#6B5228}</style><script id="blur-protect">(function(){
-var b=document.body;if(!b)return;
-function on(){b.classList.add('blurred')}
-function off(){b.classList.remove('blurred')}
-document.addEventListener('visibilitychange',function(){document.hidden?on():off()});
-window.addEventListener('blur',on);window.addEventListener('focus',off);
-document.addEventListener('click',off,true);
-document.addEventListener('touchstart',off,{capture:true,passive:true});
-document.addEventListener('keydown',off);
-})();</script>
+<style id="paynote-color">.paynote{color:#6B5228}</style>
 <style id="dlsticky-css">
 .dlsticky{position:sticky;bottom:0;z-index:2147483000;display:flex;gap:10px;align-items:center;padding:10px 12px;background:#fff;border-top:1px solid #E4E0D6;box-shadow:0 -6px 18px rgba(0,0,0,.18);margin-top:18px;isolation:isolate}
 .dlsticky a{flex:1;display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:10px;background:linear-gradient(135deg,#D8B95C,#C9A94E);color:#12263A;font-weight:800;font-size:15px;text-decoration:none}
@@ -344,6 +324,15 @@ document.addEventListener('keydown',off);
 .dlsticky a.wa svg{width:24px;height:24px;fill:#fff}
 @media(min-width:821px){.dlsticky{display:none}}
 @media print{.dlsticky{display:none!important}}
+</style>
+<style id="b5-head">
+.logo .bn{display:flex!important;flex-direction:column!important;align-items:flex-start!important;line-height:1.2!important;padding-block:0!important}
+.logo .bn b,.logo .bn small{position:static!important;display:block!important;margin:0!important;transform:none!important;float:none!important}
+.logo .bn b{font-size:1rem!important;line-height:1.2!important}
+.logo .bn small{font-size:.74rem!important;line-height:1.25!important;opacity:.8}
+a.skip{position:absolute!important;left:-9999px!important;right:auto!important;top:0!important;width:1px;height:1px;overflow:hidden}
+a.skip:focus{left:8px!important;width:auto;height:auto;overflow:visible;padding:.6rem 1rem;background:#fff;color:#000;z-index:9999}
+@media(max-width:520px){.logo .bn b{font-size:.9rem!important}.logo .bn small{font-size:.68rem!important}}
 </style>
 </body>
 </html>  

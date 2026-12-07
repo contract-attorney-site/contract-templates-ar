@@ -511,8 +511,16 @@
   "file": "og/what-to-check-before-signing-a-lease.jpg",
   "kind": "site"
  },
+ "https://arabiccontracts.com/asset-receipt-acknowledgment.html": {
+  "file": "og/asset-receipt-acknowledgment-og-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/asset-sale-agreement.html": {
   "file": "og/asset-sale-agreement-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/attendance-declaration.html": {
+  "file": "og/attendance-declaration-og-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/attendance-sheet.html": {
@@ -523,8 +531,28 @@
   "file": "og/authorization-letter-og-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/bank-guarantee-request.html": {
+  "file": "og/bank-guarantee-request-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/bank-transfer-request.html": {
+  "file": "og/bank-transfer-request-og-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/bid-opening-minutes.html": {
   "file": "og/bid-opening-minutes-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/bonus-request.html": {
+  "file": "og/bonus-request-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/budget-encumbrance-request.html": {
+  "file": "og/budget-encumbrance-request-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/budget-line-transfer-request.html": {
+  "file": "og/budget-line-transfer-request-og-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/building-materials-supply-contract.html": {
@@ -539,12 +567,28 @@
   "file": "og/building-safety-inspection-contract-cover-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/candidate-qualification-verification.html": {
+  "file": "og/candidate-qualification-verification-og-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/candidates-shortlist.html": {
   "file": "og/candidates-shortlist-og-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/card-receipt-acknowledgment.html": {
   "file": "og/card-receipt-acknowledgment-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/cash-count-minute.html": {
+  "file": "og/cash-count-minute-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/cash-deposit-request.html": {
+  "file": "og/cash-deposit-request-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/cash-disbursement-request.html": {
+  "file": "og/cash-disbursement-request-og-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/cash-handover-form.html": {
@@ -559,12 +603,20 @@
   "file": "og/arabiccontracts-og-90-catalog-1200x630.jpg",
   "kind": "site"
  },
+ "https://arabiccontracts.com/cheque-request.html": {
+  "file": "og/cheque-request-og-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/cleaning-services-contract.html": {
   "file": "og/arabiccontracts-og-89-cleaning-services-contract-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/clearance-certificate.html": {
   "file": "og/clearance-certificate-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/collection-request.html": {
+  "file": "og/collection-request-og-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/commercial-agency-agreement.html": {
@@ -587,6 +639,10 @@
   "file": "og/committee-meeting-minutes-og-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/compensatory-leave-request.html": {
+  "file": "og/compensatory-leave-request-og-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/complaint-form.html": {
   "file": "og/complaint-form-og-1200x630.jpg",
   "kind": "template"
@@ -607,6 +663,10 @@
   "file": "og/contact.jpg",
   "kind": "site"
  },
+ "https://arabiccontracts.com/contract-copy-request.html": {
+  "file": "og/contract-copy-request-og-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/contract-termination-notice.html": {
   "file": "og/contract-termination-notice-og-1200x630.jpg",
   "kind": "template"
@@ -619,12 +679,32 @@
   "file": "og/cookies.jpg",
   "kind": "site"
  },
+ "https://arabiccontracts.com/corporate-card-expense-approval.html": {
+  "file": "og/corporate-card-expense-approval-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/custody-closure-request.html": {
+  "file": "og/custody-closure-request-og-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/custody-inventory-sheet.html": {
   "file": "og/custody-inventory-sheet-og-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/custody-receipt.html": {
   "file": "og/custody-receipt-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/custody-replenishment-request.html": {
+  "file": "og/custody-replenishment-request-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/custody-request.html": {
+  "file": "og/custody-request-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/custody-settlement-request.html": {
+  "file": "og/custody-settlement-request-og-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/custom-contract-order.html": {
@@ -655,8 +735,16 @@
   "file": "og/data-update-form-og-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/deposit-deduction-notice.html": {
+  "file": "og/arabiccontracts-og-88-legal-fees-contract-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/development-plan.html": {
   "file": "og/development-plan-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/disbursement-memo.html": {
+  "file": "og/disbursement-memo-og-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/disciplinary-penalty-decision.html": {
@@ -671,6 +759,10 @@
   "file": "og/distribution-agreement-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/document-archiving-request.html": {
+  "file": "og/document-archiving-request-og-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/document-collection-authorization.html": {
   "file": "og/document-collection-authorization-og-1200x630.jpg",
   "kind": "template"
@@ -683,8 +775,16 @@
   "file": "og/documents-return-undertaking-og-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/down-payment-request.html": {
+  "file": "og/down-payment-request-og-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/elevator-maintenance-contract.html": {
   "file": "og/elevator-maintenance-contract-cover-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/emergency-leave-request.html": {
+  "file": "og/emergency-leave-request-og-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/employee-goals-form.html": {
@@ -695,45 +795,17 @@
   "file": "og/employee-investigation-minutes-og-1200x630.jpg",
   "kind": "template"
  },
- "https://arabiccontracts.com/en/": {
-  "file": "og/en-home.jpg",
-  "kind": "site"
- },
- "https://arabiccontracts.com/en/catalog.html": {
-  "file": "og/en-catalog.jpg",
-  "kind": "site"
- },
- "https://arabiccontracts.com/en/cleaning-services-contract.html": {
-  "file": "og/en-cleaning-services-contract.jpg",
+ "https://arabiccontracts.com/employee-transfer-request.html": {
+  "file": "og/employee-transfer-request-og-1200x630.jpg",
   "kind": "template"
  },
- "https://arabiccontracts.com/en/cookies/": {
-  "file": "og/en-cookies.jpg",
-  "kind": "site"
- },
- "https://arabiccontracts.com/en/disclaimer/": {
-  "file": "og/en-disclaimer.jpg",
-  "kind": "site"
- },
- "https://arabiccontracts.com/en/legal-fees-contract.html": {
-  "file": "og/en-legal-fees-contract.jpg",
+ "https://arabiccontracts.com/employee-written-statement.html": {
+  "file": "og/employee-written-statement-og-1200x630.jpg",
   "kind": "template"
  },
- "https://arabiccontracts.com/en/nda-mutual.html": {
-  "file": "og/en-nda-mutual.jpg",
+ "https://arabiccontracts.com/employment-reference-letter.html": {
+  "file": "og/employment-reference-letter-og-1200x630.jpg",
   "kind": "template"
- },
- "https://arabiccontracts.com/en/privacy/": {
-  "file": "og/en-privacy.jpg",
-  "kind": "site"
- },
- "https://arabiccontracts.com/en/refund/": {
-  "file": "og/en-refund.jpg",
-  "kind": "site"
- },
- "https://arabiccontracts.com/en/terms/": {
-  "file": "og/en-terms.jpg",
-  "kind": "site"
  },
  "https://arabiccontracts.com/end-of-service-settlement.html": {
   "file": "og/end-of-service-settlement-og-1200x630.jpg",
@@ -741,6 +813,10 @@
  },
  "https://arabiccontracts.com/engineering-consultancy-contract.html": {
   "file": "og/engineering-consultancy-contract-cover-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/entry-notice.html": {
+  "file": "og/arabiccontracts-og-88-legal-fees-contract-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/equipment-rental-contract.html": {
@@ -755,20 +831,56 @@
   "file": "og/exam-leave-request-og-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/exit-clearance-checklist.html": {
+  "file": "og/exit-clearance-checklist-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/exit-interview-survey.html": {
+  "file": "og/exit-interview-survey-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/expense-reimbursement-request.html": {
+  "file": "og/expense-reimbursement-request-og-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/expense-tally-form.html": {
   "file": "og/expense-tally-form-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/experience-certificate-request.html": {
+  "file": "og/experience-certificate-request-og-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/experience-certificate.html": {
   "file": "og/experience-certificate-og-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/external-letter-request.html": {
+  "file": "og/external-letter-request-og-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/fault-report.html": {
   "file": "og/fault-report-og-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/feedback-360-form.html": {
+  "file": "og/feedback-360-form-og-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/final-warning-letter.html": {
   "file": "og/final-warning-letter-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/financial-authorization-request.html": {
+  "file": "og/financial-authorization-request-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/fixed-asset-inventory-minute.html": {
+  "file": "og/fixed-asset-inventory-minute-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/flexible-hours-request.html": {
+  "file": "og/flexible-hours-request-og-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/franchise-agreement.html": {
@@ -791,6 +903,10 @@
   "file": "og/furnished-property-lease-cover-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/furniture-move-request.html": {
+  "file": "og/furniture-move-request-og-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/gift-hospitality-disclosure.html": {
   "file": "og/gift-hospitality-disclosure-og-1200x630.jpg",
   "kind": "template"
@@ -801,6 +917,14 @@
  },
  "https://arabiccontracts.com/goods-receipt-note.html": {
   "file": "og/goods-receipt-note-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/guarantee-release-request.html": {
+  "file": "og/guarantee-release-request-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/habitability-defect-notice.html": {
+  "file": "og/arabiccontracts-og-88-legal-fees-contract-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/hajj-leave-request.html": {
@@ -827,12 +951,20 @@
   "file": "og/hosting-maintenance-contract-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/housing-allowance-request.html": {
+  "file": "og/housing-allowance-request-og-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/influencer-marketing-contract.html": {
   "file": "og/influencer-marketing-contract-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/inspection-report.html": {
   "file": "og/inspection-report-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/installment-plan-request.html": {
+  "file": "og/installment-plan-request-og-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/internal-delegation-form.html": {
@@ -851,8 +983,16 @@
   "file": "og/investigation-summon-og-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/invoice-correction-request.html": {
+  "file": "og/invoice-correction-request-og-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/invoice-credit-note.html": {
   "file": "og/invoice-credit-note-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/invoice-request.html": {
+  "file": "og/invoice-request-og-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/invoice.html": {
@@ -867,8 +1007,20 @@
   "file": "og/job-description-acknowledgment-og-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/job-description-card.html": {
+  "file": "og/job-description-card-og-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/job-offer-letter.html": {
   "file": "og/job-offer-letter-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/job-reclassification-request.html": {
+  "file": "og/job-reclassification-request-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/job-title-correction-request.html": {
+  "file": "og/job-title-correction-request-og-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/land-lease.html": {
@@ -883,20 +1035,48 @@
   "file": "og/lease-application-og-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/lease-assignment-request.html": {
+  "file": "og/arabiccontracts-og-88-legal-fees-contract-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/lease-data-amendment-request.html": {
+  "file": "og/arabiccontracts-og-88-legal-fees-contract-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/lease-renewal-request.html": {
-  "file": "og/lease-renewal-request-og-1200x630.jpg",
+  "file": "og/arabiccontracts-og-88-legal-fees-contract-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/leased-unit-handover-report.html": {
   "file": "og/leased-unit-handover-report-og-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/leave-balance-register.html": {
+  "file": "og/leave-balance-register-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/leave-cancellation-request.html": {
+  "file": "og/leave-cancellation-request-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/leave-encashment-settlement.html": {
+  "file": "og/leave-encashment-settlement-og-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/leave-extension-request.html": {
   "file": "og/leave-extension-request-og-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/leave-permission-request.html": {
+  "file": "og/leave-permission-request-og-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/legal-fees-contract.html": {
   "file": "og/arabiccontracts-og-88-legal-fees-contract-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/license-renewal-request.html": {
+  "file": "og/license-renewal-request-og-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/maintenance-contract.html": {
@@ -915,6 +1095,10 @@
   "file": "og/arabiccontracts-og-82-marketing-services-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/maternity-leave-request.html": {
+  "file": "og/maternity-leave-request-og-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/medical-procedure-consent.html": {
   "file": "og/medical-procedure-consent-og-1200x630.jpg",
   "kind": "template"
@@ -927,8 +1111,16 @@
   "file": "og/mep-supervision-contract-cover-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/meter-reading-record.html": {
+  "file": "og/arabiccontracts-og-88-legal-fees-contract-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/monthly-performance-report.html": {
   "file": "og/monthly-performance-report-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/move-in-notice.html": {
+  "file": "og/arabiccontracts-og-88-legal-fees-contract-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/mutual-termination-agreement.html": {
@@ -942,6 +1134,18 @@
  "https://arabiccontracts.com/nda.html": {
   "file": "og/arabiccontracts-og-chooser-nda-1200x630.jpg",
   "kind": "site"
+ },
+ "https://arabiccontracts.com/new-hire-induction-record.html": {
+  "file": "og/new-hire-induction-record-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/new-position-request.html": {
+  "file": "og/new-position-request-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/newborn-insurance-addition-request.html": {
+  "file": "og/newborn-insurance-addition-request-og-1200x630.jpg",
+  "kind": "template"
  },
  "https://arabiccontracts.com/no-conflict-of-interest-declaration.html": {
   "file": "og/no-conflict-of-interest-declaration-og-1200x630.jpg",
@@ -963,8 +1167,24 @@
   "file": "og/occasion-leave-request-og-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/occupancy-certificate-request.html": {
+  "file": "og/arabiccontracts-og-88-legal-fees-contract-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/occupant-addition-request.html": {
+  "file": "og/arabiccontracts-og-88-legal-fees-contract-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/offer-acceptance.html": {
+  "file": "og/offer-acceptance-og-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/offplan-unit-sale-contract.html": {
   "file": "og/offplan-unit-sale-contract-cover-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/onboarding-checklist.html": {
+  "file": "og/onboarding-checklist-og-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/operation-maintenance-contract.html": {
@@ -975,6 +1195,14 @@
   "file": "og/overtime-registration-og-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/overtime-work-request.html": {
+  "file": "og/overtime-work-request-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/ownership-transfer-request.html": {
+  "file": "og/arabiccontracts-og-88-legal-fees-contract-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/parent-behavior-acknowledgment.html": {
   "file": "og/parent-behavior-acknowledgment-og-1200x630.jpg",
   "kind": "template"
@@ -983,20 +1211,52 @@
   "file": "og/parking-operation-contract-cover-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/parking-space-request.html": {
+  "file": "og/arabiccontracts-og-88-legal-fees-contract-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/partnership-contract.html": {
   "file": "og/arabiccontracts-og-85-partnership-contract-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/paternity-leave-request.html": {
+  "file": "og/paternity-leave-request-og-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/patient-file.html": {
   "file": "og/patient-file-og-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/payment-demand-notice.html": {
+  "file": "og/payment-demand-notice-og-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/payment-receipt.html": {
   "file": "og/payment-receipt-og-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/payment-request.html": {
+  "file": "og/payment-request-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/penalty-appeal.html": {
+  "file": "og/penalty-appeal-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/penalty-waiver-request.html": {
+  "file": "og/penalty-waiver-request-og-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/performance-appraisal.html": {
   "file": "og/performance-appraisal-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/performance-bonus-request.html": {
+  "file": "og/performance-bonus-request-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/performance-improvement-plan.html": {
+  "file": "og/performance-improvement-plan-og-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/pet-custody-acknowledgment.html": {
@@ -1005,6 +1265,10 @@
  },
  "https://arabiccontracts.com/pharmacy-inventory-sheet.html": {
   "file": "og/pharmacy-inventory-sheet-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/phone-screening-interview.html": {
+  "file": "og/phone-screening-interview-og-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/prescription-dispensing-form.html": {
@@ -1023,12 +1287,24 @@
   "file": "og/probation-evaluation-og-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/progress-payment-request.html": {
+  "file": "og/progress-payment-request-og-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/project-timesheet.html": {
   "file": "og/project-timesheet-og-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/promotion-decision.html": {
   "file": "og/promotion-decision-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/promotion-recommendation.html": {
+  "file": "og/promotion-recommendation-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/promotion-request.html": {
+  "file": "og/promotion-request-og-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/property-gift-contract.html": {
@@ -1039,6 +1315,10 @@
   "file": "og/property-management-contract-cover-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/property-management-handover.html": {
+  "file": "og/arabiccontracts-og-88-legal-fees-contract-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/property-partition-contract.html": {
   "file": "og/property-partition-contract-cover-1200x630.jpg",
   "kind": "template"
@@ -1047,8 +1327,24 @@
   "file": "og/property-sale-contract-cover-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/property-status-statement-request.html": {
+  "file": "og/arabiccontracts-og-88-legal-fees-contract-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/property-valuation-contract.html": {
   "file": "og/property-valuation-contract-cover-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/property-viewing-request.html": {
+  "file": "og/arabiccontracts-og-88-legal-fees-contract-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/purchase-order-amendment-request.html": {
+  "file": "og/purchase-order-amendment-request-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/purchase-order-cancellation-request.html": {
+  "file": "og/purchase-order-cancellation-request-og-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/purchase-order.html": {
@@ -1079,6 +1375,10 @@
   "file": "og/reference-check-form-og-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/refund-request.html": {
+  "file": "og/refund-request-og-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/refund/": {
   "file": "og/refund.jpg",
   "kind": "site"
@@ -1087,16 +1387,40 @@
   "file": "og/remote-work-request-og-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/renovation-permit-request.html": {
+  "file": "og/arabiccontracts-og-88-legal-fees-contract-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/renovation-supervision-contract.html": {
   "file": "og/renovation-supervision-contract-cover-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/rent-clearance-request.html": {
+  "file": "og/arabiccontracts-og-88-legal-fees-contract-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/rent-deferral-request.html": {
+  "file": "og/arabiccontracts-og-88-legal-fees-contract-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/rent-increase-notice.html": {
   "file": "og/rent-increase-notice-og-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/rent-increase-objection.html": {
+  "file": "og/arabiccontracts-og-88-legal-fees-contract-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/rent-installment-request.html": {
+  "file": "og/arabiccontracts-og-88-legal-fees-contract-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/rent-payment-acknowledgment.html": {
   "file": "og/rent-payment-acknowledgment-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/rent-reduction-request.html": {
+  "file": "og/arabiccontracts-og-88-legal-fees-contract-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/rent.html": {
@@ -1147,6 +1471,10 @@
   "file": "og/salary-adjustment-request-og-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/salary-bank-update-request.html": {
+  "file": "og/salary-bank-update-request-og-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/salary-certificate.html": {
   "file": "og/salary-certificate-og-1200x630.jpg",
   "kind": "template"
@@ -1155,12 +1483,28 @@
   "file": "og/salary-deduction-request-og-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/salary-delegation-authorization.html": {
+  "file": "og/salary-delegation-authorization-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/salary-difference-settlement.html": {
+  "file": "og/salary-difference-settlement-og-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/salary-receipt-acknowledgment.html": {
   "file": "og/salary-receipt-acknowledgment-og-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/security-deposit-refund-request.html": {
+  "file": "og/arabiccontracts-og-88-legal-fees-contract-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/security-services-contract.html": {
   "file": "og/security-services-contract-cover-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/service-charge-notice.html": {
+  "file": "og/arabiccontracts-og-88-legal-fees-contract-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/service-subscription-request.html": {
@@ -1173,6 +1517,10 @@
  },
  "https://arabiccontracts.com/shift-handover-form.html": {
   "file": "og/shift-handover-form-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/shift-swap-request.html": {
+  "file": "og/shift-swap-request-og-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/sick-leave-request.html": {
@@ -1189,6 +1537,10 @@
  },
  "https://arabiccontracts.com/software-development-contract.html": {
   "file": "og/software-development-contract-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/stationery-request.html": {
+  "file": "og/stationery-request-og-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/student-absence-report.html": {
@@ -1215,6 +1567,14 @@
   "file": "og/subscription-cancellation-request-og-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/supplier-data-update-request.html": {
+  "file": "og/supplier-data-update-request-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/supplier-registration-request.html": {
+  "file": "og/supplier-registration-request-og-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/supplier-return-request.html": {
   "file": "og/supplier-return-request-og-1200x630.jpg",
   "kind": "template"
@@ -1223,12 +1583,20 @@
   "file": "og/supply-agreement-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/suspension-notice.html": {
+  "file": "og/suspension-notice-og-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/task-assignment.html": {
   "file": "og/task-assignment-og-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/tenant-lease-termination-notice.html": {
   "file": "og/tenant-lease-termination-notice-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/tenant-vacate-notice.html": {
+  "file": "og/arabiccontracts-og-88-legal-fees-contract-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/tender-confidentiality-acknowledgment.html": {
@@ -1243,20 +1611,60 @@
   "file": "og/trademark-license-contract-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/trainer-evaluation.html": {
+  "file": "og/trainer-evaluation-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/training-attendance-certificate.html": {
+  "file": "og/training-attendance-certificate-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/training-impact-evaluation.html": {
+  "file": "og/training-impact-evaluation-og-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/training-nomination.html": {
   "file": "og/training-nomination-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/training-retention-undertaking.html": {
+  "file": "og/training-retention-undertaking-og-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/transfer-decision.html": {
   "file": "og/transfer-decision-og-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/travel-allowance-request.html": {
+  "file": "og/travel-allowance-request-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/travel-booking-request.html": {
+  "file": "og/travel-booking-request-og-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/trip-report.html": {
   "file": "og/trip-report-og-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/unbudgeted-expense-request.html": {
+  "file": "og/unbudgeted-expense-request-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/uniform-request.html": {
+  "file": "og/uniform-request-og-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/unit-key-receipt-acknowledgment.html": {
   "file": "og/unit-key-receipt-acknowledgment-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/unit-maintenance-request.html": {
+  "file": "og/arabiccontracts-og-88-legal-fees-contract-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/unit-use-change-request.html": {
+  "file": "og/arabiccontracts-og-88-legal-fees-contract-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/unit-vacate-handover-report.html": {
@@ -1299,6 +1707,10 @@
   "file": "og/violation-notice-og-1200x630.jpg",
   "kind": "template"
  },
+ "https://arabiccontracts.com/visitor-permit-request.html": {
+  "file": "og/visitor-permit-request-og-1200x630.jpg",
+  "kind": "template"
+ },
  "https://arabiccontracts.com/weekly-inventory-count.html": {
   "file": "og/weekly-inventory-count-og-1200x630.jpg",
   "kind": "template"
@@ -1325,6 +1737,10 @@
  },
  "https://arabiccontracts.com/work-rules-acknowledgment.html": {
   "file": "og/work-rules-acknowledgment-og-1200x630.jpg",
+  "kind": "template"
+ },
+ "https://arabiccontracts.com/works-handover-minute.html": {
+  "file": "og/works-handover-minute-og-1200x630.jpg",
   "kind": "template"
  },
  "https://arabiccontracts.com/written-undertaking.html": {
