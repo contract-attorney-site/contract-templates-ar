@@ -30,6 +30,16 @@ def div_span(s):
     return None
 
 
+def body_text(html):
+    sp = div_span(html)
+    if not sp:
+        return None
+    chunk = html[sp[0]:sp[1]]
+    t = re.sub(r'<[^>]+>', ' ', chunk)
+    t = re.sub(r'[\u064B-\u0652\u0670\u0640]', '', t)
+    return re.sub(r'\s+', ' ', t).strip()
+
+
 def tok(p):
     return hashlib.sha256(open(p, 'rb').read()).hexdigest()[:8]
 
@@ -52,8 +62,12 @@ def main():
                 cur = open(cur_path, encoding='utf-8').read()
                 sc, sn = div_span(cur), div_span(new)
                 if sc and sn and cur[sc[0]:sc[1]] != new[sn[0]:sn[1]]:
-                    new = new[:sn[0]] + cur[sc[0]:sc[1]] + new[sn[1]:]
-                    kept += 1
+                    # نفس النص؟ ناخد الماركب الجديد (ids، كلاسات) ونحافظ على النص
+                    if body_text(cur) == body_text(new):
+                        kept += 1  # نص العقد متطابق، الماركب الجديد مقبول
+                    else:
+                        new = new[:sn[0]] + cur[sc[0]:sc[1]] + new[sn[1]:]
+                        kept += 1
             open(cur_path, 'w', encoding='utf-8').write(new)
             pages += 1
             slugs.append(slug)
