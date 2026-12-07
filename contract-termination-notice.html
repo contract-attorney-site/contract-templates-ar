@@ -97,8 +97,8 @@ body.lbopen{overflow:hidden}
 @media(max-width:700px){.lightbox{padding:52px 4vw 28px}.lightbox img{width:92vw;border-radius:8px}.lbclose{top:8px;left:8px;width:42px;height:42px;line-height:40px;font-size:24px}}
 </style>
 
-<style id="ft-scroll-fix">.ft-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0 14px;max-width:100%}.ft-scroll .ft-table{min-width:720px;width:auto;table-layout:auto;word-break:normal;overflow-wrap:normal;margin:0}.ft-scroll .ft-table th,.ft-scroll .ft-table td{min-width:110px}#contract-fulltext table.ft-table{min-width:720px;table-layout:auto}#contract-fulltext table.ft-table th,#contract-fulltext table.ft-table td{min-width:110px}@media(max-width:520px){#contract-fulltext table.ft-table{table-layout:auto;min-width:720px}}html,body{overflow-x:hidden}</style>
-<style id="ft-wide-fix">.ft-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0 14px;max-width:100%}.ft-table.ft-wide{min-width:720px;width:auto;table-layout:auto;word-break:normal;overflow-wrap:normal}.ft-table.ft-wide th,.ft-table.ft-wide td{min-width:110px}@media(max-width:520px){.ft-table.ft-wide{table-layout:auto}}html,body{overflow-x:hidden}</style>
+<style id="ft-scroll-fix">.ft-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0 14px;max-width:100%;display:block}.ft-scroll table.ft-table{margin:0;max-width:none}.ft-scroll table.ft-table.ft-wide{min-width:720px;width:auto;table-layout:auto;word-break:normal;overflow-wrap:normal}.ft-scroll table.ft-table.ft-wide th,.ft-scroll table.ft-table.ft-wide td{min-width:110px}.ft-hint{display:none}@media(max-width:640px){.ft-hint{display:block;font-size:12.5px;color:#6b7280;margin:10px 0 6px;line-height:1.7}}</style>
+
 </head>
 <body>
 <header>
@@ -149,16 +149,16 @@ body.lbopen{overflow:hidden}
 <div id="contract-fulltext" dir="rtl">
 <h2>إشعار إنهاء عقد العمل</h2>
 <p>إشعار إنهاء عقد العمل</p>
-<table class="ft-table" dir="rtl">
+<div class="ft-scroll"><table class="ft-table" dir="rtl">
 <thead><tr><th>رقم النموذج</th><th>....................</th></tr></thead>
 <tbody>
 <tr><td>تاريخ التحرير</td><td>......../......../..........</td></tr>
 <tr><td>المرجع</td><td>....................</td></tr>
 </tbody>
-</table>
+</table></div>
 <p>بالإشارة إلى عقد العمل المبرم بين المنشأة والموظف المبينة بياناته أدناه، وإلى ما يحدده العقد واللائحة المعمول بها والأنظمة السارية، يُخطر الموظف بإنهاء عقد العمل على النحو الآتي. ويُبلَّغ الإشعار قبل تاريخ آخر يوم عمل بمدة الإشعار المتفق عليها، ويُعد مبلَّغًا من تاريخ تسلمه أو من تاريخ إرساله بالخطاب المسجل أيهما أسبق.</p>
 <div class="art"><h3>١. بيانات الموظف</h3></div>
-<table class="ft-table" dir="rtl">
+<div class="ft-scroll"><table class="ft-table" dir="rtl">
 <thead><tr><th>الاسم الرباعي</th><th>..............................</th></tr></thead>
 <tbody>
 <tr><td>الرقم الوظيفي</td><td>..............................</td></tr>
@@ -167,10 +167,10 @@ body.lbopen{overflow:hidden}
 <tr><td>تاريخ مباشرة العمل</td><td>......../......../..........</td></tr>
 <tr><td>المدير المباشر</td><td>..............................</td></tr>
 </tbody>
-</table>
+</table></div>
 <p>تُكتب البيانات كما هي في ملف الموظف: الاسم الرباعي كما في الهوية، والرقم الوظيفي كما في مسير الرواتب، وتاريخ مباشرة العمل بالتقويم الميلادي بصيغة (يوم/شهر/سنة).</p>
 <div class="art"><h3>٢. بيانات الإنهاء</h3></div>
-<table class="ft-table" dir="rtl">
+<div class="ft-scroll"><table class="ft-table" dir="rtl">
 <thead><tr><th>تاريخ الإشعار</th><th>......../......../..........</th></tr></thead>
 <tbody>
 <tr><td>تاريخ آخر يوم عمل</td><td>......../......../..........</td></tr>
@@ -179,7 +179,7 @@ body.lbopen{overflow:hidden}
 <tr><td>سبب الإنهاء</td><td>............................................................</td></tr>
 <tr><td>المستحقات المترتبة</td><td>............................................................</td></tr>
 </tbody>
-</table>
+</table></div>
 <p>يُثبت تاريخ الإشعار وتاريخ آخر يوم عمل ومدة الإشعار بالأيام، ويُطابق آخر يوم عمل تاريخ الإشعار مضافًا إليه مدة الإشعار. ويُكتب سبب الإنهاء بوصف محدد لا بعبارة عامة، ويُبين في حقل المستحقات إجمالي ما سيُصرف أو يُكتب «تُحدد في المخالصة» إذا لم تكن محسوبة بعد.</p>
 <div class="art"><h3>٣. الإجراءات المترتبة على الإنهاء</h3></div>
 <p>٣-١ يلتزم الموظف بتسليم المهام والعهد والأصول إلى من تحدده المنشأة قبل تاريخ آخر يوم عمل، وبإثبات التسليم بنموذج تسليم المهام.</p>
@@ -197,14 +197,14 @@ body.lbopen{overflow:hidden}
 </tbody>
 </table></div></div>
 <div class="art"><h3>٥. العلم والاستلام</h3></div>
-<table class="ft-table" dir="rtl">
+<div class="ft-scroll"><table class="ft-table" dir="rtl">
 <thead><tr><th>الموظف (بالعلم)</th><th>المنشأة</th><th>الشاهد</th></tr></thead>
 <tbody>
 <tr><td>الاسم: ..............</td><td>الاسم: ..............</td><td>الاسم: ..............</td></tr>
 <tr><td>التوقيع: ............</td><td>التوقيع: ............</td><td>التوقيع: ............</td></tr>
 <tr><td>التاريخ: ....../..../......</td><td>التاريخ: ....../..../......</td><td>التاريخ: ....../..../......</td></tr>
 </tbody>
-</table>
+</table></div>
 <p>يُبلَّغ الموظف بحضور شاهد أو بخطاب مسجل، ويُثبت تاريخ الإبلاغ وطريقته، وتُسلَّم نسخة للموظف. وإذا رفض التوقيع، أثبت الشاهد ذلك، ويُعد الإشعار مبلَّغًا في تاريخ الرفض.</p>
 </div>
 <p class="rights">جميع الحقوق محفوظة — arabiccontracts.com — يُمنع النسخ أو إعادة النشر.</p>
