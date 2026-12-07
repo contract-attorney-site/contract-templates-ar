@@ -17,40 +17,33 @@ jobs:
         run: |
           mkdir -p src tools files
           base64 -d <<'B64EOF' | tar xz -C .
-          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
+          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
           B64EOF
       - name: install
         run: pip install python-docx pillow
@@ -81,5 +74,5 @@ jobs:
           git config user.name "site-bot"
           git config user.email "actions@users.noreply.github.com"
           git add -A
-          git diff --cached --quiet || git commit -m "إزالة ادعاءات الدفع: الموقع مجاني"
+          git diff --cached --quiet || git commit -m "إزالة تعليمات الشراء وخطوة الدفع"
           git push
