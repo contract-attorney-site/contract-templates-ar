@@ -133,12 +133,15 @@ def inject(page_path, blk):
     s = re.sub(r'<script>\(function\(\)\{var b=document\.getElementById\("contract-fulltext"\).*?</script>', '', s, flags=re.S)
     anchor = re.search(r'<section[^>]*>(?:(?!</section>).)*?كيف تستلم النموذج', s, flags=re.S)
     ins = CSS + '<h2 class="fulltext-h">نص العقد الكامل</h2>' + blk + GUARD
+    # حدود الإدراج ثابتة: سطرين فاضيين قبل وبعد، مش سطر جديد كل تشغيل
+    body = ins.strip('\n')
     if anchor:
-        s = s[:anchor.start()] + ins + s[anchor.start():]
+        head = s[:anchor.start()].rstrip('\n')
+        s = head + '\n\n' + body + '\n\n' + s[anchor.start():]
     elif '</main>' in s:
-        s = s.replace('</main>', ins + '</main>', 1)
+        s = s.replace('</main>', '\n\n' + body + '\n\n</main>', 1)
     else:
-        s = s.replace('</body>', ins + '</body>', 1)
+        s = s.replace('</body>', '\n\n' + body + '\n\n</body>', 1)
     open(page_path, 'w', encoding='utf-8').write(s)
 
 def set_hash(page_path, slug, digest):

@@ -41,7 +41,6 @@ for p in sorted(glob.glob('*.html')+glob.glob('*/*.html')):
     # typography: keep the full stop attached to the last word in hero lines
     def punct(m):
         inner=m.group(2).replace(' .', '&nbsp;.')
-        inner=re.sub(r'(\S)\.(?=\s*$)', '\\1\u2060.', inner)
         return m.group(1)+inner+m.group(3)
     if p in MANAGED:
         s=re.sub(r'(<p class="(?:lede|assure|paynote)"[^>]*>)(.*?)(</p>)', punct, s, flags=re.S)
