@@ -1109,3 +1109,8 @@ p:has(#vc){opacity:1!important;color:#EADFC4!important}
   header.top .logo .bn small{font-size:.7rem!important;line-height:1.35!important;display:block!important;margin-top:2px!important;white-space:nowrap!important;color:#e9d9b4!important}
   header.top nav{width:100%!important;box-sizing:border-box!important;padding-inline:14px!important}
 }
+
+/* 2026-12-07: علامة الصح كانت بتترسم بحجم البانل كله — تثبيت الحجم، وزر التحميل جوه البانل الكحلي */
+.trust-line{display:flex;align-items:center;gap:8px;font-size:.95rem;flex-wrap:wrap}
+.trust-line svg{width:18px!important;height:18px!important;max-width:18px!important;max-height:18px!important;flex:0 0 18px!important;display:inline-block!important;vertical-align:middle}
+.hero .dlwrap a.cta2,.hero .dlwrap a.cta2:visited,.hero .dlwrap a.cta2:hover{background:var(--gmetal,#D4B483)!important;color:#2a1d04!important;border:1px solid #fff0b0!important;text-shadow:none!important}
