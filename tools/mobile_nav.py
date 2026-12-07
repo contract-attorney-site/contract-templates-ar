@@ -62,6 +62,13 @@ def patch(path):
         return changed
     if '<header' not in s or '</head>' not in s:
         return False
+    # صفحة عندها زر قائمة أصلاً: نضمن السكربت بس، من غير بلوك style ولا زر مكرر
+    if 'class="menu-btn"' in s:
+        if 'id="mnavjs"' not in s:
+            s = s.replace('</body>', JS + '</body>', 1) if '</body>' in s else s + JS
+            open(path, 'w', encoding='utf-8').write(s)
+            return True
+        return False
     # button as first child of the header bar
     m = re.search(r'<div class="wrap bar">', s)
     if not m:
