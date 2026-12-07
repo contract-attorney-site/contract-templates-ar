@@ -58,3 +58,19 @@ for p in sorted(glob.glob('*.html')+glob.glob('*/*.html')):
     if s!=o:
         open(p,'w',encoding='utf-8').write(s); n+=1
 print('pages cleaned', n)
+
+# index/catalog: ألوان إنلاين -> كلاسات (الأمر 54)
+PATTERNS=[('style="margin:14px 0 0;font-size:17px;font-weight:700;color:#D8B95C"','class="goldnote"'),
+          ('style="background:var(--navy);color:#fff;border-radius:var(--r12);padding:18px 22px;margin:0 0 22px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between"','class="navypanel"'),
+          ('style="color:var(--onnavy);font-size:.92rem"','class="onn-sm"')]
+GRID_OLD='#grid .cta{background:#D8B95C;color:#fff;padding:8px 14px;border-radius:10px;font-size:13.5px;text-decoration:none}'
+GRID_NEW='#grid .cta{background:linear-gradient(135deg,#D8B95C,#C9A94E);color:#12263A;padding:10px 16px;border-radius:10px;font-size:.9rem;text-decoration:none;min-height:44px;min-width:150px;display:inline-flex;align-items:center;justify-content:center;font-weight:700}'
+GRIDD_OLD='#grid .dlink{color:#12203A;font-size:13.5px;text-decoration:none;border-bottom:1px solid #D8B95C}'
+GRIDD_NEW='#grid .dlink{color:#12263A;font-size:.9rem;text-decoration:none;border:0;min-height:44px;min-width:150px;display:inline-flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#D8B95C,#C9A94E);border-radius:10px;font-weight:700}'
+for p in sorted(glob.glob('*.html')):
+    s=open(p,encoding='utf-8').read(); o=s
+    s=s.replace(GRID_OLD,GRID_NEW).replace(GRIDD_OLD,GRIDD_NEW)
+    for a,b in PATTERNS: s=s.replace(a,b)
+    # social-media: الزر بياخد لونه من .cta2 في الملف المشترك
+    s=s.replace('background:#D8B95C;margin:8px 0 0;border-radius:2px}','margin:8px 0 0;border-radius:2px}')
+    if s!=o: open(p,'w',encoding='utf-8').write(s)

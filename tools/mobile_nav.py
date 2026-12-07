@@ -43,7 +43,7 @@ def bump_style(path):
 
 def bump_ds(path):
     s = open(path, encoding='utf-8').read()
-    n = re.sub(r'(home-ds\.css\?v=)[0-9a-z]+', r'\g<1>16', s)
+    n = re.sub(r'(home-ds\.css\?v=)[0-9a-z]+', r'\g<1>17', s)
     if n != s:
         open(path, 'w', encoding='utf-8').write(n); return True
     return False

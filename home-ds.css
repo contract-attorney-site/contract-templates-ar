@@ -176,3 +176,14 @@ body>p[style]{color:var(--meta);margin:0!important;padding:16px;background:var(-
 /* تباين عدّاد المشاهدات */
 p:has(#vc){opacity:1!important;color:#EADFC4!important}
 #vc{opacity:1!important;color:#EADFC4!important}
+#grid.lists .lg ul .card .row .cta,#grid.lists .lg ul .card .row .dlink{min-width:150px!important;min-height:44px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;background:linear-gradient(135deg,#D8B95C,#C9A94E)!important;color:#12263A!important;font-weight:700!important;padding:10px 16px!important;border-radius:10px!important;font-size:.9rem!important;line-height:1.2!important}
+#grid.lists .lg ul .card .row .cta,#grid.lists .lg ul .card .row .dlink,#grid .card .row .cta{color:#12263A!important}
+#grid.lists .lg ul .card .row .cta *,#grid.lists .lg ul .card .row .dlink *,#grid .card .row .cta *{color:#12263A!important;fill:#12263A!important}
+
+/* v17: أزرار كروت الكتالوج — ارتفاع 44 وعرض 150 على الأقل، نص كحلي على ذهبي (الأمر 45) */
+.card .row .cta,.card .row .dlink{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:150px;padding:10px 16px;border-radius:10px;background:linear-gradient(135deg,#D8B95C,#C9A94E);color:#12263A!important;font-weight:700;font-size:.9rem;line-height:1.2;text-align:center}
+.card .row .cta *,.card .row .dlink *{color:#12263A!important;fill:#12263A!important}
+/* ألوان كانت إنلاين في index/catalog (الأمر 54) */
+.goldnote{margin:14px 0 0;font-size:17px;font-weight:700;color:#D8B95C}
+.navypanel{background:var(--navy);color:#fff;border-radius:var(--r12);padding:18px 22px;margin:0 0 22px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.onn-sm{color:var(--onnavy);font-size:.92rem}
