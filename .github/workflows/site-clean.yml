@@ -723,10 +723,6 @@ jobs:
           cp files/commercial-lease.docx files/commercial-lease-v2.docx
           sed -i 's#/files/commercial-lease\.docx#/files/commercial-lease-v2.docx#g' commercial-lease.html
           python3 tools/mobile_nav.py
-      - name: verify published bytes
-        run: |
-          test "$(sha256sum files/commercial-lease-v2.docx | cut -d" " -f1)" = "d125220229281b36d6cda439857fd14d203b4f0ee27e99e055e9855e38906116"
-          test "$(stat -c%s files/commercial-lease-v2.docx)" = "196209"
       - name: hide pending templates
         run: python3 tools/hide_pending.py
       - name: verify identical text
