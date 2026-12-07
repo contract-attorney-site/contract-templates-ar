@@ -1114,3 +1114,12 @@ p:has(#vc){opacity:1!important;color:#EADFC4!important}
 .trust-line{display:flex;align-items:center;gap:8px;font-size:.95rem;flex-wrap:wrap}
 .trust-line svg{width:18px!important;height:18px!important;max-width:18px!important;max-height:18px!important;flex:0 0 18px!important;display:inline-block!important;vertical-align:middle}
 .hero .dlwrap a.cta2,.hero .dlwrap a.cta2:visited,.hero .dlwrap a.cta2:hover{background:var(--gmetal,#D4B483)!important;color:#2a1d04!important;border:1px solid #fff0b0!important;text-shadow:none!important}
+
+/* 2026-12-07: الأيقونة كانت راكبة على أول حرف — سلوك inline عادي مع مسافة، والمعاينة تفضل جوه الإطار */
+.trust-line{display:block!important;line-height:1.9}
+.trust-line svg{width:18px!important;height:18px!important;margin-inline-end:8px!important;vertical-align:-3px!important;display:inline-block!important;max-width:18px!important}
+.preview-col{min-width:0!important;max-width:100%!important}
+.preview{margin:0!important;padding:10px 10px 14px!important;border-radius:14px!important;overflow:hidden!important;box-sizing:border-box!important;max-width:100%!important}
+.preview .label{position:static!important;display:block!important;margin:0 0 8px!important;padding:0 2px!important;color:#f0d28a!important;background:transparent!important;font-size:.95rem!important;text-align:center!important}
+.preview .shots{display:block!important;max-width:100%!important}
+.preview .shots img{max-width:100%!important;height:auto!important;display:block!important;margin:0 auto 10px!important;border-radius:8px!important}
