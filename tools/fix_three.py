@@ -27,7 +27,7 @@ for f in glob.glob('**/*.html', recursive=True):
         if local not in cache:
             cache[local] = hashlib.sha256(open(local, 'rb').read()).hexdigest()[:8]
         linked += 1
-        return 'href="/%s?v=%s"' % (path, cache[local])
+        return 'href="/%s?v=%s"' % (path.lstrip('/'), cache[local])
 
     s = re.sub(r'href="(/?files/[^"?]+\.(?:docx|pdf))"', repl, s)
     s = re.sub(r'href="(/files/[^"?]+\.docx)\?v=[0-9a-f]{8}"', lambda m: m.group(0), s)
