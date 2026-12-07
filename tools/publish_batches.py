@@ -45,16 +45,16 @@ def main():
         d = tempfile.mkdtemp()
         with zipfile.ZipFile(z if os.path.isabs(z) else os.path.join(DL, z)) as zf:
             zf.extractall(d)
-        for h in glob.glob(os.path.join(d, '*.html')):
+        for h in glob.glob(os.path.join(d, '**', '*.html'), recursive=True):
             slug = os.path.basename(h)[:-5]
             dx = os.path.join(d, 'files', slug + '.docx')
             if not os.path.exists(dx):
-                dx2 = glob.glob(os.path.join(d, 'files', slug + '*.docx'))
+                dx2 = glob.glob(os.path.join(d, '**', slug + '*.docx'), recursive=True)
                 if not dx2:
                     print('MISSING DOCX', slug)
                     continue
                 dx = dx2[0]
-            pv = glob.glob(os.path.join(d, 'assets', 'preview', slug + '*'))
+            pv = glob.glob(os.path.join(d, '**', slug + '-page1-v4.webp'), recursive=True)
             place(slug, h, dx, pv, out)
         shutil.rmtree(d)
     for slug in loose:
