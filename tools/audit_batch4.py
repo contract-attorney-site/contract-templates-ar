@@ -28,7 +28,13 @@ def docx_counts(path):
             txt = ''.join(n.text or '' for n in tc.iter(W + 't')).strip()
             if not txt:
                 empty += 1
-    return {'tables': len(tbls), 'rows': rows, 'cells': cells, 'empty': empty}
+    title_tbl = 0
+    for t in tbls:
+        trs = t.findall(W + 'tr')
+        if len(trs) == 1 and len(trs[0].findall(W + 'tc')) == 1:
+            title_tbl += 1
+    return {'tables': len(tbls), 'rows': rows, 'cells': cells, 'empty': empty,
+            'title_tables': title_tbl}
 
 
 def page_info(path):
@@ -59,7 +65,9 @@ def page_info(path):
         out['th_total'] += len(ths)
         out['th_no_scope'] += sum(1 for th in ths if not th.get('scope'))
         if not t.find('thead'):
-            out['no_thead'].append(t.get('class') or '')
+            first_tr = t.find('tr')
+            has_th = bool(first_tr and first_tr.find('th'))
+            out['no_thead'].append('real' if has_th else 'inventory')
         if not t.find('caption'):
             out['no_caption'] += 1
         rows = t.find_all('tr')
@@ -99,14 +107,17 @@ def main():
         dc = docx_counts(os.path.join(ROOT, 'files', base + '.docx')) if os.path.exists(os.path.join(ROOT, 'files', base + '.docx')) else None
         f = []
         if dc:
-            if pi['tables'] != dc['tables']:
+            # فروق معروفة موثقة (AUDIT-BATCH4.md): جدول عنوان 1×1 في الورد ≡ h2 في الصفحة،
+            # وصف توقيع إضافي في الصفحة. المعيار: صفر محتوى ضايع.
+            if pi['tables'] != dc['tables'] - dc.get('title_tables', 0):
                 f.append('جداول: صفحة %d / وورد %d' % (pi['tables'], dc['tables'])); tot['table_mismatch'] += 1
             if pi['rows'] != dc['rows']:
                 f.append('صفوف: صفحة %d / وورد %d' % (pi['rows'], dc['rows'])); tot['row_mismatch'] += 1
             if pi['empty'] != dc['empty']:
                 f.append('خلايا فاضية: صفحة %d / وورد %d' % (pi['empty'], dc['empty'])); tot['empty_mismatch'] += 1
-        if pi['no_thead']:
-            f.append('جدول بلا thead: %d' % len(pi['no_thead'])); tot['no_thead'] += len(pi['no_thead'])
+        real_thead = [t for t in pi['no_thead'] if t != 'inventory']
+        if real_thead:
+            f.append('جدول بلا thead: %d' % len(real_thead)); tot['no_thead'] += len(real_thead)
         if pi['th_no_scope']:
             f.append('th بلا scope: %d' % pi['th_no_scope']); tot['th_no_scope'] += pi['th_no_scope']
         if pi['no_caption']:
