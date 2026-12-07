@@ -13,6 +13,14 @@ LIMIT="${LIMIT:-0}"
 TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
 
+MAN="$(dirname "$0")/tools/og_manifest.json"
+if [ -f "$MAN" ]; then
+  python3 -c 'import json,sys; m=json.load(open(sys.argv[1])); [print(k+"\t"+v["file"]+"\t"+v["kind"]) for k,v in m.items()]' "$MAN" > "$TMP/man.tsv" 2>/dev/null || : > "$TMP/man.tsv"
+else
+  : > "$TMP/man.tsv"
+fi
+MANSZ="$(wc -l < "$TMP/man.tsv" | tr -d ' ')"
+
 curl -s --max-time 30 "$BASE/sitemap.xml?_cb=$STAMP" \
   | grep -o '<loc>[^<]*</loc>' | sed 's#</\?loc>##g' > "$TMP/urls"
 TOTAL="$(wc -l < "$TMP/urls" | tr -d ' ')"
@@ -21,7 +29,7 @@ if [ "$TOTAL" -lt 100 ]; then
   exit 2
 fi
 if [ "$LIMIT" != "0" ]; then head -n "$LIMIT" "$TMP/urls" > "$TMP/urls2"; mv "$TMP/urls2" "$TMP/urls"; fi
-printf 'صفحات في الـsitemap: %s (بفحص %s)\n' "$TOTAL" "$(wc -l < "$TMP/urls" | tr -d ' ')"
+printf 'صفحات في الـsitemap: %s (بفحص %s) | مانيفست: %s\n' "$TOTAL" "$(wc -l < "$TMP/urls" | tr -d ' ')" "$MANSZ"
 
 check_one() {
   u="${1/#https:\/\/arabiccontracts.com/$BASE}"; cb="$2"
@@ -34,12 +42,20 @@ check_one() {
   hdr="$(curl -sI --max-time 25 "$img" | tr -d '\r')"
   code="$(printf '%s' "$hdr" | grep -iE '^HTTP/' | tail -1 | awk '{print $2}')"
   ctype="$(printf '%s' "$hdr" | grep -iE '^content-type:' | tail -1 | sed 's/^[Cc]ontent-[Tt]ype: *//')"
+  if [ -n "$MANSZ" ] && [ "$MANSZ" != "0" ]; then
+    exp="$(awk -F'\t' -v k="$1" '$1==k{print $2}' "$TMP/man.tsv")"
+    kind="$(awk -F'\t' -v k="$1" '$1==k{print $3}' "$TMP/man.tsv")"
+    if [ -z "$exp" ]; then printf 'BAD\t%s\tالصفحة مش في المانيفست (صورتها مش متولدة بالقاعدة)\n' "$u"; return; fi
+    gotrel="${img/#$BASE\//}"
+    if [ "$gotrel" != "$exp" ]; then printf 'BAD\t%s\tالصورة مش بتاعة الصفحة: متوقع %s\n' "$u" "$exp"; return; fi
+  fi
   if [ "$code" != "200" ]; then printf 'BAD\t%s\t%s كود %s\n' "$u" "$img" "$code"; return; fi
   case "$ctype" in
     image/*) printf 'OK\t%s\t%s\n' "$u" "$img" ;;
     *)       printf 'BAD\t%s\t%s نوع المحتوى %s (مش صورة)\n' "$u" "$img" "${ctype:-مفيش}" ;;
   esac
 }
+export TMP MANSZ
 export -f check_one
 
 xargs -a "$TMP/urls" -d '\n' -P "$PAR" -I{} bash -c 'check_one "$@"' _ {} "$STAMP" > "$TMP/out"

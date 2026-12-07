@@ -207,3 +207,77 @@ if __name__ == '__main__':
     out, title = sys.argv[1], sys.argv[2]
     prev = sys.argv[3] if len(sys.argv) > 3 else None
     print(out, build(out, title, preview=prev))
+
+
+# ===== plain mode: صفحات الموقع اللي مش نماذج (سياسات، مقالات، فهارس) =====
+# مفيش ورقة عقد ومفيش «نموذج وورد جاهز للتعديل» — عنوان + سطر مناسب للصفحة بس.
+def build_plain(out, title, tag, lang='ar'):
+    rtl = (lang == 'ar')
+    if lang == 'en':
+        fontpath = FEN
+        title = _re.sub(r'\s*[|]\s*.*$', '', title).strip()
+        brand = 'Arabic Contracts'
+        bad = missing_glyphs(title + ' ' + tag, path=fontpath, rtl=False)
+        if bad:
+            raise ValueError('missing glyphs: %s | %s' % (' '.join(bad), title))
+    else:
+        fontpath = F
+        title = sanitize_title(_re.sub(r'\s*\|\s*.*$', '', title).strip())
+        brand = 'عقود عربية'
+        bad = missing_glyphs(title + ' ' + tag + ' ' + brand)
+        if bad:
+            raise ValueError('حروف مفيهاش شكل في الخط: %s | %s' % (' '.join(bad), title))
+
+    im = Image.new('RGB', (W, H), NAVY); d = ImageDraw.Draw(im)
+    d.rectangle([0, 0, W, 8], fill=GOLD); d.rectangle([0, H - 8, W, H], fill=GOLD)
+    # إطار زخرفي خفيف على الحواف بدل صورة العقد
+    d.rectangle([MARGIN - 18, MARGIN - 18, W - MARGIN + 18, H - MARGIN + 18], outline=(70, 92, 120), width=2)
+
+    maxw = W - 2 * MARGIN - 12   # هامش أمان: bbox الحروف العربية أعرض من textlength بحوالي ٣px
+    sizes = list(range(76, 31, -2))
+    try:
+        tlines, tf, ts = _layout(title, d, maxw, fontpath, rtl, sizes, floor=26)
+    except ValueError:
+        tlines = None
+        for s in (34, 32, 30, 28, 26, 24, 22):
+            f = ImageFont.truetype(fontpath, s, layout_engine=ImageFont.Layout.RAQM)
+            lines = _wrap(title, f, maxw, d, rtl)
+            if len(lines) <= 3 and all(d.textlength(l, font=f, direction='rtl' if rtl else None) <= maxw for l in lines):
+                tlines, tf, ts = lines, f, s
+                break
+        if tlines is None:
+            raise ValueError('العنوان مش داخل حتى في ٣ سطور: %s' % title)
+    taglines, gf, gs = _layout(tag, d, maxw, fontpath, rtl, [40, 38, 36, 34, 32, 30, 28], floor=26)
+    boxes = []
+
+    def center(ln, font, y):
+        wln = d.textlength(ln, font=font, direction='rtl' if rtl else None)
+        x = int(W / 2 + wln / 2)
+        d.text((x, y), ln, font=font, fill=WHITE, anchor='rm',
+               direction='rtl' if rtl else None, language='ar' if rtl else None)
+        boxes.append(_bbox(d, (x, y), ln, font, rtl))
+
+    step = int(ts * 1.15)
+    first_y = 268 - int((len(tlines) - 1) * step / 2)
+    for i, ln in enumerate(tlines):
+        center(ln, tf, first_y + i * step)
+    rule_y = first_y + (len(tlines) - 1) * step + int(ts * 0.78) + 26
+    d.rectangle([W // 2 - 60, rule_y, W // 2 + 60, rule_y + 4], fill=GOLD)
+
+    ty = rule_y + 58
+    for ln in taglines:
+        center(ln, gf, ty)
+        ty += int(gs * 1.25)
+
+    f3 = ImageFont.truetype(fontpath, 30, layout_engine=ImageFont.Layout.RAQM)
+    wb = d.textlength(brand, font=f3, direction='rtl' if rtl else None)
+    d.text((int(W / 2 + wb / 2), H - 96), brand, font=f3, fill=(200, 205, 215), anchor='rm',
+           direction='rtl' if rtl else None, language='ar' if rtl else None)
+    boxes.append(_bbox(d, (int(W / 2 + wb / 2), H - 96), brand, f3, rtl))
+
+    for b in boxes:
+        if b[0] < MARGIN or b[2] > W - MARGIN or b[1] < MARGIN or b[3] > H - MARGIN:
+            raise ValueError('نص خارج الهامش %dpx: %s | bbox=%s' % (MARGIN, title, b))
+
+    im.save(out, 'JPEG', quality=90)
+    return {'title_px': ts, 'tag_px': gs, 'title_lines': len(tlines), 'mode': 'plain'}
