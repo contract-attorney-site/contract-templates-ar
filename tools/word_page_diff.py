@@ -36,25 +36,45 @@ def docx_blocks(path):
     return out
 
 def page_blocks(src):
-    m = re.search(r'<div[^>]*id="contract-fulltext"[^>]*>(.*?)</div>\s*</main>', src, re.S)
-    if not m:
-        m = re.search(r'id="contract-fulltext"[^>]*>(.*)', src, re.S)
+    m = re.search(r'<div[^>]*id="contract-fulltext"[^>]*>(.*?)</main>', src, re.S)
     if not m:
         return []
     chunk = m.group(1)
-    out = []
-    # جداول أولًا: كل صف
-    for tbl in re.findall(r'<table[^>]*>.*?</table>', chunk, re.S):
-        for tr in re.findall(r'<tr[^>]*>(.*?)</tr>', tbl, re.S):
-            cells = [re.sub(r'<[^>]+>', '', c).strip()
-                     for c in re.findall(r'<t[dh][^>]*>(.*?)</t[dh]>', tr, re.S)]
-            out.append(('tr', ' | '.join(cells)))
-        chunk = chunk.replace(tbl, ' ')
-    for p in re.findall(r'<p[^>]*>(.*?)</p>', chunk, re.S):
-        out.append(('p', re.sub(r'<[^>]+>', '', p).strip()))
-    for h in re.findall(r'<h[1-6][^>]*>(.*?)</h[1-6]>', chunk, re.S):
-        out.append(('p', re.sub(r'<[^>]+>', '', h).strip()))
-    return out
+    blocks = []
+    tag = re.compile(r'<(table|p|h[1-6])\b', re.I)
+    i = 0
+    while True:
+        mm = tag.search(chunk, i)
+        if not mm:
+            break
+        kind = mm.group(1).lower()
+        start = mm.start()
+        if kind == 'table':
+            depth, j = 0, start
+            while True:
+                t = re.compile(r'</?table\b', re.I).search(chunk, j)
+                if not t:
+                    j = len(chunk); break
+                depth += 1 if t.group(0)[1] != '/' else -1
+                j = t.end()
+                if depth == 0:
+                    break
+            seg = chunk[start:j]
+            for tr in re.findall(r'<tr[^>]*>(.*?)</tr>', seg, re.S):
+                cells = [re.sub(r'<[^>]+>', ' ', c).strip() for c in re.findall(r'<t[dh][^>]*>(.*?)</t[dh]>', tr, re.S)]
+                blocks.append(('tr', ' | '.join(cells)))
+            i = j
+        else:
+            close = '</%s>' % kind
+            end = chunk.find(close, start)
+            if end < 0:
+                break
+            seg = chunk[start:end]
+            i = end + len(close)
+            if re.search(r'class="[^"]*(copy-note|ft-hint)[^"]*"', seg):
+                continue
+            blocks.append(('p', re.sub(r'<[^>]+>', ' ', seg).strip()))
+    return [(k, re.sub(r'\s+', ' ', t).strip()) for k, t in blocks if t.strip()]
 
 AR_DIGITS = str.maketrans('٠١٢٣٤٥٦٧٨٩', '0123456789')
 def norm(s):
