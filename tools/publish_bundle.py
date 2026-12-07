@@ -58,6 +58,40 @@ def main():
             if p and not os.path.exists(os.path.join(ROOT, p)) and not os.path.exists(os.path.join(ROOT, p + '.html')) and not os.path.exists(os.path.join(ROOT, p, 'index.html')):
                 broken.append((f, m.group(1)))
     checks.append(('مفيش لينك داخلي مكسور', len(broken) == 0, broken[:3]))
+
+    # فحص صارم على كل صفحات الشجرة (مش المتغيّرة بس): تلويث نص العقد ممنوع
+    def container_inner(h):
+        i = h.find('id="contract-fulltext"')
+        if i < 0:
+            return None
+        j = h.find('>', i) + 1
+        depth = 1
+        k = j
+        while depth > 0 and k < len(h):
+            nxt_open = h.find('<div', k)
+            nxt_close = h.find('</div>', k)
+            if nxt_close < 0:
+                return h[j:]
+            if nxt_open >= 0 and nxt_open < nxt_close:
+                depth += 1
+                k = nxt_open + 4
+            else:
+                depth -= 1
+                k = nxt_close + 6
+        return h[j:k]
+
+    all_pages = [q for q in glob.glob(os.path.join(ROOT, '**', '*.html'), recursive=True)
+                 if '/.git/' not in q and '/tools/' not in q]
+    rights_bad, heading_bad = [], []
+    for q in all_pages:
+        h = open(q, encoding='utf-8').read()
+        if 'class="rights"' in h or 'يُمنع النسخ أو إعادة النشر' in h:
+            rights_bad.append(os.path.relpath(q, ROOT))
+        inner = container_inner(h)
+        if inner and 'نص العقد الكامل' in inner:
+            heading_bad.append(os.path.relpath(q, ROOT))
+    checks.append(('صفر سطر حقوق في كل الصفحات (%d صفحة)' % len(all_pages), not rights_bad, rights_bad[:3]))
+    checks.append(('صفر عنوان «نص العقد الكامل» جوه حاوية العقد', not heading_bad, heading_bad[:3]))
     print('--- فحص قبل الدفع ---')
     ok = True
     for name, passed, detail in checks:

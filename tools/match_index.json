@@ -1,0 +1,1311 @@
+[
+ {
+  "page": "absence-justification.html",
+  "docx": "files/absence-justification.docx",
+  "bytes": 146398,
+  "sha256": "c385bd2364692b25",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "accounting-services-contract.html",
+  "docx": "files/accounting-services-contract.docx",
+  "bytes": 128365,
+  "sha256": "7718b26fd9146e1c",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "advance-payment-request.html",
+  "docx": "files/advance-payment-request.docx",
+  "bytes": 146818,
+  "sha256": "7cc66689ec70b197",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "agency-contract.html",
+  "docx": "files/agency-contract.docx",
+  "bytes": 302778,
+  "sha256": "e62f6324e7202de5",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "annual-leave-request.html",
+  "docx": "files/annual-leave-request.docx",
+  "bytes": 149281,
+  "sha256": "16252a9fec1128de",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "asset-sale-agreement.html",
+  "docx": "files/asset-sale-agreement.docx",
+  "bytes": 128966,
+  "sha256": "835c165c81df29d1",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "attendance-sheet.html",
+  "docx": "files/attendance-sheet.docx",
+  "bytes": 147087,
+  "sha256": "7fe1f689089a2398",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "authorization-letter.html",
+  "docx": "files/authorization-letter.docx",
+  "bytes": 146876,
+  "sha256": "63678a7f73ad7ca1",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "bid-opening-minutes.html",
+  "docx": "files/bid-opening-minutes.docx",
+  "bytes": 148179,
+  "sha256": "9fa1fc9f0a815257",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "building-materials-supply-contract.html",
+  "docx": "files/building-materials-supply-contract.docx",
+  "bytes": 137690,
+  "sha256": "8c751101050e41cf",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "building-renovation-contract.html",
+  "docx": "files/building-renovation-contract.docx",
+  "bytes": 137977,
+  "sha256": "435fb043df35a548",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "building-safety-inspection-contract.html",
+  "docx": "files/building-safety-inspection-contract.docx",
+  "bytes": 138170,
+  "sha256": "87cd85824cf2cefd",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "candidates-shortlist.html",
+  "docx": "files/candidates-shortlist.docx",
+  "bytes": 145499,
+  "sha256": "e281111b874e4384",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "card-receipt-acknowledgment.html",
+  "docx": "files/card-receipt-acknowledgment.docx",
+  "bytes": 132984,
+  "sha256": "2036d4db1f631387",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "cash-handover-form.html",
+  "docx": "files/cash-handover-form.docx",
+  "bytes": 132632,
+  "sha256": "3313807a4678cf22",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "cash-trust-receipt.html",
+  "docx": "files/cash-trust-receipt.docx",
+  "bytes": 149155,
+  "sha256": "ad5e8a952c7d94a3",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "cleaning-services-contract.html",
+  "docx": "files/cleaning-services-contract.docx",
+  "bytes": 300452,
+  "sha256": "fe54093d01d6f79e",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "clearance-certificate.html",
+  "docx": "files/clearance-certificate.docx",
+  "bytes": 148598,
+  "sha256": "f0cf5195e3c39e8c",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "commercial-agency-agreement.html",
+  "docx": "files/commercial-agency-agreement.docx",
+  "bytes": 128029,
+  "sha256": "c292864471926410",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "commercial-arbitration-agreement.html",
+  "docx": "files/commercial-arbitration-agreement.docx",
+  "bytes": 128701,
+  "sha256": "38528cd2c672d0a5",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "commercial-complex-management-contract.html",
+  "docx": "files/commercial-complex-management-contract.docx",
+  "bytes": 138015,
+  "sha256": "7d712d39635c7eca",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "commercial-lease.html",
+  "docx": "files/commercial-lease.docx",
+  "bytes": 129876,
+  "sha256": "a5336633285946f3",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "committee-meeting-minutes.html",
+  "docx": "files/committee-meeting-minutes.docx",
+  "bytes": 147345,
+  "sha256": "790d1406d487e334",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "complaint-form.html",
+  "docx": "files/complaint-form.docx",
+  "bytes": 147153,
+  "sha256": "b2276ab5f27a344e",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "confidentiality-acknowledgment.html",
+  "docx": "files/confidentiality-acknowledgment.docx",
+  "bytes": 148088,
+  "sha256": "a6f7f9890d0e42cd",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "construction-supervision-contract.html",
+  "docx": "files/construction-supervision-contract.docx",
+  "bytes": 138184,
+  "sha256": "1654895cb58773fc",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "consulting-agreement.html",
+  "docx": "files/consulting-agreement.docx",
+  "bytes": 128891,
+  "sha256": "07e0bd1fe200f7de",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "contract-termination-notice.html",
+  "docx": "files/contract-termination-notice.docx",
+  "bytes": 150088,
+  "sha256": "245452818529980e",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "contracting-contract.html",
+  "docx": "files/contracting-contract.docx",
+  "bytes": 138101,
+  "sha256": "79faea7d1b1e02b8",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "custody-inventory-sheet.html",
+  "docx": "files/custody-inventory-sheet.docx",
+  "bytes": 132438,
+  "sha256": "1e4b5f89489b8623",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "custody-receipt.html",
+  "docx": "files/custody-receipt.docx",
+  "bytes": 145648,
+  "sha256": "1153d72d611167a6",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "customer-account-statement.html",
+  "docx": "files/customer-account-statement.docx",
+  "bytes": 147104,
+  "sha256": "c28d03955e7cbf51",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "customer-visit-report.html",
+  "docx": "files/customer-visit-report.docx",
+  "bytes": 147335,
+  "sha256": "ecf8cc934fc1499d",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "data-accuracy-acknowledgment.html",
+  "docx": "files/data-accuracy-acknowledgment.docx",
+  "bytes": 148359,
+  "sha256": "691e7ae327a0db35",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "data-protection-agreement.html",
+  "docx": "files/data-protection-agreement.docx",
+  "bytes": 127883,
+  "sha256": "dc392eb61a12a1ed",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "data-update-form.html",
+  "docx": "files/data-update-form.docx",
+  "bytes": 132757,
+  "sha256": "8931a04efa25f78c",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "development-plan.html",
+  "docx": "files/development-plan.docx",
+  "bytes": 131895,
+  "sha256": "abfc9b1ccf4868bb",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "disciplinary-penalty-decision.html",
+  "docx": "files/disciplinary-penalty-decision.docx",
+  "bytes": 149529,
+  "sha256": "1f375233a8e4623e",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "distribution-agreement.html",
+  "docx": "files/distribution-agreement.docx",
+  "bytes": 128248,
+  "sha256": "143641bc360beb82",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "document-collection-authorization.html",
+  "docx": "files/document-collection-authorization.docx",
+  "bytes": 146855,
+  "sha256": "0457a64ea8563a26",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "document-receipt-acknowledgment.html",
+  "docx": "files/document-receipt-acknowledgment.docx",
+  "bytes": 147372,
+  "sha256": "47b33f0474993a4c",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "documents-return-undertaking.html",
+  "docx": "files/documents-return-undertaking.docx",
+  "bytes": 149075,
+  "sha256": "8a055e6686916feb",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "elevator-maintenance-contract.html",
+  "docx": "files/elevator-maintenance-contract.docx",
+  "bytes": 137490,
+  "sha256": "7b818122552fc72a",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "employee-goals-form.html",
+  "docx": "files/employee-goals-form.docx",
+  "bytes": 131723,
+  "sha256": "a78730a37647d6eb",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "employee-investigation-minutes.html",
+  "docx": "files/employee-investigation-minutes.docx",
+  "bytes": 148211,
+  "sha256": "c0f16428ac104bef",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "end-of-service-settlement.html",
+  "docx": "files/end-of-service-settlement.docx",
+  "bytes": 148196,
+  "sha256": "279f03715206694a",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "engineering-consultancy-contract.html",
+  "docx": "files/engineering-consultancy-contract.docx",
+  "bytes": 137798,
+  "sha256": "6d036f93b116b36a",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "equipment-rental-contract.html",
+  "docx": "files/equipment-rental-contract.docx",
+  "bytes": 136821,
+  "sha256": "aac7a986f8db632b",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "event-preparation-request.html",
+  "docx": "files/event-preparation-request.docx",
+  "bytes": 149163,
+  "sha256": "daf1780bc8b4b3eb",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "exam-leave-request.html",
+  "docx": "files/exam-leave-request.docx",
+  "bytes": 148007,
+  "sha256": "0e05baecd0456a6f",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "expense-tally-form.html",
+  "docx": "files/expense-tally-form.docx",
+  "bytes": 144389,
+  "sha256": "58b0058d8cf68763",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "experience-certificate.html",
+  "docx": "files/experience-certificate.docx",
+  "bytes": 149432,
+  "sha256": "5036d3c9780aef6b",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "fault-report.html",
+  "docx": "files/fault-report.docx",
+  "bytes": 132517,
+  "sha256": "d748870145387089",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "final-warning-letter.html",
+  "docx": "files/final-warning-letter.docx",
+  "bytes": 149503,
+  "sha256": "2096d4943e37152c",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "franchise-agreement.html",
+  "docx": "files/franchise-agreement.docx",
+  "bytes": 128347,
+  "sha256": "645cc6a145321255",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "free-work.html",
+  "docx": "files/free-work.docx",
+  "bytes": 253453,
+  "sha256": "763e4c5e7cf6d7a8",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "fuel-consumption-form.html",
+  "docx": "files/fuel-consumption-form.docx",
+  "bytes": 148703,
+  "sha256": "34f59837733597ca",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "full-time.html",
+  "docx": "files/full-time.docx",
+  "bytes": 263799,
+  "sha256": "10610cb03fd46b04",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "furnished-property-lease.html",
+  "docx": "files/furnished-property-lease.docx",
+  "bytes": 142201,
+  "sha256": "bbaff353156c851a",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "gift-hospitality-disclosure.html",
+  "docx": "files/gift-hospitality-disclosure.docx",
+  "bytes": 147827,
+  "sha256": "dd206a427f7c0e57",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "goods-damage-notice.html",
+  "docx": "files/goods-damage-notice.docx",
+  "bytes": 149788,
+  "sha256": "f53d80a85c3a27ba",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "goods-receipt-note.html",
+  "docx": "files/goods-receipt-note.docx",
+  "bytes": 149109,
+  "sha256": "7fa743c2b653f1fc",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "hajj-leave-request.html",
+  "docx": "files/hajj-leave-request.docx",
+  "bytes": 148688,
+  "sha256": "cc8b832804ccd92e",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "hall-booking-form.html",
+  "docx": "files/hall-booking-form.docx",
+  "bytes": 147508,
+  "sha256": "ef7458edb5a3d704",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "handover-form.html",
+  "docx": "files/handover-form.docx",
+  "bytes": 132111,
+  "sha256": "a38079403c6dc874",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "heavy-equipment-supply-contract.html",
+  "docx": "files/heavy-equipment-supply-contract.docx",
+  "bytes": 137243,
+  "sha256": "0ad9de809475c47c",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "hiring-approval.html",
+  "docx": "files/hiring-approval.docx",
+  "bytes": 147759,
+  "sha256": "fff1977104abeb38",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "hosting-maintenance-contract.html",
+  "docx": "files/hosting-maintenance-contract.docx",
+  "bytes": 128601,
+  "sha256": "c575d23d2bfe17db",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "influencer-marketing-contract.html",
+  "docx": "files/influencer-marketing-contract.docx",
+  "bytes": 128172,
+  "sha256": "fe9ada7859b231a3",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "inspection-report.html",
+  "docx": "files/inspection-report.docx",
+  "bytes": 146471,
+  "sha256": "706d8c1293846687",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "internal-delegation-form.html",
+  "docx": "files/internal-delegation-form.docx",
+  "bytes": 147237,
+  "sha256": "09dbe7e7bfc8373a",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "internet-fair-use-acknowledgment.html",
+  "docx": "files/internet-fair-use-acknowledgment.docx",
+  "bytes": 149230,
+  "sha256": "3fcb5e2011c822a2",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "interview-evaluation.html",
+  "docx": "files/interview-evaluation.docx",
+  "bytes": 148429,
+  "sha256": "10551bcb55916f4e",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "investigation-summon.html",
+  "docx": "files/investigation-summon.docx",
+  "bytes": 149380,
+  "sha256": "69a39d15d05ac0b0",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "invoice.html",
+  "docx": "files/invoice.docx",
+  "bytes": 145929,
+  "sha256": "ed806b69a6b4b0c9",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "invoice-credit-note.html",
+  "docx": "files/invoice-credit-note.docx",
+  "bytes": 144933,
+  "sha256": "4a4c2820507cd9a7",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "job-application-form.html",
+  "docx": "files/job-application-form.docx",
+  "bytes": 146832,
+  "sha256": "1f4e2ea2742f851e",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "job-description-acknowledgment.html",
+  "docx": "files/job-description-acknowledgment.docx",
+  "bytes": 148587,
+  "sha256": "ce6ec7b23363aa7d",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "job-offer-letter.html",
+  "docx": "files/job-offer-letter.docx",
+  "bytes": 146899,
+  "sha256": "515fb76b87a8206a",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "land-lease.html",
+  "docx": "files/land-lease.docx",
+  "bytes": 139390,
+  "sha256": "f536ad9835c36fda",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "lateness-notice.html",
+  "docx": "files/lateness-notice.docx",
+  "bytes": 149428,
+  "sha256": "d3e9165b2cb7e058",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "lease-application.html",
+  "docx": "files/lease-application.docx",
+  "bytes": 147622,
+  "sha256": "10f2492ad27eff1a",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "lease-renewal-request.html",
+  "docx": "files/lease-renewal-request.docx",
+  "bytes": 148601,
+  "sha256": "562cc96b656bee93",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "leased-unit-handover-report.html",
+  "docx": "files/leased-unit-handover-report.docx",
+  "bytes": 149121,
+  "sha256": "dd8e048447459743",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "leave-extension-request.html",
+  "docx": "files/leave-extension-request.docx",
+  "bytes": 147453,
+  "sha256": "5efc4bfa63a7709a",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "legal-fees-contract.html",
+  "docx": "files/legal-fees-contract.docx",
+  "bytes": 260249,
+  "sha256": "02c725dee937638c",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "maintenance-contract.html",
+  "docx": "files/maintenance-contract.docx",
+  "bytes": 138047,
+  "sha256": "ca1a02c1cbdc92eb",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "maintenance-request.html",
+  "docx": "files/maintenance-request.docx",
+  "bytes": 146887,
+  "sha256": "9393794ea511b83d",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "manufacturing-contract.html",
+  "docx": "files/manufacturing-contract.docx",
+  "bytes": 128334,
+  "sha256": "3f302005a00b02fd",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "marketing-services.html",
+  "docx": "files/marketing-services.docx",
+  "bytes": 264556,
+  "sha256": "531ef0f0875673a9",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "medical-procedure-consent.html",
+  "docx": "files/medical-procedure-consent.docx",
+  "bytes": 149364,
+  "sha256": "980e4d54424f6557",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "meeting-minutes.html",
+  "docx": "files/meeting-minutes.docx",
+  "bytes": 148126,
+  "sha256": "460bf712a105e3df",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "mep-supervision-contract.html",
+  "docx": "files/mep-supervision-contract.docx",
+  "bytes": 138949,
+  "sha256": "7fb8e00eb8407ef7",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "monthly-performance-report.html",
+  "docx": "files/monthly-performance-report.docx",
+  "bytes": 148581,
+  "sha256": "3666816f159e1c5a",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "mutual-termination-agreement.html",
+  "docx": "files/mutual-termination-agreement.docx",
+  "bytes": 149264,
+  "sha256": "cc5b2c9de7f39ed3",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "nda-mutual.html",
+  "docx": "files/nda-mutual.docx",
+  "bytes": 154659,
+  "sha256": "7276b65548325981",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "no-conflict-of-interest-declaration.html",
+  "docx": "files/no-conflict-of-interest-declaration.docx",
+  "bytes": 149601,
+  "sha256": "5583c681bf152c82",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "non-compete-agreement.html",
+  "docx": "files/non-compete-agreement.docx",
+  "bytes": 127790,
+  "sha256": "69a7d0649e6404f5",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "non-compete-declaration.html",
+  "docx": "files/non-compete-declaration.docx",
+  "bytes": 150264,
+  "sha256": "a52dfedae58514db",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "occasion-leave-request.html",
+  "docx": "files/occasion-leave-request.docx",
+  "bytes": 148513,
+  "sha256": "180160e971cd92b8",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "offplan-unit-sale-contract.html",
+  "docx": "files/offplan-unit-sale-contract.docx",
+  "bytes": 138355,
+  "sha256": "c047d820e796800f",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "operation-maintenance-contract.html",
+  "docx": "files/operation-maintenance-contract.docx",
+  "bytes": 137831,
+  "sha256": "c614d5f094df61e4",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "overtime-registration.html",
+  "docx": "files/overtime-registration.docx",
+  "bytes": 131572,
+  "sha256": "03b48907e9d4f90e",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "parent-behavior-acknowledgment.html",
+  "docx": "files/parent-behavior-acknowledgment.docx",
+  "bytes": 149238,
+  "sha256": "f04a1c6bb45032d6",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "parking-operation-contract.html",
+  "docx": "files/parking-operation-contract.docx",
+  "bytes": 138677,
+  "sha256": "bab9205580bf88b8",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "partnership-contract.html",
+  "docx": "files/partnership-contract.docx",
+  "bytes": 272515,
+  "sha256": "d568a8252d23dc44",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "patient-file.html",
+  "docx": "files/patient-file.docx",
+  "bytes": 133737,
+  "sha256": "d16d5f9f308ddbab",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "payment-receipt.html",
+  "docx": "files/payment-receipt.docx",
+  "bytes": 148873,
+  "sha256": "8379ef121b508f3b",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "performance-appraisal.html",
+  "docx": "files/performance-appraisal.docx",
+  "bytes": 149153,
+  "sha256": "e053f29bb54690ad",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "pet-custody-acknowledgment.html",
+  "docx": "files/pet-custody-acknowledgment.docx",
+  "bytes": 147930,
+  "sha256": "fbc2cb575168c116",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "pharmacy-inventory-sheet.html",
+  "docx": "files/pharmacy-inventory-sheet.docx",
+  "bytes": 147272,
+  "sha256": "a818dacbb24f4009",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "prescription-dispensing-form.html",
+  "docx": "files/prescription-dispensing-form.docx",
+  "bytes": 147538,
+  "sha256": "3cc43cdb7db93051",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "private-property-finance-contract.html",
+  "docx": "files/private-property-finance-contract.docx",
+  "bytes": 137843,
+  "sha256": "e9a3faedbb4b1083",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "probation-evaluation.html",
+  "docx": "files/probation-evaluation.docx",
+  "bytes": 149671,
+  "sha256": "8a454e1991928a2d",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "project-timesheet.html",
+  "docx": "files/project-timesheet.docx",
+  "bytes": 144917,
+  "sha256": "76df945b017ce396",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "promotion-decision.html",
+  "docx": "files/promotion-decision.docx",
+  "bytes": 148496,
+  "sha256": "e29dd4d74527fc79",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "property-gift-contract.html",
+  "docx": "files/property-gift-contract.docx",
+  "bytes": 139052,
+  "sha256": "5523735a12a98552",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "property-management-contract.html",
+  "docx": "files/property-management-contract.docx",
+  "bytes": 139361,
+  "sha256": "94e4d3023f9391f6",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "property-partition-contract.html",
+  "docx": "files/property-partition-contract.docx",
+  "bytes": 139411,
+  "sha256": "34c6b01f75171718",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "property-sale-contract.html",
+  "docx": "files/property-sale-contract.docx",
+  "bytes": 139043,
+  "sha256": "72d9530b5ab619c0",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "property-valuation-contract.html",
+  "docx": "files/property-valuation-contract.docx",
+  "bytes": 139169,
+  "sha256": "bc8e223cf72c138d",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "purchase-order.html",
+  "docx": "files/purchase-order.docx",
+  "bytes": 149940,
+  "sha256": "8b16c5d6de118daa",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "purchase-request.html",
+  "docx": "files/purchase-request.docx",
+  "bytes": 149091,
+  "sha256": "f2d7ce3b3ef6df0a",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "quotation.html",
+  "docx": "files/quotation.docx",
+  "bytes": 147899,
+  "sha256": "be6ad5670c0b6942",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "quotation-comparison.html",
+  "docx": "files/quotation-comparison.docx",
+  "bytes": 134666,
+  "sha256": "4c6301bc12e72e4e",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "real-estate-brokerage-contract.html",
+  "docx": "files/real-estate-brokerage-contract.docx",
+  "bytes": 137391,
+  "sha256": "730d94ad2b4c881b",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "recruitment-services-agreement.html",
+  "docx": "files/recruitment-services-agreement.docx",
+  "bytes": 128385,
+  "sha256": "9aab21e70f40f62d",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "reference-check-form.html",
+  "docx": "files/reference-check-form.docx",
+  "bytes": 147588,
+  "sha256": "bbcbdc7bc0c9c54c",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "remote-work-request.html",
+  "docx": "files/remote-work-request.docx",
+  "bytes": 147856,
+  "sha256": "d64e212905777a48",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "renovation-supervision-contract.html",
+  "docx": "files/renovation-supervision-contract.docx",
+  "bytes": 138067,
+  "sha256": "767eec0caa11e9d1",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "rent-increase-notice.html",
+  "docx": "files/rent-increase-notice.docx",
+  "bytes": 146151,
+  "sha256": "69811a0a19500366",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "rent-payment-acknowledgment.html",
+  "docx": "files/rent-payment-acknowledgment.docx",
+  "bytes": 146400,
+  "sha256": "2307f2c34db1c212",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "request-for-quotation.html",
+  "docx": "files/request-for-quotation.docx",
+  "bytes": 145483,
+  "sha256": "034f3809a1a97259",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "residential-compound-management-contract.html",
+  "docx": "files/residential-compound-management-contract.docx",
+  "bytes": 138679,
+  "sha256": "27705cff52b745ca",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "residential-lease.html",
+  "docx": "files/residential-lease.docx",
+  "bytes": 137641,
+  "sha256": "cf2088764367b088",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "resignation-request.html",
+  "docx": "files/resignation-request.docx",
+  "bytes": 148609,
+  "sha256": "b4a14bdfd72da315",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "return-to-work-declaration.html",
+  "docx": "files/return-to-work-declaration.docx",
+  "bytes": 131604,
+  "sha256": "b57e205f4a028d7c",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "risk-assessment.html",
+  "docx": "files/risk-assessment.docx",
+  "bytes": 149642,
+  "sha256": "4c3cb8a2e57d6362",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "roof-utilization-contract.html",
+  "docx": "files/roof-utilization-contract.docx",
+  "bytes": 139406,
+  "sha256": "0e8240f4f64d3cc4",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "saas-subscription-agreement.html",
+  "docx": "files/saas-subscription-agreement.docx",
+  "bytes": 128989,
+  "sha256": "1395064409ba3309",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "safety-tools-receipt.html",
+  "docx": "files/safety-tools-receipt.docx",
+  "bytes": 134606,
+  "sha256": "94420a361114afda",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "salary-adjustment-request.html",
+  "docx": "files/salary-adjustment-request.docx",
+  "bytes": 131143,
+  "sha256": "bb1eabf948131924",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "salary-certificate.html",
+  "docx": "files/salary-certificate.docx",
+  "bytes": 147395,
+  "sha256": "d41fe1ec87624eae",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "salary-deduction-request.html",
+  "docx": "files/salary-deduction-request.docx",
+  "bytes": 144612,
+  "sha256": "8219d6edbb73f868",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "salary-receipt-acknowledgment.html",
+  "docx": "files/salary-receipt-acknowledgment.docx",
+  "bytes": 144662,
+  "sha256": "e3dc858c2b7e6184",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "security-services-contract.html",
+  "docx": "files/security-services-contract.docx",
+  "bytes": 139717,
+  "sha256": "b3c9741f99bb53f4",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "service-subscription-request.html",
+  "docx": "files/service-subscription-request.docx",
+  "bytes": 149747,
+  "sha256": "c90ca9e4910d9f33",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "services-agreement.html",
+  "docx": "files/services-agreement.docx",
+  "bytes": 129070,
+  "sha256": "4382d126477b4187",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "shift-handover-form.html",
+  "docx": "files/shift-handover-form.docx",
+  "bytes": 130750,
+  "sha256": "7e97007cf56488dd",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "sick-leave-request.html",
+  "docx": "files/sick-leave-request.docx",
+  "bytes": 149704,
+  "sha256": "d956c4a7ba13e6d4",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "simplified-invoice.html",
+  "docx": "files/simplified-invoice.docx",
+  "bytes": 147090,
+  "sha256": "b9960be8c9be7738",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "social-media-management.html",
+  "docx": "files/social-media-management.docx",
+  "bytes": 481157,
+  "sha256": "fcf5c5f288eb0cd0",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "software-development-contract.html",
+  "docx": "files/software-development-contract.docx",
+  "bytes": 129161,
+  "sha256": "4452543fadfc2b35",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "student-absence-report.html",
+  "docx": "files/student-absence-report.docx",
+  "bytes": 149730,
+  "sha256": "13b99b82c030c19d",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "student-registration-form.html",
+  "docx": "files/student-registration-form.docx",
+  "bytes": 145188,
+  "sha256": "e719105e121d4627",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "student-transfer-request.html",
+  "docx": "files/student-transfer-request.docx",
+  "bytes": 144877,
+  "sha256": "71e815607f42e404",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "subcontracting-contract.html",
+  "docx": "files/subcontracting-contract.docx",
+  "bytes": 139883,
+  "sha256": "cdf583407c89fb28",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "sublease-contract.html",
+  "docx": "files/sublease-contract.docx",
+  "bytes": 139556,
+  "sha256": "b452d6dd6c035f4c",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "subscription-cancellation-request.html",
+  "docx": "files/subscription-cancellation-request.docx",
+  "bytes": 148957,
+  "sha256": "4ecfe83c42ee5d6e",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "supplier-return-request.html",
+  "docx": "files/supplier-return-request.docx",
+  "bytes": 147481,
+  "sha256": "4d6ca12790b891a2",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "supply-agreement.html",
+  "docx": "files/supply-agreement.docx",
+  "bytes": 128829,
+  "sha256": "c9c293bb744a2aae",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "task-assignment.html",
+  "docx": "files/task-assignment.docx",
+  "bytes": 145102,
+  "sha256": "fd479b0ccf450267",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "tenant-lease-termination-notice.html",
+  "docx": "files/tenant-lease-termination-notice.docx",
+  "bytes": 149628,
+  "sha256": "22fbc5864c2107aa",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "tender-confidentiality-acknowledgment.html",
+  "docx": "files/tender-confidentiality-acknowledgment.docx",
+  "bytes": 148121,
+  "sha256": "510d1f1f3d166a25",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "trademark-license-contract.html",
+  "docx": "files/trademark-license-contract.docx",
+  "bytes": 128179,
+  "sha256": "c4f0af908a8e5aff",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "training-nomination.html",
+  "docx": "files/training-nomination.docx",
+  "bytes": 146236,
+  "sha256": "9e5dc30ef1fcb3de",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "transfer-decision.html",
+  "docx": "files/transfer-decision.docx",
+  "bytes": 149332,
+  "sha256": "b43c67a1431736cc",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "trip-report.html",
+  "docx": "files/trip-report.docx",
+  "bytes": 148424,
+  "sha256": "884d2d8b8b8b3ffe",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "unit-key-receipt-acknowledgment.html",
+  "docx": "files/unit-key-receipt-acknowledgment.docx",
+  "bytes": 149368,
+  "sha256": "e0f5f633ee33174e",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "unit-vacate-handover-report.html",
+  "docx": "files/unit-vacate-handover-report.docx",
+  "bytes": 147167,
+  "sha256": "f3d7cf1db008fc07",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "unit-viewing-report.html",
+  "docx": "files/unit-viewing-report.docx",
+  "bytes": 148126,
+  "sha256": "68fddd43cc8ce155",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "unpaid-leave-request.html",
+  "docx": "files/unpaid-leave-request.docx",
+  "bytes": 149044,
+  "sha256": "5e0d9c28e0dbe95d",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "usufruct-investment-contract.html",
+  "docx": "files/usufruct-investment-contract.docx",
+  "bytes": 138278,
+  "sha256": "fbf9c858dbed3bc1",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "vacancy-announcement.html",
+  "docx": "files/vacancy-announcement.docx",
+  "bytes": 144990,
+  "sha256": "c58b3ec9adeaa34d",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "vacant-land-sale-contract.html",
+  "docx": "files/vacant-land-sale-contract.docx",
+  "bytes": 140292,
+  "sha256": "cb93f21f3e9614e8",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "vehicle-periodic-maintenance.html",
+  "docx": "files/vehicle-periodic-maintenance.docx",
+  "bytes": 147326,
+  "sha256": "bd30643d2db34f6d",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "vehicle-receipt-form.html",
+  "docx": "files/vehicle-receipt-form.docx",
+  "bytes": 147492,
+  "sha256": "6a218ea1962d64bf",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "verbal-warning-record.html",
+  "docx": "files/verbal-warning-record.docx",
+  "bytes": 146195,
+  "sha256": "caea71285f4c570f",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "violation-notice.html",
+  "docx": "files/violation-notice.docx",
+  "bytes": 147955,
+  "sha256": "7e226f60f4efa6db",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "weekly-inventory-count.html",
+  "docx": "files/weekly-inventory-count.docx",
+  "bytes": 144917,
+  "sha256": "ee058738f514cf4e",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "work-abandonment-notice.html",
+  "docx": "files/work-abandonment-notice.docx",
+  "bytes": 146782,
+  "sha256": "3caa4264d2f3d84a",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "work-accident-report.html",
+  "docx": "files/work-accident-report.docx",
+  "bytes": 149077,
+  "sha256": "0f72d34c3df5ec8c",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "work-commencement-form.html",
+  "docx": "files/work-commencement-form.docx",
+  "bytes": 148568,
+  "sha256": "729950f9e97ac7b5",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "work-exit-permit.html",
+  "docx": "files/work-exit-permit.docx",
+  "bytes": 146795,
+  "sha256": "bdeb4424d07bac25",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "work-rules-acknowledgment.html",
+  "docx": "files/work-rules-acknowledgment.docx",
+  "bytes": 133873,
+  "sha256": "cdf7ccd822646084",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "written-undertaking.html",
+  "docx": "files/written-undertaking.docx",
+  "bytes": 147579,
+  "sha256": "fa335f2dc0dddb88",
+  "matched": "2026-12-07"
+ },
+ {
+  "page": "written-warning.html",
+  "docx": "files/written-warning.docx",
+  "bytes": 149494,
+  "sha256": "0dd1a86352495f7c",
+  "matched": "2026-12-07"
+ }
+]
