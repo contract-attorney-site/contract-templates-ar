@@ -17,37 +17,18 @@ jobs:
         run: |
           mkdir -p src tools files
           base64 -d <<'B64EOF' | tar xz -C .
-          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
+          H4sIAAAAAAAAA+2WW2/bNhSA/exfwSkIJLeWZDt2nCm2h3Yd9rBhG9ABe+iCgZZom4tECiRdxxj20C7ZJdjfGNIGDYLs1uWfSP9mh/K1aYJiQ/MwjB9gUDrk
+          ufCcQ1qerziPpV+6RWpAu9XSY73dqq2PC0r11lat1WzWWu12qVZvNJpbJdS6zaAWjKXCAqGSxCzq84Mb171p/j+KN68/YXIsyFdR7KXTt+1DF3i72byp/o12
+          u3ml/s3tWruEam87kOv4n9d/4x1/LIXfpwxa4DFKp2rE2VZ5A7l3XBTyiLJhgMZq4O5oSdmyrPw4+zM/yr9H+Y/ZC/ido+zX7AJlp9kZiI/zQ/QFFxHK/spO
+          8h/0xGV+mP+E8u9gJvsjf5KdZc+18CloajvZ72DkInue/Qyv8PAMXl8iGI5A74lesvQDsuy37ASMwsNLmH7qQUBlmqRcKMRlFQlSRXIqy+X7n3+CusixOxF9
+          jMIYS9m1ongicGohqaYx6VoJFkPKgkYjPUC1XUUOlItjOmRBSJgiwurZZTTD7uCFjVDhxtJCRGUa42lAWUwZcfsxD/d3UxwVWatru9r4bh/yQYQrcETHMtgB
+          ycpyH4f7Q8HHLAo2Huzcf7f1/m7IYy6CDbgEa1v3dgecKXdC6HCkgnZtHmdEQi6wopwFjDNioZXBkSCDruUPaEykvym9iIcHFor4hMUcR11rIeqtFWyeal23
+          jo97HR+S1rMr5c/uffjBQ0jjN4V1W/KQ4thNSESxm2CGhySBVHkjlcR2AMm+YYFdRfa84Nkv2bkuoG6Bs6KWz+B3iqBXDrNTqPIJtMjh7PUkewGiIxgv82O7
+          Up0FMRjHsatoQlZul6J1R5d6U9Ay2bm2mh9BA+ohP1xZEoS4Ey721ywtRNdYOssutOq35ZgPISeP9soDLlAKe6wiR8bjYRUpqmJSQZShInMeVSSRTiUo/NEB
+          Ylx3qZdiNfLIAZVKOlp/vkADtj2cpoRFjr0pA5RQKaGZbLRZeKosF4bQFpSNSSGQEA8HJWcWDWGzg9u1i4NrVzxBcORUFmHYr54HWwcsb45hhCXqj5Xi7A1h
+          9BWDQPTJ23w1I8VsAnOCeJJgEY4cYXfS5Zni6dSF3BCr5915r+OnPUh/cZi9h8ugk1WAervyUZB4OsTKHrpbeL4Lsrko2CvWkliSldZr/vXNQCPtnimBQ+Xq
+          PtLHy9LuK6+70/8U6qrDuTDYK4IsfCIJCYeLISRw//gJpkxvaKayJqjPXKwVzp7Y11VvIqCRnHlEV6szqwyCS4dEq/qkgjLl2F8y2/uaU+aAVmUpffAx+vQj
+          ON76/vd8KcJb/fr7N99/9e12w3z/GQwGg8FgMBgMBoPBYDAYDAaDwWAwGAwGwz/hb0VGgZEAKAAA
           B64EOF
       - name: install
         run: pip install python-docx pillow
@@ -67,6 +48,7 @@ jobs:
           python3 tools/mobile_nav.py
           python3 tools/fix_site.py
           python3 tools/fix_pay.py
+          python3 tools/ensure_dl.py
       - name: hide pending templates
         run: python3 tools/hide_pending.py
       - name: verify approved pages unchanged
@@ -78,5 +60,5 @@ jobs:
           git config user.name "site-bot"
           git config user.email "actions@users.noreply.github.com"
           git add -A
-          git diff --cached --quiet || git commit -m "صفحات غير متاحة: نص بديل بلا وعد تحميل"
+          git diff --cached --quiet || git commit -m "أزرار تحميل على الصفحات المنشورة الناقصة"
           git push
