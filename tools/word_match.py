@@ -45,6 +45,7 @@ def page_text(f):
     if not blk:
         return []
     blk = re.sub(r'<script.*?</script>|<style.*?</style>', ' ', blk, flags=re.S)
+    blk = re.sub(r'<(?:p|div) class="dlwrap"[^>]*>.*?</(?:p|div)>', ' ', blk, flags=re.S)
     blk = re.sub(r'<h2[^>]*class="fulltext-h"[^>]*>.*?</h2>', ' ', blk, flags=re.S)
     blk = re.sub(r'<(?:p|div|h[1-6]|tr|li|table|thead|tbody)[^>]*>', '\n', blk)
     blk = re.sub(r'<[^>]+>', '\n', blk)
