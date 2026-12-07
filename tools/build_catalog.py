@@ -94,7 +94,7 @@ TILE_CSS = """<style id="cat-tile-css">.thumb.tile{display:flex;flex-direction:c
 .thumb.tile .tcat{font-size:12px;font-weight:700;color:#d8b877;letter-spacing:.4px}
 .thumb.tile b{font-size:15px;line-height:1.55;font-weight:800;color:#fff}
 .thumb.tile .tword{font-size:11px;color:#b9c4d6}
-.card .cd{min-height:3.1em}#grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));align-items:stretch}@media(max-width:640px){#grid{grid-template-columns:1fr}}</style>"""
+.card .cd{min-height:3.1em}#grid:not(.lists){display:grid!important;gap:18px!important;align-items:stretch;grid-template-columns:repeat(3,minmax(0,1fr))!important}@media(max-width:1000px){#grid:not(.lists){grid-template-columns:repeat(2,minmax(0,1fr))!important}}@media(max-width:700px){#grid:not(.lists){grid-template-columns:minmax(0,1fr)!important}}</style>"""
 
 ENGINE = """<script id="cat-engine">(function(){
 var g=document.getElementById('grid');if(!g)return;
@@ -145,6 +145,7 @@ def build_page(path, cards, full):
         return m.group(0)
     s = re.sub(r'(<script([^>]*)>)([\s\S]*?)</script>',
                lambda m: '' if any(k in m.group(3) for k in ('applyPage', 'var D={"خدمات"', 'ca-ar-saved')) else m.group(0), s)
+    s = re.sub(r'<style id="cat-tile-css">[\s\S]*?</style>', TILE_CSS, s)
     if 'id="cat-tile-css"' not in s:
         s = s.replace('</head>', TILE_CSS + '</head>')
     if 'id="cat-engine"' not in s:
