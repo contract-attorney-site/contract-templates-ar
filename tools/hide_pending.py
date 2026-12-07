@@ -3,7 +3,24 @@
 """إخفاء الصفحات الناقصة: شيل كروتها من الكتالوج والرئيسية، وشيلها من الـsitemap، وحط noindex عليها."""
 import os, re
 
-KEEP = ('social-media-management.html', 'full-time.html', 'free-work.html', 'nda-mutual.html', 'marketing-services.html', 'residential-lease.html')
+# الصفحات المعروضة تُشتق من حالة الموقع نفسه، لا من قائمة مكتوبة بالإيد:
+# كل صفحة مربوطة بكارت في الكتالوج وملفها موجود وفيه نص عقد كامل تبقى ظاهرة.
+
+
+def published_pages(root, cards):
+    keep = []
+    for card in cards:
+        m = re.search(r'<a class="thumb" href="([^"#?]+)"', card)
+        if not m:
+            continue
+        href = m.group(1)
+        p = os.path.join(root, href)
+        if not os.path.exists(p):
+            continue
+        s = open(p, encoding='utf-8').read()
+        if 'id="contract-fulltext"' in s and len(s) > 8000:
+            keep.append(href)
+    return tuple(keep)
 log = []
 
 def main():
@@ -15,6 +32,7 @@ def main():
             continue
         c = open(p, encoding='utf-8').read()
         cards = re.findall(r'<article class="card[^"]*"[^>]*>.*?</article>', c, flags=re.S)
+        KEEP = published_pages(root, cards)
         keep = [x for x in cards if any(k in x for k in KEEP)]
         drop = [x for x in cards if not any(k in x for k in KEEP)]
         if len(keep) < 1:
