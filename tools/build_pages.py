@@ -192,6 +192,29 @@ def refresh_copy(page_path, d, docx_path):
     return arts, secs, pages
 
 
+
+ADS = ('<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js'
+       '?client=ca-pub-7169278292124775" crossorigin="anonymous"></script>')
+
+ADSLOT = '<div class="ad-slot" data-slot="page-bottom"></div>'
+
+def ensure_ads(page_path):
+    """كل صفحة عقد لازم يطلع فيها كود أدسنس + مكان الإعلان، وإلا الصفحة بتفضل من غير إعلانات."""
+    s = open(page_path, encoding='utf-8').read()
+    changed = False
+    if 'class="ad-slot"' not in s and '</main>' in s:
+        s = s.replace('</main>', ADSLOT + '\n</main>', 1)
+        changed = True
+    if 'ca-pub-' not in s:
+        if '</head>' in s:
+            s = s.replace('</head>', ADS + '\n</head>', 1)
+        else:
+            s = ADS + '\n' + s
+        changed = True
+    if changed:
+        open(page_path, 'w', encoding='utf-8').write(s)
+    return changed
+
 def main():
     os.makedirs(FILES, exist_ok=True)
     for f in sorted(os.listdir(SRC)):
@@ -200,10 +223,16 @@ def main():
         slug = f[:-5]
         d = json.load(open(os.path.join(SRC, f), encoding='utf-8'))
         docx_path = os.path.join(FILES, slug + '.docx')
-        _json_total = d.get('total_pages')
-        if _json_total:
-            build_docx(os.path.join(SRC, f), docx_path, total_pages=_json_total)
-        else:
+        _fv0 = d.get('file_version')
+        _ver = os.path.join(FILES, '%s-%s.docx' % (slug, _fv0)) if _fv0 else None
+        if _ver and os.path.exists(_ver):
+            # الملف المعتمد بيتنسخ بايت-بايت: إعادة الحفظ بتضغط صورة الغلاف وتغيّر البصمة
+            import shutil as _shc
+            _shc.copyfile(_ver, docx_path)
+            _json_total = None
+        elif d.get('total_pages'):
+            build_docx(os.path.join(SRC, f), docx_path, total_pages=d['total_pages'])
+        elif not (_ver and os.path.exists(_ver)):
             build_docx(os.path.join(SRC, f), docx_path)
             _pg = _measure_pages(docx_path)
             if _pg:
@@ -217,6 +246,8 @@ def main():
         page = os.path.join(ROOT, slug + '.html')
         if os.path.exists(page):
             inject(page, block(d))
+            if ensure_ads(page):
+                print('ads added', slug)
             strip_hash(page)
             a_, s_, p_ = refresh_copy(page, d, docx_path)
             print('copy', slug, 'articles', a_, 'sections', s_, 'pages', p_)
