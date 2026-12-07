@@ -184,6 +184,22 @@ def strip_hash(page_path):
         open(page_path, 'w', encoding='utf-8').write(s2)
 
 
+def sync_sections(page_path, d):
+    """قائمة «أقسام النموذج» تتزامن مع ترتيب العناوين في المستند نفسه."""
+    import re as _re, html as _h
+    s = open(page_path, encoding='utf-8').read()
+    heads = [str(b['h']).strip() for b in d.get('blocks', []) if 'h' in b]
+    if not heads:
+        return 0
+    items = ''.join('<li>%s</li>' % _h.escape(x) for x in heads)
+    m = _re.search(r'<ul class="clauses">[\s\S]*?</ul>', s)
+    if not m:
+        return 0
+    s = s[:m.start()] + '<ul class="clauses">' + items + '</ul>' + s[m.end():]
+    open(page_path, 'w', encoding='utf-8').write(s)
+    return len(heads)
+
+
 def refresh_copy(page_path, d, docx_path):
     """Rewrite the page's own description from the built file: counts and page total only."""
     import re as _re
