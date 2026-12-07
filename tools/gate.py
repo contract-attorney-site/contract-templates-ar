@@ -16,6 +16,7 @@ PAGES = [
     ('residential-lease.html', 'residential-lease'),
     ('commercial-lease.html', 'commercial-lease'),
     ('partnership-contract.html', 'partnership-contract'),
+    ('agency-contract.html', 'agency-contract'),
 ]
 CHROME = os.environ.get('CHROME_BIN') or 'google-chrome-stable'
 WIDTH = int(sys.argv[1]) if len(sys.argv) > 1 else 390
@@ -111,7 +112,7 @@ def main():
     print('%-30s %-6s %-9s %-18s %s' % ('page', 'links', 'button', 'background', 'result'))
     for row in rows:
         print('%-30s %-6s %-9s %-18s %s' % row)
-    print(('GATE FAIL: ' + ', '.join(fails)) if fails else 'GATE OK: 8/8 @%dpx' % WIDTH)
+    print(('GATE FAIL: ' + ', '.join(fails)) if fails else 'GATE OK: %d/%d @%dpx' % (len(PAGES) - len(fails), len(PAGES), WIDTH))
     return 1 if fails else 0
 
 

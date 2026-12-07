@@ -22,6 +22,7 @@ PAGES = {
     'residential-lease.html': ('residential-lease', 'عقد إيجار سكني'),
     'commercial-lease.html': ('commercial-lease', 'عقد إيجار تجاري'),
     'partnership-contract.html': ('partnership-contract', 'عقد شراكة'),
+    'agency-contract.html': ('agency-contract', 'عقد وكالة خاصة'),
 }
 
 DLWRAP_RE = re.compile(r'<div class="dlwrap"[^>]*>.*?</div>', re.S)
