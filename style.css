@@ -1137,3 +1137,8 @@ p:has(#vc){opacity:1!important;color:#EADFC4!important}
   html body header.top .logo{max-width:calc(100vw - 110px)!important}
   html,body{overflow-x:hidden!important}
 }
+
+/* 2026-12-07: كروت المزايا — ارتفاع تلقائي بلا قص نص */
+.card{height:auto!important;min-height:0!important;overflow:visible!important}
+.card *{max-height:none!important}
+.card h3,.card p,.card span,.card .cd{-webkit-line-clamp:unset!important;line-clamp:unset!important;overflow:visible!important;text-overflow:clip!important}
