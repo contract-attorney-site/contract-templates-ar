@@ -1,0 +1,170 @@
+#!/usr/bin/env python3
+"""يبني شبكة الكتالوج والفلاتر من صفحات الموقع نفسها.
+
+- كل صفحة فيها رابط /files/*.docx بتدخل الشبكة (عقد/اتفاقية/نموذج).
+- الوصف سطر واحد مأخوذ من قائمة «أقسام النموذج» في نفس الصفحة.
+- أرقام الفلاتر بتتحسب من المولّد، مش مكتوبة بإيد.
+- مايلمسش أي نص في الصفحات، بس الكتالوج والرئيسية.
+"""
+import glob, os, re, json
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+AGREEMENTS = {'nda-mutual', 'partnership-contract', 'mutual-termination-agreement'}
+CONTRACTS = {'agency-contract', 'cleaning-services-contract', 'commercial-lease', 'free-work',
+             'full-time', 'legal-fees-contract', 'marketing-services', 'property-sale-contract',
+             'residential-lease', 'social-media-management'}
+FORMS = {'experience-certificate', 'salary-certificate', 'clearance-certificate', 'custody-receipt',
+         'handover-form', 'data-accuracy-acknowledgment', 'confidentiality-acknowledgment',
+         'work-rules-acknowledgment', 'job-description-acknowledgment', 'attendance-sheet',
+         'return-to-work-declaration', 'work-exit-permit'}
+CATS = ['عقود', 'اتفاقيات', 'نماذج', 'موارد بشرية']
+HEADING = 'العقود والاتفاقيات والنماذج المتاحة'
+
+
+def strip_prefix(x):
+    return re.sub(r'^(أولًا|ثانيًا|ثالثًا|رابعًا|خامسًا|سادسًا|سابعًا|ثامنًا|تاسعًا|عاشرًا)\s*:\s*', '', x).strip()
+
+
+def one_line(slug, s):
+    m = re.search(r'<ul class="clauses">([\s\S]*?)</ul>', s)
+    items = []
+    if m:
+        items = [strip_prefix(re.sub(r'<[^>]+>', '', li)).strip()
+                 for li in re.findall(r'<li>([\s\S]*?)</li>', m.group(1))]
+    items = [i for i in items if i][:3]
+    if items:
+        return '، '.join(items) + ' — Word.'
+    d = re.search(r'<meta name="description" content="(.*?)"', s)
+    if d:
+        t = re.sub(r'\s+', ' ', d.group(1)).split('—')[0].strip(' .،')
+        return (t + ' — Word.') if t else 'نموذج جاهز للتعديل — Word.'
+    return 'نموذج جاهز للتعديل — Word.'
+
+
+def category(slug):
+    if slug in CONTRACTS:
+        return 'عقود'
+    if slug in AGREEMENTS:
+        return 'اتفاقيات'
+    if slug in FORMS:
+        return 'نماذج'
+    return 'موارد بشرية'
+
+
+def inventory():
+    out = []
+    for p in sorted(glob.glob(os.path.join(ROOT, '*.html'))):
+        slug = os.path.basename(p)[:-5]
+        if slug in ('catalog', 'index'):
+            continue
+        s = open(p, encoding='utf-8').read()
+        docx = re.findall(r'href="(/files/[^"]+\.docx)"', s)
+        if not docx:
+            continue
+        t = re.search(r'<title>(.*?)</title>', s)
+        name = re.sub(r'^نموذج\s*', '', t.group(1)).strip() if t else slug
+        name = re.sub(r'\s+Word.*$', '', name).strip()
+        cover = sorted(glob.glob(os.path.join(ROOT, 'assets', 'preview', slug + '-cover*')))
+        out.append(dict(slug=slug, name=name, docx=docx[0], name_file=name,
+                        cover=os.path.relpath(cover[0], ROOT).replace(os.sep, '/') if cover else '',
+                        desc=one_line(slug, s), cat=category(slug)))
+    return out
+
+
+def card(c):
+    if c['cover']:
+        thumb = ('<a class="thumb" href="%s.html"><img src="%s" alt="غلاف %s" width="910" height="1286" loading="lazy"></a>'
+                 % (c['slug'], c['cover'], c['name']))
+    else:
+        thumb = ('<a class="thumb tile" href="%s.html" style="background:linear-gradient(160deg,#0a234c,#16233c)">'
+                 '<span class="tcat" style="color:#d8b877">%s</span>'
+                 '<b style="color:#fff">%s</b>'
+                 '<span class="tword" style="color:#b9c4d6">Word</span></a>'
+                 % (c['slug'], c['cat'], c['name']))
+    s_attr = '%s — قابل للتعديل، ومتاح بصيغة Word، للاسترشاد وليس استشارة قانونية.' % c['name']
+    return ('<article class="card" data-i="%s" data-k="brief" data-cat="%s" data-syn="%s" data-s="%s" data-added="2026-12-07">'
+            '%s<span class="tag">متاح الآن</span><h3>%s</h3><p class="cd"><span>%s</span></p>'
+            '<div class="row"><a class="cta" href="%s" download="%s.docx">تحميل Word</a>'
+            '<a class="dlink" href="%s.html">استكشف التفاصيل ←</a><a class="btn lite" href="#custom">خصّص</a></div></article>'
+            % (c['slug'], c['cat'], c['name'], s_attr, thumb, c['name'], c['desc'], c['docx'], c['name_file'], c['slug']))
+
+
+TILE_CSS = """<style id="cat-tile-css">.thumb.tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:linear-gradient(160deg,#0a234c,#16233c);color:#fff;text-align:center;padding:16px;text-decoration:none}
+.thumb.tile .tcat{font-size:12px;font-weight:700;color:#d8b877;letter-spacing:.4px}
+.thumb.tile b{font-size:15px;line-height:1.55;font-weight:800;color:#fff}
+.thumb.tile .tword{font-size:11px;color:#b9c4d6}
+.card .cd{min-height:3.1em}#grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));align-items:stretch}@media(max-width:640px){#grid{grid-template-columns:1fr}}</style>"""
+
+ENGINE = """<script id="cat-engine">(function(){
+var g=document.getElementById('grid');if(!g)return;
+var cards=[].slice.call(g.querySelectorAll('.card'));
+var q=document.getElementById('q'),sort=document.getElementById('sort'),
+    desc=document.getElementById('catdesc'),none=document.getElementById('none'),
+    chips=[].slice.call(document.querySelectorAll('.chip[data-c]'));
+var cur='الكل';
+function apply(){var term=(q&&q.value||'').trim().toLowerCase(),n=0;
+cards.forEach(function(c){var ok=(cur==='الكل'||c.getAttribute('data-cat')===cur);
+if(ok&&term){var hay=((c.getAttribute('data-syn')||'')+' '+(c.getAttribute('data-s')||'')).toLowerCase();ok=hay.indexOf(term)>-1;}
+c.hidden=!ok;if(ok)n++;});
+if(desc)desc.textContent=(cur==='الكل'?'كل النماذج':cur)+' — '+n+' نموذج';
+if(none)none.hidden=n>0;}
+chips.forEach(function(b){b.addEventListener('click',function(){
+chips.forEach(function(x){x.classList.remove('on')});b.classList.add('on');cur=b.getAttribute('data-c');apply();});});
+if(q)q.addEventListener('input',apply);
+if(sort)sort.addEventListener('change',function(){var v=sort.value,a=cards.slice();
+a.sort(function(x,y){var nx=x.getAttribute('data-syn')||'',ny=y.getAttribute('data-syn')||'';
+if(v==='a')return nx.localeCompare(ny,'ar');if(v==='z')return ny.localeCompare(nx,'ar');return 0;});
+if(v==='n')a.reverse();a.forEach(function(c){g.appendChild(c)});apply();});
+apply();})();</script>"""
+
+
+def build_page(path, cards, full):
+    s = open(path, encoding='utf-8').read()
+    counts = {c: sum(1 for x in cards if x['cat'] == c) for c in CATS}
+    chips = ['<button class="chip on" data-c="الكل">الكل (%d)</button>' % len(cards)]
+    for c in CATS:
+        chips.append('<button class="chip" data-c="%s">%s (%d)</button>' % (c, c, counts[c]))
+    chips_html = '<div class="chips">' + ''.join(chips) + '</div>'
+    s = re.sub(r'<div class="chips">[\s\S]*?</div>', chips_html, s, count=1)
+    s = re.sub(r'<h2 id="catalog">.*?</h2>', '<h2 id="catalog">%s</h2>' % HEADING, s, count=1)
+    grid_html = '<div class="grid" id="grid">' + ''.join(card(c) for c in cards) + '</div>'
+    s = re.sub(r'<div class="grid" id="grid">[\s\S]*?</div>\s*<button id="more"',
+               grid_html + '<button id="more"', s, count=1)
+    # remove old engines that fight the new one
+    s = re.sub(r'<script id="lists-js">[\s\S]*?</script>', '', s)
+    for pat in [r'<script>\(function\(\)\{var g=document\.getElementById\(.grid.\)[\s\S]*?</script>',
+                r'<script>\(function\(\)\{var K=.ca-ar-saved.[\s\S]*?</script>',
+                r'<script>\(function\(\)\{var cat=[\s\S]*?</script>',
+                r'<script>\(function\(\)\{var D=\{[\s\S]*?</script>']:
+        s = re.sub(pat, '', s)
+    def drop(m):
+        body = m.group(2)
+        if any(k in body for k in ('applyPage', 'var D={"خدمات"', 'ca-ar-saved', 'lists-js')):
+            return ''
+        return m.group(0)
+    s = re.sub(r'(<script([^>]*)>)([\s\S]*?)</script>',
+               lambda m: '' if any(k in m.group(3) for k in ('applyPage', 'var D={"خدمات"', 'ca-ar-saved')) else m.group(0), s)
+    if 'id="cat-tile-css"' not in s:
+        s = s.replace('</head>', TILE_CSS + '</head>')
+    if 'id="cat-engine"' not in s:
+        s = s.replace('</body>', ENGINE + '</body>')
+    open(path, 'w', encoding='utf-8').write(s)
+    return counts
+
+
+def main():
+    cards = inventory()
+    cards.sort(key=lambda c: (CATS.index(c['cat']), c['name']))
+    counts = build_page(os.path.join(ROOT, 'catalog.html'), cards, True)
+    # الرئيسية = نفس الشبكة، canonical مختلف
+    cat = open(os.path.join(ROOT, 'catalog.html'), encoding='utf-8').read()
+    home = re.sub(r'<link rel="canonical" href="[^"]*">',
+                  '<link rel="canonical" href="https://arabiccontracts.com/">', cat, count=1)
+    open(os.path.join(ROOT, 'index.html'), 'w', encoding='utf-8').write(home)
+    print('cards', len(cards), counts)
+    print('index.html bytes', len(home), '| catalog.html bytes', len(cat))
+
+
+if __name__ == '__main__':
+    main()
