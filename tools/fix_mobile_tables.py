@@ -40,42 +40,40 @@ def strip_unscoped_minwidth(css):
 
 
 def wrap_tables(s):
-    added = 0
-    wide = 0
-    pos = 0
-    inserts = []
+    """يلف كل جدول في .ft-scroll ويضيف ft-wide لجداول ٤ أعمدة+ (بالعمل من الآخر للأول)."""
+    spans = []
     for m in re.finditer(r'<table\b', s):
         start = m.start()
-        end = s.find('</table>', start)
-        if end == -1:
+        close = s.find('</table>', start)
+        if close == -1:
             continue
-        end += len('</table>')
-        before = s[max(0, start - 200):start]
-        if 'class="ft-scroll"' in before.split('>')[-2] if before.count('>') else False:
-            pass
-        in_scroll = bool(re.search(r'<div[^>]*class="[^"]*ft-scroll[^"]*"[^>]*>\s*$', before))
-        # عدد الأعمدة
+        spans.append((start, close + len('</table>')))
+    added = 0
+    wide = 0
+    for start, end in reversed(spans):
         head = s[start:end]
-        row = re.search(r'<tr[^>]*>(.*?)</tr>', head, re.S)
-        cols = len(re.findall(r'<t[hd]\b', row.group(1))) if row else 0
-        need_wide = cols >= 4
-        if need_wide:
+        cols = 0
+        for row in re.findall(r'<tr[^>]*>(.*?)</tr>', head, re.S):
+            n = 0
+            for cell in re.findall(r'<t[hd]\b[^>]*>', row):
+                m_span = re.search(r'colspan="(\d+)"', cell)
+                n += int(m_span.group(1)) if m_span else 1
+            cols = max(cols, n)
+        before = s[max(0, start - 200):start]
+        in_scroll = bool(re.search(r'<div[^>]*class="[^"]*ft-scroll[^"]*"[^>]*>\s*$', before))
+        if cols >= 4:
             tag_m = re.match(r'<table\b[^>]*>', head)
-            tag = tag_m.group(0)
-            if 'ft-wide' not in tag:
-                if 'class="' in tag:
-                    new_tag = tag.replace('class="', 'class="ft-wide ', 1)
-                else:
-                    new_tag = tag.replace('<table', '<table class="ft-wide"', 1)
-                s = s[:start] + new_tag + s[start + len(tag):]
-                end += len(new_tag) - len(tag)
-                head = s[start:end]
-                wide += 1
+            if tag_m:
+                tag = tag_m.group(0)
+                if 'ft-wide' not in tag:
+                    new_tag = (tag.replace('class="', 'class="ft-wide ', 1) if 'class="' in tag
+                               else tag.replace('<table', '<table class="ft-wide"', 1))
+                    s = s[:start] + new_tag + s[start + len(tag):]
+                    end += len(new_tag) - len(tag)
+                    wide += 1
         if not in_scroll:
-            inserts.append((start, end))
-    for start, end in reversed(inserts):
-        s = s[:start] + '<div class="ft-scroll">' + s[start:end] + '</div>' + s[end:]
-        added += 1
+            s = s[:start] + '<div class="ft-scroll">' + s[start:end] + '</div>' + s[end:]
+            added += 1
     return s, added, wide
 
 
