@@ -14,7 +14,7 @@ AGREEMENTS = {'nda-mutual', 'mutual-termination-agreement'}
 CONTRACTS = {'partnership-contract','agency-contract', 'cleaning-services-contract', 'commercial-lease', 'free-work',
              'full-time', 'legal-fees-contract', 'marketing-services', 'property-sale-contract',
              'residential-lease', 'social-media-management'}
-FORMS = {'experience-certificate', 'salary-certificate', 'clearance-certificate', 'custody-receipt',
+FORMS = {'invoice','payment-receipt','meeting-minutes','written-undertaking','authorization-letter','complaint-form','inspection-report','quotation','request-for-quotation','purchase-order','experience-certificate', 'salary-certificate', 'clearance-certificate', 'custody-receipt',
          'handover-form', 'data-accuracy-acknowledgment', 'confidentiality-acknowledgment',
          'work-rules-acknowledgment', 'job-description-acknowledgment', 'attendance-sheet',
          'return-to-work-declaration', 'work-exit-permit'}
