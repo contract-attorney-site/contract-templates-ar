@@ -71,24 +71,23 @@ def footer_page_numbers(section, total_pages=None):
         _pPr.append(OxmlElement('w:bidi'))
     def _run(t):
         r = p.add_run(t); r.font.size = Pt(9); r.font.name = FONT; r.font.color.rgb = NAVY; r.font.rtl = True
-    def _fld(instr):
+    def _fld_simple(instr):
         fld = OxmlElement('w:fldSimple'); fld.set(qn('w:instr'), instr)
         run = OxmlElement('w:r'); t = OxmlElement('w:t'); t.text = '1'; run.append(t); fld.append(run)
         p._p.append(fld)
+
+    def _fld(instr):
+        r1 = OxmlElement('w:r'); fc = OxmlElement('w:fldChar'); fc.set(qn('w:fldCharType'), 'begin'); r1.append(fc)
+        r2 = OxmlElement('w:r'); it = OxmlElement('w:instrText'); it.set(qn('xml:space'), 'preserve'); it.text = ' %s ' % instr.strip(); r2.append(it)
+        r3 = OxmlElement('w:r'); fs = OxmlElement('w:fldChar'); fs.set(qn('w:fldCharType'), 'separate'); r3.append(fs)
+        r4 = OxmlElement('w:r'); t = OxmlElement('w:t'); t.text = '1'; r4.append(t)
+        r5 = OxmlElement('w:r'); fe = OxmlElement('w:fldChar'); fe.set(qn('w:fldCharType'), 'end'); r5.append(fe)
+        for _r in (r1, r2, r3, r4, r5):
+            p._p.append(_r)
     _run('صفحة ')
-    _fld(' PAGE ')
+    _fld_simple(' PAGE ')
     _run(' من ')
-    if total_pages:
-        _run(str(total_pages))
-    else:
-        import json as _j, os as _o
-        _tp = None
-        try:
-            _src = _j.load(open(_o.path.join('src', _o.environ.get('SLUG', '') + '.json'), encoding='utf-8'))
-            _tp = _src.get('total_pages')
-        except Exception:
-            _tp = None
-        _run(str(_tp or 1))
+    _fld_simple(' NUMPAGES ')
 
 
 def ar_num(i):
@@ -313,9 +312,6 @@ def build(src, out, total_pages=None):
     _page(sec2)
     sec2.header.is_linked_to_previous = False
     sec2.footer.is_linked_to_previous = False
-    _pg = OxmlElement('w:pgNumType'); _pg.set(qn('w:start'), '1')
-    sec2._sectPr.append(_pg)
-    header_title(sec2, d['title'])
     footer_page_numbers(sec2, total_pages)
 
     p = doc.add_paragraph()
