@@ -1142,3 +1142,21 @@ p:has(#vc){opacity:1!important;color:#EADFC4!important}
 .card{height:auto!important;min-height:0!important;overflow:visible!important}
 .card *{max-height:none!important}
 .card h3,.card p,.card span,.card .cd{-webkit-line-clamp:unset!important;line-clamp:unset!important;overflow:visible!important;text-overflow:clip!important}
+
+/* 2026-12-07: محاذاة نص الكروت على نفس الهامش في كل الصفحات */
+.card{direction:rtl}
+.card h3,.card p,.card .cd,.card .row,.card .tag,.card .meta,.card ul,.card li{text-align:start!important}
+.card .row{justify-content:flex-start!important;align-items:stretch}
+.card>.row .btn,.card .row .btn{text-align:center!important}
+
+/* 2026-12-07: كروت المزايا — نص على اليمين زي باقي الموقع، والشبكة بلا كارت يتيم */
+.stat2,.stats div,.stats2 div{text-align:start!important}
+.stat2 b,.stat2 span,.stats div b,.stats div span{text-align:start!important;display:block}
+.card .row{margin-inline:0!important;padding-inline:0!important;width:100%!important;box-sizing:border-box!important}
+@media(max-width:640px){
+  .stats2,.stats{display:grid!important;grid-template-columns:1fr!important;gap:10px!important}
+  .stat2,.stats div{width:100%!important;box-sizing:border-box!important}
+}
+#grid .card .row,#grid .card .row .btn{padding-inline:0!important;margin-inline:0!important}
+#grid .card .row{width:100%!important;box-sizing:border-box!important}
+html body .stat2,html body .stat2 *,html body .stats2>div,html body .stats2>div *{text-align:start!important}
