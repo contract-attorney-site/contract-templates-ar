@@ -467,3 +467,6 @@ footer a[href^="mailto:"],footer a[href*="email-protection"],footer span.__cf_em
     .wafloat{bottom:calc(124px + env(safe-area-inset-bottom))!important}
   }
 }
+
+/* مهمة ١ب: شريط سفلي فاضي ثابت كان بيغطي آخر المحتوى في ٣٥٣ صفحة.
+.sticky-bar:not(:has(*)){display:none!important}
