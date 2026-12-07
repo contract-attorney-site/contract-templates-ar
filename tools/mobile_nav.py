@@ -24,13 +24,28 @@ BTN = ('<button class="menu-btn" type="button" aria-label="القائمة" aria-
 JS = '''<script id="mnavjs">(function(){var b=document.querySelector('header .menu-btn'),n=document.querySelector('header nav');if(!b||!n)return;n.id='sitenav';b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});n.addEventListener('click',function(e){var t=e.target;if(t&&t.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded','false');}});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('open')){n.classList.remove('open');b.setAttribute('aria-expanded','false');b.focus();}});})();</script>
 '''
 
+CSSVER = '24'
+
+def bump(path):
+    s = open(path, encoding='utf-8').read()
+    n = re.sub(r'(mobile-fixes-v2\.css\?v=)[0-9a-z]+', r'\g<1>' + CSSVER, s)
+    if n != s:
+        open(path, 'w', encoding='utf-8').write(n)
+        return True
+    return False
+
 def patch(path):
     s = open(path, encoding='utf-8').read()
     if 'id="mnav"' in s:
+        changed = False
+        if 'id="mnavjs"' not in s and 'class="menu-btn"' in s:
+            s = s.replace('</body>', JS + '</body>', 1) if '</body>' in s else s + JS
+            open(path, 'w', encoding='utf-8').write(s)
+            changed = True
         if 'border-radius:8px;order:9;margin-inline-start:auto' in s:
             open(path,'w',encoding='utf-8').write(s.replace('border-radius:8px;order:9;margin-inline-start:auto','border-radius:8px;order:2;margin-inline-start:auto'))
             return True
-        return False
+        return changed
     if '<header' not in s or '</head>' not in s:
         return False
     # button as first child of the header bar
@@ -49,7 +64,8 @@ def patch(path):
 n = 0
 for p in sorted(glob.glob('*.html') + glob.glob('*/*.html') + glob.glob('*/*/*.html')):
     try:
-        if patch(p):
+        b = bump(p)
+        if patch(p) or b:
             n += 1
     except Exception as e:
         print('ERR', p, e, file=sys.stderr)
