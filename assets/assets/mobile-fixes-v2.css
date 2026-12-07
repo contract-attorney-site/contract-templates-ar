@@ -1,0 +1,386 @@
+/* ==========================================================================
+   arabiccontracts.com — إصلاحات واجهة الجوال (390px)
+   ملف مقترح للمراجعة فقط. لا يُنشر قبل مراجعة الدورين 6 و9.
+   تدقيق 5 ديسمبر 2026 — التفاصيل في mobile-audit-2026-12-05-v2.md
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   0) الأساس: لوحة الموقع الحي + مقياس أحجام ثابت
+   الكحلي #12263A، والذهبي الوحيد #B08D57 (حدود، أزرار، زخارف).
+   الذهبي على الأبيض 3.09:1 فلا يُستخدم كنص؛ نص الروابط يبقى #826536 (5.43:1).
+   الخطوط المعتمدة: Noto Kufi Arabic + Tajawal، تُستضاف محليًا في /fonts/.
+   -------------------------------------------------------------------------- */
+
+:root{
+  --gold:#B08D57;                      /* الذهبي الوحيد */
+  --gold-l:#D4B483;                    /* درجة مشتقة، على الكحلي فقط */
+  --gold-t:#826536;                    /* نص ذهبي على خلفية فاتحة */
+  --gold-soft:rgba(176,141,87,.14);    /* تعبئة */
+  --gold-line:rgba(176,141,87,.45);    /* حدود */
+  --navy:#12263A;
+  --navy-2:#1c3a56;
+  --bg:#F7F5F0;
+  --ink:#12263A;
+  --muted:#5b6270;
+}
+
+body{
+  font-family:Tajawal,"Noto Kufi Arabic",system-ui,-apple-system,sans-serif;
+  font-size:16px;
+  line-height:1.7;
+}
+h1{font-size:clamp(24px,6vw,34px);line-height:1.35}
+h2{font-size:clamp(20px,5vw,28px);line-height:1.4}
+h3{font-size:18px}
+
+/* --------------------------------------------------------------------------
+   1) هيدر الجوال: 56px + زر قائمة 44×44 + لوحة تنقل بارتفاع 48px لكل بند
+   يُطبَّق على الصفحات الثلاث (home-ds / product-blog / style)
+   -------------------------------------------------------------------------- */
+.menu-btn{
+  display:none;width:44px;height:44px;align-items:center;justify-content:center;
+  background:none;border:1px solid rgba(255,255,255,.25);border-radius:8px;
+  color:#fff;cursor:pointer;
+}
+.menu-btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+@media (max-width:860px){
+  header.top,
+  header{height:56px;padding-block:0}
+  header.top .bar,
+  header .bar{
+    height:56px;flex-direction:row;align-items:center;justify-content:space-between;
+    flex-wrap:nowrap;gap:12px;padding:0 16px;
+  }
+  .menu-btn{display:inline-flex}
+
+  header.top nav,
+  header nav{
+    position:fixed;inset-block-start:56px;inset-inline:0;z-index:39;
+    display:none;flex-direction:column;align-items:stretch;flex-wrap:nowrap;
+    gap:0;background:var(--navy);border-block-end:1px solid var(--gold-line);
+    padding:8px 16px 16px;max-height:calc(100dvh - 56px);overflow-y:auto;
+  }
+  header.top nav[data-open="true"],
+  header nav[data-open="true"]{display:flex}
+
+  header.top nav a,
+  header nav a{
+    display:flex;align-items:center;min-height:48px;margin:0;padding:0;
+    font-size:16px;font-weight:600;white-space:normal;
+    border-block-end:1px solid rgba(255,255,255,.08);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   2) هيدر موحّد: حشوة جانبية 16px في كل الصفحات، وعلامة بدل الحرف §
+   -------------------------------------------------------------------------- */
+header.top .bar,
+header .bar{padding-inline:16px}
+.brand-mark{
+  flex:none;width:36px;height:36px;border:1px solid var(--gold);border-radius:50%;
+  display:grid;place-items:center;font-weight:700;font-size:15px;color:var(--gold);
+  background:transparent;
+}
+
+/* --------------------------------------------------------------------------
+   3) شبكة المتجر على الجوال: كارت صف أفقي مضغوط بدل عمودين بعرض 173px
+   -------------------------------------------------------------------------- */
+@media (max-width:600px){
+
+
+  .card h3{padding:0;font-size:16px;line-height:1.5}
+  .card .cd{display:none}                 /* الوصف يبقى في صفحة العقد */
+  .card .price{padding:4px 0 0;font-size:15px}
+
+  .card .row{
+    grid-template-columns:1fr auto auto;align-items:center;
+    gap:8px;padding:0;margin:0 0 0 auto;width:auto;
+  }
+  .card .btn.gold{grid-column:auto;min-height:44px;padding:0 14px;font-size:15px}
+  .card .dlink{display:none}
+
+  .save,.card .btn.lite{width:44px;height:44px;min-height:44px;padding:0;font-size:0;gap:0}
+  .save svg,.card .btn.lite svg{width:20px;height:20px}
+}
+
+/* --------------------------------------------------------------------------
+   4) الهوية اللونية: كل الذهبي يُستبدل بالمتغير --gold، وأخضر واتساب يخرج
+   الاستبدال يتم بحذف المتغيرات القديمة من home-ds.css:2
+   (--gold-l / --gold-d / --gold-t) وربطها بـ --gold أو بالشفافيات أعلاه.
+   -------------------------------------------------------------------------- */
+.wafloat{
+  width:56px;height:56px;min-height:56px;padding:0;justify-content:center;
+  border-radius:50%;background:var(--navy);border:1px solid var(--gold);color:var(--gold);
+  box-shadow:0 6px 18px rgba(18,38,58,.28);
+}
+.wafloat svg{width:26px;height:26px;fill:currentColor}
+.wafloat span{display:none}   /* الأيقونة فقط، بلا كلمة واتساب */
+
+/* --------------------------------------------------------------------------
+   5) الخط والمقياس: الحد الأدنى لنص الواجهة 14px على الجوال
+   -------------------------------------------------------------------------- */
+@media (max-width:600px){
+  .card .cd{font-size:14px}
+  .dlink{font-size:14px}
+  .kick,.catdesc{font-size:14px}
+  .price small{font-size:14px}
+}
+
+/* --------------------------------------------------------------------------
+   6) الأزرار العائمة: زر واحد دائري + مساحة سفلية آمنة
+   -------------------------------------------------------------------------- */
+@media (max-width:860px){body{padding-block-end:88px}}
+.totop{inset-block-end:84px;min-width:44px;min-height:44px}
+
+/* --------------------------------------------------------------------------
+   7) صفحة العقد: الشريط الثابت لا يغطي المحتوى، والزر الداخلي لا يتكرر
+   -------------------------------------------------------------------------- */
+@media (max-width:820px){
+  body{padding-block-end:84px}
+  .sticky-bar{height:64px;padding-block:8px}
+  .sticky-bar .cta{min-height:44px}
+  
+}
+
+/* --------------------------------------------------------------------------
+   8) كارت بلا غلاف: بديل كحلي بحد ذهبي بدل المساحة البيضاء
+   -------------------------------------------------------------------------- */
+.card .thumb{
+  background:linear-gradient(160deg,var(--navy),var(--navy-2));
+  border:1px solid var(--gold-line);
+}
+.card .thumb:empty{
+  display:grid;place-items:center;aspect-ratio:88/124;
+}
+.card .thumb:empty::after{
+  content:attr(data-title);color:var(--gold);font-size:14px;line-height:1.6;
+  padding:10px;text-align:center;
+}
+
+/* --------------------------------------------------------------------------
+   9) المعاينة: شريط أفقي بارتفاع 240px بدل صفحة A4 كاملة
+   -------------------------------------------------------------------------- */
+@media (max-width:560px){
+  .shots{
+    max-height:240px;display:flex;overflow-x:auto;overflow-y:hidden;
+    scroll-snap-type:x mandatory;gap:8px;padding-block-end:4px;
+    -webkit-overflow-scrolling:touch;
+  }
+  .shots img{scroll-snap-align:center;height:240px;width:auto;flex:none;margin:0;border-radius:8px}
+  .shots::after{display:none}
+}
+
+/* --------------------------------------------------------------------------
+   10) الفوتر: شبكة روابط عمودان، صف 44px، والبريد زر محمي
+   -------------------------------------------------------------------------- */
+@media (max-width:860px){
+  footer .wrap{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+  footer .wrap a{display:flex;align-items:center;min-height:44px}
+  footer p:nth-child(4){grid-column:1/-1;line-height:1.7;padding-block-start:16px}
+  footer{font-size:15px}
+}
+
+/* البانر الجديد للرئيسية */
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.hero-banner{padding:0!important}
+.hbanner{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 18px 40px rgba(18,38,58,.18)}
+@media (max-width:600px){.hbanner{border-radius:12px}}
+
+/* ===== مكمّلات من حزمة التصميم (دور 54) ===== */
+html.is-locked{overflow:hidden}
+@media (max-width:860px){
+  header{--hdr:64px}
+  .sticky-bar{height:72px;padding-block:10px}
+  .sticky-bar .cta{min-height:44px;display:inline-flex;align-items:center}
+  body{padding-block-end:calc(72px + env(safe-area-inset-bottom))}
+  .hero .cta-row .cta:first-child{display:none}   /* زر واحد فقط: الشريط الثابت */
+  .card .thumb{background:linear-gradient(160deg,#1c3a56,#0d1b2b);border:1px solid rgba(176,141,87,.45);display:grid;place-items:center}
+  .card .thumb img{object-fit:cover}
+  .card .thumb .cover-fallback{color:#D4B483;font:700 13px/1.5 "Noto Kufi Arabic",Tajawal,sans-serif;text-align:center;padding:8px}
+  .card{min-height:0}
+  .dlink,.card .btn.lite,.save{min-height:44px}
+}
+@media (max-width:600px){
+  .card .row{display:grid!important;grid-template-columns:1fr auto auto;gap:8px;align-items:center}
+  .card .btn.gold{min-height:44px;padding:0 16px;display:inline-flex;align-items:center;justify-content:center}
+}
+
+/* شاشات 320–359: زر الشراء بعرض السطر والأيقونتان تحته */
+@media (max-width:359px){
+  .cta-row{display:grid!important;grid-template-columns:1fr 1fr;gap:8px}
+  .cta-row .cta:first-child,.cta-row .cta.ghost{grid-column:1/-1}
+  .cta-row .save,.cta-row .wa{grid-column:auto}
+  .card .row{grid-template-columns:1fr!important}
+  .card .btn.gold{width:100%}
+  .price b{font-size:30px}
+  h1{font-size:1.55rem}
+}
+
+/* ===== منع التمرير الأفقي (قياس: scrollWidth = clientWidth) ===== */
+html{overflow-x:clip;max-width:100%}
+body{overflow-x:clip;max-width:100%}
+.skip{position:absolute!important;inset-inline-start:auto!important;left:0!important;top:0!important;
+  width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;padding:0!important}
+.skip:focus{width:auto;height:auto;clip-path:none;padding:.6rem 1rem!important;z-index:200;background:#fff;color:#000}
+img,svg,video,table{max-width:100%}
+pre,code{overflow-x:auto;max-width:100%}
+/* قائمة الجوال مغلقة افتراضيًا حتى لو .nav لها display من ملف آخر */
+@media (max-width:860px){
+  header nav,header .nav,.nav{display:none!important}
+  header nav[data-open="true"],header .nav[data-open="true"]{display:flex!important}
+  /* أهداف لمس إضافية */
+  a.logo,.logo,button.chip,.chip,.favchip,a.allpages,.allpages{min-height:44px;display:inline-flex;align-items:center}
+}
+
+
+/* ===== v2: إصلاح التمرير الأفقي المقيس (scrollWidth = clientWidth) ===== */
+@media (max-width:860px){
+  /* الرئيسية: منع min-content داخل أعمدة grid */
+  #grid.lists .lg ul, #grid .lg ul, #grid ul{grid-template-columns:minmax(0,1fr)!important}
+  .card, #grid li, .lg li{min-width:0}
+  .card *{min-width:0}
+  /* التذييل: سطر الروابط */
+  footer .wrap{grid-template-columns:minmax(0,1fr)!important}
+  footer .wrap>p, footer p{min-width:0;overflow-wrap:anywhere;word-break:break-word}
+  /* صفحة العقد: أزرار الهيرو */
+  .hero>div{min-width:0}
+  .cta-row{display:flex!important;flex-wrap:wrap;gap:8px}
+  .cta-row .cta,.cta-row a{flex:1 1 100%;min-width:0;max-width:100%}
+  /* الشريط الثابت */
+  .sticky-bar{inset-inline:0!important;left:0!important;right:0!important;width:auto!important;max-width:100vw}
+  /* السعر لا يتقطع */
+  .price,.price b{white-space:nowrap}
+  .wrap,main,section{max-width:100%}
+}
+@media (max-width:400px){
+  .price b{font-size:28px}
+  .hero h1{font-size:1.5rem;overflow-wrap:anywhere}
+}
+@media (max-width:359px){
+  .price b{font-size:26px}
+  .hero h1{font-size:1.35rem}
+}
+
+/* ===== v3: الإصلاح المقيس بالتحديد (Main) ===== */
+@media (max-width:999px){
+  .hero{grid-template-columns:minmax(0,1fr)!important}
+  .preview-col{min-width:0}
+  .preview{max-width:100%}
+  .shots{overflow-x:auto;scroll-snap-type:x mandatory;max-width:100%}
+  .shots img{flex:0 1 auto!important;min-width:0;max-width:100%}
+}
+@media (max-width:860px){
+  #grid.lists .lg ul{grid-template-columns:minmax(0,1fr)!important}
+  #grid.lists .lg ul>li,#grid ul>li,#grid .card{min-width:0}
+  footer .wrap{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  footer .wrap>*{min-width:0;overflow-wrap:anywhere}
+  header .nav,header nav,.nav{display:none!important}
+  header .nav[data-open="true"],header nav[data-open="true"]{display:flex!important}
+  .menu-btn svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+}
+/* التصنيفات: أظهر الأزرار (home-ds.css كان بيخفيها بـ.hx) */
+.chip.hx{display:inline-flex!important}
+.chip.hx.emptychip{display:inline-flex!important;opacity:.45;cursor:not-allowed}
+/* التصنيفات: إخفاء الصفر نهائيًا + الأيقونة أول العنصر (يمين) */
+.chip.emptychip{display:none!important}
+.chip svg{order:-1}
+.chip.hx.emptychip{display:none!important}
+.chip.hx{flex-direction:row-reverse}
+.chip.hx{flex-direction:row!important}
+.chip svg{order:0!important}
+
+/* narrow phones (<=400px): keep the burger inside the 56px header, logo truncates instead of pushing it out */
+@media (max-width:400px){
+  header.top,header{height:56px!important;min-height:56px!important;overflow:visible}
+  header.top .bar,header .bar{height:56px!important;max-height:56px!important;flex-wrap:nowrap!important;
+    align-items:center!important;justify-content:space-between!important;gap:8px!important;padding:0 10px!important;overflow:hidden}
+  header.top .logo,header .logo{min-width:0!important;flex:1 1 auto!important;max-width:calc(100% - 56px)!important;
+    overflow:hidden!important;display:flex!important;align-items:center!important;gap:6px!important}
+  header.top .logo span,header .logo span{display:block!important;white-space:nowrap!important;overflow:hidden!important;
+    text-overflow:ellipsis!important;font-size:.82rem!important;line-height:1.15!important;min-width:0!important}
+  header.top .logo i,header .logo i{flex:0 0 auto!important}
+  header.top .menu-btn,header .menu-btn{flex:0 0 44px!important;width:44px!important;height:44px!important;
+    min-width:44px!important;min-height:44px!important;margin:0!important;align-self:center!important}
+}
+
+/* keep the floating WhatsApp button off the last lines of the page (small screens) */
+@media (max-width:600px){
+  body{padding-bottom:84px!important}
+  footer{padding-bottom:84px!important}
+}
+/* refund line: readable on the cream background */
+.refund-line{color:#3a4557!important;font-weight:600!important}
+.refund-line::before{content:"\2713";color:#1f7a4d;font-weight:700;margin-inline-end:6px}
+/* one-line trust note under the price on product pages */
+.trust-line{display:flex;align-items:center;gap:6px;font-size:14px;color:#3a4557;margin:8px 0 14px}
+.trust-line svg{flex:none;width:16px;height:16px;fill:#a08030}
+/* floating WhatsApp button yields to the buy area */
+.wafloat{transition:opacity .18s ease,transform .18s ease}
+.wafloat.wa-hide{opacity:0!important;pointer-events:none!important;transform:translateY(10px)}
+
+/* mobile footer: compact wrapped links instead of one pill per line, and the views line stays with the footer */
+@media (max-width:600px){
+  footer{padding:22px 0 16px!important}
+  body{padding-bottom:56px!important}
+  footer .wrap>p{margin:7px 0!important;font-size:13px!important;line-height:1.8!important;text-align:center!important}
+  footer .wrap>p:first-child{font-size:12px!important;opacity:.8}
+  footer .wrap>p:last-child{display:block!important;font-size:0!important;margin-top:8px!important;text-align:center!important}
+  footer .wrap>p:last-child a{display:inline!important;font-size:13px!important;min-height:0!important;line-height:2.1!important;
+    padding:1px 4px!important;border:0!important;background:none!important;border-radius:0!important;
+    text-decoration:underline!important;text-underline-offset:3px;color:#f1e3bd!important}
+  footer .wrap>p:last-child a+a::before{content:"\00b7";text-decoration:none;margin-inline-end:8px;color:rgba(241,227,189,.45)}
+  footer a{min-height:0!important;line-height:1.8!important}
+  body>p:last-of-type{font-size:12px!important;color:#6b7280!important;text-align:center!important;margin:10px 0 0!important;padding:0 12px;line-height:1.6}
+  .totop{bottom:66px!important}
+}
+
+/* mobile footer links: two clean columns instead of an inline run */
+@media (max-width:600px){
+  footer .wrap>p:last-child{display:grid!important;grid-template-columns:1fr 1fr;gap:2px 10px!important;
+    font-size:0!important;margin-top:10px!important;text-align:center!important}
+  footer .wrap>p:last-child a{display:block!important;font-size:12.5px!important;line-height:1.9!important;
+    padding:1px 2px!important;border:0!important;background:none!important;text-decoration:underline!important;
+    text-underline-offset:3px;color:#f1e3bd!important;overflow-wrap:anywhere}
+  footer .wrap>p:last-child a+a::before{content:none!important}
+  footer .wrap>p{padding:0 10px}
+  footer{padding-bottom:22px!important}
+}
+
+@media (max-width:600px){
+  footer .wrap>p:last-child{display:flex!important;flex-wrap:wrap!important;justify-content:center!important;
+    align-items:center!important;gap:4px 14px!important;font-size:0!important;margin-top:12px!important}
+  footer .wrap>p:last-child a{display:inline-block!important;font-size:12.5px!important;line-height:1.9!important;
+    padding:0!important;border:0!important;background:none!important;text-decoration:underline!important;
+    text-underline-offset:3px;color:#f1e3bd!important}
+  footer .wrap>p:last-child a+a::before{content:none!important}
+  body>p:last-of-type{background:#07162f!important;color:#cfd8ea!important;margin:0!important;
+    padding:10px 64px 14px!important;font-size:12px!important;text-align:center!important;line-height:1.6!important}
+  .totop{bottom:10px!important;inset-inline-start:10px!important;inset-inline-end:auto!important;
+    background:rgba(7,22,47,.9)!important;color:#f1e3bd!important;border:1px solid rgba(216,182,106,.45)!important;
+    border-radius:8px!important;padding:4px 10px!important;font-size:12px!important}
+}
+
+@media (max-width:600px){
+  footer a[href^="https://x.com/"],footer a[href^="mailto:"]{white-space:nowrap!important;display:inline-block!important;
+    overflow-wrap:normal!important;word-break:normal!important;max-width:100%}
+  footer .wrap>p:nth-child(2) a,footer .wrap>p:nth-child(3) a{font-size:12px!important}
+}
+
+/* preview link on its own row under the images, never on top of them */
+.shots{flex-wrap:wrap!important}
+.shots .allpages{flex:0 0 100%!important;order:99!important;justify-content:center!important;text-align:center;
+  margin-top:8px;text-decoration:none}
+@media (max-width:600px){ .shots img{height:210px!important} }
+
+/* preview link pinned in its own strip below the images */
+.shots{position:relative!important;padding-bottom:50px!important}
+.shots .allpages{position:absolute!important;bottom:0!important;inset-inline-start:0!important;inset-inline-end:0!important;
+  width:100%!important;justify-content:center!important;text-align:center!important;text-decoration:none;
+  background:transparent!important;border:0!important}
+
+/* contrast pass (measured on rendered pixels): lang switch, nav links, footer rights, preview zoom */
+.langsw-cur{color:#F3E3B0!important}
+header.top .nav a,.bar .nav a,.nav a{color:#12263A!important}
+.rights{color:#6B5228!important}
+.shots .allpages{background:#F6F2EA!important;color:#0B1526!important;border-top:1px solid #D8B95C!important}

@@ -162,7 +162,8 @@ body>p[style]{color:var(--meta);margin:0!important;padding:16px;background:var(-
 #grid.lists .lg ul>li{min-width:0!important;width:auto!important}
 #grid.lists .lg ul>li>.card,#grid.lists .lg ul>li article.card{width:100%!important;max-width:none!important;margin:0!important;padding:10px!important;box-sizing:border-box!important}
 #grid.lists .lg ul .card .thumb{display:block!important;overflow:hidden!important;border-radius:8px!important;padding:0!important;margin:0!important}
-#grid.lists .lg ul .card .thumb img{width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:620/876!important;object-fit:cover!important;display:block!important}
+#grid.lists .lg ul .card .thumb{aspect-ratio:620/876!important;height:auto!important;max-height:none!important;background:#12263A!important;display:block!important;overflow:hidden!important;border-radius:8px!important}
+#grid.lists .lg ul .card .thumb img{width:100%!important;height:100%!important;max-height:none!important;object-fit:contain!important;aspect-ratio:auto!important;display:block!important}
 #grid.lists .lg ul .card h3{font-size:.98rem!important;line-height:1.4!important}
 #grid.lists .lg ul .card .cd{font-size:.8rem!important;line-height:1.6!important}
 #grid.lists .lg ul .card .row{grid-template-columns:1fr!important;gap:6px!important;padding:0!important}
