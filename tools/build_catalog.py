@@ -13,7 +13,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 AGREEMENTS = {'nda-mutual', 'mutual-termination-agreement'}
 CONTRACTS = {'partnership-contract','agency-contract', 'cleaning-services-contract', 'commercial-lease', 'free-work',
              'full-time', 'legal-fees-contract', 'marketing-services', 'property-sale-contract',
-             'residential-lease', 'social-media-management'}
+             'residential-lease', 'social-media-management',
+             'land-lease','contracting-contract','engineering-consultancy-contract','construction-supervision-contract','property-management-contract','maintenance-contract','operation-maintenance-contract'}
 FORMS = {'invoice','payment-receipt','meeting-minutes','written-undertaking','authorization-letter','complaint-form','inspection-report','quotation','request-for-quotation','purchase-order','experience-certificate', 'salary-certificate', 'clearance-certificate', 'custody-receipt',
          'handover-form', 'data-accuracy-acknowledgment', 'confidentiality-acknowledgment',
          'work-rules-acknowledgment', 'job-description-acknowledgment', 'attendance-sheet',
