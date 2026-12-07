@@ -83,6 +83,13 @@ OG_CODE="$(code "$BASE/og/legal-fees-contract.jpg")"
 DOCX_CODE="$(code "$BASE/files/partnership-contract.docx")"
 [ "$DOCX_CODE" = "200" ] && say "OK  ملف Word: 200" || fail "ملف Word: كود $DOCX_CODE"
 
+say "== 4) تغطية og:image لكل صفحة في الـsitemap (كل صورة: 200 + نوعها صورة + مش مشتركة)"
+if bash "$(dirname "$0")/check_og.sh" "$STAMP"; then
+  say "OK  og: كل صفحة ليها صورتها"
+else
+  fail "og: فيه صفحات ناقصة أو صور مش موجودة (التفاصيل فوق)"
+fi
+
 say ""
 if [ "$FAILED" = "0" ]; then
   say "النتيجة: كل الفحوصات عدّت — التغييرات وصلت الموقع الحي."
