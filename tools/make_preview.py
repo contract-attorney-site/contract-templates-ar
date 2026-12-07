@@ -9,11 +9,18 @@
 والمعاينة تتولد من أول صفحة فيها نص فعلي — يعني الغلاف الكحلي بيتخطى.
 المقاس ٣٩٠×٢٦٠، القص ١٢ بكسل فوق أول سطر.
 """
-import os, re, sys, subprocess, tempfile, shutil
+import os, json, re, sys, subprocess, tempfile, shutil
 from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MIN_CHARS = 500
+_SPEC = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'preview_spec.json')
+try:
+    _S = json.load(open(_SPEC, encoding='utf-8'))
+except Exception:
+    _S = {}
+MIN_CHARS = _S.get('min_chars', 500)
+MAX_FLAT = _S.get('max_single_colour_share', 0.90)
+SCAN_PAGES = _S.get('scan_pages', 5)
 W, H = 390, 260
 DPI = 150
 CACHE = '/tmp/preview-pdf'
@@ -40,7 +47,7 @@ def is_flat(png):
     from PIL import Image as I
     im = I.open(png).convert('RGB').resize((60, 40))
     cols = im.getcolors(60*40); cols.sort(reverse=True)
-    return cols[0][0] / (60*40) > 0.90
+    return cols[0][0] / (60*40) > MAX_FLAT
 
 def first_content_page(pdf, maxp=5):
     info = sh(['pdfinfo', pdf]).stdout

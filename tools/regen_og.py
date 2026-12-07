@@ -7,6 +7,9 @@ ROOT = os.path.dirname(HERE)
 spec = importlib.util.spec_from_file_location('og', os.path.join(HERE, 'make_og.py'))
 og = importlib.util.module_from_spec(spec); spec.loader.exec_module(og)
 
+NO_PAPER = {'404', 'not-fit'}
+TAG_OVERRIDE = {'404': 'اطلب نموذجًا مخصصًا', 'not-fit': 'اطلب نموذجًا مخصصًا'}
+
 FALL = {
  'nda': 'nda-mutual', 'mutual-nda-agreement': 'nda-mutual', 'mulhaq': 'nda-mutual',
  'mou': 'partnership-contract', 'partner': 'partnership-contract',
@@ -43,8 +46,8 @@ def main(pages=None):
             continue
         url = m.group(1); out = os.path.join(ROOT, url.replace('https://arabiccontracts.com/', ''))
         title = re.search(r'<title>([^<]+)', t).group(1)
-        pv = own_preview(base); fb = False
-        if pv is None and base in FALL:
+        pv = None if base in NO_PAPER else own_preview(base); fb = False
+        if pv is None and base not in NO_PAPER and base in FALL:
             pv = own_preview(FALL[base]); fb = pv is not None
         if pv is None:
             c = cat.get(base)
@@ -57,7 +60,7 @@ def main(pages=None):
         if pv is None:
             noprev.append(base)
         try:
-            info = og.build(out, title, preview=pv)
+            info = og.build(out, title, tag=TAG_OVERRIDE.get(base), preview=pv)
             done.append(base)
             if fb:
                 fallback.append({'page': base, 'used': os.path.basename(pv)})
