@@ -172,3 +172,7 @@ body>p[style]{color:var(--meta);margin:0!important;padding:16px;background:var(-
 /* ===== تباين: نص زر التحميل كحلي على الذهبي، وروابط الهيرو فاتحة ===== */
 #grid .card .row .cta,#grid.lists .lg ul .card .row .cta{color:#12263A!important}
 .hero2 p a,.hero p a{color:#F3E3B0!important}
+
+/* تباين عدّاد المشاهدات */
+p:has(#vc){opacity:1!important;color:#EADFC4!important}
+#vc{opacity:1!important;color:#EADFC4!important}

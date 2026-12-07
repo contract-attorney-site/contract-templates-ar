@@ -1076,3 +1076,19 @@ html body header .logo .bn b,html body .logo b{font-family:"Noto Kufi Arabic","T
 /* ad slots: hidden until an ad unit is placed inside */
 .ad-slot{display:none;margin:1.6rem auto;max-width:728px;text-align:center}
 .ad-slot.active{display:block}
+
+/* ===== شبكة كروت العقود في صفوف: 2 على الجوال، 3 على التابلت، 4 على الديسكتوب ===== */
+#grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important;justify-content:center!important;align-items:start!important}
+@media(min-width:600px){#grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:16px!important}}
+@media(min-width:1000px){#grid{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:18px!important}}
+#grid>.card{padding:12px!important;min-width:0!important}
+#grid>.card .thumb{display:block!important;overflow:hidden!important;border-radius:8px!important}
+#grid>.card .thumb img{width:100%!important;height:auto!important;aspect-ratio:620/876!important;object-fit:cover!important;display:block}
+#grid>.card h3{font-size:.98rem!important;line-height:1.4}
+#grid>.card .cd{font-size:.82rem!important}
+#grid>.card .row{flex-wrap:wrap!important;gap:6px!important}
+#grid>.card .row .cta,#grid>.card .row .dlink,#grid>.card .row .btn{flex:1 1 auto!important;min-width:0!important;font-size:.8rem!important;padding:8px 6px!important;white-space:normal!important;text-align:center}
+
+/* تباين عدّاد المشاهدات */
+p:has(#vc){opacity:1!important;color:#EADFC4!important}
+#vc{opacity:1!important;color:#EADFC4!important}
