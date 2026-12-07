@@ -24,7 +24,7 @@ BTN = ('<button class="menu-btn" type="button" aria-label="القائمة" aria-
 JS = '''<script id="mnavjs">(function(){var b=document.querySelector('header .menu-btn'),n=document.querySelector('header nav');if(!b||!n)return;n.id='sitenav';b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});n.addEventListener('click',function(e){var t=e.target;if(t&&t.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded','false');}});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('open')){n.classList.remove('open');b.setAttribute('aria-expanded','false');b.focus();}});})();</script>
 '''
 
-CSSVER = '25'
+CSSVER = '26'
 
 def bump(path):
     s = open(path, encoding='utf-8').read()
@@ -32,6 +32,20 @@ def bump(path):
     if n != s:
         open(path, 'w', encoding='utf-8').write(n)
         return True
+    return False
+
+def bump_style(path):
+    s = open(path, encoding='utf-8').read()
+    n = re.sub(r'(style\.css\?v=)[0-9a-z]+', r'\g<1>20261207a', s)
+    if n != s:
+        open(path, 'w', encoding='utf-8').write(n); return True
+    return False
+
+def bump_ds(path):
+    s = open(path, encoding='utf-8').read()
+    n = re.sub(r'(home-ds\.css\?v=)[0-9a-z]+', r'\g<1>16', s)
+    if n != s:
+        open(path, 'w', encoding='utf-8').write(n); return True
     return False
 
 def patch(path):
@@ -64,7 +78,7 @@ def patch(path):
 n = 0
 for p in sorted(glob.glob('*.html') + glob.glob('*/*.html') + glob.glob('*/*/*.html')):
     try:
-        b = bump(p)
+        b = bump(p) or bump_ds(p) or bump_style(p)
         if patch(p) or b:
             n += 1
     except Exception as e:

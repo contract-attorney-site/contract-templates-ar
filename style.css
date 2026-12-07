@@ -1092,3 +1092,7 @@ html body header .logo .bn b,html body .logo b{font-family:"Noto Kufi Arabic","T
 /* تباين عدّاد المشاهدات */
 p:has(#vc){opacity:1!important;color:#EADFC4!important}
 #vc{opacity:1!important;color:#EADFC4!important}
+
+/* v26: روابط الناف في القالب الكريمي (هذا الملف) — كحلي على الخلفية الكريمية، في القائمة الأفقية وفي القائمة المفتوحة على الجوال.
+   الملف المشترك assets/mobile-fixes-v2.css مبقاش بيحدد لون نص الناف لأي قالب. */
+@media(min-width:861px){header nav a{color:#12263A}}

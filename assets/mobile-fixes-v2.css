@@ -389,7 +389,7 @@ pre,code{overflow-x:auto;max-width:100%}
 
 /* contrast pass (measured on rendered pixels): lang switch, nav links, footer rights, preview zoom */
 .langsw-cur{color:#F3E3B0!important}
-header.top .nav a,.bar .nav a,.nav a{color:#12263A!important}
+.muted{color:var(--muted)}
 .rights{color:#6B5228!important}
 .shots .allpages{background:#F6F2EA!important;color:#0B1526!important;border-top:1px solid #D8B95C!important}
 
@@ -398,11 +398,11 @@ header.top .nav a,.bar .nav a,.nav a{color:#12263A!important}
    فالقائمة كانت تظهر مفتوحة فوق الهيرو عند 390. نفس الخصوصية (مُعرِّفان) بتحسم الترتيب لصالح الإخفاء. */
 @media (max-width:820px){
   html body :not(#z):not(#z):is(header nav:not(.open)){display:none!important}
-  /* روابط القائمة المفتوحة: قاعدة contrast-pass القديمة كانت بتلوّنها #12263A على خلفية #12203A (غير مقروءة) */
+  /* روابط القائمة المفتوحة: اللوحة المنزلقة خلفيتها كحلية في القالبين، فالنص يفضل فاتح */
   html body :not(#z):not(#z):is(header nav.open a){color:#D1D5DB!important}
 }
 
 /* colours that used to be inline (same values) */
-.cta2{display:inline-block;padding:12px 22px;border-radius:8px;background:#D8B95C;color:#12203A;font-weight:700;text-decoration:none}
+.cta2{display:inline-block;line-height:22px;padding:12px 22px;border-radius:8px;background:#D8B95C;color:#12203A;font-weight:700;text-decoration:none}
 #review-proof{margin:26px 0;padding:16px 18px;border:1px solid #D8B95C;border-radius:10px;background:#FBF8F1}
 .paynote{color:#F3E3B0!important}
