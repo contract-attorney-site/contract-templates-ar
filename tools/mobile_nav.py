@@ -36,7 +36,7 @@ def bump(path):
 
 def bump_style(path):
     s = open(path, encoding='utf-8').read()
-    n = re.sub(r'(style\.css\?v=)[0-9a-z]+', r'\g<1>20261207a', s)
+    n = re.sub(r'(style\.css\?v=)[0-9a-z]+', r'\g<1>20261207b', s)
     if n != s:
         open(path, 'w', encoding='utf-8').write(n); return True
     return False
@@ -78,7 +78,10 @@ def patch(path):
 n = 0
 for p in sorted(glob.glob('*.html') + glob.glob('*/*.html') + glob.glob('*/*/*.html')):
     try:
-        b = bump(p) or bump_ds(p) or bump_style(p)
+        b1 = bump(p)
+        b2 = bump_ds(p)
+        b3 = bump_style(p)
+        b = b1 or b2 or b3
         if patch(p) or b:
             n += 1
     except Exception as e:
