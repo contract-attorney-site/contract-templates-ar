@@ -453,4 +453,4 @@ footer a[href^="mailto:"],footer a[href*="email-protection"],footer span.__cf_em
 
 .sr-only{position:absolute!important;width:1px;height:1px;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
 /* 137: خط الجدول في العقود مش أقل من 14px على الموبايل */
-@media(max-width:640px){#contract-fulltext td,#contract-fulltext th{font-size:14px!important;line-height:1.7!important}}
+@media(max-width:640px){html body #contract-fulltext td,html body #contract-fulltext th,html body #contract-fulltext td *:not(h2):not(h3){font-size:14px!important;line-height:1.7!important}}
