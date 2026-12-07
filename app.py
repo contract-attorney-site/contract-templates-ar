@@ -390,6 +390,18 @@ http.server.ThreadingHTTPServer(("127.0.0.1", PORT), H).serve_forever()
 """
 
 
+def _fix_empty_counts():
+    """يمنع ظهور «()» فاضية في أي صفحة مبنية: يحسب العدد من ملفات Word ويحطه."""
+    import glob as _g
+    n = len(_g.glob(os.path.join(SRC, "*.docx")))
+    if not n:
+        return
+    for f in _g.glob(os.path.join(BUILD, "*.html")):
+        h = open(f, encoding="utf-8").read()
+        if "<b>()</b>" in h:
+            open(f, "w", encoding="utf-8").write(h.replace("<b>()</b>", "<b>(%d)</b>" % n))
+
+
 def check(pages=None, base=None, extra=()):
     """يشغّل gate.py على سيرفر محلي يخدم build/ — نفس البوابة، مش أداة تانية."""
     srvp = os.path.join(BUILD, "_serve.py")
@@ -509,7 +521,9 @@ def main():
     if cmd == "bootstrap":
         return bootstrap(force="--force" in a)
     if cmd == "gen":
-        return gen()
+        rc = gen()
+        _fix_empty_counts()
+        return rc
     if cmd == "check":
         return check(pages=default_pages())
     if cmd == "publish":
