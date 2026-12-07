@@ -7,6 +7,7 @@ from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.enum.table import WD_TABLE_ALIGNMENT
 from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
+from docx.text.paragraph import Paragraph
 
 NAVY = RGBColor(0x12, 0x20, 0x3A)
 GOLD = RGBColor(0xB0, 0x8D, 0x3F)
@@ -335,6 +336,17 @@ def build(src, out, total_pages=None):
             add(doc, '', space_after=4)
         elif 'p' in b:
             add(doc, b['p'], space_after=4)
+    # guard: never emit the title twice (cover/header already carries it)
+    _bps = [ch for ch in doc.element.body.iterchildren() if ch.tag.endswith('}p')]
+    _seen = []
+    for _ch in _bps:
+        _t = ' '.join(Paragraph(_ch, doc).text.split())
+        if not _t:
+            continue
+        if _t == d.get('title', '') and _t in _seen:
+            _ch.getparent().remove(_ch)
+            continue
+        _seen.append(_t)
     doc.save(out)
     print("saved", out)
 
