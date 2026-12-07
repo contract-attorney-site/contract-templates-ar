@@ -468,5 +468,5 @@ footer a[href^="mailto:"],footer a[href*="email-protection"],footer span.__cf_em
   }
 }
 
-/* مهمة ١ب: شريط سفلي فاضي ثابت كان بيغطي آخر المحتوى في ٣٥٣ صفحة.
+/* مهمة ١ب: شريط سفلي فاضي ثابت كان بيغطي آخر المحتوى في ٣٥٣ صفحة. */
 .sticky-bar:not(:has(*)){display:none!important}
