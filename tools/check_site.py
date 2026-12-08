@@ -219,7 +219,7 @@ def check_page(root, slug, path, out):
         heads = [re.sub('<[^>]+>', '', x).strip() for x in
                  re.findall(r'<h3[^>]*id="clause-\d+"[^>]*>(.*?)</h3>', ft, re.S)]
     ul = re.search(r'<ul class="clauses">(.*?)</ul>', h, re.S)
-    nli = len(re.findall(r'<li>', ul.group(1))) if ul else 0
+    nli = len(re.findall(r'<li\b', ul.group(1))) if ul else 0
 
     # ز
     for m in (re.finditer(r'يتضمن النموذج\s+([^:،<]{2,25}?)\s+(بندًا|بنود)\s*:', h) if (is_tpl and heads) else []):
