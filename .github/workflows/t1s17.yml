@@ -1,0 +1,31 @@
+name: t1s17
+on:
+  push:
+    paths:
+      - .github/workflows/t1s17.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fonts and Pillow
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-core
+          python3 -m pip install --quiet pillow
+      - name: Generate missing share images
+        run: |
+          echo "H4sIAPanF2sC/4VV32/bNhB+119xyBCQdGQ62jpgcOv0advbCmx9c1yDliiJrSQSJOUkKPK/906U7QQpMAHWj+Pdd3fffaR/geViCaWtzNCsYYz18g+yZFdXV3/rQXsVNcRWQ29CQBcIrfIaTK8aHXBBRXDTq+q8VtUTOGuGCCrK7LOJnYba234CIDcWwD4M0BY5fjrt06qJATC4g9r4EJfkCM7ro9EPEsvITO+sj9B09pBD+ujMQY7RdDl8DXbIwYYcIXIITyHL/v306TNs6F0q3xy3xQ5MDZ0e+Mkk4A4K0F3QwCTLbJBlWxnPKVJkwekS419nkmTdU7372nR639lSRWMHzmzDqADpVGzlV2yfs2htF9DKevVN720j3RMTIrPNW9jeViPCTcCUgtNNvAd6yM6qSnupHzF1cuS2EVmWVbqGstNq4FGsM8DL6zj6AR8yjAfu2X24oQKA5Rfbh+2Xu93NHdnxF4WQIXrjOCGe5ruB789ZbT04MAMELFVXnKiXdONsIdvYd0zADby0rk72uZyAQNYh5S4HPSR5bdgkLyYkSQWzkiOl6ikVVlmboTJReyy1jdGF9WqlvDqYsrRD9KqM4V6Wtl8hCavtl6t7Ju7D7kZgL2FOm5ioMXkvG29Hxwts0nUmcvaRie3t7uyGkhhsPA9OP5oQA8fgF1B0zcTIoCOyrsYukhMKGFnrcTw51AoFUU3M5Sf2kgspGVs7QWBvfeBvGEKv/yGpLdCZxqiVL1uaZFvQLBd3XC4+ig+rtqCpTptA/pdi4rT9NrNM2uLMh6DW21n+aZVKwHyuU6XmLE2SRCIuxmVSk0jgBxUI+0QefQ6q1xOQ+CnSFIa7GqP+sYM+z/5IBHF2fEdux9+m+6/TvWAvJkHCfCPG15tOBRzRtOvmw4Ner8N0nhTL67CQD/rgGFwDp3pzOAoxtzProXk9+VRtg6J5DwecxrfEq3+6uOHWPoymq5IkJsrz09m1wecFnqSyRa8d6YRNh+Ea0ujZFIefc/y5/jVBPU8Q+rHULsKf0wOPHVAB9KWOJMETPna9huswtTqrC8XqPJ7MnM5LWY29C/w7m4W5P2gcBVVAh+RsFFhIM/8DVKclbELkr0hKF0sFoFt6eSZBh9HrvQqlMZu/FIpNbNfF77e3O5H9AOeGEmB1BgAA" | base64 -d | gunzip > /tmp/gen.py
+          python3 /tmp/gen.py .
+      - name: Commit
+        run: |
+          rm -f .github/workflows/t1s17.yml
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && echo "nothing to commit" && exit 0
+          git commit -m "generate the share images that pages already point at"
+          git push
