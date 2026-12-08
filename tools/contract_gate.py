@@ -127,8 +127,11 @@ def check_page(slug, meta, all_titles, live=False, ai_opts=None):
         hits = [m for m in AGENCY_MARKERS if m in body_text]
         if hits:
             fails.append("نص عقد وكالة داخل الجسم: %s" % "، ".join(hits))
-    _allow = meta.get("allow_title_markers") or []
-    foreign = [t for s, t in all_titles.items() if s != slug and t in body_text and t not in _allow]
+    # فحص عقد آخر يبقى على هوية العقد (الـslug) مش على تشابه نص العنوان:
+    # عنوان صفحة تانية ممكن يكون جزءًا طبيعيًا من عنوان العقد ده أو من نصه.
+    own = meta.get("title", "")
+    foreign = [t for s, t in all_titles.items()
+               if s != slug and t in body_text and t not in own and own not in t]
     if foreign:
         fails.append("عنوان عقد آخر داخل الجسم: %s" % "، ".join(foreign[:3]))
 
