@@ -15,7 +15,7 @@ def norm(t):
     t = re.sub(r'[،,؛;:.]+', ' ', t)
     return re.sub(r'\s+', ' ', t).strip()
 ok = []; diff = []; missing = []
-for f in sorted(glob.glob(os.path.join(SRC, '*.html'))):
+for f in sorted(glob.glob(os.path.join(SRC, '**', '*.html'), recursive=True)):
     slug = os.path.basename(f)[:-5]; tgt = os.path.join(ROOT, slug + '.html')
     if not os.path.exists(tgt): missing.append(slug); continue
     a = norm(body(open(f, encoding='utf-8').read())); b = norm(body(open(tgt, encoding='utf-8').read()))
