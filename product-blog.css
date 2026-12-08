@@ -317,3 +317,10 @@ header .logo .bn small{font-size:11px;color:#C3CEDA;white-space:nowrap}
 header .logo,header .logo b,header .logo .bn b{color:#fff!important}
 header .logo .bn small{color:#C3CEDA!important}
 header .logo i{color:#D8B877!important;border-color:#B08D57!important}
+
+/* ثيم الهيرو للصفحات اللي بتحمّل product-blog.css (مش style.css) — أمر المالك ٨ ديسمبر.
+   كان الهيرو شفاف على خلفية #f7f5f0 فأزرار «شارك/اطبع/رجوع» الذهبية كانت ١.١٧:١ (المطلوب ٤.٥:١).
+   محصور هنا مش في mobile-fixes-v2.css عشان صفحات style.css (٦٨٠ صفحة) متتأثرش. */
+.hero{background:linear-gradient(135deg,#12263A,#16396f);color:#fff}
+.hero h1{color:#fff}
+.hero p{color:#dfe6f3}
