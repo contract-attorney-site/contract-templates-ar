@@ -461,9 +461,11 @@ footer a[href^="mailto:"],footer a[href*="email-protection"],footer span.__cf_em
    الشريط فيه زر واتساب خاص به، فالعائم يتشال على الشاشات الصغيرة في صفحات النماذج. */
 @media (max-width:820px){
   body:has(.dlsticky) .wafloat{display:none!important}
-  /* مهمة ١ (تكملة): شريط الكوكيز كان بيغطي الزر العائم عند ٣٩٠ — يتخفى طول ما الشريط ظاهر ويرجع بعد الموافقة */
-  body:has(.ccbar) .wafloat{display:none!important}
 }
+/* مهمة ١ (تكملة) — أمر المالك ٨ ديسمبر: شريط الكوكيز بيغطي الزر العائم على ٣٩٠ و١٢٨٠ (الزر ٦٠px
+   عند y=634 والشريط بيبدأ ٦٧٠ على ١٢٨٠). الزر يتخفى طول ما الشريط في الصفحة ويرجع بعد الموافقة/الإغلاق،
+   فالقاعدة عامة مش جوّه ميديا كويري. */
+body:has(.ccbar) .wafloat{display:none!important}
 @supports not selector(:has(*)){
   @media (max-width:820px){
     .wafloat{bottom:calc(124px + env(safe-area-inset-bottom))!important}
