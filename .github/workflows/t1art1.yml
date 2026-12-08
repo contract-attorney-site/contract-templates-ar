@@ -1,0 +1,29 @@
+name: t1art1
+on:
+  push:
+    paths:
+      - .github/workflows/t1art1.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add sections
+        run: |
+          mkdir -p /tmp/work
+          echo "H4sIABPfF2sC/42SzW7bMBCE73oKQpelKlWGb4Vb5tZzgLa3IAlYciMyEH+wXNfW25dKnARJ3aY8iYC+meXs+JATsUhlKEsZCJtvl5c/VP0eNU2/rrbXjbdHlcqYNbvxPvko1z8G0MTezFhgAB8tHkfHYYaucSpljLJSA0aTrI+Tgj3fffwE3Uiorewafycg6oCq5YNnRtoZTbYF4aNwu0bUk8lHlqDnFVmg+yxI+4Li+1IYw9ej5yYowrGgJuMkwZeArCtW3YkX1aZp54OesBUmRcbIqpVXN+1137UwuDpDmFQYJ0r7LLedqCMFgXN1AMecy26z0aR/erPSpA2X0aSwSdN4nydo+D1v9jz/4f3h5G3foy0WQz6zT/FvGtpaJU/smSxfqLIPQdNyO9eF4u1jJhfwELI4y78dHXrJr4LiU1DQ9fBvqfPvqIL2laD9b8G3K4W+7vEBWpvnasHyrA3WYDauFucChppT/3Lbds1zPeEAZyp6IM8oa8BPDbQWrTj5izXbavUbKDGPUzYDAAA=" | base64 -d | gunzip > /tmp/work/runner.py
+          echo "H4sIABPfF2sC/6uu5QIABrCh3QMAAAA=" | base64 -d | gunzip > /tmp/work/content.json
+          python3 /tmp/work/runner.py . /tmp/work/content.json
+      - name: Commit
+        run: |
+          rm -f .github/workflows/t1art1.yml .github/workflows/t1lic1.yml .github/workflows/t1p1.yml .github/workflows/t1p2.yml .github/workflows/t1p3.yml .github/workflows/t1r2.yml .github/workflows/t1r1.yml .github/workflows/t1stub.yml .github/workflows/t1cc.yml .github/workflows/t1cc2.yml .github/workflows/t1cc3.yml .github/workflows/t1lic3.yml .github/workflows/t1lic4.yml
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && echo "nothing to commit" && exit 0
+          git commit -m "task1: articles index twitter card"
+          git pull --rebase --autostash origin main
+          git push
