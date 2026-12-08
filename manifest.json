@@ -1,0 +1,3125 @@
+[
+ {
+  "slug": "acceptance-of-agency",
+  "h1": "نموذج إقرار بقبول الوكالة",
+  "category": "إقرار",
+  "clauses": 0,
+  "download": "/files/acceptance-of-agency.docx",
+  "pdf": "/files/acceptance-of-agency.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "agent-dismissal-receipt",
+  "h1": "نموذج إقرار بعزل وكيل",
+  "category": "إقرار",
+  "clauses": 0,
+  "download": "/files/agent-dismissal-receipt.docx",
+  "pdf": "/files/agent-dismissal-receipt.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "agent-fee-receipt",
+  "h1": "نموذج إقرار بقبض الوكيل لأجره",
+  "category": "إقرار",
+  "clauses": 0,
+  "download": "/files/agent-fee-receipt.docx",
+  "pdf": "/files/agent-fee-receipt.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "agreement-fixing-lawyer-fees",
+  "h1": "نموذج عقد بتحديد أتعاب محام",
+  "category": "متفرقات",
+  "clauses": 8,
+  "download": "/files/agreement-fixing-lawyer-fees.docx",
+  "pdf": "/files/agreement-fixing-lawyer-fees.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "agricultural-land-lease",
+  "h1": "نموذج عقد إيجار أرض زراعية بالنقد",
+  "category": "إيجار",
+  "clauses": 10,
+  "download": "/files/agricultural-land-lease.docx",
+  "pdf": "/files/agricultural-land-lease.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "aircraft-mortgage-for-loan",
+  "h1": "نموذج عقد رسمي برهن طائرة ضماناً لقرض",
+  "category": "رهن",
+  "clauses": 8,
+  "download": "/files/aircraft-mortgage-for-loan.docx",
+  "pdf": "/files/aircraft-mortgage-for-loan.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "aircraft-mortgage-registration-application",
+  "h1": "نموذج قائمة قيد رهن رسمي مقرر على الطائرة",
+  "category": "رهن",
+  "clauses": 0,
+  "download": "/files/aircraft-mortgage-registration-application.docx",
+  "pdf": "/files/aircraft-mortgage-registration-application.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "application-for-commercial-register-annotation",
+  "h1": "نموذج طلب بتأشير في السجل التجاري عن بيع متجر",
+  "category": "متفرقات",
+  "clauses": 3,
+  "download": "/files/application-for-commercial-register-annotation.docx",
+  "pdf": "/files/application-for-commercial-register-annotation.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "appointment-of-receiver-over-company",
+  "h1": "نموذج عقد بتعيين حارس على شركة",
+  "category": "شركات",
+  "clauses": 9,
+  "download": "/files/appointment-of-receiver-over-company.docx",
+  "pdf": "/files/appointment-of-receiver-over-company.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "appointment-of-receiver-over-estate",
+  "h1": "نموذج عقد بتعيين حارس على تركة",
+  "category": "متفرقات",
+  "clauses": 9,
+  "download": "/files/appointment-of-receiver-over-estate.docx",
+  "pdf": "/files/appointment-of-receiver-over-estate.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "appointment-of-receiver-over-joint-property",
+  "h1": "نموذج عقد بتعيين حارس على مال شائع",
+  "category": "متفرقات",
+  "clauses": 9,
+  "download": "/files/appointment-of-receiver-over-joint-property.docx",
+  "pdf": "/files/appointment-of-receiver-over-joint-property.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "bank-credit-facility-with-official-mortgage",
+  "h1": "نموذج عقد قرض بفتح اعتماد مصرفي مضمون برهن عقاري رسمي",
+  "category": "قرض",
+  "clauses": 8,
+  "download": "/files/bank-credit-facility-with-official-mortgage.docx",
+  "pdf": "/files/bank-credit-facility-with-official-mortgage.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "barter-contract-for-disputed-right",
+  "h1": "نموذج عقد مقايضة بحق متنازع فيه",
+  "category": "متفرقات",
+  "clauses": 8,
+  "download": "/files/barter-contract-for-disputed-right.docx",
+  "pdf": "/files/barter-contract-for-disputed-right.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "barter-contract-for-easement-rights",
+  "h1": "نموذج عقد مقايضة وارد على حقوق ارتفاق",
+  "category": "متفرقات",
+  "clauses": 8,
+  "download": "/files/barter-contract-for-easement-rights.docx",
+  "pdf": "/files/barter-contract-for-easement-rights.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "barter-contract-for-usufruct-rights",
+  "h1": "نموذج عقد مقايضة وارد على حقوق الانتفاع",
+  "category": "متفرقات",
+  "clauses": 8,
+  "download": "/files/barter-contract-for-usufruct-rights.docx",
+  "pdf": "/files/barter-contract-for-usufruct-rights.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "barter-contract-without-exchange-rate",
+  "h1": "نموذج عقد مقايضة بدون معدل",
+  "category": "متفرقات",
+  "clauses": 8,
+  "download": "/files/barter-contract-without-exchange-rate.docx",
+  "pdf": "/files/barter-contract-without-exchange-rate.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "brokerage-with-promise-to-buy",
+  "h1": "نموذج عقد مع سمسار متضمناً وعداً بالشراء",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/brokerage-with-promise-to-buy.docx",
+  "pdf": "/files/brokerage-with-promise-to-buy.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "car-lease",
+  "h1": "نموذج عقد إيجار سيارة",
+  "category": "إيجار",
+  "clauses": 11,
+  "download": "/files/car-lease.docx",
+  "pdf": "/files/car-lease.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "carpentry-works-contract",
+  "h1": "نموذج عقد مقاولة لأعمال نجارة",
+  "category": "مقاولة",
+  "clauses": 9,
+  "download": "/files/carpentry-works-contract.docx",
+  "pdf": "/files/carpentry-works-contract.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "collective-employment-contract",
+  "h1": "نموذج عقد عمل جماعي",
+  "category": "متفرقات",
+  "clauses": 9,
+  "download": "/files/collective-employment-contract.docx",
+  "pdf": "/files/collective-employment-contract.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "commercial-premises-mortgage",
+  "h1": "نموذج عقد رهن محل تجاري",
+  "category": "رهن",
+  "clauses": 8,
+  "download": "/files/commercial-premises-mortgage.docx",
+  "pdf": "/files/commercial-premises-mortgage.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "construction-contract-by-unit-price",
+  "h1": "نموذج عقد مقاولة بناء بمقايسة على أساس الوحدة",
+  "category": "مقاولة",
+  "clauses": 9,
+  "download": "/files/construction-contract-by-unit-price.docx",
+  "pdf": "/files/construction-contract-by-unit-price.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "construction-contract-lump-sum",
+  "h1": "نموذج عقد مقاولة بناء بأجر إجمالي",
+  "category": "مقاولة",
+  "clauses": 9,
+  "download": "/files/construction-contract-lump-sum.docx",
+  "pdf": "/files/construction-contract-lump-sum.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "construction-labor-only-contract",
+  "h1": "نموذج عقد بقيام مقاول بأعمال البناء دون تقديمه للمواد",
+  "category": "مقاولة",
+  "clauses": 9,
+  "download": "/files/construction-labor-only-contract.docx",
+  "pdf": "/files/construction-labor-only-contract.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "contract-creating-perpetual-income",
+  "h1": "نموذج عقد يترتب دخل دائم",
+  "category": "متفرقات",
+  "clauses": 8,
+  "download": "/files/contract-creating-perpetual-income.docx",
+  "pdf": "/files/contract-creating-perpetual-income.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "contract-creating-perpetual-income-by-donation",
+  "h1": "نموذج عقد بترتيب دخل دائم - تبرع",
+  "category": "متفرقات",
+  "clauses": 8,
+  "download": "/files/contract-creating-perpetual-income-by-donation.docx",
+  "pdf": "/files/contract-creating-perpetual-income-by-donation.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "contract-establishing-easement",
+  "h1": "نموذج عقد بتقرير حق ارتفاق",
+  "category": "متفرقات",
+  "clauses": 8,
+  "download": "/files/contract-establishing-easement.docx",
+  "pdf": "/files/contract-establishing-easement.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "contract-establishing-right-of-residence",
+  "h1": "نموذج عقد بتقرير حق سكنى",
+  "category": "متفرقات",
+  "clauses": 8,
+  "download": "/files/contract-establishing-right-of-residence.docx",
+  "pdf": "/files/contract-establishing-right-of-residence.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "contract-establishing-right-to-use-private-road",
+  "h1": "نموذج عقد بتقرير حق استعمال لطريق خاص",
+  "category": "متفرقات",
+  "clauses": 8,
+  "download": "/files/contract-establishing-right-to-use-private-road.docx",
+  "pdf": "/files/contract-establishing-right-to-use-private-road.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "contract-for-book-printing-and-binding",
+  "h1": "نموذج عقد مقاولة لطبع كتاب وتجليده",
+  "category": "مقاولة",
+  "clauses": 9,
+  "download": "/files/contract-for-book-printing-and-binding.docx",
+  "pdf": "/files/contract-for-book-printing-and-binding.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "contract-for-building-demolition",
+  "h1": "نموذج عقد مقاولة لهدم بناء",
+  "category": "مقاولة",
+  "clauses": 9,
+  "download": "/files/contract-for-building-demolition.docx",
+  "pdf": "/files/contract-for-building-demolition.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "contract-with-engineer-for-design",
+  "h1": "نموذج عقد مقاولة مع مهندس لعمل تصميم ومقايسة",
+  "category": "مقاولة",
+  "clauses": 8,
+  "download": "/files/contract-with-engineer-for-design.docx",
+  "pdf": "/files/contract-with-engineer-for-design.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "contractor-fee-receipt",
+  "h1": "نموذج إقرار بقبض المقاول أجره وتخالص",
+  "category": "إقرار",
+  "clauses": 0,
+  "download": "/files/contractor-fee-receipt.docx",
+  "pdf": "/files/contractor-fee-receipt.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "contractor-performance-receipt",
+  "h1": "نموذج إقرار بتنفيذ المقاولة وفقاً للأصول الفنية",
+  "category": "إقرار",
+  "clauses": 0,
+  "download": "/files/contractor-performance-receipt.docx",
+  "pdf": "/files/contractor-performance-receipt.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "counter-memorandum-general",
+  "h1": "نموذج أوراق الضد",
+  "category": "متفرقات",
+  "clauses": 5,
+  "download": "/files/counter-memorandum-general.docx",
+  "pdf": "/files/counter-memorandum-general.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "counter-memorandum-on-absolute-simulation",
+  "h1": "نموذج ورقة ضد تفيد الصورية المطلقة لعقد",
+  "category": "متفرقات",
+  "clauses": 4,
+  "download": "/files/counter-memorandum-on-absolute-simulation.docx",
+  "pdf": "/files/counter-memorandum-on-absolute-simulation.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "counter-memorandum-on-borrowed-name",
+  "h1": "نموذج ورقة ضد متعلقة باستعارة اسم",
+  "category": "متفرقات",
+  "clauses": 4,
+  "download": "/files/counter-memorandum-on-borrowed-name.docx",
+  "pdf": "/files/counter-memorandum-on-borrowed-name.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "counter-memorandum-on-true-price",
+  "h1": "نموذج ورقة ضد متعلقة بحقيقة الثمن",
+  "category": "متفرقات",
+  "clauses": 4,
+  "download": "/files/counter-memorandum-on-true-price.docx",
+  "pdf": "/files/counter-memorandum-on-true-price.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "decision-to-revoke-gift",
+  "h1": "نموذج قرار بالموافقة على الرجوع في الهبة",
+  "category": "هبة",
+  "clauses": 8,
+  "download": "/files/decision-to-revoke-gift.docx",
+  "pdf": "/files/decision-to-revoke-gift.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "deposit-for-fee",
+  "h1": "نموذج عقد وديعة بأجر",
+  "category": "متفرقات",
+  "clauses": 8,
+  "download": "/files/deposit-for-fee.docx",
+  "pdf": "/files/deposit-for-fee.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "document-file-cover",
+  "h1": "نموذج حافظة مستندات",
+  "category": "متفرقات",
+  "clauses": 1,
+  "download": "/files/document-file-cover.docx",
+  "pdf": "/files/document-file-cover.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "egy-commercial-lease-form",
+  "h1": "نموذج عقد إيجار محل خاضع لقانون إيجار الأماكن",
+  "category": "إيجار",
+  "clauses": 11,
+  "download": "/files/egy-commercial-lease-form.docx",
+  "pdf": "/files/egy-commercial-lease-form.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "egy-credit-offloading-guide",
+  "h1": "دليل التفريغ الائتماني في التأجير التمويلي وفق القانون المصري",
+  "category": "التأجير التمويلي والتفريغ الائتماني",
+  "clauses": 15,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-financial-lease-amendment-addendum",
+  "h1": "نموذج ملحق تعديل عقد تأجير تمويلي",
+  "category": "التأجير التمويلي والتفريغ الائتماني",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-financial-lease-assignment-contract",
+  "h1": "نموذج تنازل عن عقد التأجير التمويلي لصالح المؤجر الجديد",
+  "category": "التأجير التمويلي والتفريغ الائتماني",
+  "clauses": 15,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-financial-lease-end-release",
+  "h1": "نموذج مخالصة وإعادة أصل عند انتهاء التأجير التمويلي",
+  "category": "التأجير التمويلي والتفريغ الائتماني",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-financial-leasing-contract",
+  "h1": "نموذج عقد تأجير تمويلي وفق القانون المصري",
+  "category": "التأجير التمويلي والتفريغ الائتماني",
+  "clauses": 15,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-fra-assignment-approval-request",
+  "h1": "نموذج طلب موافقة الهيئة العامة للرقابة المالية على التنازل",
+  "category": "التأجير التمويلي والتفريغ الائتماني",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-leased-asset-handover-record",
+  "h1": "نموذج محضر تسليم أصل مؤجر تمويليًا",
+  "category": "التأجير التمويلي والتفريغ الائتماني",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-leased-asset-receipt-inspection",
+  "h1": "نموذج إقرار استلام أصل مؤجر وفحصه",
+  "category": "التأجير التمويلي والتفريغ الائتماني",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-leasing-finance-application",
+  "h1": "نموذج طلب تمويل تأجيري",
+  "category": "التأجير التمويلي والتفريغ الائتماني",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-lessee-assignment-notice",
+  "h1": "نموذج إخطار المستأجر بالتنازل عن عقد التأجير التمويلي",
+  "category": "التأجير التمويلي والتفريغ الائتماني",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-lessee-balance-confirmation",
+  "h1": "نموذج إقرار المستأجر بمطابقة رصيد الإيجارات",
+  "category": "التأجير التمويلي والتفريغ الائتماني",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-lessee-lessor-change-request",
+  "h1": "نموذج طلب المستأجر الموافقة على تغيير المؤجر في التأجير التمويلي",
+  "category": "التأجير التمويلي والتفريغ الائتماني",
+  "clauses": 14,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-lessor-assignment-rights-contract",
+  "h1": "نموذج عقد الحقوق والالتزامات بين المؤجر المتنازل والمؤجر المتنازل إليه",
+  "category": "التأجير التمويلي والتفريغ الائتماني",
+  "clauses": 15,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-new-lessor-assignment-request",
+  "h1": "نموذج طلب المؤجر الجديد قبول التنازل عن عقد التأجير التمويلي",
+  "category": "التأجير التمويلي والتفريغ الائتماني",
+  "clauses": 14,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-absence-record",
+  "h1": "نموذج محضر إثبات غيبة أمام مكتب التوثيق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-attendance-notice-record",
+  "h1": "نموذج محضر إخطار بالحضور إلى مكتب التوثيق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-attendance-record",
+  "h1": "نموذج محضر إثبات حضور أمام مكتب التوثيق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-attorney-signature-certification",
+  "h1": "نموذج محضر تصديق على توقيع وكيل بموجب توكيل",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-cassation-poa",
+  "h1": "نموذج توكيل خاص بالمرافعة أمام محكمة النقض موثق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-certified-copy-handover",
+  "h1": "نموذج محضر تسليم صورة من محرر رسمي",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-collect-dues-poa",
+  "h1": "نموذج توكيل خاص باستلام المستحقات موثق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-company-representative-certification",
+  "h1": "نموذج محضر تصديق على توقيع ممثل شركة",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-debt-acknowledgment",
+  "h1": "نموذج إقرار بالدين موثق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-deposit-closed-will",
+  "h1": "نموذج محضر إيداع وصية مغلقة لدى مكتب التوثيق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-divorce-poa",
+  "h1": "نموذج توكيل خاص بالطلاق موثق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-document-condition-record",
+  "h1": "نموذج محضر إثبات حالة مستند عند تسليمه",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-document-deposit-request",
+  "h1": "نموذج طلب إيداع مستند لدى مكتب التوثيق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-documents-collection-poa",
+  "h1": "نموذج توكيل خاص باستلام المستندات الرسمية",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-electricity-meter-waiver",
+  "h1": "نموذج إقرار بالتنازل عن عداد كهرباء موثق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-fra-representation-poa",
+  "h1": "نموذج توكيل خاص بالتمثيل أمام الهيئة العامة للرقابة المالية",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-general-poa",
+  "h1": "نموذج توكيل رسمي عام موثق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 14,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-inheritance-share-waiver",
+  "h1": "نموذج إقرار بالتنازل عن حصة في تركة موثق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-litigation-poa",
+  "h1": "نموذج توكيل رسمي عام في القضايا موثق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 14,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-marriage-poa",
+  "h1": "نموذج توكيل خاص بالزواج موثق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-movable-gift-contract",
+  "h1": "نموذج عقد هبة منقول موثق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-no-claim-declaration",
+  "h1": "نموذج إقرار بعدم المطالبة موثق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-no-marriage-obstacle",
+  "h1": "نموذج إقرار بعدم وجود مانع من الزواج موثق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-notice-acknowledgment",
+  "h1": "نموذج إقرار بعلم وإخطار موثق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-official-instrument-copy-request",
+  "h1": "نموذج طلب صورة من محرر رسمي",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-official-mortgage-contract",
+  "h1": "نموذج عقد رهن رسمي موثق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 14,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-official-sale-contract",
+  "h1": "نموذج عقد بيع رسمي موثق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-open-will",
+  "h1": "نموذج محضر فتح وصية مودعة لدى مكتب التوثيق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-partition-contract",
+  "h1": "نموذج عقد قسمة موثق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 14,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-payment-receipt-declaration",
+  "h1": "نموذج إقرار باستلام مبلغ موثق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-personal-guarantee-declaration",
+  "h1": "نموذج إقرار بالكفالة الشخصية موثق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-poa-revocation",
+  "h1": "نموذج إقرار بإلغاء توكيل سابق موثق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-property-dispositions-certificate",
+  "h1": "نموذج طلب شهادة تصرفات عقارية",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-property-gift-contract",
+  "h1": "نموذج عقد هبة عقار موثق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-property-management-poa",
+  "h1": "نموذج توكيل خاص في إدارة العقارات موثق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 14,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-purchase-poa",
+  "h1": "نموذج توكيل خاص بالشراء موثق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-refusal-to-receive",
+  "h1": "نموذج محضر إثبات رفض الاستلام أمام مكتب التوثيق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-refusal-to-sign",
+  "h1": "نموذج محضر امتناع عن التوقيع أمام مكتب التوثيق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-registered-lease-contract",
+  "h1": "نموذج عقد إيجار موثق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 14,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-registration-request",
+  "h1": "نموذج طلب شهر عقاري لتسجيل تصرف",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-registry-correction-request",
+  "h1": "نموذج طلب تصحيح بيانات في السجل العقاري",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-right-waiver-declaration",
+  "h1": "نموذج إقرار بالتنازل عن حق موثق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-sale-poa",
+  "h1": "نموذج توكيل خاص بالبيع موثق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-settlement-contract",
+  "h1": "نموذج عقد صلح ومخالصة موثق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 14,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-signature-certification",
+  "h1": "نموذج محضر تصديق على التوقيعات أمام مكتب التوثيق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-social-insurance-poa",
+  "h1": "نموذج توكيل خاص في التأمينات الاجتماعية موثق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-tax-poa",
+  "h1": "نموذج توكيل خاص في المسائل الضريبية موثق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-translator-signature-certification",
+  "h1": "نموذج محضر تصديق على توقيع مترجم على ترجمة",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-two-witnesses-certification",
+  "h1": "نموذج محضر تصديق على توقيع شاهدين",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-usufruct-waiver-contract",
+  "h1": "نموذج عقد تنازل عن حق انتفاع موثق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 14,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-vacant-possession-handover",
+  "h1": "نموذج إقرار بإخلاء وحدة وتسليمها موثق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-vehicle-transfer-poa",
+  "h1": "نموذج توكيل خاص بنقل ملكية مركبة موثق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-water-meter-waiver",
+  "h1": "نموذج إقرار بالتنازل عن عداد مياه موثق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-notary-will-declaration",
+  "h1": "نموذج إقرار بالوصية موثق",
+  "category": "أعمال التوثيق والشهر العقاري",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-sale-contract-assignment-lessor",
+  "h1": "نموذج تنازل عن عقد البيع لصالح المؤجر الجديد",
+  "category": "التأجير التمويلي والتفريغ الائتماني",
+  "clauses": 15,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-sale-leaseback-contract",
+  "h1": "نموذج عقد بيع وإعادة تأجير تمويلي",
+  "category": "التأجير التمويلي والتفريغ الائتماني",
+  "clauses": 13,
+  "download": null,
+  "pdf": null,
+  "status": "ok"
+ },
+ {
+  "slug": "egy-vacant-land-lease-form",
+  "h1": "نموذج عقد إيجار أرض فضاء",
+  "category": "إيجار",
+  "clauses": 10,
+  "download": "/files/egy-vacant-land-lease-form.docx",
+  "pdf": "/files/egy-vacant-land-lease-form.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "employment-for-bakery-management",
+  "h1": "نموذج عقد عمل لإدارة مخبز",
+  "category": "متفرقات",
+  "clauses": 9,
+  "download": "/files/employment-for-bakery-management.docx",
+  "pdf": "/files/employment-for-bakery-management.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "employment-for-private-school-teaching",
+  "h1": "نموذج عقد عمل للتدريس بمدرسة خاصة",
+  "category": "متفرقات",
+  "clauses": 9,
+  "download": "/files/employment-for-private-school-teaching.docx",
+  "pdf": "/files/employment-for-private-school-teaching.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "employment-for-shop-or-factory-management",
+  "h1": "نموذج عقد عمل لإدارة متجر أو مصنع",
+  "category": "متفرقات",
+  "clauses": 9,
+  "download": "/files/employment-for-shop-or-factory-management.docx",
+  "pdf": "/files/employment-for-shop-or-factory-management.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "employment-for-shop-watchman",
+  "h1": "نموذج عقد عمل لخفارة متجر",
+  "category": "متفرقات",
+  "clauses": 9,
+  "download": "/files/employment-for-shop-watchman.docx",
+  "pdf": "/files/employment-for-shop-watchman.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "employment-in-free-zone",
+  "h1": "نموذج عقد عمل بالمنطقة الحرة",
+  "category": "متفرقات",
+  "clauses": 8,
+  "download": "/files/employment-in-free-zone.docx",
+  "pdf": "/files/employment-in-free-zone.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "employment-with-foreign-worker",
+  "h1": "نموذج عقد عمل مع أجنبي",
+  "category": "متفرقات",
+  "clauses": 8,
+  "download": "/files/employment-with-foreign-worker.docx",
+  "pdf": "/files/employment-with-foreign-worker.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "employment-with-progressive-pay",
+  "h1": "نموذج عقد عمل مع التدرج",
+  "category": "متفرقات",
+  "clauses": 9,
+  "download": "/files/employment-with-progressive-pay.docx",
+  "pdf": "/files/employment-with-progressive-pay.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "facade-ad-lease",
+  "h1": "نموذج عقد إيجار واجهة أرض فضاء للإعلان",
+  "category": "إيجار",
+  "clauses": 8,
+  "download": "/files/facade-ad-lease.docx",
+  "pdf": "/files/facade-ad-lease.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "formation-of-owners-association",
+  "h1": "نموذج عقد بتكوين اتحاد ملاك",
+  "category": "متفرقات",
+  "clauses": 9,
+  "download": "/files/formation-of-owners-association.docx",
+  "pdf": "/files/formation-of-owners-association.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "furnished-apartment-lease",
+  "h1": "نموذج عقد إيجار شقة مفروشة",
+  "category": "إيجار",
+  "clauses": 11,
+  "download": "/files/furnished-apartment-lease.docx",
+  "pdf": "/files/furnished-apartment-lease.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "garden-lease",
+  "h1": "نموذج عقد إيجار حديقة",
+  "category": "إيجار",
+  "clauses": 9,
+  "download": "/files/garden-lease.docx",
+  "pdf": "/files/garden-lease.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "general-official-power-of-attorney",
+  "h1": "نموذج عقد توكيل رسمي عام",
+  "category": "توكيل",
+  "clauses": 8,
+  "download": "/files/general-official-power-of-attorney.docx",
+  "pdf": "/files/general-official-power-of-attorney.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "general-poa",
+  "h1": "نموذج توكيل رسمي عام",
+  "category": "توكيل",
+  "clauses": 0,
+  "download": "/files/general-poa.docx",
+  "pdf": "/files/general-poa.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "gift-establishing-right-of-residence",
+  "h1": "نموذج عقد هبة بتقرير حق السكنى",
+  "category": "هبة",
+  "clauses": 8,
+  "download": "/files/gift-establishing-right-of-residence.docx",
+  "pdf": "/files/gift-establishing-right-of-residence.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "gift-establishing-usufruct",
+  "h1": "نموذج عقد هبة بتقرير حق انتفاع",
+  "category": "هبة",
+  "clauses": 8,
+  "download": "/files/gift-establishing-usufruct.docx",
+  "pdf": "/files/gift-establishing-usufruct.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "good-loan",
+  "h1": "نموذج عقد قرض حسن",
+  "category": "قرض",
+  "clauses": 8,
+  "download": "/files/good-loan.docx",
+  "pdf": "/files/good-loan.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "guarantee-of-credit-facility",
+  "h1": "نموذج كفالة عقد فتح اعتماد مصرفي",
+  "category": "ضمان/كفالة",
+  "clauses": 8,
+  "download": "/files/guarantee-of-credit-facility.docx",
+  "pdf": "/files/guarantee-of-credit-facility.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "guarantee-of-guarantor-without-joint-liability",
+  "h1": "نموذج كفالة الكفيل بغير تضامن",
+  "category": "ضمان/كفالة",
+  "clauses": 8,
+  "download": "/files/guarantee-of-guarantor-without-joint-liability.docx",
+  "pdf": "/files/guarantee-of-guarantor-without-joint-liability.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "guarantee-of-incapacitated-person",
+  "h1": "نموذج كفالة ناقص الأهلية",
+  "category": "ضمان/كفالة",
+  "clauses": 8,
+  "download": "/files/guarantee-of-incapacitated-person.docx",
+  "pdf": "/files/guarantee-of-incapacitated-person.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "guarantee-without-joint-liability",
+  "h1": "نموذج عقد كفالة بدون تضامن",
+  "category": "ضمان/كفالة",
+  "clauses": 8,
+  "download": "/files/guarantee-without-joint-liability.docx",
+  "pdf": "/files/guarantee-without-joint-liability.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "guarantor-payment-receipt",
+  "h1": "نموذج إقرار من الدائن بوفاء الكفيل له بالدين وتخالص",
+  "category": "إقرار",
+  "clauses": 0,
+  "download": "/files/guarantor-payment-receipt.docx",
+  "pdf": "/files/guarantor-payment-receipt.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "incomplete-owners-association",
+  "h1": "نموذج عقد بتكوين اتحاد ملاك لم يستكمل",
+  "category": "متفرقات",
+  "clauses": 9,
+  "download": "/files/incomplete-owners-association.docx",
+  "pdf": "/files/incomplete-owners-association.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "incorporation-of-limited-liability-company",
+  "h1": "نموذج عقد تأسيس شركة ذات مسئولية محدودة",
+  "category": "شركات",
+  "clauses": 11,
+  "download": "/files/incorporation-of-limited-liability-company.docx",
+  "pdf": "/files/incorporation-of-limited-liability-company.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "individual-employment-contract",
+  "h1": "نموذج عقد عمل فردي",
+  "category": "متفرقات",
+  "clauses": 8,
+  "download": "/files/individual-employment-contract.docx",
+  "pdf": "/files/individual-employment-contract.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "informal-gift-of-movables",
+  "h1": "نموذج عقد عرفي بهبة منقول",
+  "category": "هبة",
+  "clauses": 8,
+  "download": "/files/informal-gift-of-movables.docx",
+  "pdf": "/files/informal-gift-of-movables.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "invitation-to-contract",
+  "h1": "نموذج دعوة للتعاقد",
+  "category": "متفرقات",
+  "clauses": 9,
+  "download": "/files/invitation-to-contract.docx",
+  "pdf": "/files/invitation-to-contract.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "irregular-deposit",
+  "h1": "نموذج عقد وديعة ناقصة",
+  "category": "متفرقات",
+  "clauses": 8,
+  "download": "/files/irregular-deposit.docx",
+  "pdf": "/files/irregular-deposit.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "irrevocable-poa",
+  "h1": "نموذج توكيل خاص لمصلحة الوكيل غير قابل للإلغاء",
+  "category": "توكيل",
+  "clauses": 7,
+  "download": "/files/irrevocable-poa.docx",
+  "pdf": "/files/irrevocable-poa.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "joining-owners-association",
+  "h1": "نموذج عقد بانضمام عضو لاتحاد ملاك",
+  "category": "متفرقات",
+  "clauses": 8,
+  "download": "/files/joining-owners-association.docx",
+  "pdf": "/files/joining-owners-association.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "joint-and-several-guarantee-with-debtor",
+  "h1": "نموذج عقد كفالة تضامني مع المدين",
+  "category": "ضمان/كفالة",
+  "clauses": 8,
+  "download": "/files/joint-and-several-guarantee-with-debtor.docx",
+  "pdf": "/files/joint-and-several-guarantee-with-debtor.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "joint-venture-for-book-printing",
+  "h1": "نموذج عقد شركة محاصة لطبع كتاب",
+  "category": "شركات",
+  "clauses": 9,
+  "download": "/files/joint-venture-for-book-printing.docx",
+  "pdf": "/files/joint-venture-for-book-printing.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "joint-venture-for-purchasing-goods",
+  "h1": "نموذج عقد شركة محاصة لشراء سلعة",
+  "category": "شركات",
+  "clauses": 9,
+  "download": "/files/joint-venture-for-purchasing-goods.docx",
+  "pdf": "/files/joint-venture-for-purchasing-goods.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "joint-venture-for-quarry-exploitation",
+  "h1": "نموذج عقد شركة محاصة لاستغلال محجر",
+  "category": "شركات",
+  "clauses": 9,
+  "download": "/files/joint-venture-for-quarry-exploitation.docx",
+  "pdf": "/files/joint-venture-for-quarry-exploitation.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "joint-venture-for-shop-exploitation",
+  "h1": "نموذج عقد شركة محاصة باستغلال محل",
+  "category": "شركات",
+  "clauses": 9,
+  "download": "/files/joint-venture-for-shop-exploitation.docx",
+  "pdf": "/files/joint-venture-for-shop-exploitation.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "joint-venture-partnership",
+  "h1": "نموذج عقد شركة محاصة",
+  "category": "شركات",
+  "clauses": 9,
+  "download": "/files/joint-venture-partnership.docx",
+  "pdf": "/files/joint-venture-partnership.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "lawyer-general-poa",
+  "h1": "نموذج توكيل رسمي عام لمحام",
+  "category": "توكيل",
+  "clauses": 0,
+  "download": "/files/lawyer-general-poa.docx",
+  "pdf": "/files/lawyer-general-poa.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "lease-of-shop-or-workshop",
+  "h1": "نموذج عقد إيجار متجر أو مصنع",
+  "category": "إيجار",
+  "clauses": 9,
+  "download": "/files/lease-of-shop-or-workshop.docx",
+  "pdf": "/files/lease-of-shop-or-workshop.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "lifetime-allowance-as-secured-compensation",
+  "h1": "نموذج تقرير مرتب مدى الحياة كتعويض مضمون برهن رسمي",
+  "category": "متفرقات",
+  "clauses": 8,
+  "download": "/files/lifetime-allowance-as-secured-compensation.docx",
+  "pdf": "/files/lifetime-allowance-as-secured-compensation.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "lifetime-allowance-for-parents",
+  "h1": "نموذج تقرير مرتب لوالدين مدى حياتهما تبرعاً",
+  "category": "متفرقات",
+  "clauses": 8,
+  "download": "/files/lifetime-allowance-for-parents.docx",
+  "pdf": "/files/lifetime-allowance-for-parents.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "lifetime-allowance-under-gift-contract",
+  "h1": "نموذج تقرير مرتب مدى الحياة بموجب عقد هبة",
+  "category": "متفرقات",
+  "clauses": 8,
+  "download": "/files/lifetime-allowance-under-gift-contract.docx",
+  "pdf": "/files/lifetime-allowance-under-gift-contract.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "lifetime-allowance-under-loan-contract",
+  "h1": "نموذج تقرير مرتب مدى الحياة بموجب عقد قرض",
+  "category": "متفرقات",
+  "clauses": 8,
+  "download": "/files/lifetime-allowance-under-loan-contract.docx",
+  "pdf": "/files/lifetime-allowance-under-loan-contract.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "lifetime-allowance-under-sale-contract",
+  "h1": "نموذج تقرير مرتب مدى الحياة بموجب عقد بيع",
+  "category": "متفرقات",
+  "clauses": 8,
+  "download": "/files/lifetime-allowance-under-sale-contract.docx",
+  "pdf": "/files/lifetime-allowance-under-sale-contract.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "loan-extension-receipt",
+  "h1": "نموذج إقرار بمد أجل الوفاء بقرض",
+  "category": "إقرار",
+  "clauses": 0,
+  "download": "/files/loan-extension-receipt.docx",
+  "pdf": "/files/loan-extension-receipt.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "loan-of-agricultural-tractor",
+  "h1": "نموذج عقد عارية جرار زراعي",
+  "category": "متفرقات",
+  "clauses": 8,
+  "download": "/files/loan-of-agricultural-tractor.docx",
+  "pdf": "/files/loan-of-agricultural-tractor.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "loan-of-car",
+  "h1": "نموذج عقد عارية سيارة",
+  "category": "متفرقات",
+  "clauses": 8,
+  "download": "/files/loan-of-car.docx",
+  "pdf": "/files/loan-of-car.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "loan-of-dwelling",
+  "h1": "نموذج عقد عارية مسكن للسكنى",
+  "category": "متفرقات",
+  "clauses": 8,
+  "download": "/files/loan-of-dwelling.docx",
+  "pdf": "/files/loan-of-dwelling.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "loan-of-fungible-thing",
+  "h1": "نموذج عقد قرض شئ مثلى",
+  "category": "قرض",
+  "clauses": 8,
+  "download": "/files/loan-of-fungible-thing.docx",
+  "pdf": "/files/loan-of-fungible-thing.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "loan-of-vacant-land",
+  "h1": "نموذج عقد عارية أرض فضاء",
+  "category": "متفرقات",
+  "clauses": 8,
+  "download": "/files/loan-of-vacant-land.docx",
+  "pdf": "/files/loan-of-vacant-land.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "loan-to-agricultural-tenant",
+  "h1": "نموذج عقد قرض لمستأجر أرض زراعية",
+  "category": "قرض",
+  "clauses": 8,
+  "download": "/files/loan-to-agricultural-tenant.docx",
+  "pdf": "/files/loan-to-agricultural-tenant.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "loan-to-employee-with-salary-assignment",
+  "h1": "نموذج عقد قرض لموظف مع حوالة جزء من مرتبه",
+  "category": "قرض",
+  "clauses": 8,
+  "download": "/files/loan-to-employee-with-salary-assignment.docx",
+  "pdf": "/files/loan-to-employee-with-salary-assignment.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "loan-with-security",
+  "h1": "نموذج عقد قرض بشرط تقديم ضمان",
+  "category": "قرض",
+  "clauses": 8,
+  "download": "/files/loan-with-security.docx",
+  "pdf": "/files/loan-with-security.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "maritime-employment-contract",
+  "h1": "نموذج عقد العمل البحري",
+  "category": "متفرقات",
+  "clauses": 9,
+  "download": "/files/maritime-employment-contract.docx",
+  "pdf": "/files/maritime-employment-contract.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "memorandum-and-articles-of-association",
+  "h1": "نموذج العقد الابتدائي والنظام الأساسي للشركة",
+  "category": "شركات",
+  "clauses": 14,
+  "download": "/files/memorandum-and-articles-of-association.docx",
+  "pdf": "/files/memorandum-and-articles-of-association.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "mortgage-debt",
+  "h1": "نموذج عقد رهن دين",
+  "category": "رهن",
+  "clauses": 9,
+  "download": "/files/mortgage-debt.docx",
+  "pdf": "/files/mortgage-debt.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "mortgage-movable",
+  "h1": "نموذج عقد رهن منقول مادي",
+  "category": "رهن",
+  "clauses": 10,
+  "download": "/files/mortgage-movable.docx",
+  "pdf": "/files/mortgage-movable.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "mortgage-registration-file-commercial-shop",
+  "h1": "نموذج حافظة قيد رهن محل تجاري",
+  "category": "متفرقات",
+  "clauses": 5,
+  "download": "/files/mortgage-registration-file-commercial-shop.docx",
+  "pdf": "/files/mortgage-registration-file-commercial-shop.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "mortgage-release",
+  "h1": "نموذج عقد رسمي بمحو قيد رهن رسمي",
+  "category": "رهن",
+  "clauses": 7,
+  "download": "/files/mortgage-release.docx",
+  "pdf": "/files/mortgage-release.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "mortgage-renewal",
+  "h1": "نموذج تجديد قيد رهن رسمي عقاري",
+  "category": "رهن",
+  "clauses": 0,
+  "download": "/files/mortgage-renewal.docx",
+  "pdf": "/files/mortgage-renewal.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "mortgage-shop",
+  "h1": "نموذج عقد رهن محل تجاري",
+  "category": "رهن",
+  "clauses": 10,
+  "download": "/files/mortgage-shop.docx",
+  "pdf": "/files/mortgage-shop.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "movable-lease",
+  "h1": "نموذج عقد إيجار منقول",
+  "category": "إيجار",
+  "clauses": 9,
+  "download": "/files/movable-lease.docx",
+  "pdf": "/files/movable-lease.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "mutual-rescission-of-contract",
+  "h1": "نموذج تفاسخ عن عقد",
+  "category": "متفرقات",
+  "clauses": 8,
+  "download": "/files/mutual-rescission-of-contract.docx",
+  "pdf": "/files/mutual-rescission-of-contract.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "notarization-forms-bundle",
+  "h1": "أعمال التوثيق والشهر العقاري — دليل الصيغ والخطوات",
+  "category": "متفرقات",
+  "clauses": 0,
+  "download": "/files/notarization-forms-bundle.docx",
+  "pdf": "/files/notarization-forms-bundle.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "official-deed-general-form",
+  "h1": "نموذج عقد رسمي عام للتوثيق",
+  "category": "متفرقات",
+  "clauses": 8,
+  "download": "/files/official-deed-general-form.docx",
+  "pdf": "/files/official-deed-general-form.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "official-gift-of-movables",
+  "h1": "نموذج عقد رسمي بهبة منقول",
+  "category": "هبة",
+  "clauses": 8,
+  "download": "/files/official-gift-of-movables.docx",
+  "pdf": "/files/official-gift-of-movables.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "official-gift-of-property-with-consideration",
+  "h1": "نموذج عقد رسمي بهبة عقار بعوض",
+  "category": "هبة",
+  "clauses": 8,
+  "download": "/files/official-gift-of-property-with-consideration.docx",
+  "pdf": "/files/official-gift-of-property-with-consideration.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "official-gift-of-property-without-consideration",
+  "h1": "نموذج عقد رسمي بهبة عقار بدون عوض",
+  "category": "هبة",
+  "clauses": 8,
+  "download": "/files/official-gift-of-property-without-consideration.docx",
+  "pdf": "/files/official-gift-of-property-without-consideration.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "official-loan-by-credit-facility",
+  "h1": "نموذج عقد قرض رسمي بفتح اعتماد",
+  "category": "قرض",
+  "clauses": 8,
+  "download": "/files/official-loan-by-credit-facility.docx",
+  "pdf": "/files/official-loan-by-credit-facility.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "official-mortgage-property",
+  "h1": "نموذج عقد رهن رسمي عقاري ضماناً لقرض",
+  "category": "رهن",
+  "clauses": 12,
+  "download": "/files/official-mortgage-property.docx",
+  "pdf": "/files/official-mortgage-property.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "official-mortgage-registration-application",
+  "h1": "نموذج قائمة قيد رهن رسمي عقاري",
+  "category": "رهن",
+  "clauses": 0,
+  "download": "/files/official-mortgage-registration-application.docx",
+  "pdf": "/files/official-mortgage-registration-application.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "official-promise-of-gift-of-property",
+  "h1": "نموذج عقد رسمي بوعد بهبة عقار",
+  "category": "هبة",
+  "clauses": 8,
+  "download": "/files/official-promise-of-gift-of-property.docx",
+  "pdf": "/files/official-promise-of-gift-of-property.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "official-promise-to-grant-loan-and-mortgage",
+  "h1": "نموذج عقد وعد رسمي بمنح قرض وبتقرير رهن رسمي",
+  "category": "رهن",
+  "clauses": 8,
+  "download": "/files/official-promise-to-grant-loan-and-mortgage.docx",
+  "pdf": "/files/official-promise-to-grant-loan-and-mortgage.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "official-real-estate-mortgage-for-loan",
+  "h1": "نموذج عقد رهن رسمي عقاري ضماناً لقرض",
+  "category": "رهن",
+  "clauses": 9,
+  "download": "/files/official-real-estate-mortgage-for-loan.docx",
+  "pdf": "/files/official-real-estate-mortgage-for-loan.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "official-real-estate-mortgage-with-rank-waiver",
+  "h1": "نموذج عقد رهن رسمي عقاري ضماناً لقرض مع تنازل عن مرتبة رهن",
+  "category": "رهن",
+  "clauses": 9,
+  "download": "/files/official-real-estate-mortgage-with-rank-waiver.docx",
+  "pdf": "/files/official-real-estate-mortgage-with-rank-waiver.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "official-sale-of-aircraft",
+  "h1": "نموذج عقد رسمي ببيع طائرة",
+  "category": "متفرقات",
+  "clauses": 8,
+  "download": "/files/official-sale-of-aircraft.docx",
+  "pdf": "/files/official-sale-of-aircraft.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "official-sale-of-vessel",
+  "h1": "نموذج عقد رسمي ببيع سفينة",
+  "category": "متفرقات",
+  "clauses": 8,
+  "download": "/files/official-sale-of-vessel.docx",
+  "pdf": "/files/official-sale-of-vessel.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "partition-by-ownership",
+  "h1": "نموذج عقد قسمة تمليك",
+  "category": "متفرقات",
+  "clauses": 8,
+  "download": "/files/partition-by-ownership.docx",
+  "pdf": "/files/partition-by-ownership.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "partition-contract",
+  "h1": "نموذج عقد قسمة",
+  "category": "متفرقات",
+  "clauses": 8,
+  "download": "/files/partition-contract.docx",
+  "pdf": "/files/partition-contract.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "partition-of-usufruct",
+  "h1": "نموذج عقد قسمة انتفاع",
+  "category": "متفرقات",
+  "clauses": 8,
+  "download": "/files/partition-of-usufruct.docx",
+  "pdf": "/files/partition-of-usufruct.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "permanent-income-secured-by-official-mortgage",
+  "h1": "نموذج عقد بترتيب دخل دائم مضمون برهن رسمي",
+  "category": "رهن",
+  "clauses": 8,
+  "download": "/files/permanent-income-secured-by-official-mortgage.docx",
+  "pdf": "/files/permanent-income-secured-by-official-mortgage.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "perpetual-income-loan",
+  "h1": "نموذج عقد قرض بفائدة تمنح كدخل دائم بدون تأمين",
+  "category": "قرض",
+  "clauses": 8,
+  "download": "/files/perpetual-income-loan.docx",
+  "pdf": "/files/perpetual-income-loan.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "pharmacy-sale-contract",
+  "h1": "نموذج بيع صيدلية",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/pharmacy-sale-contract.docx",
+  "pdf": "/files/pharmacy-sale-contract.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "poa-buy-property",
+  "h1": "نموذج توكيل خاص بشراء عقار",
+  "category": "توكيل",
+  "clauses": 8,
+  "download": "/files/poa-buy-property.docx",
+  "pdf": "/files/poa-buy-property.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "poa-car-sale-management",
+  "h1": "نموذج توكيل خاص ببيع وإدارة سيارة",
+  "category": "توكيل",
+  "clauses": 9,
+  "download": "/files/poa-car-sale-management.docx",
+  "pdf": "/files/poa-car-sale-management.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "poa-sell-property",
+  "h1": "نموذج توكيل خاص ببيع عقار",
+  "category": "توكيل",
+  "clauses": 8,
+  "download": "/files/poa-sell-property.docx",
+  "pdf": "/files/poa-sell-property.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "possessory-mortgage-property",
+  "h1": "نموذج عقد رهن حيازي عقاري ضماناً لقرض",
+  "category": "رهن",
+  "clauses": 10,
+  "download": "/files/possessory-mortgage-property.docx",
+  "pdf": "/files/possessory-mortgage-property.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "possessory-mortgage-registration-application",
+  "h1": "نموذج قائمة قيد رهن حيازي عقاري",
+  "category": "رهن",
+  "clauses": 0,
+  "download": "/files/possessory-mortgage-registration-application.docx",
+  "pdf": "/files/possessory-mortgage-registration-application.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "possessory-mortgage-statement",
+  "h1": "نموذج قائمة قيد رهن حيازي عقاري",
+  "category": "رهن",
+  "clauses": 0,
+  "download": "/files/possessory-mortgage-statement.docx",
+  "pdf": "/files/possessory-mortgage-statement.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "possessory-real-estate-mortgage-for-loan",
+  "h1": "نموذج عقد رهن حيازي عقاري ضماناً لقرض",
+  "category": "رهن",
+  "clauses": 9,
+  "download": "/files/possessory-real-estate-mortgage-for-loan.docx",
+  "pdf": "/files/possessory-real-estate-mortgage-for-loan.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "power-of-attorney-in-agent-interest-irrevocable",
+  "h1": "نموذج توكيل خاص لمصلحة الوكيل غير قابل للإلغاء",
+  "category": "توكيل",
+  "clauses": 7,
+  "download": "/files/power-of-attorney-in-agent-interest-irrevocable.docx",
+  "pdf": "/files/power-of-attorney-in-agent-interest-irrevocable.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "power-of-attorney-in-third-party-interest-revocable",
+  "h1": "نموذج توكيل خاص لمصلحة الغير قابل للإلغاء",
+  "category": "توكيل",
+  "clauses": 7,
+  "download": "/files/power-of-attorney-in-third-party-interest-revocable.docx",
+  "pdf": "/files/power-of-attorney-in-third-party-interest-revocable.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "power-of-attorney-to-manage-farm",
+  "h1": "نموذج عقد توكيل بإدارة مزرعة",
+  "category": "توكيل",
+  "clauses": 8,
+  "download": "/files/power-of-attorney-to-manage-farm.docx",
+  "pdf": "/files/power-of-attorney-to-manage-farm.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "preference-promise",
+  "h1": "نموذج عقد وعد بالتفضيل",
+  "category": "متفرقات",
+  "clauses": 8,
+  "download": "/files/preference-promise.docx",
+  "pdf": "/files/preference-promise.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "preliminary-contract-for-joint-stock-company",
+  "h1": "نموذج العقد الابتدائي للشركات المساهمة التي تنشأ",
+  "category": "شركات",
+  "clauses": 10,
+  "download": "/files/preliminary-contract-for-joint-stock-company.docx",
+  "pdf": "/files/preliminary-contract-for-joint-stock-company.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "preliminary-sale-of-agricultural-land",
+  "h1": "نموذج عقد بيع ابتدائي لأطيان زراعية",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/preliminary-sale-of-agricultural-land.docx",
+  "pdf": "/files/preliminary-sale-of-agricultural-land.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "preliminary-sale-of-building",
+  "h1": "نموذج عقد بيع ابتدائي وارد على عمارة",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/preliminary-sale-of-building.docx",
+  "pdf": "/files/preliminary-sale-of-building.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "preliminary-sale-of-empty-villa",
+  "h1": "نموذج عقد بيع ابتدائي لفيلا خالية",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/preliminary-sale-of-empty-villa.docx",
+  "pdf": "/files/preliminary-sale-of-empty-villa.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "preliminary-sale-of-mortgaged-property",
+  "h1": "نموذج عقد بيع ابتدائي وارد على عقار مرهون",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/preliminary-sale-of-mortgaged-property.docx",
+  "pdf": "/files/preliminary-sale-of-mortgaged-property.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "preliminary-sale-villa",
+  "h1": "نموذج عقد بيع ابتدائي لفيلا بمنقولاتها",
+  "category": "بيع",
+  "clauses": 10,
+  "download": "/files/preliminary-sale-villa.docx",
+  "pdf": "/files/preliminary-sale-villa.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "probate-of-will",
+  "h1": "نموذج إشهار وصية",
+  "category": "وصية",
+  "clauses": 8,
+  "download": "/files/probate-of-will.docx",
+  "pdf": "/files/probate-of-will.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "promise-of-sale",
+  "h1": "نموذج عقد وعد بالبيع",
+  "category": "بيع",
+  "clauses": 10,
+  "download": "/files/promise-of-sale.docx",
+  "pdf": "/files/promise-of-sale.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "promise-to-buy",
+  "h1": "نموذج عقد وعد بالشراء",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/promise-to-buy.docx",
+  "pdf": "/files/promise-to-buy.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "promise-to-guarantee",
+  "h1": "نموذج عقد وعد بكفالة",
+  "category": "ضمان/كفالة",
+  "clauses": 8,
+  "download": "/files/promise-to-guarantee.docx",
+  "pdf": "/files/promise-to-guarantee.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "promise-to-sell-and-buy",
+  "h1": "نموذج عقد وعد بالبيع وبالشراء",
+  "category": "بيع",
+  "clauses": 9,
+  "download": "/files/promise-to-sell-and-buy.docx",
+  "pdf": "/files/promise-to-sell-and-buy.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "ratification-of-contract",
+  "h1": "نموذج إجازة العقد",
+  "category": "متفرقات",
+  "clauses": 8,
+  "download": "/files/ratification-of-contract.docx",
+  "pdf": "/files/ratification-of-contract.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "receipt-buyer-knowledge-of-ownership-claim",
+  "h1": "نموذج إقرار بعلم البائع بدعوى الاستحقاق",
+  "category": "إقرار",
+  "clauses": 6,
+  "download": "/files/receipt-buyer-knowledge-of-ownership-claim.docx",
+  "pdf": "/files/receipt-buyer-knowledge-of-ownership-claim.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "receipt-gift-acceptance",
+  "h1": "نموذج إقرار بقبول هبة واستلام الشيء الموهوب",
+  "category": "إقرار",
+  "clauses": 0,
+  "download": "/files/receipt-gift-acceptance.docx",
+  "pdf": "/files/receipt-gift-acceptance.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "receipt-gift-consideration",
+  "h1": "نموذج إقرار بقبض العوض في الهبة",
+  "category": "إقرار",
+  "clauses": 0,
+  "download": "/files/receipt-gift-consideration.docx",
+  "pdf": "/files/receipt-gift-consideration.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "receipt-of-agent-expenses-recovery",
+  "h1": "نموذج إقرار باسترداد الوكيل ما أنفقه وفوائده",
+  "category": "إقرار",
+  "clauses": 7,
+  "download": "/files/receipt-of-agent-expenses-recovery.docx",
+  "pdf": "/files/receipt-of-agent-expenses-recovery.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "receipt-of-agent-removal",
+  "h1": "نموذج إقرار بتنحي وكيل",
+  "category": "إقرار",
+  "clauses": 7,
+  "download": "/files/receipt-of-agent-removal.docx",
+  "pdf": "/files/receipt-of-agent-removal.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "receipt-of-authorization-for-modifications",
+  "h1": "نموذج إقرار بالإذن بإجراء تعديلات",
+  "category": "إقرار",
+  "clauses": 7,
+  "download": "/files/receipt-of-authorization-for-modifications.docx",
+  "pdf": "/files/receipt-of-authorization-for-modifications.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "receipt-of-barter-object-delivery",
+  "h1": "نموذج إقرار بتسلم الشئ المقايض عليه",
+  "category": "إقرار",
+  "clauses": 6,
+  "download": "/files/receipt-of-barter-object-delivery.docx",
+  "pdf": "/files/receipt-of-barter-object-delivery.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "receipt-of-building-materials-delivery",
+  "h1": "نموذج إقرار بتسليم مواد البناء",
+  "category": "إقرار",
+  "clauses": 7,
+  "download": "/files/receipt-of-building-materials-delivery.docx",
+  "pdf": "/files/receipt-of-building-materials-delivery.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "receipt-of-client-settlement-with-lawyer",
+  "h1": "نموذج إقرار من الموكل بتخالصه مع وكيله",
+  "category": "إقرار",
+  "clauses": 8,
+  "download": "/files/receipt-of-client-settlement-with-lawyer.docx",
+  "pdf": "/files/receipt-of-client-settlement-with-lawyer.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "receipt-of-company-dissolution",
+  "h1": "نموذج إقرار بحل شركة قبل انقضاء أجلها",
+  "category": "إقرار",
+  "clauses": 7,
+  "download": "/files/receipt-of-company-dissolution.docx",
+  "pdf": "/files/receipt-of-company-dissolution.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "receipt-of-company-term-extension",
+  "h1": "نموذج إقرار بمد أجل الشركة",
+  "category": "إقرار",
+  "clauses": 8,
+  "download": "/files/receipt-of-company-term-extension.docx",
+  "pdf": "/files/receipt-of-company-term-extension.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "receipt-of-contract-execution-technical-standards",
+  "h1": "نموذج إقرار بتنفيذ المقاولة وفقاً للأصول الفنية",
+  "category": "إقرار",
+  "clauses": 7,
+  "download": "/files/receipt-of-contract-execution-technical-standards.docx",
+  "pdf": "/files/receipt-of-contract-execution-technical-standards.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "receipt-of-contractor-assignment-acceptance",
+  "h1": "نموذج إقرار بقبول تنازل المقاول لآخر",
+  "category": "إقرار",
+  "clauses": 6,
+  "download": "/files/receipt-of-contractor-assignment-acceptance.docx",
+  "pdf": "/files/receipt-of-contractor-assignment-acceptance.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "receipt-of-deposit-recovery",
+  "h1": "نموذج إقرار باسترداد المودع للوديعة",
+  "category": "إقرار",
+  "clauses": 6,
+  "download": "/files/receipt-of-deposit-recovery.docx",
+  "pdf": "/files/receipt-of-deposit-recovery.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "receipt-of-design-fees-payment",
+  "h1": "نموذج إقرار بقبض أجر التصميم والمقايسة وتخالص",
+  "category": "إقرار",
+  "clauses": 6,
+  "download": "/files/receipt-of-design-fees-payment.docx",
+  "pdf": "/files/receipt-of-design-fees-payment.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "receipt-of-gift-acceptance-and-delivery",
+  "h1": "نموذج إقرار بقبول هبة واستلام الشئ الموهوب",
+  "category": "إقرار",
+  "clauses": 8,
+  "download": "/files/receipt-of-gift-acceptance-and-delivery.docx",
+  "pdf": "/files/receipt-of-gift-acceptance-and-delivery.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "receipt-of-gift-refusal",
+  "h1": "نموذج إقرار برفض هبة",
+  "category": "إقرار",
+  "clauses": 6,
+  "download": "/files/receipt-of-gift-refusal.docx",
+  "pdf": "/files/receipt-of-gift-refusal.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "receipt-of-knowledge-of-lease-defect",
+  "h1": "نموذج إقرار بالعلم بما يتهدد العين المؤجرة",
+  "category": "إقرار",
+  "clauses": 6,
+  "download": "/files/receipt-of-knowledge-of-lease-defect.docx",
+  "pdf": "/files/receipt-of-knowledge-of-lease-defect.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "receipt-of-leased-premises",
+  "h1": "نموذج إقرار بتسلم العين المؤجرة",
+  "category": "إقرار",
+  "clauses": 0,
+  "download": "/files/receipt-of-leased-premises.docx",
+  "pdf": "/files/receipt-of-leased-premises.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "receipt-of-loan-object-delivery",
+  "h1": "نموذج إقرار بتسلم محل القرض",
+  "category": "إقرار",
+  "clauses": 7,
+  "download": "/files/receipt-of-loan-object-delivery.docx",
+  "pdf": "/files/receipt-of-loan-object-delivery.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "receipt-of-loaned-item-return",
+  "h1": "نموذج إقرار بتسلم الشئ المعار",
+  "category": "إقرار",
+  "clauses": 7,
+  "download": "/files/receipt-of-loaned-item-return.docx",
+  "pdf": "/files/receipt-of-loaned-item-return.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "receipt-of-partner-share-after-liquidation",
+  "h1": "نموذج إقرار بتسلم كل شريك ما يخصه بعد التصفية",
+  "category": "إقرار",
+  "clauses": 6,
+  "download": "/files/receipt-of-partner-share-after-liquidation.docx",
+  "pdf": "/files/receipt-of-partner-share-after-liquidation.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "receipt-of-partner-withdrawal",
+  "h1": "نموذج إقرار من شريك بتخارجه",
+  "category": "إقرار",
+  "clauses": 8,
+  "download": "/files/receipt-of-partner-withdrawal.docx",
+  "pdf": "/files/receipt-of-partner-withdrawal.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "receipt-of-price-in-barter",
+  "h1": "نموذج إقرار بقبض المعدل في مقايضة",
+  "category": "إقرار",
+  "clauses": 6,
+  "download": "/files/receipt-of-price-in-barter.docx",
+  "pdf": "/files/receipt-of-price-in-barter.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "receipt-of-promise-to-accept-agency",
+  "h1": "نموذج إقرار بوعد بقبول وكالة",
+  "category": "إقرار",
+  "clauses": 8,
+  "download": "/files/receipt-of-promise-to-accept-agency.docx",
+  "pdf": "/files/receipt-of-promise-to-accept-agency.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "receipt-of-promise-to-terminate-lease",
+  "h1": "نموذج إقرار بوعد بفسخ عقد إيجار",
+  "category": "إقرار",
+  "clauses": 8,
+  "download": "/files/receipt-of-promise-to-terminate-lease.docx",
+  "pdf": "/files/receipt-of-promise-to-terminate-lease.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "receipt-of-release-of-possessory-mortgage",
+  "h1": "نموذج إقرار مصدق عليه بمحو قيد رهن حيازي عقاري وتخالص",
+  "category": "إقرار",
+  "clauses": 8,
+  "download": "/files/receipt-of-release-of-possessory-mortgage.docx",
+  "pdf": "/files/receipt-of-release-of-possessory-mortgage.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "receipt-of-sold-item",
+  "h1": "نموذج إقرار بتسلم المبيع",
+  "category": "إقرار",
+  "clauses": 0,
+  "download": "/files/receipt-of-sold-item.docx",
+  "pdf": "/files/receipt-of-sold-item.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "receipt-of-waiver-of-demolition-request",
+  "h1": "نموذج إقرار بالتنازل عن طلب الإزالة",
+  "category": "إقرار",
+  "clauses": 6,
+  "download": "/files/receipt-of-waiver-of-demolition-request.docx",
+  "pdf": "/files/receipt-of-waiver-of-demolition-request.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "receipt-of-waiver-of-sale-promise-right",
+  "h1": "نموذج إقرار بالتنازل عن الحق في وعد بالبيع",
+  "category": "إقرار",
+  "clauses": 7,
+  "download": "/files/receipt-of-waiver-of-sale-promise-right.docx",
+  "pdf": "/files/receipt-of-waiver-of-sale-promise-right.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "receipt-remaining-price",
+  "h1": "نموذج إقرار بقبض باقي الثمن",
+  "category": "إقرار",
+  "clauses": 0,
+  "download": "/files/receipt-remaining-price.docx",
+  "pdf": "/files/receipt-remaining-price.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "recovery-of-disputed-right",
+  "h1": "نموذج عقد استرداد حق متنازع فيه",
+  "category": "متفرقات",
+  "clauses": 8,
+  "download": "/files/recovery-of-disputed-right.docx",
+  "pdf": "/files/recovery-of-disputed-right.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "regulation-for-managing-common-parts",
+  "h1": "نموذج عقد بوضع نظام لإدارة الأجزاء المشتركة",
+  "category": "متفرقات",
+  "clauses": 9,
+  "download": "/files/regulation-for-managing-common-parts.docx",
+  "pdf": "/files/regulation-for-managing-common-parts.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "release-of-aircraft-mortgage",
+  "h1": "نموذج عقد بمحو قيد رهن رسمي على طائرة وتخالص",
+  "category": "رهن",
+  "clauses": 6,
+  "download": "/files/release-of-aircraft-mortgage.docx",
+  "pdf": "/files/release-of-aircraft-mortgage.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "release-of-commercial-premises-mortgage",
+  "h1": "نموذج عقد رسمي بمحو قيد رهن محل تجاري وتخالص",
+  "category": "رهن",
+  "clauses": 6,
+  "download": "/files/release-of-commercial-premises-mortgage.docx",
+  "pdf": "/files/release-of-commercial-premises-mortgage.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "release-of-guarantor",
+  "h1": "نموذج إقرار بإبراء الكفيل من الكفالة",
+  "category": "إقرار",
+  "clauses": 0,
+  "download": "/files/release-of-guarantor.docx",
+  "pdf": "/files/release-of-guarantor.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "release-of-ship-mortgage",
+  "h1": "نموذج عقد بمحو قيد رهن رسمي على سفينة وتخالص",
+  "category": "رهن",
+  "clauses": 6,
+  "download": "/files/release-of-ship-mortgage.docx",
+  "pdf": "/files/release-of-ship-mortgage.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "residential-lease-under-rent-law",
+  "h1": "نموذج عقد إيجار وحدة سكنية خاضعة لقانون إيجار الأماكن",
+  "category": "إيجار",
+  "clauses": 9,
+  "download": "/files/residential-lease-under-rent-law.docx",
+  "pdf": "/files/residential-lease-under-rent-law.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "rooftop-ad-lease",
+  "h1": "نموذج عقد إيجار سطح لوضع إعلان",
+  "category": "إيجار",
+  "clauses": 10,
+  "download": "/files/rooftop-ad-lease.docx",
+  "pdf": "/files/rooftop-ad-lease.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-by-agent",
+  "h1": "نموذج عقد بيع صادر من وكيل",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/sale-by-agent.docx",
+  "pdf": "/files/sale-by-agent.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-by-broker-of-item-entrusted",
+  "h1": "نموذج عقد بيع السمسار أو الخبير لما نيط به بيعه",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/sale-by-broker-of-item-entrusted.docx",
+  "pdf": "/files/sale-by-broker-of-item-entrusted.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-by-guardian-of-minor-property",
+  "h1": "نموذج عقد بيع الوالي أو الوصي لأموال القاصر والبالغ",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/sale-by-guardian-of-minor-property.docx",
+  "pdf": "/files/sale-by-guardian-of-minor-property.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-by-representative-to-himself",
+  "h1": "نموذج عقد بيع النائب لنفسه ما نيط به بيعه",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/sale-by-representative-to-himself.docx",
+  "pdf": "/files/sale-by-representative-to-himself.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-contract-draft",
+  "h1": "نموذج مشروع عقد بيع",
+  "category": "بيع",
+  "clauses": 9,
+  "download": "/files/sale-contract-draft.docx",
+  "pdf": "/files/sale-contract-draft.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-covering-gift-notice",
+  "h1": "البيع السائر لهبة: التنبيه القانوني والنموذج الصحيح",
+  "category": "متفرقات",
+  "clauses": 3,
+  "download": "/files/sale-covering-gift-notice.docx",
+  "pdf": "/files/sale-covering-gift-notice.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-agricultural-land-final",
+  "h1": "نموذج عقد بيع نهائي لأطيان زراعية وإشهار حق إرث",
+  "category": "بيع",
+  "clauses": 10,
+  "download": "/files/sale-of-agricultural-land-final.docx",
+  "pdf": "/files/sale-of-agricultural-land-final.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-anothers-property",
+  "h1": "نموذج عقد بيع ملك الغير",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/sale-of-anothers-property.docx",
+  "pdf": "/files/sale-of-anothers-property.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-apartment-contents",
+  "h1": "نموذج عقد بيع منقولات وحدة سكنية",
+  "category": "بيع",
+  "clauses": 9,
+  "download": "/files/sale-of-apartment-contents.docx",
+  "pdf": "/files/sale-of-apartment-contents.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-bare-ownership",
+  "h1": "نموذج عقد بيع لكل من حق الرقبة وحق الانتفاع",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/sale-of-bare-ownership.docx",
+  "pdf": "/files/sale-of-bare-ownership.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-bare-ownership-only",
+  "h1": "نموذج عقد بيع حق الرقبة",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/sale-of-bare-ownership-only.docx",
+  "pdf": "/files/sale-of-bare-ownership-only.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-building-land",
+  "h1": "نموذج عقد بيع أرض معدة للبناء",
+  "category": "بيع",
+  "clauses": 10,
+  "download": "/files/sale-of-building-land.docx",
+  "pdf": "/files/sale-of-building-land.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-built-property",
+  "h1": "نموذج عقد بيع نهائي لعقار مبني",
+  "category": "بيع",
+  "clauses": 10,
+  "download": "/files/sale-of-built-property.docx",
+  "pdf": "/files/sale-of-built-property.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-car",
+  "h1": "نموذج عقد بيع سيارة",
+  "category": "بيع",
+  "clauses": 12,
+  "download": "/files/sale-of-car.docx",
+  "pdf": "/files/sale-of-car.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-clinic",
+  "h1": "نموذج عقد بيع عيادة طبيب",
+  "category": "بيع",
+  "clauses": 10,
+  "download": "/files/sale-of-clinic.docx",
+  "pdf": "/files/sale-of-clinic.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-copyright",
+  "h1": "نموذج عقد بيع حق تأليف",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/sale-of-copyright.docx",
+  "pdf": "/files/sale-of-copyright.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-disputed-right",
+  "h1": "نموذج عقد بيع حق متنازع فيه",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/sale-of-disputed-right.docx",
+  "pdf": "/files/sale-of-disputed-right.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-disputed-right-with-security",
+  "h1": "نموذج عقد بيع حق متنازع فيه مضمون بتأمين عيني",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/sale-of-disputed-right-with-security.docx",
+  "pdf": "/files/sale-of-disputed-right-with-security.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-estate-share",
+  "h1": "نموذج عقد بيع تركة بشروط عادية",
+  "category": "بيع",
+  "clauses": 10,
+  "download": "/files/sale-of-estate-share.docx",
+  "pdf": "/files/sale-of-estate-share.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-estate-with-warranty",
+  "h1": "نموذج عقد بيع تركة بشرط الضمان",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/sale-of-estate-with-warranty.docx",
+  "pdf": "/files/sale-of-estate-with-warranty.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-founders-shares",
+  "h1": "نموذج عقد بيع حصة تأسيس في شركة مساهمة",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/sale-of-founders-shares.docx",
+  "pdf": "/files/sale-of-founders-shares.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-fungible-goods",
+  "h1": "نموذج عقد بيع منقول بحسب المال",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/sale-of-fungible-goods.docx",
+  "pdf": "/files/sale-of-fungible-goods.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-future-thing",
+  "h1": "نموذج عقد بيع شيء مستقبل",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/sale-of-future-thing.docx",
+  "pdf": "/files/sale-of-future-thing.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-garden-fruits",
+  "h1": "نموذج عقد بيع ثمار حديقة",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/sale-of-garden-fruits.docx",
+  "pdf": "/files/sale-of-garden-fruits.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-goods-by-endorsing-documents",
+  "h1": "نموذج عقد بيع بضاعة بتظهير سند شحنها أو إيداعها",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/sale-of-goods-by-endorsing-documents.docx",
+  "pdf": "/files/sale-of-goods-by-endorsing-documents.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-goods-by-kind",
+  "h1": "نموذج عقد بيع منقول معين بنوعه",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/sale-of-goods-by-kind.docx",
+  "pdf": "/files/sale-of-goods-by-kind.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-industrial-design",
+  "h1": "نموذج عقد بيع رسم أو نموذج صناعي",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/sale-of-industrial-design.docx",
+  "pdf": "/files/sale-of-industrial-design.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-office",
+  "h1": "نموذج عقد بيع مكتب",
+  "category": "بيع",
+  "clauses": 9,
+  "download": "/files/sale-of-office.docx",
+  "pdf": "/files/sale-of-office.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-option-to-will",
+  "h1": "نموذج عقد بيع سائر لوصية",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/sale-of-option-to-will.docx",
+  "pdf": "/files/sale-of-option-to-will.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-patent",
+  "h1": "نموذج عقد بيع براءة اختراع",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/sale-of-patent.docx",
+  "pdf": "/files/sale-of-patent.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-pharmacy",
+  "h1": "نموذج عقد بيع صيدلية",
+  "category": "بيع",
+  "clauses": 10,
+  "download": "/files/sale-of-pharmacy.docx",
+  "pdf": "/files/sale-of-pharmacy.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-possession-right-state-land",
+  "h1": "نموذج عقد بيع وضع يد على أرض مملوكة للدولة",
+  "category": "بيع",
+  "clauses": 9,
+  "download": "/files/sale-of-possession-right-state-land.docx",
+  "pdf": "/files/sale-of-possession-right-state-land.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-right-of-drinking-water",
+  "h1": "نموذج عقد بيع حق ارتفاق بالشرب",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/sale-of-right-of-drinking-water.docx",
+  "pdf": "/files/sale-of-right-of-drinking-water.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-right-of-way",
+  "h1": "نموذج عقد بيع حق ارتفاق",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/sale-of-right-of-way.docx",
+  "pdf": "/files/sale-of-right-of-way.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-share-in-estate-to-heirs",
+  "h1": "نموذج عقد بيع حصة في تركة لباقي الورثة",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/sale-of-share-in-estate-to-heirs.docx",
+  "pdf": "/files/sale-of-share-in-estate-to-heirs.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-shares",
+  "h1": "نموذج عقد بيع أسهم لشركة قائمة",
+  "category": "بيع",
+  "clauses": 10,
+  "download": "/files/sale-of-shares.docx",
+  "pdf": "/files/sale-of-shares.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-shares-in-company-under-formation",
+  "h1": "نموذج عقد بيع أسهم لشركة تحت التأسيس",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/sale-of-shares-in-company-under-formation.docx",
+  "pdf": "/files/sale-of-shares-in-company-under-formation.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-shop",
+  "h1": "نموذج عقد بيع متجر",
+  "category": "بيع",
+  "clauses": 10,
+  "download": "/files/sale-of-shop.docx",
+  "pdf": "/files/sale-of-shop.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-specific-movable",
+  "h1": "نموذج عقد بيع منقول معين بذاته",
+  "category": "بيع",
+  "clauses": 10,
+  "download": "/files/sale-of-specific-movable.docx",
+  "pdf": "/files/sale-of-specific-movable.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-standing-crop",
+  "h1": "نموذج عقد بيع محصول لم يتم جنيه",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/sale-of-standing-crop.docx",
+  "pdf": "/files/sale-of-standing-crop.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-state-private-property",
+  "h1": "نموذج عقد بيع أموال الدولة الخاصة",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/sale-of-state-private-property.docx",
+  "pdf": "/files/sale-of-state-private-property.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-undivided-share",
+  "h1": "نموذج عقد بيع حصة شائعة",
+  "category": "بيع",
+  "clauses": 9,
+  "download": "/files/sale-of-undivided-share.docx",
+  "pdf": "/files/sale-of-undivided-share.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-usufruct",
+  "h1": "نموذج عقد بيع حق الانتفاع",
+  "category": "بيع",
+  "clauses": 10,
+  "download": "/files/sale-of-usufruct.docx",
+  "pdf": "/files/sale-of-usufruct.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-of-vacant-land",
+  "h1": "نموذج عقد بيع أرض فضاء خالية",
+  "category": "بيع",
+  "clauses": 9,
+  "download": "/files/sale-of-vacant-land.docx",
+  "pdf": "/files/sale-of-vacant-land.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-subject-to-tasting",
+  "h1": "نموذج عقد بيع بشرط المذاق",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/sale-subject-to-tasting.docx",
+  "pdf": "/files/sale-subject-to-tasting.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-subject-to-third-party-choice",
+  "h1": "نموذج عقد بيع بشرط اختيار الغير",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/sale-subject-to-third-party-choice.docx",
+  "pdf": "/files/sale-subject-to-third-party-choice.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-subject-to-trial",
+  "h1": "نموذج عقد بيع بشرط التجربة",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/sale-subject-to-trial.docx",
+  "pdf": "/files/sale-subject-to-trial.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-subject-to-weighing",
+  "h1": "نموذج عقد بيع بشرط الوزن أو الكيل",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/sale-subject-to-weighing.docx",
+  "pdf": "/files/sale-subject-to-weighing.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-with-deposit",
+  "h1": "نموذج عقد بيع بالعربون",
+  "category": "بيع",
+  "clauses": 9,
+  "download": "/files/sale-with-deposit.docx",
+  "pdf": "/files/sale-with-deposit.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-with-disposal-restriction",
+  "h1": "نموذج عقد بيع مع الحظر من التصرف",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/sale-with-disposal-restriction.docx",
+  "pdf": "/files/sale-with-disposal-restriction.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-with-exchange-valuation",
+  "h1": "نموذج عقد بيع مقايضة بمعدل",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/sale-with-exchange-valuation.docx",
+  "pdf": "/files/sale-with-exchange-valuation.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-with-inspection-option",
+  "h1": "نموذج عقد بيع مع خيار الرؤية",
+  "category": "بيع",
+  "clauses": 10,
+  "download": "/files/sale-with-inspection-option.docx",
+  "pdf": "/files/sale-with-inspection-option.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-with-mutual-easements",
+  "h1": "نموذج عقد بيع متضمناً إنشاء حقوق ارتفاق تبادلية",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/sale-with-mutual-easements.docx",
+  "pdf": "/files/sale-with-mutual-easements.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-with-retained-title",
+  "h1": "نموذج عقد بيع مع الاحتفاظ بحق الملكية",
+  "category": "بيع",
+  "clauses": 10,
+  "download": "/files/sale-with-retained-title.docx",
+  "pdf": "/files/sale-with-retained-title.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-with-substitution-condition",
+  "h1": "نموذج عقد بيع مع شرط العينية",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/sale-with-substitution-condition.docx",
+  "pdf": "/files/sale-with-substitution-condition.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sale-with-transfer-to-third-party-condition",
+  "h1": "نموذج عقد بيع بشرط التنازل للغير",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/sale-with-transfer-to-third-party-condition.docx",
+  "pdf": "/files/sale-with-transfer-to-third-party-condition.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "settlement-accelerating-loan",
+  "h1": "نموذج عقد صلح على تعجيل قرض",
+  "category": "قرض",
+  "clauses": 8,
+  "download": "/files/settlement-accelerating-loan.docx",
+  "pdf": "/files/settlement-accelerating-loan.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "settlement-between-heirs-and-beneficiary",
+  "h1": "نموذج عقد صلح بين ورثة وموصى له",
+  "category": "صلح",
+  "clauses": 8,
+  "download": "/files/settlement-between-heirs-and-beneficiary.docx",
+  "pdf": "/files/settlement-between-heirs-and-beneficiary.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "settlement-for-failure-to-deliver-sold-item",
+  "h1": "نموذج عقد صلح بشأن الامتناع عن تسليم مبيع مفرز",
+  "category": "صلح",
+  "clauses": 8,
+  "download": "/files/settlement-for-failure-to-deliver-sold-item.docx",
+  "pdf": "/files/settlement-for-failure-to-deliver-sold-item.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "settlement-in-contract-validity-case",
+  "h1": "نموذج عقد صلح في دعوى صحة تعاقد",
+  "category": "صلح",
+  "clauses": 8,
+  "download": "/files/settlement-in-contract-validity-case.docx",
+  "pdf": "/files/settlement-in-contract-validity-case.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "settlement-in-ownership-dispute",
+  "h1": "نموذج عقد صلح في نزاع على ملكية",
+  "category": "صلح",
+  "clauses": 8,
+  "download": "/files/settlement-in-ownership-dispute.docx",
+  "pdf": "/files/settlement-in-ownership-dispute.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "settlement-in-shop-eviction-case",
+  "h1": "نموذج عقد صلح في دعوى إخلاء متجر",
+  "category": "صلح",
+  "clauses": 8,
+  "download": "/files/settlement-in-shop-eviction-case.docx",
+  "pdf": "/files/settlement-in-shop-eviction-case.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "settlement-in-vacant-land-eviction-case",
+  "h1": "نموذج عقد صلح في دعوى إخلاء أرض فضاء",
+  "category": "صلح",
+  "clauses": 9,
+  "download": "/files/settlement-in-vacant-land-eviction-case.docx",
+  "pdf": "/files/settlement-in-vacant-land-eviction-case.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "settlement-preventing-insolvency",
+  "h1": "نموذج الصلح الواقي من التفليس",
+  "category": "صلح",
+  "clauses": 8,
+  "download": "/files/settlement-preventing-insolvency.docx",
+  "pdf": "/files/settlement-preventing-insolvency.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "settlement-with-bankrupt-after-adjudication",
+  "h1": "نموذج عقد صلح مع مفلس بعد إشهار إفلاسه",
+  "category": "صلح",
+  "clauses": 8,
+  "download": "/files/settlement-with-bankrupt-after-adjudication.docx",
+  "pdf": "/files/settlement-with-bankrupt-after-adjudication.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "sharecropping-lease",
+  "h1": "نموذج عقد إيجار بطريق المزارعة",
+  "category": "إيجار",
+  "clauses": 8,
+  "download": "/files/sharecropping-lease.docx",
+  "pdf": "/files/sharecropping-lease.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "ship-lease",
+  "h1": "نموذج عقد إيجار سفينة",
+  "category": "إيجار",
+  "clauses": 8,
+  "download": "/files/ship-lease.docx",
+  "pdf": "/files/ship-lease.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "ship-mortgage-for-loan",
+  "h1": "نموذج عقد رسمي برهن سفينة ضماناً لقرض",
+  "category": "رهن",
+  "clauses": 8,
+  "download": "/files/ship-mortgage-for-loan.docx",
+  "pdf": "/files/ship-mortgage-for-loan.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "ship-mortgage-registration-application",
+  "h1": "نموذج قائمة قيد رهن رسمي مقرر على سفينة",
+  "category": "رهن",
+  "clauses": 0,
+  "download": "/files/ship-mortgage-registration-application.docx",
+  "pdf": "/files/ship-mortgage-registration-application.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "single-crop-land-lease",
+  "h1": "نموذج عقد إيجار أرض لزراعة واحدة",
+  "category": "إيجار",
+  "clauses": 8,
+  "download": "/files/single-crop-land-lease.docx",
+  "pdf": "/files/single-crop-land-lease.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "special-power-of-attorney-for-cassation",
+  "h1": "نموذج عقد توكيل خاص لمحام الطعن بالنقض",
+  "category": "توكيل",
+  "clauses": 7,
+  "download": "/files/special-power-of-attorney-for-cassation.docx",
+  "pdf": "/files/special-power-of-attorney-for-cassation.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "special-power-of-attorney-for-vehicle",
+  "h1": "نموذج عقد توكيل خاص ببيع وإدارة سيارة",
+  "category": "توكيل",
+  "clauses": 7,
+  "download": "/files/special-power-of-attorney-for-vehicle.docx",
+  "pdf": "/files/special-power-of-attorney-for-vehicle.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "special-power-of-attorney-to-buy-property",
+  "h1": "نموذج عقد توكيل خاص بشراء عقار",
+  "category": "توكيل",
+  "clauses": 8,
+  "download": "/files/special-power-of-attorney-to-buy-property.docx",
+  "pdf": "/files/special-power-of-attorney-to-buy-property.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "special-power-of-attorney-to-lawyer",
+  "h1": "نموذج عقد توكيل خاص لمحام",
+  "category": "توكيل",
+  "clauses": 8,
+  "download": "/files/special-power-of-attorney-to-lawyer.docx",
+  "pdf": "/files/special-power-of-attorney-to-lawyer.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "special-power-of-attorney-to-sell-property",
+  "h1": "نموذج عقد توكيل خاص ببيع عقار",
+  "category": "توكيل",
+  "clauses": 8,
+  "download": "/files/special-power-of-attorney-to-sell-property.docx",
+  "pdf": "/files/special-power-of-attorney-to-sell-property.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "speculative-sale-of-estate",
+  "h1": "نموذج عقد احتمالي محض ببيع تركة",
+  "category": "بيع",
+  "clauses": 8,
+  "download": "/files/speculative-sale-of-estate.docx",
+  "pdf": "/files/speculative-sale-of-estate.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "statement-of-accrued-interest",
+  "h1": "نموذج قائمة بقيد الفوائد التي استحقت",
+  "category": "متفرقات",
+  "clauses": 3,
+  "download": "/files/statement-of-accrued-interest.docx",
+  "pdf": "/files/statement-of-accrued-interest.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "subcontracting-agreement",
+  "h1": "نموذج عقد مقاولة من الباطن",
+  "category": "مقاولة",
+  "clauses": 9,
+  "download": "/files/subcontracting-agreement.docx",
+  "pdf": "/files/subcontracting-agreement.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "tangible-movable-mortgage",
+  "h1": "نموذج عقد رهن منقول مادي",
+  "category": "رهن",
+  "clauses": 7,
+  "download": "/files/tangible-movable-mortgage.docx",
+  "pdf": "/files/tangible-movable-mortgage.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "transfer-of-right-secured-by-mortgage",
+  "h1": "نموذج عقد رسمي بحوالة حق مضمون برهن رسمي عقاري",
+  "category": "رهن",
+  "clauses": 8,
+  "download": "/files/transfer-of-right-secured-by-mortgage.docx",
+  "pdf": "/files/transfer-of-right-secured-by-mortgage.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "usufruct-of-agricultural-land",
+  "h1": "نموذج عقد انتفاع بأرض زراعية",
+  "category": "متفرقات",
+  "clauses": 9,
+  "download": "/files/usufruct-of-agricultural-land.docx",
+  "pdf": "/files/usufruct-of-agricultural-land.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "usufruct-of-movable-property",
+  "h1": "نموذج عقد انتفاع بمنقول",
+  "category": "متفرقات",
+  "clauses": 9,
+  "download": "/files/usufruct-of-movable-property.docx",
+  "pdf": "/files/usufruct-of-movable-property.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "usufruct-of-vacant-land-for-legal-entity",
+  "h1": "نموذج عقد انتفاع بأرض فضاء لشخص معنوي",
+  "category": "متفرقات",
+  "clauses": 9,
+  "download": "/files/usufruct-of-vacant-land-for-legal-entity.docx",
+  "pdf": "/files/usufruct-of-vacant-land-for-legal-entity.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "will-appointing-executor",
+  "h1": "نموذج وصية بإقامة وصي مختار",
+  "category": "وصية",
+  "clauses": 8,
+  "download": "/files/will-appointing-executor.docx",
+  "pdf": "/files/will-appointing-executor.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "will-deposited-in-sealed-envelope",
+  "h1": "نموذج وصية مودعة بمظروف مغلق بالشهر العقاري",
+  "category": "وصية",
+  "clauses": 8,
+  "download": "/files/will-deposited-in-sealed-envelope.docx",
+  "pdf": "/files/will-deposited-in-sealed-envelope.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "will-dividing-estate-among-heirs",
+  "h1": "نموذج وصية بقسمة أعيان التركة على ورثة الموصي",
+  "category": "وصية",
+  "clauses": 8,
+  "download": "/files/will-dividing-estate-among-heirs.docx",
+  "pdf": "/files/will-dividing-estate-among-heirs.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "will-establishing-lifetime-allowance",
+  "h1": "نموذج تقرير مرتب مدى الحياة بموجب وصية",
+  "category": "وصية",
+  "clauses": 9,
+  "download": "/files/will-establishing-lifetime-allowance.docx",
+  "pdf": "/files/will-establishing-lifetime-allowance.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "will-including-right-in-leased-property",
+  "h1": "نموذج وصية شاملة الحق في العين المؤجرة",
+  "category": "وصية",
+  "clauses": 8,
+  "download": "/files/will-including-right-in-leased-property.docx",
+  "pdf": "/files/will-including-right-in-leased-property.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "will-of-common-share-in-estate",
+  "h1": "نموذج وصية بسهم شائع في التركة",
+  "category": "وصية",
+  "clauses": 8,
+  "download": "/files/will-of-common-share-in-estate.docx",
+  "pdf": "/files/will-of-common-share-in-estate.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "will-of-specific-identified-property",
+  "h1": "نموذج وصية بعين معينة بالذات",
+  "category": "وصية",
+  "clauses": 8,
+  "download": "/files/will-of-specific-identified-property.docx",
+  "pdf": "/files/will-of-specific-identified-property.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "will-of-usufruct-of-property",
+  "h1": "نموذج وصية باستحقاق الموصى له منفعة عين",
+  "category": "وصية",
+  "clauses": 8,
+  "download": "/files/will-of-usufruct-of-property.docx",
+  "pdf": "/files/will-of-usufruct-of-property.pdf",
+  "status": "ok"
+ }
+]
