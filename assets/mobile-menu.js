@@ -57,7 +57,7 @@
 (function(){var ID='G-B74GCS4F54';if(document.getElementById('ga4tag'))return;var s=document.createElement('script');s.id='ga4tag';s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+ID;document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=window.gtag||function(){window.dataLayer.push(arguments)};gtag('js',new Date());gtag('config',ID);})();
 
 /* تكديس جداول العقود على الموبايل: يضيف اسم العمود فوق كل خلية في الجداول 3 أعمدة أو أكتر */
-(function(){try{
+(function(){
 document.querySelectorAll('main table').forEach(function(tb){
   var rows=tb.rows; if(!rows.length) return;
   if(!tb.tHead){ var th=document.createElement('thead'); th.appendChild(rows[0]); tb.insertBefore(th,tb.firstChild); rows=tb.rows; }
@@ -67,14 +67,17 @@ document.querySelectorAll('main table').forEach(function(tb){
     for(var s=0;s<sp;s++) head.push(txt);
   }
   var maxc=0; for(var r=0;r<rows.length;r++) maxc=Math.max(maxc,rows[r].cells.length);
-  if(maxc<3) return;
+  if(maxc<2) return;
   tb.setAttribute('data-stack','1');
+  var twoCol=(maxc===2);
   for(var r=0;r<rows.length;r++){ var row=rows[r];
     if(row.parentNode&&row.parentNode.tagName==='THEAD') continue;
-    for(var c=0;c<row.cells.length;c++){ var cell=row.cells[c]; var lab=head[c]||'';
+    var ftext=row.cells[0]?row.cells[0].textContent.replace(/\u00a0/g,'').trim():'';
+    for(var c=0;c<row.cells.length;c++){ var cell=row.cells[c];
       if(!cell.textContent.replace(/\u00a0/g,'').trim()){ cell.setAttribute('data-empty','1'); continue; }
-      cell.setAttribute('data-label',lab);
+      if(twoCol){ cell.setAttribute('data-label',''); if(c===0){ cell.setAttribute('data-rowhead','1'); cell.style.fontWeight='700'; } continue; }
+      cell.setAttribute('data-label', head[c]||'');
     }
   }
 });
-}catch(e){}})();
+})();
