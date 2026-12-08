@@ -20,7 +20,7 @@ import subprocess
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = 'https://arabiccontracts.com/'
 SKIP_DIRS = {'.git', 'node_modules', 'tools', 'src', 'files', 'og', 'assets', 'incoming', '__pycache__'}
-SKIP_FILES = {'404.html', 'offline.html', 'catalog.html', 'latest.html', 'all-templates.html'}
+SKIP_FILES = {'404.html', 'offline.html'}
 
 
 def head(src):
