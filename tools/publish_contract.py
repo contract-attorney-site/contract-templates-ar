@@ -107,6 +107,12 @@ def main():
     s = s.replace("ملف Word جاهز للتعديل", "النص كامل على الصفحة، جاهز للنسخ والتعديل")
     s = s.replace("نموذج Word", "نموذج نصي كامل")
     s = re.sub(r'>\s*(?:>\s*)+<', '><', s)  # > شاردة بين الوسوم
+    # أقسام خارج متن العقد (فهرس البنود والأسئلة) جوّه الهيرو الكحلي: عناوينها تبقى فاتحة ومقروءة
+    _sel = ".hero section:not(#contract-fulltext):not(#review-proof)"
+    _css = ",".join(_sel + x for x in (" h2", " h3", " li", " li a", "> h2"))
+    _style = '<style id="hero-section-contrast">%s{color:#F3E6C8!important}</style>' % _css
+    s = s.replace("</head>", _style + "\n</head>", 1)
+
     s = s.replace('data-fav="agency-contract"', 'data-fav="%s"' % a.slug)
     s = s.replace("arabiccontracts.com/agency-contract.html", "arabiccontracts.com/%s.html" % a.slug)
     s = s.replace("arabiccontracts.com%2Fagency-contract.html", "arabiccontracts.com%%2F%s.html" % a.slug)
