@@ -1,0 +1,28 @@
+name: t1hdr
+on:
+  push:
+    paths:
+      - .github/workflows/t1hdr.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add sections
+        run: |
+          mkdir -p /tmp/work
+          echo "H4sIAObbF2sC/21UXW/bIBR9z6/wpElAQkhbqVLnhlST2kmTJnXa+rQknYghNpMNCEjjZNp/HxDHSdfxYPNx77mHcy9XNkZbn2mH3c5hK3BZ6xXeS7OWtcAVc1UtV4Nvj49PNBgQZsuX+eVyUNSCWcHpxW2mdMVtnLDaCsZ3StOLwVrbjJtMqswFeMFhhCXxA7UjhvmK/NJSwQiMQYzlAAZDwnXRAoRQPsjCcPWmpEf7FXNCsUZAbtA8H18vk4m3uzzb044w+SHNp/CPNulYtIUwPntIP6lVnhVaeak2Ih0H5o7OVRbpqsh2T2KIWjoPUSbXmRWkYb6ooAVbbfmkCjcUdsGHC9I29XuAFTrwCLZK+wSYHyQZ0cvbgFfU2gmIbl8HVmLLmWf095+07OMn/7QVRwhB9ySqChUiXBSaCwg2fj2+Aai38q2nABz0DHzXUnFW14HxdJv7+fNsOZzB+fN0OUTTSdiZARxw0cm/ox5giPNWGoj+USkRbmnAdptVhwsTMJqR4d0RtWbNirOsyZMBGDWktHpj4CUagdlZaLyuWeki3PcTiU6QuVpS1RKh3l61l/Jc784tPxVfkv0Vfd8Yys0IkDABByip/lcxIV1649+cBDcMtgD3+5+//rx/+PTl49PDPerTJ32qH6mIVGt9qKBTJiMw2VrpRZAYSo874qQUPixJBI6Vh7IAFUFS0s8POhEiTl9S0bBfhHdihalZcWCc7tM906BJ8jan13R6ffGRBXEq39Sg1/ZoJtpwEQdNeXaXQP2Fdp2BNPwaaiNU0A8DuwLowBwhUomWy1JEHeb5zbJ3r2iyNyVOWZaqpMc8d74n06tT0cFJ6hITMApbwhXMCBipo5EFi9Q3FncvFM3ZeH8x/rAcARz2y+nlDIwiYVy9Kvjq6h2t8uzIJKb3LZuUL1hdoYGxUnkIOjkB7iYYdGU3Fo3xO4D7KsRA6fGhWYwNsz40itgT0OAvJvfogHAFAAA=" | base64 -d | gunzip > /tmp/work/runner.py
+          echo "H4sIAObbF2sC/6uuBQBDv6ajAgAAAA==" | base64 -d | gunzip > /tmp/work/content.json
+          python3 /tmp/work/runner.py . /tmp/work/content.json
+      - name: Commit
+        run: |
+          rm -f .github/workflows/t1hdr.yml .github/workflows/t1lic1.yml .github/workflows/t1p1.yml .github/workflows/t1p2.yml .github/workflows/t1p3.yml .github/workflows/t1r2.yml .github/workflows/t1r1.yml .github/workflows/t1stub.yml .github/workflows/t1cc.yml .github/workflows/t1cc2.yml .github/workflows/t1cc3.yml .github/workflows/t1lic3.yml
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && echo "nothing to commit" && exit 0
+          git commit -m "task1: remove template names from every docx header"
+          git push
