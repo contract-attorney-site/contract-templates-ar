@@ -497,5 +497,20 @@
   "title": "عقد خدمات إدارة مشاريع",
   "min_end_marks": 12,
   "is_agency": false
+ },
+ "tax-advisory": {
+  "title": "عقد خدمات استشارات ضريبية",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "technical-support": {
+  "title": "عقد خدمات دعم فني",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "document-archiving-services": {
+  "title": "عقد خدمات أرشفة مستندات",
+  "min_end_marks": 12,
+  "is_agency": false
  }
 }
