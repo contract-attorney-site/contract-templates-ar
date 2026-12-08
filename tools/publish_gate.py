@@ -159,6 +159,14 @@ def main():
         print("⛔ النشر متوقف: %d صفحة لم تعدّ البوابة." % len(failed), file=sys.stderr)
         return 1
     print("✅ كل الصفحات عدّت البوابة (%d)." % len(slugs))
+
+    # فحص اللينكات والصور على مستوى الموقع كله — بيتشغّل مع كل دفعة
+    links = subprocess.run([sys.executable, str(ROOT / "tools" / "site_links_check.py")],
+                           cwd=str(ROOT), capture_output=True, text=True)
+    print(links.stdout.strip())
+    if links.returncode != 0:
+        print("⛔ النشر متوقف: عيب في لينك داخلي أو صورة مكسورة.", file=sys.stderr)
+        return 1
     return 0
 
 
