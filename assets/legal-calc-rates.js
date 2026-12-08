@@ -56,5 +56,24 @@ window.LEGAL_RATES = {
       law: "http://www.alamiria.com/Sec/TashTxt?id=WAxK4jFHfTk%3D",
       gazette: "https://projects.sharkia.gov.eg/legislations/file/171"
     }
+  },
+  /* ---------------- 3) عمولة السمسرة العقارية ----------------
+     لا توجد نسبة عمولة مفروضة قانونًا: المادتان 192 و193 من قانون التجارة
+     رقم 17 لسنة 1999 (الجريدة الرسمية العدد 19 مكرر، 17 مايو 1999) تتركان
+     الأجر للاتفاق ثم العرف ثم تقدير القاضي. الرقم الوحيد الملزم هنا هو سقف
+     السداد النقدي في المادة 12 مكرر (ب) من قانون 120 لسنة 1982 المعدل
+     بالقانون 21 لسنة 2022 (الجريدة الرسمية العدد 14 مكرر (ج)، 11 أبريل 2022). */
+  brokerage: {
+    cashCap: 10000,              // جنيه: حظر الدفع النقدي فوق هذا المبلغ
+    cashCapVerified: "2026-12-09",
+    statutoryRate: null,         // لا توجد نسبة قانونية: يكتبها المستخدم من عقده
+    statutoryRateVerified: "2026-12-09",
+    source: {
+      tradeLaw192: "https://fahmqanon.com/laws/17-1999/192",
+      tradeLaw193: "https://fahmqanon.com/laws/17-1999/193",
+      tradeLaw194: "https://fahmqanon.com/laws/17-1999/194",
+      tradeLaw196: "https://fahmqanon.com/laws/17-1999/196",
+      law120Art12Bis: "https://fahmqanon.com/laws/120-1982/12-mkr-%D8%A8"
+    }
   }
 };
