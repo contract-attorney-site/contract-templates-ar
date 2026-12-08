@@ -44,12 +44,7 @@ a.thumb,a.thumb.tile,.card a,.cd a,.hero a,.hero p a,p a:not(.cta):not(.btn):not
 <p>تقديم الطلب مجاني. اكتب اسم النموذج الذي تحتاجه وما تريد أن يصلك، ونرسل لك نسخة Word جاهزة للتعديل على بريدك. لا يوجد دفع في الموقع، ولا تحتاج إلى تسجيل حساب.</p>
 <p class="warn">لا يطلب منك الموقع أي مبلغ في أي خطوة. لو وصلك طلب دفع باسم «محامي عقود» أو باسم الموقع فبلّغنا عليه من نفس الصفحة.</p>
 <div class="ad-slot" data-pos="top"></div>
-<form id="reqForm" class="f" action="https://formsubmit.co/fd52d512fba259cf6325426af3f4308b" method="POST" accept-charset="UTF-8">
-  <input type="hidden" name="_subject" value="طلب جديد من موقع محامي عقود">
-  <input type="hidden" name="_template" value="table">
-  <input type="hidden" name="_captcha" value="false">
-  <input type="hidden" name="_next" value="https://arabiccontracts.com/thanks.html">
-  <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+<form id="reqForm" class="f">
   <label>الاسم<input type="text" name="الاسم" required autocomplete="name"></label>
   <label>البريد الإلكتروني<input type="email" name="البريد" required autocomplete="email" dir="ltr" placeholder="name@example.com"></label>
   <label>واتساب للتواصل السريع (اختياري)<input type="tel" name="واتساب" dir="ltr" placeholder="+20..."></label>
@@ -65,7 +60,25 @@ a.thumb,a.thumb.tile,.card a,.cd a,.hero a,.hero p a,p a:not(.cta):not(.btn):not
   <label>اسم النموذج أو رابط الصفحة<input type="text" name="النموذج" required placeholder="مثال: عقد إيجار سكني، أو رابط الصفحة"></label>
   <label>تفاصيل الطلب<textarea name="التفاصيل" rows="5" required placeholder="اكتب ما تحتاجه بالتفصيل: البنود التي تسأل عنها، أو البيانات التي تريد أن تُدرج في النموذج"></textarea></label>
   <label class="chk"><input type="checkbox" name="موافقة الخصوصية" value="نعم" required style="width:auto;margin-top:6px"><span>أوافق على استخدام بياناتي للرد على هذا الطلب فقط، وفق <a href="/privacy/">سياسة الخصوصية</a>.</span></label>
-  <button type="submit" class="btn">أرسل الطلب</button>
+  <button type="submit" class="btn">أرسل الطلب</button><p class="wanote" style="font-size:.92rem;color:#5b6470;margin:12px 0 0">لو الواتساب مش متاح عندك، <a href="https://wa.me/201094475294">ابعت نفس البيانات على نفس الرقم</a>.</p><script id="req-wa">(function(){
+var f=document.getElementById('reqForm');if(!f)return;
+f.removeAttribute('action');f.removeAttribute('method');
+f.addEventListener('submit',function(e){
+e.preventDefault();
+if(!f.checkValidity()){if(f.reportValidity)f.reportValidity();return;}
+var v=function(n){var el=f.elements[n];return el&&el.value?String(el.value).trim():'';};
+var L=['طلب جديد من موقع محامي عقود',''];
+L.push('الاسم: '+v('الاسم'));
+L.push('البريد: '+v('البريد'));
+if(v('واتساب'))L.push('واتساب: '+v('واتساب'));
+L.push('نوع الطلب: '+v('نوع الطلب'));
+L.push('النموذج أو رابط الصفحة: '+v('النموذج'));
+L.push('');L.push('التفاصيل:');L.push(v('التفاصيل'));
+var url='https://wa.me/201094475294?text='+encodeURIComponent(L.join('\n'));
+var w=null;try{w=window.open(url,'_blank');}catch(err){}
+if(!w){window.location.href=url;return;}
+setTimeout(function(){window.location.href='thanks.html';},1400);
+});})();</script>
 </form>
 <div class="ad-slot" data-pos="mid"></div>
 <h2>ماذا يحدث بعد الإرسال؟</h2>
