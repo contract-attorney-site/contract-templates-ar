@@ -1,0 +1,2406 @@
+{
+ "generated": "auto",
+ "total": 2,
+ "items": [
+  {
+   "slug": "agency-contract",
+   "name": "عقد وكالة خاصة",
+   "count": 2
+  },
+  {
+   "slug": "affiliate",
+   "name": "affiliate",
+   "count": 0
+  },
+  {
+   "slug": "app-terms",
+   "name": "app-terms",
+   "count": 0
+  },
+  {
+   "slug": "architectural-design-contract",
+   "name": "architectural-design-contract",
+   "count": 0
+  },
+  {
+   "slug": "c62-01-finishing-contract",
+   "name": "c62-01-finishing-contract",
+   "count": 0
+  },
+  {
+   "slug": "c62-02-engineering-supervision",
+   "name": "c62-02-engineering-supervision",
+   "count": 0
+  },
+  {
+   "slug": "c62-03-interim-payment-certificate",
+   "name": "c62-03-interim-payment-certificate",
+   "count": 0
+  },
+  {
+   "slug": "c62-04-final-payment-certificate",
+   "name": "c62-04-final-payment-certificate",
+   "count": 0
+  },
+  {
+   "slug": "c62-05-preliminary-handover",
+   "name": "c62-05-preliminary-handover",
+   "count": 0
+  },
+  {
+   "slug": "c62-06-change-order",
+   "name": "c62-06-change-order",
+   "count": 0
+  },
+  {
+   "slug": "c62-07-land-share-partnership",
+   "name": "c62-07-land-share-partnership",
+   "count": 0
+  },
+  {
+   "slug": "c62-08-real-estate-development",
+   "name": "c62-08-real-estate-development",
+   "count": 0
+  },
+  {
+   "slug": "c62-09-sublease",
+   "name": "c62-09-sublease",
+   "count": 0
+  },
+  {
+   "slug": "c62-10-bid-bond-request",
+   "name": "c62-10-bid-bond-request",
+   "count": 0
+  },
+  {
+   "slug": "c62-11-bid-submission-letter",
+   "name": "c62-11-bid-submission-letter",
+   "count": 0
+  },
+  {
+   "slug": "c63-c01-food-truck-rental",
+   "name": "c63-c01-food-truck-rental",
+   "count": 0
+  },
+  {
+   "slug": "c63-c02-food-truck-sale",
+   "name": "c63-c02-food-truck-sale",
+   "count": 0
+  },
+  {
+   "slug": "c63-c03-wedding-hall-rental",
+   "name": "c63-c03-wedding-hall-rental",
+   "count": 0
+  },
+  {
+   "slug": "c63-c04-chalet-rental",
+   "name": "c63-c04-chalet-rental",
+   "count": 0
+  },
+  {
+   "slug": "c63-c05-yacht-boat-rental",
+   "name": "c63-c05-yacht-boat-rental",
+   "count": 0
+  },
+  {
+   "slug": "c63-c06-wedding-couple-photography",
+   "name": "c63-c06-wedding-couple-photography",
+   "count": 0
+  },
+  {
+   "slug": "c63-c07-event-photography",
+   "name": "c63-c07-event-photography",
+   "count": 0
+  },
+  {
+   "slug": "c63-c08-restaurant-management-operation",
+   "name": "c63-c08-restaurant-management-operation",
+   "count": 0
+  },
+  {
+   "slug": "c63-c09-design-services",
+   "name": "c63-c09-design-services",
+   "count": 0
+  },
+  {
+   "slug": "c63-c11-influencer-discount-code-commission",
+   "name": "c63-c11-influencer-discount-code-commission",
+   "count": 0
+  },
+  {
+   "slug": "c63-c13-security-systems-supply-install",
+   "name": "c63-c13-security-systems-supply-install",
+   "count": 0
+  },
+  {
+   "slug": "c63-c14-prepared-meals-supply",
+   "name": "c63-c14-prepared-meals-supply",
+   "count": 0
+  },
+  {
+   "slug": "c63-c15-real-estate-investment-partnership",
+   "name": "c63-c15-real-estate-investment-partnership",
+   "count": 0
+  },
+  {
+   "slug": "c63-c19-stable-unit-lease",
+   "name": "c63-c19-stable-unit-lease",
+   "count": 0
+  },
+  {
+   "slug": "c63-c20-supermarket-space-lease",
+   "name": "c63-c20-supermarket-space-lease",
+   "count": 0
+  },
+  {
+   "slug": "catering-contract",
+   "name": "catering-contract",
+   "count": 0
+  },
+  {
+   "slug": "cf-advance-payment-guarantee",
+   "name": "cf-advance-payment-guarantee",
+   "count": 0
+  },
+  {
+   "slug": "cf-contractor-final-release",
+   "name": "cf-contractor-final-release",
+   "count": 0
+  },
+  {
+   "slug": "cf-daily-site-report",
+   "name": "cf-daily-site-report",
+   "count": 0
+  },
+  {
+   "slug": "cf-delay-violation-deduction",
+   "name": "cf-delay-violation-deduction",
+   "count": 0
+  },
+  {
+   "slug": "cf-final-handover",
+   "name": "cf-final-handover",
+   "count": 0
+  },
+  {
+   "slug": "cf-interim-payment-certificate",
+   "name": "cf-interim-payment-certificate",
+   "count": 0
+  },
+  {
+   "slug": "cf-material-issue",
+   "name": "cf-material-issue",
+   "count": 0
+  },
+  {
+   "slug": "cf-material-receipt-site",
+   "name": "cf-material-receipt-site",
+   "count": 0
+  },
+  {
+   "slug": "cf-occupational-safety-report",
+   "name": "cf-occupational-safety-report",
+   "count": 0
+  },
+  {
+   "slug": "cf-partial-handover",
+   "name": "cf-partial-handover",
+   "count": 0
+  },
+  {
+   "slug": "cf-performance-bond",
+   "name": "cf-performance-bond",
+   "count": 0
+  },
+  {
+   "slug": "cf-quantity-survey",
+   "name": "cf-quantity-survey",
+   "count": 0
+  },
+  {
+   "slug": "cf-tender-pricing",
+   "name": "cf-tender-pricing",
+   "count": 0
+  },
+  {
+   "slug": "cf-work-permit",
+   "name": "cf-work-permit",
+   "count": 0
+  },
+  {
+   "slug": "cf-work-progress-report",
+   "name": "cf-work-progress-report",
+   "count": 0
+  },
+  {
+   "slug": "company-mgmt-contract",
+   "name": "company-mgmt-contract",
+   "count": 0
+  },
+  {
+   "slug": "content-writing-translation-contract",
+   "name": "content-writing-translation-contract",
+   "count": 0
+  },
+  {
+   "slug": "cybersecurity-contract",
+   "name": "cybersecurity-contract",
+   "count": 0
+  },
+  {
+   "slug": "digital-campaign-contract",
+   "name": "digital-campaign-contract",
+   "count": 0
+  },
+  {
+   "slug": "digital-content-licence-contract",
+   "name": "digital-content-licence-contract",
+   "count": 0
+  },
+  {
+   "slug": "f72-w21-business-trip-request",
+   "name": "f72-w21-business-trip-request",
+   "count": 0
+  },
+  {
+   "slug": "f72-w22-overtime-request",
+   "name": "f72-w22-overtime-request",
+   "count": 0
+  },
+  {
+   "slug": "f72-w23-expense-claim",
+   "name": "f72-w23-expense-claim",
+   "count": 0
+  },
+  {
+   "slug": "f72-w24-purchase-request",
+   "name": "f72-w24-purchase-request",
+   "count": 0
+  },
+  {
+   "slug": "f72-w25-vendor-evaluation",
+   "name": "f72-w25-vendor-evaluation",
+   "count": 0
+  },
+  {
+   "slug": "f72-w26-supplier-registration",
+   "name": "f72-w26-supplier-registration",
+   "count": 0
+  },
+  {
+   "slug": "f72-w27-customer-complaint",
+   "name": "f72-w27-customer-complaint",
+   "count": 0
+  },
+  {
+   "slug": "f72-w28-onboarding-checklist",
+   "name": "f72-w28-onboarding-checklist",
+   "count": 0
+  },
+  {
+   "slug": "f72-w29-exit-interview",
+   "name": "f72-w29-exit-interview",
+   "count": 0
+  },
+  {
+   "slug": "f72-w30-training-needs",
+   "name": "f72-w30-training-needs",
+   "count": 0
+  },
+  {
+   "slug": "f72-w31-training-attendance",
+   "name": "f72-w31-training-attendance",
+   "count": 0
+  },
+  {
+   "slug": "f72-w33-job-description",
+   "name": "f72-w33-job-description",
+   "count": 0
+  },
+  {
+   "slug": "f72-w34-lateness-warning",
+   "name": "f72-w34-lateness-warning",
+   "count": 0
+  },
+  {
+   "slug": "f72-w35-early-leave-permission",
+   "name": "f72-w35-early-leave-permission",
+   "count": 0
+  },
+  {
+   "slug": "f72-w36-duties-handover",
+   "name": "f72-w36-duties-handover",
+   "count": 0
+  },
+  {
+   "slug": "f72-w37-incident-report",
+   "name": "f72-w37-incident-report",
+   "count": 0
+  },
+  {
+   "slug": "f72-w39-visitor-log",
+   "name": "f72-w39-visitor-log",
+   "count": 0
+  },
+  {
+   "slug": "f72-w40-vehicle-log",
+   "name": "f72-w40-vehicle-log",
+   "count": 0
+  },
+  {
+   "slug": "f72-w41-petty-cash",
+   "name": "f72-w41-petty-cash",
+   "count": 0
+  },
+  {
+   "slug": "f72-w42-bank-transfer-request",
+   "name": "f72-w42-bank-transfer-request",
+   "count": 0
+  },
+  {
+   "slug": "f72-w43-apology-letter",
+   "name": "f72-w43-apology-letter",
+   "count": 0
+  },
+  {
+   "slug": "f72-w44-thank-letter",
+   "name": "f72-w44-thank-letter",
+   "count": 0
+  },
+  {
+   "slug": "f72-w45-refund-request",
+   "name": "f72-w45-refund-request",
+   "count": 0
+  },
+  {
+   "slug": "f72-w46-order-cancellation",
+   "name": "f72-w46-order-cancellation",
+   "count": 0
+  },
+  {
+   "slug": "f72-w49-price-list",
+   "name": "f72-w49-price-list",
+   "count": 0
+  },
+  {
+   "slug": "freelance-contract",
+   "name": "freelance-contract",
+   "count": 0
+  },
+  {
+   "slug": "graphic-design-contract",
+   "name": "graphic-design-contract",
+   "count": 0
+  },
+  {
+   "slug": "hvac-maintenance-contract",
+   "name": "hvac-maintenance-contract",
+   "count": 0
+  },
+  {
+   "slug": "institution-mgmt-contract",
+   "name": "institution-mgmt-contract",
+   "count": 0
+  },
+  {
+   "slug": "interior-design-contract",
+   "name": "interior-design-contract",
+   "count": 0
+  },
+  {
+   "slug": "landscaping-irrigation-contract",
+   "name": "landscaping-irrigation-contract",
+   "count": 0
+  },
+  {
+   "slug": "loi",
+   "name": "loi",
+   "count": 0
+  },
+  {
+   "slug": "mou-agreement",
+   "name": "mou-agreement",
+   "count": 0
+  },
+  {
+   "slug": "pest-control-disinfection-contract",
+   "name": "pest-control-disinfection-contract",
+   "count": 0
+  },
+  {
+   "slug": "photography-video-contract",
+   "name": "photography-video-contract",
+   "count": 0
+  },
+  {
+   "slug": "qard-hasan-contract",
+   "name": "qard-hasan-contract",
+   "count": 0
+  },
+  {
+   "slug": "signage-supply-install-contract",
+   "name": "signage-supply-install-contract",
+   "count": 0
+  },
+  {
+   "slug": "sla-agreement",
+   "name": "sla-agreement",
+   "count": 0
+  },
+  {
+   "slug": "sponsorship-contract",
+   "name": "sponsorship-contract",
+   "count": 0
+  },
+  {
+   "slug": "staff-transport-contract",
+   "name": "staff-transport-contract",
+   "count": 0
+  },
+  {
+   "slug": "store-mgmt-contract",
+   "name": "store-mgmt-contract",
+   "count": 0
+  },
+  {
+   "slug": "travel-agency-contract",
+   "name": "travel-agency-contract",
+   "count": 0
+  },
+  {
+   "slug": "purchase-order",
+   "name": "أمر شراء",
+   "count": 0
+  },
+  {
+   "slug": "tenant-vacate-notice",
+   "name": "إخطار إخلاء وحدة عقارية",
+   "count": 0
+  },
+  {
+   "slug": "service-charge-notice",
+   "name": "إخطار باحتساب رسوم الخدمات",
+   "count": 0
+  },
+  {
+   "slug": "work-abandonment-notice",
+   "name": "إخطار بالانقطاع عن العمل",
+   "count": 0
+  },
+  {
+   "slug": "deposit-deduction-notice",
+   "name": "إخطار بخصم من مبلغ التأمين",
+   "count": 0
+  },
+  {
+   "slug": "entry-notice",
+   "name": "إخطار بدخول الوحدة للصيانة",
+   "count": 0
+  },
+  {
+   "slug": "habitability-defect-notice",
+   "name": "إخطار بعيب يمس صلاحية الوحدة للسكن",
+   "count": 0
+  },
+  {
+   "slug": "move-in-notice",
+   "name": "إخطار بموعد الانتقال للسكن",
+   "count": 0
+  },
+  {
+   "slug": "violation-notice",
+   "name": "إخطار بوقوع مخالفة",
+   "count": 0
+  },
+  {
+   "slug": "lateness-notice",
+   "name": "إخطار تأخير",
+   "count": 0
+  },
+  {
+   "slug": "clearance-certificate",
+   "name": "إخلاء طرف وبراءة ذمة",
+   "count": 0
+  },
+  {
+   "slug": "work-exit-permit",
+   "name": "إذن خروج أثناء العمل",
+   "count": 0
+  },
+  {
+   "slug": "contract-termination-notice",
+   "name": "إشعار إنهاء عقد العمل",
+   "count": 0
+  },
+  {
+   "slug": "agency-termination-notice",
+   "name": "إشعار إنهاء وكالة",
+   "count": 0
+  },
+  {
+   "slug": "suspension-notice",
+   "name": "إشعار إيقاف مؤقت عن العمل",
+   "count": 0
+  },
+  {
+   "slug": "partnership-withdrawal-notice",
+   "name": "إشعار انسحاب شريك",
+   "count": 0
+  },
+  {
+   "slug": "defect-liability-notice",
+   "name": "إشعار بعيب في الأعمال خلال فترة الضمان",
+   "count": 0
+  },
+  {
+   "slug": "work-suspension-notice-form",
+   "name": "إشعار تعليق أعمال بالموقع",
+   "count": 0
+  },
+  {
+   "slug": "service-suspension-notice",
+   "name": "إشعار تعليق خدمة",
+   "count": 0
+  },
+  {
+   "slug": "invoice-credit-note",
+   "name": "إشعار خصم أو مرتجع فاتورة",
+   "count": 0
+  },
+  {
+   "slug": "school-behavior-notice",
+   "name": "إشعار سلوك لولي الأمر",
+   "count": 0
+  },
+  {
+   "slug": "payment-demand-notice",
+   "name": "إشعار مطالبة بسداد",
+   "count": 0
+  },
+  {
+   "slug": "partnership-dispute-notice",
+   "name": "إشعار نزاع بين شركاء",
+   "count": 0
+  },
+  {
+   "slug": "vacancy-announcement",
+   "name": "إعلان وظيفة",
+   "count": 0
+  },
+  {
+   "slug": "statement-of-facts-form",
+   "name": "إفادة بشأن واقعة",
+   "count": 0
+  },
+  {
+   "slug": "employee-written-statement",
+   "name": "إفادة موظف عن واقعة",
+   "count": 0
+  },
+  {
+   "slug": "safety-tools-receipt",
+   "name": "إقرار استلام أدوات سلامة",
+   "count": 0
+  },
+  {
+   "slug": "asset-receipt-acknowledgment",
+   "name": "إقرار استلام أصول ومعدات",
+   "count": 0
+  },
+  {
+   "slug": "job-description-acknowledgment",
+   "name": "إقرار استلام الوصف الوظيفي",
+   "count": 0
+  },
+  {
+   "slug": "salary-receipt-acknowledgment",
+   "name": "إقرار استلام راتب",
+   "count": 0
+  },
+  {
+   "slug": "policy-receipt-acknowledgment",
+   "name": "إقرار استلام سياسة داخلية",
+   "count": 0
+  },
+  {
+   "slug": "custody-receipt",
+   "name": "إقرار استلام عهدة",
+   "count": 0
+  },
+  {
+   "slug": "work-rules-acknowledgment",
+   "name": "إقرار استلام لائحة تنظيم العمل",
+   "count": 0
+  },
+  {
+   "slug": "subcontractor-compliance-declaration",
+   "name": "إقرار التزام متعاقد من الباطن",
+   "count": 0
+  },
+  {
+   "slug": "confidentiality-acknowledgment",
+   "name": "إقرار المحافظة على السرية",
+   "count": 0
+  },
+  {
+   "slug": "agency-price-list-acknowledgment",
+   "name": "إقرار الوكيل بقائمة الأسعار",
+   "count": 0
+  },
+  {
+   "slug": "data-accuracy-acknowledgment",
+   "name": "إقرار بصحة البيانات والمستندات",
+   "count": 0
+  },
+  {
+   "slug": "attendance-declaration",
+   "name": "إقرار حضور وانصراف",
+   "count": 0
+  },
+  {
+   "slug": "tender-confidentiality-acknowledgment",
+   "name": "إقرار سرية مناقصات",
+   "count": 0
+  },
+  {
+   "slug": "internet-fair-use-acknowledgment",
+   "name": "إقرار سياسة الاستخدام العادل للإنترنت",
+   "count": 0
+  },
+  {
+   "slug": "non-compete-declaration",
+   "name": "إقرار عدم المنافسة وعدم تعارض المصالح",
+   "count": 0
+  },
+  {
+   "slug": "equipment-loss-damage-declaration",
+   "name": "إقرار فقدان أو تلف عهدة",
+   "count": 0
+  },
+  {
+   "slug": "lost-documents-declaration",
+   "name": "إقرار فقدان مستند",
+   "count": 0
+  },
+  {
+   "slug": "offer-acceptance",
+   "name": "إقرار قبول عرض العمل",
+   "count": 0
+  },
+  {
+   "slug": "return-to-work-declaration",
+   "name": "إقرار مباشرة العمل بعد الإجازة",
+   "count": 0
+  },
+  {
+   "slug": "medical-procedure-consent",
+   "name": "إقرار موافقة على إجراء طبي",
+   "count": 0
+  },
+  {
+   "slug": "parent-behavior-acknowledgment",
+   "name": "إقرار ولي أمر بالسلوك",
+   "count": 0
+  },
+  {
+   "slug": "verbal-warning-record",
+   "name": "إنذار شفهي موثق",
+   "count": 0
+  },
+  {
+   "slug": "written-warning",
+   "name": "إنذار كتابي (لفت نظر)",
+   "count": 0
+  },
+  {
+   "slug": "payment-receipt",
+   "name": "إيصال استلام مبلغ",
+   "count": 0
+  },
+  {
+   "slug": "saas-subscription-agreement",
+   "name": "اتفاقية اشتراك برمجي سحابي",
+   "count": 0
+  },
+  {
+   "slug": "nda-mutual",
+   "name": "اتفاقية عدم إفصاح وسرية متبادلة",
+   "count": 0
+  },
+  {
+   "slug": "penalty-appeal",
+   "name": "استئناف قرار جزاء",
+   "count": 0
+  },
+  {
+   "slug": "customer-satisfaction-survey-form",
+   "name": "استبيان رضا العملاء",
+   "count": 0
+  },
+  {
+   "slug": "exit-interview-survey",
+   "name": "استبيان مقابلة الخروج",
+   "count": 0
+  },
+  {
+   "slug": "investigation-summon",
+   "name": "استدعاء موظف للتحقيق",
+   "count": 0
+  },
+  {
+   "slug": "job-application-form",
+   "name": "استمارة طلب توظيف",
+   "count": 0
+  },
+  {
+   "slug": "rent-increase-objection",
+   "name": "اعتراض على زيادة القيمة الإيجارية",
+   "count": 0
+  },
+  {
+   "slug": "hiring-approval",
+   "name": "اعتماد تعيين موظف",
+   "count": 0
+  },
+  {
+   "slug": "service-invoice-verification-form",
+   "name": "اعتماد فاتورة خدمة",
+   "count": 0
+  },
+  {
+   "slug": "candidate-qualification-verification",
+   "name": "التحقق من مؤهلات المرشح ومستنداته",
+   "count": 0
+  },
+  {
+   "slug": "reference-check-form",
+   "name": "التحقق من مراجع المرشح",
+   "count": 0
+  },
+  {
+   "slug": "job-description-card",
+   "name": "بطاقة وصف وظيفي",
+   "count": 0
+  },
+  {
+   "slug": "work-accident-report",
+   "name": "بلاغ حادث عمل",
+   "count": 0
+  },
+  {
+   "slug": "fault-report",
+   "name": "بلاغ عطل",
+   "count": 0
+  },
+  {
+   "slug": "delivery-schedule-confirmation",
+   "name": "تأكيد جدول توريد",
+   "count": 0
+  },
+  {
+   "slug": "appointment-confirmation-form",
+   "name": "تأكيد موعد",
+   "count": 0
+  },
+  {
+   "slug": "absence-justification",
+   "name": "تبرير غياب",
+   "count": 0
+  },
+  {
+   "slug": "employee-goals-form",
+   "name": "تحديد أهداف الموظف",
+   "count": 0
+  },
+  {
+   "slug": "agency-territory-assignment-form",
+   "name": "تحديد النطاق الإقليمي للوكيل",
+   "count": 0
+  },
+  {
+   "slug": "training-nomination",
+   "name": "ترشيح للتدريب",
+   "count": 0
+  },
+  {
+   "slug": "overtime-registration",
+   "name": "تسجيل ساعات العمل الإضافي",
+   "count": 0
+  },
+  {
+   "slug": "handover-form",
+   "name": "تسليم المهام عند انتهاء الخدمة",
+   "count": 0
+  },
+  {
+   "slug": "agency-customer-handover-form",
+   "name": "تسليم عملاء عند انتهاء الوكالة",
+   "count": 0
+  },
+  {
+   "slug": "leave-encashment-settlement",
+   "name": "تسوية رصيد الإجازات عند انتهاء الخدمة",
+   "count": 0
+  },
+  {
+   "slug": "salary-difference-settlement",
+   "name": "تسوية فروق راتب",
+   "count": 0
+  },
+  {
+   "slug": "supplier-site-access-permit",
+   "name": "تصريح دخول مورد إلى الموقع",
+   "count": 0
+  },
+  {
+   "slug": "training-retention-undertaking",
+   "name": "تعهد بالبقاء بعد التدريب",
+   "count": 0
+  },
+  {
+   "slug": "written-undertaking",
+   "name": "تعهد كتابي",
+   "count": 0
+  },
+  {
+   "slug": "salary-delegation-authorization",
+   "name": "تفويض باستلام الراتب",
+   "count": 0
+  },
+  {
+   "slug": "partnership-bank-signatory-form",
+   "name": "تفويض توقيع بنكي للشركاء",
+   "count": 0
+  },
+  {
+   "slug": "monthly-performance-report",
+   "name": "تقرير أداء شهري",
+   "count": 0
+  },
+  {
+   "slug": "customer-visit-report",
+   "name": "تقرير زيارة عميل",
+   "count": 0
+  },
+  {
+   "slug": "student-absence-report",
+   "name": "تقرير غياب طالب",
+   "count": 0
+  },
+  {
+   "slug": "agency-stock-report",
+   "name": "تقرير مخزون الوكيل",
+   "count": 0
+  },
+  {
+   "slug": "service-level-report-form",
+   "name": "تقرير مستوى الخدمة",
+   "count": 0
+  },
+  {
+   "slug": "inspection-report",
+   "name": "تقرير معاينة",
+   "count": 0
+  },
+  {
+   "slug": "training-impact-evaluation",
+   "name": "تقييم أثر التدريب",
+   "count": 0
+  },
+  {
+   "slug": "performance-appraisal",
+   "name": "تقييم الأداء السنوي",
+   "count": 0
+  },
+  {
+   "slug": "feedback-360-form",
+   "name": "تقييم الأداء بزاوية ٣٦٠ درجة",
+   "count": 0
+  },
+  {
+   "slug": "trainer-evaluation",
+   "name": "تقييم المدرب والبرنامج التدريبي",
+   "count": 0
+  },
+  {
+   "slug": "interview-evaluation",
+   "name": "تقييم المقابلة الشخصية",
+   "count": 0
+  },
+  {
+   "slug": "probation-evaluation",
+   "name": "تقييم فترة التجربة",
+   "count": 0
+  },
+  {
+   "slug": "risk-assessment",
+   "name": "تقييم مخاطر",
+   "count": 0
+  },
+  {
+   "slug": "task-assignment",
+   "name": "تكليف بمهمة عمل",
+   "count": 0
+  },
+  {
+   "slug": "partnership-profit-distribution-form",
+   "name": "توزيع أرباح الشركاء",
+   "count": 0
+  },
+  {
+   "slug": "partner-duties-assignment-form",
+   "name": "توزيع مهام الشركاء",
+   "count": 0
+  },
+  {
+   "slug": "promotion-recommendation",
+   "name": "توصية المدير المباشر بالترقية",
+   "count": 0
+  },
+  {
+   "slug": "partnership-capital-contribution-schedule",
+   "name": "جدول مساهمات الشركاء",
+   "count": 0
+  },
+  {
+   "slug": "custody-inventory-sheet",
+   "name": "جرد عهدة",
+   "count": 0
+  },
+  {
+   "slug": "final-warning-letter",
+   "name": "خطاب إنذار نهائي",
+   "count": 0
+  },
+  {
+   "slug": "employment-reference-letter",
+   "name": "خطاب تزكية موظف",
+   "count": 0
+  },
+  {
+   "slug": "salary-certificate",
+   "name": "خطاب تعريف بالراتب",
+   "count": 0
+  },
+  {
+   "slug": "authorization-letter",
+   "name": "خطاب تفويض",
+   "count": 0
+  },
+  {
+   "slug": "job-offer-letter",
+   "name": "خطاب عرض وظيفي",
+   "count": 0
+  },
+  {
+   "slug": "performance-improvement-plan",
+   "name": "خطة تحسين الأداء",
+   "count": 0
+  },
+  {
+   "slug": "development-plan",
+   "name": "خطة تطوير الموظف",
+   "count": 0
+  },
+  {
+   "slug": "leave-balance-register",
+   "name": "سجل أرصدة الإجازات",
+   "count": 0
+  },
+  {
+   "slug": "service-call-log",
+   "name": "سجل بلاغات الخدمة",
+   "count": 0
+  },
+  {
+   "slug": "new-hire-induction-record",
+   "name": "سجل تعريف الموظف الجديد",
+   "count": 0
+  },
+  {
+   "slug": "clinic-visit-log",
+   "name": "سجل زيارات العيادة",
+   "count": 0
+  },
+  {
+   "slug": "action-items-tracking-sheet",
+   "name": "سجل متابعة تنفيذ القرارات",
+   "count": 0
+  },
+  {
+   "slug": "training-completion-certificate-form",
+   "name": "شهادة إتمام تدريب",
+   "count": 0
+  },
+  {
+   "slug": "training-attendance-certificate",
+   "name": "شهادة حضور دورة تدريبية",
+   "count": 0
+  },
+  {
+   "slug": "experience-certificate",
+   "name": "شهادة خبرة للموظف",
+   "count": 0
+  },
+  {
+   "slug": "document-archiving-request",
+   "name": "طلب أرشفة مستندات",
+   "count": 0
+  },
+  {
+   "slug": "document-destruction-request",
+   "name": "طلب إتلاف مستندات",
+   "count": 0
+  },
+  {
+   "slug": "occupancy-certificate-request",
+   "name": "طلب إثبات إشغال الوحدة",
+   "count": 0
+  },
+  {
+   "slug": "paternity-leave-request",
+   "name": "طلب إجازة أبوة",
+   "count": 0
+  },
+  {
+   "slug": "maternity-leave-request",
+   "name": "طلب إجازة أمومة",
+   "count": 0
+  },
+  {
+   "slug": "emergency-leave-request",
+   "name": "طلب إجازة اضطرارية",
+   "count": 0
+  },
+  {
+   "slug": "compensatory-leave-request",
+   "name": "طلب إجازة تعويضية",
+   "count": 0
+  },
+  {
+   "slug": "hajj-leave-request",
+   "name": "طلب إجازة حج",
+   "count": 0
+  },
+  {
+   "slug": "unpaid-leave-request",
+   "name": "طلب إجازة دون أجر",
+   "count": 0
+  },
+  {
+   "slug": "annual-leave-request",
+   "name": "طلب إجازة سنوية",
+   "count": 0
+  },
+  {
+   "slug": "exam-leave-request",
+   "name": "طلب إجازة لأداء امتحان",
+   "count": 0
+  },
+  {
+   "slug": "sick-leave-request",
+   "name": "طلب إجازة مرضية",
+   "count": 0
+  },
+  {
+   "slug": "occasion-leave-request",
+   "name": "طلب إجازة مناسبات",
+   "count": 0
+  },
+  {
+   "slug": "renovation-permit-request",
+   "name": "طلب إذن أعمال تعديل في الوحدة",
+   "count": 0
+  },
+  {
+   "slug": "credit-note-request",
+   "name": "طلب إصدار إشعار دائن",
+   "count": 0
+  },
+  {
+   "slug": "debit-note-request",
+   "name": "طلب إصدار إشعار مدين",
+   "count": 0
+  },
+  {
+   "slug": "balance-confirmation-request",
+   "name": "طلب إصدار إقرار رصيد",
+   "count": 0
+  },
+  {
+   "slug": "id-card-request",
+   "name": "طلب إصدار بطاقة تعريف",
+   "count": 0
+  },
+  {
+   "slug": "circular-request",
+   "name": "طلب إصدار تعميم داخلي",
+   "count": 0
+  },
+  {
+   "slug": "bank-guarantee-request",
+   "name": "طلب إصدار خطاب ضمان",
+   "count": 0
+  },
+  {
+   "slug": "external-letter-request",
+   "name": "طلب إصدار خطاب لجهة خارجية",
+   "count": 0
+  },
+  {
+   "slug": "cheque-request",
+   "name": "طلب إصدار شيك",
+   "count": 0
+  },
+  {
+   "slug": "invoice-request",
+   "name": "طلب إصدار فاتورة",
+   "count": 0
+  },
+  {
+   "slug": "equipment-repair-request",
+   "name": "طلب إصلاح جهاز مكتبي",
+   "count": 0
+  },
+  {
+   "slug": "budget-line-creation-request",
+   "name": "طلب إضافة بند ميزانية",
+   "count": 0
+  },
+  {
+   "slug": "occupant-addition-request",
+   "name": "طلب إضافة ساكن إلى وحدة",
+   "count": 0
+  },
+  {
+   "slug": "supplier-registration-request",
+   "name": "طلب إضافة مورد",
+   "count": 0
+  },
+  {
+   "slug": "newborn-insurance-addition-request",
+   "name": "طلب إضافة مولود إلى التأمين الصحي",
+   "count": 0
+  },
+  {
+   "slug": "job-reclassification-request",
+   "name": "طلب إعادة تصنيف وظيفي",
+   "count": 0
+  },
+  {
+   "slug": "penalty-waiver-request",
+   "name": "طلب إعفاء من غرامة تأخير",
+   "count": 0
+  },
+  {
+   "slug": "custody-closure-request",
+   "name": "طلب إغلاق عهدة",
+   "count": 0
+  },
+  {
+   "slug": "guarantee-release-request",
+   "name": "طلب إفراج ضمان",
+   "count": 0
+  },
+  {
+   "slug": "budget-closure-request",
+   "name": "طلب إقفال ميزانية",
+   "count": 0
+  },
+  {
+   "slug": "purchase-order-cancellation-request",
+   "name": "طلب إلغاء أمر شراء",
+   "count": 0
+  },
+  {
+   "slug": "leave-cancellation-request",
+   "name": "طلب إلغاء إجازة معتمدة",
+   "count": 0
+  },
+  {
+   "slug": "access-revocation-request",
+   "name": "طلب إلغاء صلاحية دخول",
+   "count": 0
+  },
+  {
+   "slug": "leave-permission-request",
+   "name": "طلب استئذان",
+   "count": 0
+  },
+  {
+   "slug": "material-substitution-request",
+   "name": "طلب استبدال مادة بمواصفات معتمدة",
+   "count": 0
+  },
+  {
+   "slug": "asset-disposal-request",
+   "name": "طلب استبعاد أصل",
+   "count": 0
+  },
+  {
+   "slug": "new-position-request",
+   "name": "طلب استحداث وظيفة جديدة",
+   "count": 0
+  },
+  {
+   "slug": "tax-refund-request",
+   "name": "طلب استرداد ضريبة",
+   "count": 0
+  },
+  {
+   "slug": "refund-request",
+   "name": "طلب استرداد مبلغ",
+   "count": 0
+  },
+  {
+   "slug": "security-deposit-refund-request",
+   "name": "طلب استرداد مبلغ تأمين",
+   "count": 0
+  },
+  {
+   "slug": "resignation-request",
+   "name": "طلب استقالة",
+   "count": 0
+  },
+  {
+   "slug": "delegation-visit-request",
+   "name": "طلب استقبال وفد زائر",
+   "count": 0
+  },
+  {
+   "slug": "salary-deduction-request",
+   "name": "طلب استقطاع من الراتب",
+   "count": 0
+  },
+  {
+   "slug": "mail-receipt-log",
+   "name": "طلب استلام بريد وطرود",
+   "count": 0
+  },
+  {
+   "slug": "discount-approval-request",
+   "name": "طلب اعتماد خصم على فاتورة",
+   "count": 0
+  },
+  {
+   "slug": "agency-marketing-approval-request",
+   "name": "طلب اعتماد مادة تسويقية للوكيل",
+   "count": 0
+  },
+  {
+   "slug": "unbudgeted-expense-request",
+   "name": "طلب اعتماد مصروف خارج الميزانية",
+   "count": 0
+  },
+  {
+   "slug": "travel-allowance-request",
+   "name": "طلب بدل سفر ومهمة",
+   "count": 0
+  },
+  {
+   "slug": "housing-allowance-request",
+   "name": "طلب بدل سكن",
+   "count": 0
+  },
+  {
+   "slug": "property-status-statement-request",
+   "name": "طلب بيان حالة وحدة عقارية",
+   "count": 0
+  },
+  {
+   "slug": "rent-deferral-request",
+   "name": "طلب تأجيل دفعة إيجار",
+   "count": 0
+  },
+  {
+   "slug": "shift-swap-request",
+   "name": "طلب تبديل وردية عمل",
+   "count": 0
+  },
+  {
+   "slug": "insurance-renewal-request",
+   "name": "طلب تجديد تأمين",
+   "count": 0
+  },
+  {
+   "slug": "license-renewal-request",
+   "name": "طلب تجديد رخصة أو تصريح",
+   "count": 0
+  },
+  {
+   "slug": "custody-replenishment-request",
+   "name": "طلب تجديد عهدة",
+   "count": 0
+  },
+  {
+   "slug": "office-setup-request",
+   "name": "طلب تجهيز مكتب جديد",
+   "count": 0
+  },
+  {
+   "slug": "salary-bank-update-request",
+   "name": "طلب تحديث الحساب البنكي للراتب",
+   "count": 0
+  },
+  {
+   "slug": "bank-details-update-request",
+   "name": "طلب تحديث بيانات الحساب البنكي",
+   "count": 0
+  },
+  {
+   "slug": "supplier-data-update-request",
+   "name": "طلب تحديث بيانات مورد",
+   "count": 0
+  },
+  {
+   "slug": "policy-update-request",
+   "name": "طلب تحديث سياسة داخلية",
+   "count": 0
+  },
+  {
+   "slug": "collection-request",
+   "name": "طلب تحصيل مستحقات من عميل",
+   "count": 0
+  },
+  {
+   "slug": "asset-transfer-request",
+   "name": "طلب تحويل أصل بين إدارات",
+   "count": 0
+  },
+  {
+   "slug": "bank-transfer-request",
+   "name": "طلب تحويل بنكي",
+   "count": 0
+  },
+  {
+   "slug": "workspace-allocation-request",
+   "name": "طلب تخصيص مساحة عمل",
+   "count": 0
+  },
+  {
+   "slug": "parking-space-request",
+   "name": "طلب تخصيص موقف",
+   "count": 0
+  },
+  {
+   "slug": "rent-reduction-request",
+   "name": "طلب تخفيض إيجار لانقطاع منفعة",
+   "count": 0
+  },
+  {
+   "slug": "promotion-request",
+   "name": "طلب ترقية",
+   "count": 0
+  },
+  {
+   "slug": "refreshment-supply-request",
+   "name": "طلب تزويد ضيافة ومياه",
+   "count": 0
+  },
+  {
+   "slug": "stationery-request",
+   "name": "طلب تزويد قرطاسية ومستلزمات مكتبية",
+   "count": 0
+  },
+  {
+   "slug": "custody-settlement-request",
+   "name": "طلب تسوية عهدة",
+   "count": 0
+  },
+  {
+   "slug": "fx-difference-request",
+   "name": "طلب تسوية فرق عملة",
+   "count": 0
+  },
+  {
+   "slug": "audit-finding-request",
+   "name": "طلب تسوية ملاحظة مراجعة",
+   "count": 0
+  },
+  {
+   "slug": "job-title-correction-request",
+   "name": "طلب تصحيح المسمى الوظيفي",
+   "count": 0
+  },
+  {
+   "slug": "invoice-correction-request",
+   "name": "طلب تصحيح فاتورة",
+   "count": 0
+  },
+  {
+   "slug": "overtime-work-request",
+   "name": "طلب تصريح بعمل إضافي",
+   "count": 0
+  },
+  {
+   "slug": "asset-exit-permit",
+   "name": "طلب تصريح خروج أصول",
+   "count": 0
+  },
+  {
+   "slug": "visitor-permit-request",
+   "name": "طلب تصريح دخول زائر",
+   "count": 0
+  },
+  {
+   "slug": "equipment-entry-permit",
+   "name": "طلب تصريح دخول معدات",
+   "count": 0
+  },
+  {
+   "slug": "offsite-work-permit",
+   "name": "طلب تصريح عمل خارج الموقع",
+   "count": 0
+  },
+  {
+   "slug": "purchase-order-amendment-request",
+   "name": "طلب تعديل أمر شراء",
+   "count": 0
+  },
+  {
+   "slug": "salary-adjustment-request",
+   "name": "طلب تعديل الراتب",
+   "count": 0
+  },
+  {
+   "slug": "lease-data-amendment-request",
+   "name": "طلب تعديل بيانات عقد إيجار",
+   "count": 0
+  },
+  {
+   "slug": "service-scope-change-request",
+   "name": "طلب تعديل نطاق خدمة",
+   "count": 0
+  },
+  {
+   "slug": "expense-reimbursement-request",
+   "name": "طلب تعويض مصاريف",
+   "count": 0
+  },
+  {
+   "slug": "unit-use-change-request",
+   "name": "طلب تغيير استخدام الوحدة",
+   "count": 0
+  },
+  {
+   "slug": "portal-submission-request",
+   "name": "طلب تقديم على منصة حكومية",
+   "count": 0
+  },
+  {
+   "slug": "school-fee-installment-request",
+   "name": "طلب تقسيط رسوم دراسية",
+   "count": 0
+  },
+  {
+   "slug": "installment-plan-request",
+   "name": "طلب تقسيط مبلغ مستحق",
+   "count": 0
+  },
+  {
+   "slug": "rent-installment-request",
+   "name": "طلب تقسيط مستحقات إيجار",
+   "count": 0
+  },
+  {
+   "slug": "leave-extension-request",
+   "name": "طلب تمديد إجازة أو تعديلها",
+   "count": 0
+  },
+  {
+   "slug": "lease-assignment-request",
+   "name": "طلب تنازل عن عقد إيجار",
+   "count": 0
+  },
+  {
+   "slug": "government-liaison-request",
+   "name": "طلب تنسيق مع جهة حكومية",
+   "count": 0
+  },
+  {
+   "slug": "cash-deposit-request",
+   "name": "طلب توريد نقدية للبنك",
+   "count": 0
+  },
+  {
+   "slug": "travel-booking-request",
+   "name": "طلب حجز تذاكر وإقامة",
+   "count": 0
+  },
+  {
+   "slug": "budget-encumbrance-request",
+   "name": "طلب حجز مبلغ من الميزانية",
+   "count": 0
+  },
+  {
+   "slug": "vehicle-booking-request",
+   "name": "طلب حجز مركبة",
+   "count": 0
+  },
+  {
+   "slug": "down-payment-request",
+   "name": "طلب دفعة مقدمة",
+   "count": 0
+  },
+  {
+   "slug": "flexible-hours-request",
+   "name": "طلب دوام مرن",
+   "count": 0
+  },
+  {
+   "slug": "loan-installment-request",
+   "name": "طلب سداد أقساط تمويل",
+   "count": 0
+  },
+  {
+   "slug": "government-fee-request",
+   "name": "طلب سداد رسوم حكومية",
+   "count": 0
+  },
+  {
+   "slug": "fine-payment-request",
+   "name": "طلب سداد غرامة أو مخالفة",
+   "count": 0
+  },
+  {
+   "slug": "payment-request",
+   "name": "طلب سداد مستحقات مورد",
+   "count": 0
+  },
+  {
+   "slug": "freight-charges-request",
+   "name": "طلب سداد مصاريف شحن ونقل",
+   "count": 0
+  },
+  {
+   "slug": "advance-payment-request",
+   "name": "طلب سلفة",
+   "count": 0
+  },
+  {
+   "slug": "purchase-request",
+   "name": "طلب شراء",
+   "count": 0
+  },
+  {
+   "slug": "capital-asset-purchase-request",
+   "name": "طلب شراء أصل ثابت",
+   "count": 0
+  },
+  {
+   "slug": "service-completion-certificate-request",
+   "name": "طلب شهادة إتمام خدمة",
+   "count": 0
+  },
+  {
+   "slug": "experience-certificate-request",
+   "name": "طلب شهادة خبرة",
+   "count": 0
+  },
+  {
+   "slug": "rent-payment-request",
+   "name": "طلب صرف إيجار",
+   "count": 0
+  },
+  {
+   "slug": "payroll-disbursement-request",
+   "name": "طلب صرف رواتب ومستحقات",
+   "count": 0
+  },
+  {
+   "slug": "uniform-request",
+   "name": "طلب صرف زي عمل",
+   "count": 0
+  },
+  {
+   "slug": "commission-payment-request",
+   "name": "طلب صرف عمولة",
+   "count": 0
+  },
+  {
+   "slug": "progress-payment-request",
+   "name": "طلب صرف مستخلص",
+   "count": 0
+  },
+  {
+   "slug": "performance-bonus-request",
+   "name": "طلب صرف مكافأة أداء",
+   "count": 0
+  },
+  {
+   "slug": "cash-disbursement-request",
+   "name": "طلب صرف نقدي",
+   "count": 0
+  },
+  {
+   "slug": "system-access-request",
+   "name": "طلب صلاحية دخول نظام",
+   "count": 0
+  },
+  {
+   "slug": "maintenance-request",
+   "name": "طلب صيانة",
+   "count": 0
+  },
+  {
+   "slug": "unit-maintenance-request",
+   "name": "طلب صيانة وحدة عقارية",
+   "count": 0
+  },
+  {
+   "slug": "request-for-quotation",
+   "name": "طلب عرض سعر",
+   "count": 0
+  },
+  {
+   "slug": "remote-work-request",
+   "name": "طلب عمل عن بعد",
+   "count": 0
+  },
+  {
+   "slug": "custody-request",
+   "name": "طلب عهدة نقدية",
+   "count": 0
+  },
+  {
+   "slug": "financial-authorization-request",
+   "name": "طلب فتح اعتماد مالي",
+   "count": 0
+  },
+  {
+   "slug": "material-inspection-request",
+   "name": "طلب فحص مواد وردت للموقع",
+   "count": 0
+  },
+  {
+   "slug": "rent-clearance-request",
+   "name": "طلب مخالصة إيجار",
+   "count": 0
+  },
+  {
+   "slug": "corporate-card-expense-approval",
+   "name": "طلب مصادقة على مصروف بطاقة الشركة",
+   "count": 0
+  },
+  {
+   "slug": "insurance-claim-request",
+   "name": "طلب مطالبة تأمين",
+   "count": 0
+  },
+  {
+   "slug": "property-viewing-request",
+   "name": "طلب معاينة وحدة عقارية",
+   "count": 0
+  },
+  {
+   "slug": "bonus-request",
+   "name": "طلب مكافأة أو حافز",
+   "count": 0
+  },
+  {
+   "slug": "data-backup-request",
+   "name": "طلب نسخ احتياطي للبيانات",
+   "count": 0
+  },
+  {
+   "slug": "contract-copy-request",
+   "name": "طلب نسخة من عقد العمل",
+   "count": 0
+  },
+  {
+   "slug": "furniture-move-request",
+   "name": "طلب نقل أثاث ومعدات",
+   "count": 0
+  },
+  {
+   "slug": "budget-line-transfer-request",
+   "name": "طلب نقل بند مصروف",
+   "count": 0
+  },
+  {
+   "slug": "ownership-transfer-request",
+   "name": "طلب نقل ملكية وحدة عقارية",
+   "count": 0
+  },
+  {
+   "slug": "employee-transfer-request",
+   "name": "طلب نقل موظف",
+   "count": 0
+  },
+  {
+   "slug": "quotation",
+   "name": "عرض سعر",
+   "count": 0
+  },
+  {
+   "slug": "legal-fees-contract",
+   "name": "عقد أتعاب محاماة",
+   "count": 0
+  },
+  {
+   "slug": "property-management-contract",
+   "name": "عقد إدارة أملاك",
+   "count": 0
+  },
+  {
+   "slug": "social-media-management",
+   "name": "عقد إدارة حسابات التواصل الاجتماعي",
+   "count": 0
+  },
+  {
+   "slug": "commercial-complex-management-contract",
+   "name": "عقد إدارة مجمع تجاري",
+   "count": 0
+  },
+  {
+   "slug": "residential-compound-management-contract",
+   "name": "عقد إدارة مجمع سكني",
+   "count": 0
+  },
+  {
+   "slug": "mep-supervision-contract",
+   "name": "عقد إشراف على أعمال كهرباء وميكانيكا",
+   "count": 0
+  },
+  {
+   "slug": "construction-supervision-contract",
+   "name": "عقد إشراف على التنفيذ",
+   "count": 0
+  },
+  {
+   "slug": "renovation-supervision-contract",
+   "name": "عقد إشراف على ترميم",
+   "count": 0
+  },
+  {
+   "slug": "land-lease",
+   "name": "عقد إيجار أراضي",
+   "count": 0
+  },
+  {
+   "slug": "commercial-lease",
+   "name": "عقد إيجار تجاري",
+   "count": 0
+  },
+  {
+   "slug": "residential-lease",
+   "name": "عقد إيجار سكني",
+   "count": 0
+  },
+  {
+   "slug": "furnished-property-lease",
+   "name": "عقد إيجار عقار مفروش",
+   "count": 0
+  },
+  {
+   "slug": "sublease-contract",
+   "name": "عقد إيجار من الباطن",
+   "count": 0
+  },
+  {
+   "slug": "equipment-rental-contract",
+   "name": "عقد استئجار معدات",
+   "count": 0
+  },
+  {
+   "slug": "usufruct-investment-contract",
+   "name": "عقد استثمار عقاري (منافع)",
+   "count": 0
+  },
+  {
+   "slug": "consulting-agreement",
+   "name": "عقد استشارات",
+   "count": 0
+  },
+  {
+   "slug": "property-valuation-contract",
+   "name": "عقد استشارات تقييم عقاري",
+   "count": 0
+  },
+  {
+   "slug": "engineering-consultancy-contract",
+   "name": "عقد استشارات هندسية",
+   "count": 0
+  },
+  {
+   "slug": "hosting-maintenance-contract",
+   "name": "عقد استضافة وصيانة موقع",
+   "count": 0
+  },
+  {
+   "slug": "roof-utilization-contract",
+   "name": "عقد استغلال سطح",
+   "count": 0
+  },
+  {
+   "slug": "commercial-arbitration-agreement",
+   "name": "عقد التحكيم التجاري",
+   "count": 0
+  },
+  {
+   "slug": "franchise-agreement",
+   "name": "عقد امتياز تجاري",
+   "count": 0
+  },
+  {
+   "slug": "vacant-land-sale-contract",
+   "name": "عقد بيع أرض فضاء",
+   "count": 0
+  },
+  {
+   "slug": "asset-sale-agreement",
+   "name": "عقد بيع الأصول",
+   "count": 0
+  },
+  {
+   "slug": "property-sale-contract",
+   "name": "عقد بيع عقار",
+   "count": 0
+  },
+  {
+   "slug": "offplan-unit-sale-contract",
+   "name": "عقد بيع وحدة تحت الإنشاء",
+   "count": 0
+  },
+  {
+   "slug": "trademark-license-contract",
+   "name": "عقد ترخيص علامة تجارية",
+   "count": 0
+  },
+  {
+   "slug": "influencer-marketing-contract",
+   "name": "عقد تسويق عبر المؤثرين",
+   "count": 0
+  },
+  {
+   "slug": "parking-operation-contract",
+   "name": "عقد تشغيل مواقف سيارات",
+   "count": 0
+  },
+  {
+   "slug": "operation-maintenance-contract",
+   "name": "عقد تشغيل وصيانة",
+   "count": 0
+  },
+  {
+   "slug": "manufacturing-contract",
+   "name": "عقد تصنيع لحساب الغير",
+   "count": 0
+  },
+  {
+   "slug": "software-development-contract",
+   "name": "عقد تطوير برمجيات",
+   "count": 0
+  },
+  {
+   "slug": "private-property-finance-contract",
+   "name": "عقد تمويل عقاري بين أطراف خاصة",
+   "count": 0
+  },
+  {
+   "slug": "building-renovation-contract",
+   "name": "عقد تنفيذ ترميم",
+   "count": 0
+  },
+  {
+   "slug": "supply-agreement",
+   "name": "عقد توريد",
+   "count": 0
+  },
+  {
+   "slug": "heavy-equipment-supply-contract",
+   "name": "عقد توريد معدات ثقيلة",
+   "count": 0
+  },
+  {
+   "slug": "building-materials-supply-contract",
+   "name": "عقد توريد مواد بناء",
+   "count": 0
+  },
+  {
+   "slug": "distribution-agreement",
+   "name": "عقد توزيع",
+   "count": 0
+  },
+  {
+   "slug": "security-services-contract",
+   "name": "عقد حراسة وأمن",
+   "count": 0
+  },
+  {
+   "slug": "data-protection-agreement",
+   "name": "عقد حماية البيانات",
+   "count": 0
+  },
+  {
+   "slug": "services-agreement",
+   "name": "عقد خدمات",
+   "count": 0
+  },
+  {
+   "slug": "recruitment-services-agreement",
+   "name": "عقد خدمات استقطاب وتوظيف",
+   "count": 0
+  },
+  {
+   "slug": "marketing-services",
+   "name": "عقد خدمات تسويق وإعلان",
+   "count": 0
+  },
+  {
+   "slug": "accounting-services-contract",
+   "name": "عقد خدمات محاسبية",
+   "count": 0
+  },
+  {
+   "slug": "cleaning-services-contract",
+   "name": "عقد خدمات نظافة",
+   "count": 0
+  },
+  {
+   "slug": "partnership-contract",
+   "name": "عقد شراكة",
+   "count": 0
+  },
+  {
+   "slug": "maintenance-contract",
+   "name": "عقد صيانة",
+   "count": 0
+  },
+  {
+   "slug": "elevator-maintenance-contract",
+   "name": "عقد صيانة مصاعد",
+   "count": 0
+  },
+  {
+   "slug": "non-compete-agreement",
+   "name": "عقد عدم منافسة وعدم استقطاب",
+   "count": 0
+  },
+  {
+   "slug": "full-time",
+   "name": "عقد عمل بدوام كامل",
+   "count": 0
+  },
+  {
+   "slug": "free-work",
+   "name": "عقد عمل حر",
+   "count": 0
+  },
+  {
+   "slug": "building-safety-inspection-contract",
+   "name": "عقد فحص سلامة مبنى",
+   "count": 0
+  },
+  {
+   "slug": "property-partition-contract",
+   "name": "عقد قسمة عقار",
+   "count": 0
+  },
+  {
+   "slug": "contracting-contract",
+   "name": "عقد مقاولة",
+   "count": 0
+  },
+  {
+   "slug": "subcontracting-contract",
+   "name": "عقد مقاولة من الباطن",
+   "count": 0
+  },
+  {
+   "slug": "property-gift-contract",
+   "name": "عقد هبة عقار",
+   "count": 0
+  },
+  {
+   "slug": "real-estate-brokerage-contract",
+   "name": "عقد وساطة عقارية",
+   "count": 0
+  },
+  {
+   "slug": "commercial-agency-agreement",
+   "name": "عقد وكالة تجارية",
+   "count": 0
+  },
+  {
+   "slug": "invoice",
+   "name": "فاتورة",
+   "count": 0
+  },
+  {
+   "slug": "mutual-termination-agreement",
+   "name": "فسخ العقد بالتراضي",
+   "count": 0
+  },
+  {
+   "slug": "exit-clearance-checklist",
+   "name": "قائمة التحقق النهائية لإنهاء الخدمة",
+   "count": 0
+  },
+  {
+   "slug": "onboarding-checklist",
+   "name": "قائمة تجهيز الموظف الجديد",
+   "count": 0
+  },
+  {
+   "slug": "promotion-decision",
+   "name": "قرار ترقية موظف",
+   "count": 0
+  },
+  {
+   "slug": "disciplinary-penalty-decision",
+   "name": "قرار جزاء تأديبي",
+   "count": 0
+  },
+  {
+   "slug": "transfer-decision",
+   "name": "قرار نقل موظف",
+   "count": 0
+  },
+  {
+   "slug": "attendance-sheet",
+   "name": "كشف الحضور والانصراف",
+   "count": 0
+  },
+  {
+   "slug": "candidates-shortlist",
+   "name": "كشف المرشحين للمقابلات",
+   "count": 0
+  },
+  {
+   "slug": "payroll-sheet",
+   "name": "كشف رواتب",
+   "count": 0
+  },
+  {
+   "slug": "project-timesheet",
+   "name": "كشف ساعات عمل المشروع",
+   "count": 0
+  },
+  {
+   "slug": "agency-commission-statement",
+   "name": "كشف عمولات وكيل",
+   "count": 0
+  },
+  {
+   "slug": "work-commencement-form",
+   "name": "مباشرة العمل (بداية الخدمة)",
+   "count": 0
+  },
+  {
+   "slug": "asset-writeoff-minute",
+   "name": "محضر إتلاف أصل",
+   "count": 0
+  },
+  {
+   "slug": "meeting-minutes",
+   "name": "محضر اجتماع",
+   "count": 0
+  },
+  {
+   "slug": "committee-meeting-minutes",
+   "name": "محضر اجتماع لجنة",
+   "count": 0
+  },
+  {
+   "slug": "works-handover-minute",
+   "name": "محضر استلام أعمال",
+   "count": 0
+  },
+  {
+   "slug": "goods-receipt-note",
+   "name": "محضر استلام بضاعة",
+   "count": 0
+  },
+  {
+   "slug": "employee-investigation-minutes",
+   "name": "محضر تحقيق مع موظف",
+   "count": 0
+  },
+  {
+   "slug": "duty-handover-minute",
+   "name": "محضر تسليم مهام",
+   "count": 0
+  },
+  {
+   "slug": "property-management-handover",
+   "name": "محضر تسليم وإدارة عقار",
+   "count": 0
+  },
+  {
+   "slug": "fixed-asset-inventory-minute",
+   "name": "محضر جرد أصول ثابتة",
+   "count": 0
+  },
+  {
+   "slug": "cash-count-minute",
+   "name": "محضر جرد صندوق",
+   "count": 0
+  },
+  {
+   "slug": "bid-opening-minutes",
+   "name": "محضر فتح مظاريف العروض",
+   "count": 0
+  },
+  {
+   "slug": "meter-reading-record",
+   "name": "محضر قراءة عدادات الوحدة",
+   "count": 0
+  },
+  {
+   "slug": "bank-reconciliation-minute",
+   "name": "محضر مطابقة كشف بنكي",
+   "count": 0
+  },
+  {
+   "slug": "parent-school-meeting-record",
+   "name": "محضر مقابلة ولي أمر",
+   "count": 0
+  },
+  {
+   "slug": "end-of-service-settlement",
+   "name": "مخالصة نهاية الخدمة واستلام المستحقات",
+   "count": 0
+  },
+  {
+   "slug": "disbursement-memo",
+   "name": "مذكرة صرف",
+   "count": 0
+  },
+  {
+   "slug": "phone-screening-interview",
+   "name": "مقابلة فرز أولية هاتفية",
+   "count": 0
+  },
+  {
+   "slug": "quotation-comparison",
+   "name": "مقارنة عروض أسعار",
+   "count": 0
+  },
+  {
+   "slug": "patient-file",
+   "name": "ملف مريض",
+   "count": 0
+  },
+  {
+   "slug": "guardian-activity-consent-form",
+   "name": "موافقة ولي الأمر على مشاركة الطالب في نشاط",
+   "count": 0
+  },
+  {
+   "slug": "tenant-lease-termination-notice",
+   "name": "نموذج إخطار المستأجر بإنهاء الاستئجار",
+   "count": 0
+  },
+  {
+   "slug": "goods-damage-notice",
+   "name": "نموذج إخطار تلف بضاعة",
+   "count": 0
+  },
+  {
+   "slug": "rent-increase-notice",
+   "name": "نموذج إخطار زيادة أجرة",
+   "count": 0
+  },
+  {
+   "slug": "gift-hospitality-disclosure",
+   "name": "نموذج إفصاح عن هدية أو ضيافة",
+   "count": 0
+  },
+  {
+   "slug": "card-receipt-acknowledgment",
+   "name": "نموذج إقرار استلام بطاقة",
+   "count": 0
+  },
+  {
+   "slug": "document-receipt-acknowledgment",
+   "name": "نموذج إقرار استلام مستندات",
+   "count": 0
+  },
+  {
+   "slug": "unit-key-receipt-acknowledgment",
+   "name": "نموذج إقرار استلام مفتاح وحدة",
+   "count": 0
+  },
+  {
+   "slug": "pet-custody-acknowledgment",
+   "name": "نموذج إقرار حيازة حيوان",
+   "count": 0
+  },
+  {
+   "slug": "rent-payment-acknowledgment",
+   "name": "نموذج إقرار سداد إيجار",
+   "count": 0
+  },
+  {
+   "slug": "no-conflict-of-interest-declaration",
+   "name": "نموذج إقرار عدم وجود مصلحة",
+   "count": 0
+  },
+  {
+   "slug": "subscription-cancellation-request",
+   "name": "نموذج إلغاء اشتراك",
+   "count": 0
+  },
+  {
+   "slug": "vehicle-receipt-form",
+   "name": "نموذج استلام مركبة",
+   "count": 0
+  },
+  {
+   "slug": "cash-trust-receipt",
+   "name": "نموذج استلام وأمانة مبلغ",
+   "count": 0
+  },
+  {
+   "slug": "fuel-consumption-form",
+   "name": "نموذج استهلاك وقود",
+   "count": 0
+  },
+  {
+   "slug": "data-update-form",
+   "name": "نموذج تحديث بيانات",
+   "count": 0
+  },
+  {
+   "slug": "medical-referral-form",
+   "name": "نموذج تحويل طبي",
+   "count": 0
+  },
+  {
+   "slug": "student-registration-form",
+   "name": "نموذج تسجيل طالب",
+   "count": 0
+  },
+  {
+   "slug": "cash-handover-form",
+   "name": "نموذج تسليم نقدية نهاية اليوم",
+   "count": 0
+  },
+  {
+   "slug": "shift-handover-form",
+   "name": "نموذج تسليم واستلام وردية",
+   "count": 0
+  },
+  {
+   "slug": "documents-return-undertaking",
+   "name": "نموذج تعهد بإعادة مستندات الجهة",
+   "count": 0
+  },
+  {
+   "slug": "document-collection-authorization",
+   "name": "نموذج تفويض باستلام مستندات",
+   "count": 0
+  },
+  {
+   "slug": "trip-report",
+   "name": "نموذج تقرير رحلة",
+   "count": 0
+  },
+  {
+   "slug": "internal-delegation-form",
+   "name": "نموذج توكيل داخلي لمندوب",
+   "count": 0
+  },
+  {
+   "slug": "pharmacy-inventory-sheet",
+   "name": "نموذج جرد صيدلية",
+   "count": 0
+  },
+  {
+   "slug": "weekly-inventory-count",
+   "name": "نموذج جرد مخزون أسبوعي",
+   "count": 0
+  },
+  {
+   "slug": "hall-booking-form",
+   "name": "نموذج حجز قاعة",
+   "count": 0
+  },
+  {
+   "slug": "expense-tally-form",
+   "name": "نموذج حصر مصروفات",
+   "count": 0
+  },
+  {
+   "slug": "complaint-form",
+   "name": "نموذج شكوى",
+   "count": 0
+  },
+  {
+   "slug": "vehicle-periodic-maintenance",
+   "name": "نموذج صيانة دورية للمركبة",
+   "count": 0
+  },
+  {
+   "slug": "supplier-return-request",
+   "name": "نموذج طلب إرجاع بضاعة للمورد",
+   "count": 0
+  },
+  {
+   "slug": "lease-application",
+   "name": "نموذج طلب استئجار وحدة",
+   "count": 0
+  },
+  {
+   "slug": "service-subscription-request",
+   "name": "نموذج طلب اشتراك في خدمة",
+   "count": 0
+  },
+  {
+   "slug": "lease-renewal-request",
+   "name": "نموذج طلب تجديد عقد إيجار",
+   "count": 0
+  },
+  {
+   "slug": "event-preparation-request",
+   "name": "نموذج طلب تجهيز مناسبة",
+   "count": 0
+  },
+  {
+   "slug": "prescription-dispensing-form",
+   "name": "نموذج طلب صرف روشتة",
+   "count": 0
+  },
+  {
+   "slug": "student-transfer-request",
+   "name": "نموذج طلب نقل طالب",
+   "count": 0
+  },
+  {
+   "slug": "car-rental-contract",
+   "name": "نموذج عقد إيجار سيارة جاهز للتعديل والتوقيع",
+   "count": 0
+  },
+  {
+   "slug": "shop-partnership-contract",
+   "name": "نموذج عقد شراكة بين شريكين في محل تجاري",
+   "count": 0
+  },
+  {
+   "slug": "simplified-invoice",
+   "name": "نموذج فاتورة مبسطة",
+   "count": 0
+  },
+  {
+   "slug": "customer-account-statement",
+   "name": "نموذج كشف حساب عميل",
+   "count": 0
+  },
+  {
+   "slug": "leased-unit-handover-report",
+   "name": "نموذج محضر استلام وحدة مستأجرة",
+   "count": 0
+  },
+  {
+   "slug": "unit-vacate-handover-report",
+   "name": "نموذج محضر تسليم وحدة عند الإخلاء",
+   "count": 0
+  },
+  {
+   "slug": "unit-viewing-report",
+   "name": "نموذج معاينة وحدة قبل الاستئجار",
+   "count": 0
+  }
+ ]
+}
