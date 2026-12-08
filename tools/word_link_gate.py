@@ -7,7 +7,7 @@
     python3 tools/word_link_gate.py --json slug          # مخرَج للبوابة
 
 القاعدة (حاجز، مش إرشادي):
-  ١. كل لينك /files/ في الصفحة لازم الملف بتاعه موجود، و?v= = أول ٨ حروف من sha256 الملف (وبيقبل md5 للصفحات القديمة لحد ما تتوحّد).
+  ١. كل لينك /files/ في الصفحة لازم الملف بتاعه موجود، و?v= = أول ٨ حروف من md5 الملف.
   ٢. نص الـdocx لازم يطابق نص #contract-fulltext كلمة بكلمة: صفر كلمة ناقصة، صفر كلمة زايدة.
   ٣. استثناء واحد مكتوب بالكود مش بالتقدير: أول بلوك في الـdocx إذا كان هو عنوان الصفحة
      نفسه (يطابق <h1> أو <title>) بيتشال من المقارنة. أي بلوك أول تاني = فشل.
@@ -100,6 +100,33 @@ def words(blocks):
     return [w for w in norm(' '.join(t for _, t in blocks)).split() if w != '|']
 
 
+def tips_words(html):
+    """كلمات بلوك «إرشادات التعبئة» لو موجود (خارج حاوية العقد)."""
+    m = re.search(r'<div[^>]*class="[^"]*\bfill-tips\b[^"]*"[^>]*>', html)
+    if not m:
+        return []
+    i, depth = m.end(), 1
+    for t in re.finditer(r'<div\b|</div>', html[i:]):
+        depth += 1 if t.group(0) != '</div>' else -1
+        if depth == 0:
+            seg = html[i:i + t.start()]
+            txt = re.sub(r'<li[^>]*>', ' ', seg)
+            return [w for w in norm(re.sub(r'<[^>]+>', ' ', txt)).split() if w != '|']
+    return []
+
+
+def align(dw, pw):
+    """يرجّع (كلمات في الـWord مش على الصفحة، كلمات على الصفحة مش في الـWord)."""
+    sm = difflib.SequenceMatcher(None, dw, pw, autojunk=False)
+    docx_only, page_only = [], []
+    for tag, i1, i2, j1, j2 in sm.get_opcodes():
+        if tag in ('delete', 'replace'):
+            docx_only += dw[i1:i2]
+        if tag in ('insert', 'replace'):
+            page_only += pw[j1:j2]
+    return docx_only, page_only
+
+
 def pdf_text(path):
     try:
         r = subprocess.run(['pdftotext', '-enc', 'UTF-8', path, '-'],
@@ -107,6 +134,34 @@ def pdf_text(path):
         return r.stdout
     except Exception:
         return ''
+
+
+def layout_fails(html):
+    """فحص موضعي: مكان حاوية العقد في الصفحة، مش نصها.
+
+    القاعدة (قرار المالك ٩ ديسمبر): حاوية العقد بعد قسم الأسئلة، وقبل قسم
+    «عقود ذات صلة»، وقبل </footer>. الحاوية بعد الفوتر = الصفحة فاشلة،
+    لأن الزائر بيشوف العنوان والفهرس والأسئلة وبعدها فراغ والنص تحت الفوتر.
+    """
+    out = []
+    m = re.search(r'<div[^>]*id="contract-fulltext"[^>]*>', html)
+    if not m:
+        return out
+    ci = m.start()
+    fi = html.find('</footer>')
+    if fi != -1 and ci > fi:
+        out.append('حاوية العقد بعد </footer> (إندكس %d > %d)' % (ci, fi))
+    ri = html.find('<!--related-contracts:start-->')
+    if ri == -1:
+        ri = html.find('id="related-contracts"')
+    if ri != -1 and ci > ri:
+        out.append('حاوية العقد بعد قسم «عقود ذات صلة» (إندكس %d > %d)' % (ci, ri))
+    ai = html.find('id="faq-contract"')
+    if ai == -1:
+        ai = html.find('id="faq"')
+    if ai != -1 and ci < ai:
+        out.append('حاوية العقد قبل قسم الأسئلة (إندكس %d < %d)' % (ci, ai))
+    return out
 
 
 def check_page(slug, root=None):
@@ -117,9 +172,10 @@ def check_page(slug, root=None):
     if not os.path.exists(path):
         return ['الصفحة غير موجودة: %s' % slug]
     html = open(path, encoding='utf-8', errors='ignore').read()
+    fails += layout_fails(html)
     links = re.findall(r'/files/([^"\'?\s]+)\?v=([0-9a-f]+)', html)
     if not links:
-        return []                                   # صفحة بلا لينك تحميل: مفيش ملف نقارنه
+        return fails                                # صفحة بلا لينك تحميل: مفيش ملف نقارنه
 
     h1 = re.search(r'<h1[^>]*>(.*?)</h1>', html, re.S)
     h1n = norm(re.sub(r'<[^>]+>', ' ', h1.group(1))) if h1 else ''
@@ -155,16 +211,20 @@ def check_page(slug, root=None):
             # نفس الاستثناء بالعكس: عنوان الصفحة لو مكتوب في أول حاوية العقد
             if h1n and ' '.join(dw[:len(h1n.split())]) == h1n:
                 dw = dw[len(h1n.split()):]
-            sm = difflib.SequenceMatcher(None, dw, pw, autojunk=False)
-            missing, extra = [], []
-            for tag, i1, i2, j1, j2 in sm.get_opcodes():
-                if tag in ('delete', 'replace'):
-                    missing += dw[i1:i2]
-                if tag in ('insert', 'replace'):
-                    extra += pw[j1:j2]
-            if missing or extra:
-                fails.append('الـWord مش مطابق للصفحة (%s): ناقص %d كلمة (%s) | زايد %d كلمة (%s)'
-                             % (fn, len(missing), ' '.join(missing[:8]), len(extra), ' '.join(extra[:8])))
+            # منطقة القياس: حاوية العقد + بلوك «إرشادات التعبئة» لو موجود (قرار المالك ٩ ديسمبر).
+            # الاتجاهين مختلفين بالقصد:
+            #   (أ) أي كلمة في الـWord مش على الصفحة = فشل (مفيش محتوى مخفي أو قديم في الملف).
+            #   (ب) أي كلمة في متن العقد مش في الـWord = فشل (مفيش نص عقد ناقص من الملف).
+            #   (ج) بلوك الإرشادات مسموح إنه يكون على الصفحة ومش في الـWord.
+            region = pw + tips_words(html)
+            file_only, _ = align(dw, region)
+            if file_only:
+                fails.append('الـWord فيه كلام مش على الصفحة (%s): %d كلمة (%s)'
+                             % (fn, len(file_only), ' '.join(file_only[:8])))
+            _, page_only = align(dw, pw)
+            if page_only:
+                fails.append('متن العقد فيه كلام مش في الـWord (%s): %d كلمة (%s)'
+                             % (fn, len(page_only), ' '.join(page_only[:8])))
 
         elif fn.endswith('.pdf'):
             t = pdf_text(fpath)
