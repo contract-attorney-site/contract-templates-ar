@@ -575,5 +575,50 @@
   "title": "اتفاقية إنهاء العقد بالتراضي",
   "min_end_marks": 12,
   "is_agency": false
+ },
+ "asset-pledge": {
+  "title": "عقد رهن أصول",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "trademark-assignment": {
+  "title": "عقد تنازل عن علامة تجارية",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "book-publishing": {
+  "title": "عقد نشر كتاب",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "seasonal-employment": {
+  "title": "عقد عمل موسمي",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "debt-assignment": {
+  "title": "عقد حوالة دين",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "cargo-handling": {
+  "title": "عقد مناولة بضائع",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "mobile-app-development": {
+  "title": "عقد تطوير تطبيق جوال",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "conditional-donation": {
+  "title": "عقد تبرع مشروط",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "food-supply": {
+  "title": "عقد توريد مواد غذائية",
+  "min_end_marks": 12,
+  "is_agency": false
  }
 }
