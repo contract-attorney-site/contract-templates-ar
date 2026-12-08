@@ -74,11 +74,11 @@ def main():
     s = shell[:start] + "\n" + body + "\n" + shell[end:]
 
     s = re.sub(r"<title>.*?</title>", "<title>%s | محامي عقود</title>" % a.title, s, flags=re.S)
-    s = re.sub(r'<meta name="description" content="[^"]*"', '<meta name="description" content="%s">' % desc, s, count=1)
-    s = re.sub(r'<meta property="og:title" content="[^"]*"', '<meta property="og:title" content="%s">' % a.title, s, count=1)
-    s = re.sub(r'<meta property="og:description" content="[^"]*"', '<meta property="og:description" content="%s">' % desc, s, count=1)
-    s = re.sub(r'<link rel="canonical" href="[^"]*"', '<link rel="canonical" href="%s">' % url, s, count=1)
-    s = re.sub(r'<meta property="og:url" content="[^"]*"', '<meta property="og:url" content="%s">' % url, s, count=1)
+    s = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="%s">' % desc, s, count=1)
+    s = re.sub(r'<meta property="og:title" content="[^"]*">', '<meta property="og:title" content="%s">' % a.title, s, count=1)
+    s = re.sub(r'<meta property="og:description" content="[^"]*">', '<meta property="og:description" content="%s">' % desc, s, count=1)
+    s = re.sub(r'<link rel="canonical" href="[^"]*">', '<link rel="canonical" href="%s">' % url, s, count=1)
+    s = re.sub(r'<meta property="og:url" content="[^"]*">', '<meta property="og:url" content="%s">' % url, s, count=1)
     s = re.sub(r"<h1[^>]*>.*?</h1>", "<h1>%s</h1>" % a.title, s, flags=re.S)
     s = re.sub(r'<p class="lede">.*?</p>', '<p class="lede">%s — النص كامل على هذه الصفحة للقراءة والاسترشاد، وليس استشارة قانونية.</p>' % a.title, s, flags=re.S)
     s = re.sub(r'<div class="intro">.*?</div>\s*(?=<!--|\n<div|<section)', "", s, flags=re.S, count=1)
@@ -106,6 +106,7 @@ def main():
                '<p>النص كامل على الصفحة، جاهز للنسخ والتعديل.</p>', s, flags=re.S)
     s = s.replace("ملف Word جاهز للتعديل", "النص كامل على الصفحة، جاهز للنسخ والتعديل")
     s = s.replace("نموذج Word", "نموذج نصي كامل")
+    s = re.sub(r'>\s*(?:>\s*)+<', '><', s)  # > شاردة بين الوسوم
     s = s.replace('data-fav="agency-contract"', 'data-fav="%s"' % a.slug)
     s = s.replace("arabiccontracts.com/agency-contract.html", "arabiccontracts.com/%s.html" % a.slug)
     s = s.replace("arabiccontracts.com%2Fagency-contract.html", "arabiccontracts.com%%2F%s.html" % a.slug)

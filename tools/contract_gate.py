@@ -132,6 +132,8 @@ def check_page(slug, meta, all_titles, live=False):
             fails.append("رابط مشاركة مفكوك مش بيشاور على الصفحة: %s" % d[:80])
             break
 
+    if re.search(r">\s*>(\s*>)*\s*<", html):
+        fails.append("> شاردة بين الوسوم (نص غريب في أعلى الصفحة)")
     if re.search(r"<<<", html):
         fails.append("أثر «<<<» في الصفحة")
 
