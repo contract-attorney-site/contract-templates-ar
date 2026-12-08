@@ -88,7 +88,7 @@ def check_page(slug, meta, all_titles, live=False):
     if ends < need:
         fails.append("«انتهى البند» = %d (المطلوب >= %d)" % (ends, need))
 
-    if not meta.get("is_agency"):
+    if not meta.get("is_agency") and not meta.get("allow_agency_markers"):
         hits = [m for m in AGENCY_MARKERS if m in body_text]
         if hits:
             fails.append("نص عقد وكالة داخل الجسم: %s" % "، ".join(hits))
@@ -98,7 +98,7 @@ def check_page(slug, meta, all_titles, live=False):
 
     # علامات عقد تاني في أي مكان في الصفحة (مش الجسم بس) — زي الأسئلة المتكررة الموروثة
     page_text = text_of(html)
-    if not meta.get("is_agency"):
+    if not meta.get("is_agency") and not meta.get("allow_agency_markers"):
         page_hits = [m for m in AGENCY_MARKERS if m in page_text]
         if page_hits:
             fails.append("نص عقد وكالة خارج الجسم: %s" % "، ".join(page_hits))

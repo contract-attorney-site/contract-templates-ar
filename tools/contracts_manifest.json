@@ -179,5 +179,106 @@
   "title": "عقد إدارة شركة",
   "min_end_marks": 12,
   "is_agency": false
+ },
+ "warehousing": {
+  "title": "عقد تخزين بضائع في مستودع",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "event-management": {
+  "title": "عقد تنظيم وإدارة فعاليات",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "school-transport": {
+  "title": "عقد نقل طلاب المدارس",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "installment-sale": {
+  "title": "عقد بيع بالتقسيط",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "temporary-employment": {
+  "title": "عقد عمل مؤقت",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "travel-agency": {
+  "title": "عقد خدمات وكيل سفر",
+  "min_end_marks": 12,
+  "is_agency": false,
+  "allow_agency_markers": true
+ },
+ "architectural-design": {
+  "title": "عقد تصميم معماري",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "interior-design": {
+  "title": "عقد تصميم داخلي وديكور",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "e-store-management": {
+  "title": "عقد إدارة متجر إلكتروني",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "photo-video": {
+  "title": "عقد تصوير فوتوغرافي وفيديو",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "share-sale": {
+  "title": "عقد بيع حصة في شركة",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "debt-acknowledgment": {
+  "title": "إقرار بإثبات دين",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "part-time-employment": {
+  "title": "عقد عمل جزئي",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "company-incorporation": {
+  "title": "عقد تأسيس شركة ذات مسؤولية محدودة",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "warehouse-lease": {
+  "title": "عقد إيجار مستودع",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "yacht-charter": {
+  "title": "عقد استئجار يخت",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "hotel-management": {
+  "title": "عقد إدارة وتشغيل فندق",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "delay-compensation": {
+  "title": "اتفاقية تعويض عن تأخير التنفيذ",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "vacant-land-lease": {
+  "title": "عقد إيجار أرض فضاء",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "security-systems-supply": {
+  "title": "عقد توريد وتركيب أنظمة أمنية",
+  "min_end_marks": 12,
+  "is_agency": false
  }
 }

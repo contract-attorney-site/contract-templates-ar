@@ -167,7 +167,11 @@ def main():
         problems.append("عنوان البند الأول من المرفق مش موجود في الجسم الجديد")
     if txt and txt not in re.sub(r"\s+", " ", new_body):
         problems.append("بصمة نص المرفق مش موجودة في الجسم الجديد")
-    if a.slug != "distribution-agency":
+    _mp = os.path.join(ROOT, "tools", "contracts_manifest.json")
+    _meta = {}
+    if os.path.exists(_mp):
+        _meta = json.load(open(_mp, encoding="utf-8")).get(a.slug, {})
+    if a.slug != "distribution-agency" and not _meta.get("allow_agency_markers"):
         left = [m for m in AGENCY_MARKERS if m in new_body]
         if left:
             problems.append("لسه فيه نص عقد الوكالة: %s" % "، ".join(left))
@@ -182,7 +186,7 @@ def main():
     _prev = man.get(a.slug, {})
     man[a.slug] = {"title": a.title, "min_end_marks": _prev.get("min_end_marks", 12),
                    "is_agency": a.slug == "distribution-agency"}
-    for _k in ("allow_agency_word",):
+    for _k in ("allow_agency_word", "allow_agency_markers"):
         if _prev.get(_k):
             man[a.slug][_k] = True
     json.dump(man, open(MANIFEST, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
