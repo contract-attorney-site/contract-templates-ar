@@ -213,8 +213,9 @@ def check_page(root, slug, path, out):
                 j0 = i0 + m0.start(); break
         ft = h[i0:j0]
     allh3 = [re.sub('<[^>]+>', '', x).strip() for x in re.findall(r'<h3[^>]*>(.*?)</h3>', ft, re.S)]
-    heads = [x for x in allh3 if re.match(r'^[' + AR + r']+\.', x)]
-    subs = [x for x in allh3 if not re.match(r'^[' + AR + r']+\.', x) and x.strip() in SUBS]
+    heads = [x for x in allh3 if re.match(r'^[' + AR + r']+\.', x) or x.startswith('البند ')]
+    subs = [x for x in allh3 if x not in heads and (x.strip() in SUBS or x.startswith('التمهيد')
+            or x.startswith('الملحق') or x.startswith('إقرار الاطلاع'))]
     if not heads:
         heads = [re.sub('<[^>]+>', '', x).strip() for x in
                  re.findall(r'<h3[^>]*id="clause-\d+"[^>]*>(.*?)</h3>', ft, re.S)]
@@ -275,17 +276,18 @@ def check_page(root, slug, path, out):
         if not os.path.exists(fp):
             v(out, slug, 'ي', 'صورة مش موجودة: %s' % src)
 
-    # ك
-    text = re.sub(r'<script.*?</script>', ' ', h, flags=re.S)
-    text = re.sub(r'<style.*?</style>', ' ', text, flags=re.S)
-    text = re.sub(r'<[^>]+>', ' ', text)
-    if re.search(r'(?:\+?20|0)\s?1[0125]\d[\s\-]?\d{3,4}[\s\-]?\d{3,4}', text):
-        v(out, slug, 'ك', 'رقم تليفون كنص')
-    for pat in PRICE:
-        if re.search(pat, text):
-            v(out, slug, 'ك', 'سعر مكتوب: %r' % pat)
-    if 'wa.me' not in h:
-        v(out, slug, 'ك', 'مفيش زر واتساب')
+    # ك — صفحات alias (noindex) مستثناة من قاعدة زر واتساب/السعر
+    if 'noindex' not in h.lower():
+        text = re.sub(r'<script.*?</script>', ' ', h, flags=re.S)
+        text = re.sub(r'<style.*?</style>', ' ', text, flags=re.S)
+        text = re.sub(r'<[^>]+>', ' ', text)
+        if re.search(r'(?:\+?20|0)\s?1[0125]\d[\s\-]?\d{3,4}[\s\-]?\d{3,4}', text):
+            v(out, slug, 'ك', 'رقم تليفون كنص')
+        for pat in PRICE:
+            if re.search(pat, text):
+                v(out, slug, 'ك', 'سعر مكتوب: %r' % pat)
+        if 'wa.me' not in h:
+            v(out, slug, 'ك', 'مفيش زر واتساب')
 
     # ل
     span = re.search(r'<div[^>]*id="contract-fulltext"[^>]*>', h) if is_tpl else None
