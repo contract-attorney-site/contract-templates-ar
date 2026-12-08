@@ -6,7 +6,7 @@
 .wk-shell{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:40px;padding:34px 0 60px;align-items:start}.wk-content{min-width:0}
 @media(max-width:1000px){.wk-shell{grid-template-columns:minmax(0,1fr);gap:24px}}.wk-toc{position:sticky;top:84px;background:#fff;border:1px solid #e9e3d6;border-radius:12px;padding:16px 18px;font-size:14px}.wk-toc h2{font-size:13px;letter-spacing:.05em;color:#8a6d3f;margin-bottom:10px;text-transform:uppercase}.wk-toc ol{margin:0;padding-inline-start:18px;display:grid;gap:7px;color:#5b6270}.wk-toc a{color:#2f4356;text-decoration:none}.wk-toc a:hover{color:#826536;text-decoration:underline}.wk-toc .wk-now{font-weight:700;color:#12263A}
 @media(max-width:1000px){.wk-toc{position:static;order:-1}}/* version line */
-.wk-version-line{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;background:#fff;border:1px solid #e6dfd0;border-inline-start:4px solid #B08D57;border-radius:10px;padding:11px 16px;font-size:13.4px;color:#3a4d5f;margin:0 0 22px}.wk-version-line b{color:#12263A}.wk-version-line .wk-sep{color:#cfc7b6}h2.sec .wk-num{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:8px;
+.wk-version-line{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;background:#fff;border:1px solid #e6dfd0;border-inline-start:4px solid #B08D57;border-radius:10px;padding:11px 16px;font-size:13.4px;color:#3a4d5f;margin:0 0 22px}.wk-version-line b{color:#12263A}.wk-version-line .wk-sep{color:#cfc7b6}h2.sec .wk-num,h2.wk-sec .wk-num{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:8px;
   background:#12263A;color:#fff;font-size:14px;font-weight:700;flex:none}.wk-sub{color:#5b6270;font-size:.95rem;margin-bottom:18px}/* key facts */
 .wk-kpis{display:grid;grid-template-columns:1fr;gap:14px;margin:18px 0 8px}
 @media(min-width:560px){.wk-kpis{grid-template-columns:repeat(2,1fr)}}
@@ -40,3 +40,4 @@
 
 /* فهرس الصفحة: عنوان صغير مش عنوان قسم — شيل خط الزخرفة العام h2:after اللي كان بيقع على أول بند */
 .wk-toc h2:after{display:none}
+h2.wk-sec .wk-num{margin-inline-end:10px;vertical-align:middle}
