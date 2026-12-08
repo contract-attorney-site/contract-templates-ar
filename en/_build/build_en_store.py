@@ -257,7 +257,10 @@ def product_page(d):
     b = ['<a class="skip" href="#main">Skip to content</a>', header(ar_url)]
     b.append('<main class="wrap" id="main">')
     b.append('<div class="crumbs"><a href="/en/" class="muted">Store</a> <span>/</span> <a href="/en/catalog.html" class="muted">Templates</a> <span>/</span> %s</div>' % esc(title))
-    b.append('<div class="hero doc-grid"><div class="doc-intro">')
+    # Arabic pages that use the storefront stylesheet carry a dark hero; mark those pages so
+    # en.css can scope the dark band to the intro, as the Arabic page does.
+    hero_cls = 'hero doc-grid hero-dark' if 'href="/style.css' in arabic_css(slug + '.html') else 'hero doc-grid'
+    b.append('<div class="%s"><div class="doc-intro">' % hero_cls)
     b.append('<h1>%s</h1>' % esc(title))
     b.append('<div class="ac-actions" role="group" aria-label="Template tools">'
              '<button type="button" class="ac-btn ac-btn--primary ac-btn--sm" data-copy-text="1">Copy the text</button>'
@@ -273,8 +276,15 @@ def product_page(d):
     b.append('<p class="copy-note">Full text on the page, ready to copy and edit with your own details.</p>')
     b.append('<section id="review-proof"><h2 style="margin:0 0 8px">Editorial review</h2><p style="margin:0">This agreement was reviewed for language and drafting before publication, its clauses were corrected, and the text published here is the approved version.</p></section>')
     b.append(blocks_html(d))
-    b.append('<section id="seo-depth"><h2>When to use it</h2><p>%s</p><h2>Common mistakes</h2><p>%s</p><h2>Related templates</h2><ul>%s</ul></section>'
-             % (esc(d.get('when', '')), esc(d.get('mistakes', '')), rel_html))
+    parts = []
+    if d.get('when'):
+        parts.append('<h2>When to use it</h2><p>%s</p>' % esc(d['when']))
+    if d.get('mistakes'):
+        parts.append('<h2>Common mistakes</h2><p>%s</p>' % esc(d['mistakes']))
+    if rel_html:
+        parts.append('<h2>Related templates</h2><ul>%s</ul>' % rel_html)
+    if parts:
+        b.append('<section id="seo-depth">%s</section>' % ''.join(parts))
     b.append('<div class="share wrap"><b>Share this page:</b>'
              '<a href="%s" target="_blank" rel="noopener">WhatsApp</a>'
              '<a href="https://t.me/share/url?url=%s" target="_blank" rel="noopener">Telegram</a>'
@@ -303,7 +313,7 @@ def card_html(d):
             '<span class="tag">%s</span><h3>%s</h3><span class="kind k-%s">%s</span><p class="cd">%s</p>'
             '<div class="row"><a class="dlink" href="/en/%s.html">Read the full text &rarr;</a></div></article>'
             % (kind, d['slug'], cat_key, esc(d['title']), esc(card_desc(d)), esc(cat_en), esc(d['title']),
-               kind, esc(kind_en), esc(card_desc(d)), d['slug']))
+               kind, esc(kind_en), esc(card_desc(d)), d.get('link_slug') or d['slug']))
 
 
 def chips_html(items, extra_kind=True):
@@ -326,9 +336,9 @@ def chips_html(items, extra_kind=True):
 
 
 def home_page(items):
-    popular = [PLAN_BY_SLUG[p['slug']] for p in PLAN[:8] if p['slug'] in TRANSLATED]
+    popular = [PLAN_BY_SLUG[p['slug']] for p in PLAN[:8] if (p.get('page') or p['slug']) in TRANSLATED]
     pop_html = ''.join('<li><a href="/en/%s.html">%s</a></li>' % (p['slug'], esc(p['title_en'])) for p in popular)
-    planned = [p for p in PLAN if p['slug'] not in TRANSLATED]
+    planned = [p for p in PLAN if (p.get('page') or p['slug']) not in TRANSLATED]
     planned_html = ''.join('<li>%s</li>' % esc(p['title_en']) for p in planned[:24])
     n = len(items)
     jsonld = json.dumps([{
@@ -418,7 +428,7 @@ apply();})();</script>"""
 
 def catalog_page(items):
     n = len(items)
-    popular = [PLAN_BY_SLUG[p['slug']] for p in PLAN[:8] if p['slug'] in TRANSLATED]
+    popular = [PLAN_BY_SLUG[p['slug']] for p in PLAN[:8] if (p.get('page') or p['slug']) in TRANSLATED]
     pop_html = ''.join('<li><a href="/en/%s.html">%s</a></li>' % (p['slug'], esc(p['title_en'])) for p in popular)
     head = ('<!doctype html><html lang="en" dir="ltr"><head>' + COMMON_HEAD +
             '<title>All contract templates in English | Arabic Contracts</title>'
@@ -546,11 +556,29 @@ def write(path, text):
     print('wrote', os.path.relpath(path, ROOT), len(text), 'bytes')
 
 
+def write_stubs():
+    """Mirror the Arabic store: a redirect stub where the Arabic catalogue points at one."""
+    for p in PLAN:
+        target = p.get('page')
+        if not target:
+            continue
+        html = ('<!doctype html><html lang="en" dir="ltr"><head><meta charset="utf-8">'
+                '<title>%(t)s: moved page</title>'
+                '<meta name="robots" content="noindex,follow">'
+                '<link rel="canonical" href="%(b)s/en/%(target)s.html">'
+                '<meta http-equiv="refresh" content="0; url=%(target)s.html">'
+                '<script>location.replace("%(target)s.html");</script>'
+                '</head><body style="font-family:system-ui;padding:24px;text-align:center">'
+                '<p>This template is on a newer page: <a href="%(target)s.html">%(b)s/en/%(target)s.html</a></p>'
+                '</body></html>' % {'t': esc(p['title_en']), 'b': BASE, 'target': target})
+        write(os.path.join(EN, p['slug'] + '.html'), html)
+
+
 def main():
     global TRANSLATED
     content = load_content()
     TRANSLATED = set(content)
-    order = [p['slug'] for p in PLAN]
+    order = [p.get('page') or p['slug'] for p in PLAN]
     items = [content[s] for s in order if s in content]
     missing = [s for s in order if s not in content]
     print('translated:', len(items), 'planned:', len(order), 'still to translate:', len(missing))
@@ -559,6 +587,7 @@ def main():
     write(os.path.join(EN, 'all-templates.html'), all_templates_page(items))
     for d in items:
         write(os.path.join(EN, d['slug'] + '.html'), product_page(d))
+    write_stubs()
     write(os.path.join(EN, 'sitemap.xml'), sitemap(items))
     if '--hreflang' in sys.argv:
         patch_hreflang(items)

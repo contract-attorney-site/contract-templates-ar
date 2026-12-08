@@ -30,9 +30,10 @@
  {
   "order": 5,
   "slug": "land-lease",
-  "title_en": "Land Lease",
+  "title_en": "Vacant Land Lease Contract",
   "cat": "leases",
-  "kind": "contract"
+  "kind": "contract",
+  "page": "vacant-land-lease"
  },
  {
   "order": 6,

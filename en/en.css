@@ -211,3 +211,33 @@ html[lang="en"] #contract-fulltext table th{border:1px solid #DED7C4!important;p
 html[lang="en"] .hero.doc-grid{row-gap:0!important}
 html[lang="en"] .doc-intro > p:last-child{margin-bottom:4px!important}
 html[lang="en"] .doc-body > .copy-note:first-child{margin-top:10px!important;padding-top:8px!important}
+
+/* ---- pages whose Arabic original carries the storefront dark hero ----
+   The English page keeps that dark hero. The Arabic page puts the band behind
+   the title block only, and insets its content inside a .wrap; here the band is
+   painted on the intro block and inset with logical properties so it follows
+   the page direction instead of a fixed side. */
+html[lang="en"] .hero-dark{background:none!important;padding-top:0!important}
+html[lang="en"] .hero-dark:before{content:none!important;display:none!important}
+html[lang="en"] .hero-dark .doc-intro{
+  background:radial-gradient(900px 400px at 85% -10%,rgba(143,113,54,.28),transparent 60%),
+             radial-gradient(700px 400px at 0% 110%,rgba(80,130,220,.25),transparent 60%),
+             linear-gradient(135deg,#071a3a,#0f2f63 55%,#16396f);
+  color:#dfe6f3!important;
+  margin-inline:calc(50% - 50vw)!important;
+  padding-block:48px 44px!important;
+  padding-inline:calc(50vw - 50% + 20px)!important;
+  box-sizing:border-box;
+}
+html[lang="en"] .hero-dark .doc-intro h1{color:#fff!important;text-shadow:none!important}
+html[lang="en"] .hero-dark .doc-intro h1:after{display:none!important}
+html[lang="en"] .hero-dark .doc-intro p{color:#dfe6f3!important}
+html[lang="en"] .hero-dark .doc-intro .license{color:#c9d3e6!important}
+html[lang="en"] .hero-dark .doc-intro .ac-btn--ghost{color:#fff!important;border-color:rgba(255,255,255,.55)!important;background:transparent!important}
+html[lang="en"] .hero-dark .doc-intro .ac-btn--ghost:hover{background:#fff!important;color:#12263A!important;border-color:#fff!important}
+html[lang="en"] .hero-dark .doc-intro .kind.k-contract{background:#B08D57!important;color:#12263A!important}
+html[lang="en"] .hero-dark{overflow:visible!important}
+html[lang="en"] .hero-dark .doc-body p,html[lang="en"] .hero-dark .doc-body li,html[lang="en"] .hero-dark .doc-body td,html[lang="en"] .hero-dark .doc-body th,html[lang="en"] .hero-dark .doc-toc a,html[lang="en"] .hero-dark .doc-toc li{color:inherit}
+html[lang="en"] .hero-dark .copy-note{color:#5b6270!important}
+html[lang="en"] main.wrap > div.hero-dark,html[lang="en"] body div.hero-dark.hero{background:none!important;background-image:none!important;border:0!important;box-shadow:none!important}
+html[lang="en"] .hero-dark{outline:0!important}

@@ -1,0 +1,390 @@
+{
+ "title": "Vacant Land Lease Contract",
+ "slug": "vacant-land-lease",
+ "lang": "en",
+ "meta_description": "Vacant land lease contract between a lessor and a lessee: the boundaries and area of the land, purpose of use, term and renewal, rent and deposit, licences and building, utilities, liability and termination.",
+ "note_line": "This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.",
+ "cat": "leases",
+ "kind": "contract",
+ "blocks": [
+  {
+   "h": "Contract particulars"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Detail"
+    ],
+    [
+     "Contract No.",
+     "............."
+    ],
+    [
+     "Date of execution",
+     "......../......../........"
+    ],
+    [
+     "Place of execution",
+     "............."
+    ],
+    [
+     "Land location",
+     "............."
+    ],
+    [
+     "Land area",
+     "............. square metres"
+    ],
+    [
+     "Lease term",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "First Party (Lessor)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Detail"
+    ],
+    [
+     "Name / entity",
+     "............."
+    ],
+    [
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity",
+     "Owner of the land or the party entitled to dispose of it"
+    ],
+    [
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Second Party (Lessee)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Detail"
+    ],
+    [
+     "Name / entity",
+     "............."
+    ],
+    [
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Purpose of use",
+     "............."
+    ],
+    [
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Clause 1: Preamble and Definitions"
+  },
+  {
+   "p": "1.1 The preamble in this clause is the basis for interpreting the Contract, and it covers the statement of the land, its boundaries, the purpose for which it is used and the agreed rent."
+  },
+  {
+   "p": "1.2 The Lessor owns the vacant land whose particulars are set out in this Contract, and the Lessee wishes to lease it for use in ............. , and the two parties have agreed on the terms set out in it."
+  },
+  {
+   "p": "1.3 \"Land\" means the leased property with its boundaries and area as set out in this Contract and the attached plan, and \"Structures\" means whatever the Lessee erects on it, whether buildings or temporary or permanent installations."
+  },
+  {
+   "p": "1.4 \"Rent\" means the consideration agreed in Clause 6, and \"Licences\" means what the competent authorities issue for the use of the land or for building on it."
+  },
+  {
+   "p": "1.5 \"Utilities\" means the electricity, water, drainage, roads and services that reach or are installed on the land, and \"Party\" means either party to this Contract."
+  },
+  {
+   "h": "Clause 2: Binding Effect of the Preamble and the Contract Documents"
+  },
+  {
+   "p": "2.1 The preamble in Clause 1 forms an integral part of this Contract and has full binding force in interpreting the clauses and defining the scope of the obligations."
+  },
+  {
+   "p": "2.2 The Contract documents consist of: this Contract, the plan of the land and its boundaries, the inspection minute, the list of utilities if any, and any annex signed by the two parties."
+  },
+  {
+   "p": "2.3 Where an annex conflicts with the text of this Contract, the provisions of this Contract prevail, unless the annex states expressly that it amends a particular clause."
+  },
+  {
+   "p": "2.4 No prior or later oral understanding or promise is given effect, and this Contract together with all its annexes is the final expression of the will of the two parties."
+  },
+  {
+   "p": "2.5 The Lessee acknowledges that it inspected the land and its boundaries before signature, and that it verified their suitability for the agreed purpose."
+  },
+  {
+   "h": "Clause 3: Subject of the Lease and the Boundaries of the Land"
+  },
+  {
+   "p": "3.1 The Lessor leases to the Lessee the vacant land situated in ............. with an area of ............. square metres according to the attached plan."
+  },
+  {
+   "p": "3.2 The boundaries of the land are defined by the plan and the inspection minute, and any dispute over the boundaries is settled by what they state unless the contrary is proved by an official document."
+  },
+  {
+   "p": "3.3 The land is handed to the Lessee on the commencement date of the lease free of occupants and debris, and a handover minute is drawn up stating its condition."
+  },
+  {
+   "p": "3.4 The Lessor may not lease to the Lessee an area smaller than the agreed one, and if a material shortfall is established the Lessee may request a reduction of the rent corresponding to the shortfall."
+  },
+  {
+   "p": "3.5 The Lessor warrants the Lessee against disturbance for the term of the lease, and against being prevented from using the land or erecting the structures permitted."
+  },
+  {
+   "h": "Clause 4: Purpose of Use"
+  },
+  {
+   "p": "4.1 The land is used for the purpose of ............. only, and that may not be changed and the land may not be used for another purpose except with the Lessor's written consent and after obtaining the licences required."
+  },
+  {
+   "p": "4.2 The land may not be used for an activity contrary to the applicable law, for storing hazardous or prohibited materials, or for an activity that harms the neighbours."
+  },
+  {
+   "p": "4.3 The Lessee may erect the structures its purpose requires after obtaining the licences, and in a way that does not conflict with the planning conditions set for the land."
+  },
+  {
+   "p": "4.4 Where the purpose of use requires a licence from a competent authority, obtaining it is the Lessee's responsibility, and failure to obtain it is a ground for terminating the Contract under Clause 13."
+  },
+  {
+   "p": "4.5 The Lessee undertakes to keep the land clean, not to throw waste outside the agreed boundaries, and to dispose of it lawfully at its own expense."
+  },
+  {
+   "h": "Clause 5: Lease Term and Renewal"
+  },
+  {
+   "p": "5.1 The lease term begins on ......../......../........ and ends on ......../......../........, unless it is renewed under this clause."
+  },
+  {
+   "p": "5.2 The Lessee undertakes to notify the Lessor of its wish to renew ............. days before the end of the term, and failure to notify in time is treated as a wish not to renew."
+  },
+  {
+   "p": "5.3 On renewal the rent is reviewed by written agreement, and if the two parties do not agree the Contract is renewed at the previous rent for one year."
+  },
+  {
+   "p": "5.4 If the Lessee remains in use of the land after the end of the term without written objection from the Lessor for more than ............. days, the Contract is renewed for a similar term at the previous rent."
+  },
+  {
+   "p": "5.5 The Lessor may not terminate the lease before the end of its term except for the reasons set out in this Contract or under the applicable law, and the structures the Lessee has erected with permission are among what is settled on termination under Clause 13."
+  },
+  {
+   "h": "Clause 6: Rent, Payment and Increase"
+  },
+  {
+   "p": "6.1 The annual rent for the land is ............. , paid in ............. equal instalments, each instalment due no later than day ............. from the beginning of each ............. ."
+  },
+  {
+   "p": "6.2 On signature the Lessee pays a security deposit of ............. , held to secure performance of its obligations and returned to it at the end of the lease after deducting what is due for damage or outstanding amounts."
+  },
+  {
+   "p": "6.3 The Lessor may not raise the rent during the lease term except under a provision in this Contract or a later written agreement, and an annual increase of ............. % may be agreed."
+  },
+  {
+   "p": "6.4 If the Lessee delays payment of any instalment for more than ............. days, the Lessor is entitled to notify it in writing, and after ............. days from the notice may request termination of the Contract while keeping its right to claim."
+  },
+  {
+   "p": "6.5 Payment is by bank transfer to the account set out in the Contract particulars, and the transfer receipt is sufficient evidence of payment."
+  },
+  {
+   "h": "Clause 7: Licences, Regulation and Building"
+  },
+  {
+   "p": "7.1 The Lessee undertakes to obtain the licences required for building, operation or connections, and to begin work only after obtaining them."
+  },
+  {
+   "p": "7.2 The Lessee bears the licence fees and their costs, and no part of them may be charged to the Lessor except under written consent."
+  },
+  {
+   "p": "7.3 The Lessee undertakes to build according to the approved plans and the prescribed safety conditions, and to remove at its own expense any violation found by the competent authority."
+  },
+  {
+   "p": "7.4 If a decision is issued to remove the structures or to stop the work because of a violation attributed to the Lessee, the Lessee bears its consequences, and this is not a ground for terminating the Contract or reducing the rent."
+  },
+  {
+   "p": "7.5 The Lessee undertakes to give the Lessor a copy of the licences issued and of the certificates of completion of works when they are issued."
+  },
+  {
+   "h": "Clause 8: Lessor's Obligations"
+  },
+  {
+   "p": "8.1 The Lessor undertakes to hand over the land free of occupants and with the boundaries shown in the plan, and not to disturb the Lessee's use of it for the lease term."
+  },
+  {
+   "p": "8.2 The Lessor undertakes to provide what proves its ownership of the land or its capacity to dispose of it, and to produce the documents needed for any licence the Lessee applies for."
+  },
+  {
+   "p": "8.3 The Lessor undertakes to pay the financial obligations arising from its ownership of the land, including those connected with the fees imposed on the property."
+  },
+  {
+   "p": "8.4 The Lessor may not carry out any work on the land or sell it in a way that impairs the Lessee's use for the lease term, and if it disposes of it, it undertakes that the disposal will not conflict with the Contract."
+  },
+  {
+   "p": "8.5 The Lessor undertakes to keep the Lessee's data and activity confidential, and not to enter the land or deal with its structures except in its presence or in a case of established danger, and after notifying it immediately."
+  },
+  {
+   "h": "Clause 9: Lessee's Obligations"
+  },
+  {
+   "p": "9.1 The Lessee undertakes to pay the rent and the deposit on their dates, and to use the land for the agreed purpose without changing it except with written consent."
+  },
+  {
+   "p": "9.2 The Lessee undertakes to preserve the land and not to make material changes to its nature, level or drainage except as the permitted building requires."
+  },
+  {
+   "p": "9.3 The Lessee undertakes to provide the means of safety and security within the land, and not to expose the neighbours or passers-by to danger because of its works."
+  },
+  {
+   "p": "9.4 The Lessee undertakes to notify the Lessor immediately of any fire, collapse or accident on the land, and to cooperate in dealing with it and recording it."
+  },
+  {
+   "p": "9.5 The Lessee undertakes to vacate the land at the end of the lease, remove its temporary structures and hand it over in a condition similar to that in which it received it, allowing for wear from ordinary use."
+  },
+  {
+   "h": "Clause 10: Utilities, Services and Insurance"
+  },
+  {
+   "p": "10.1 The Lessee bears what is needed to connect electricity, water and drainage to the land and what it consumes from them according to the meters installed."
+  },
+  {
+   "p": "10.2 If there is an existing utility that the land depends on, the Lessor undertakes to maintain it and to repair any fault appearing in the main connections."
+  },
+  {
+   "p": "10.3 The Lessee undertakes to insure its structures and its liability towards third parties for damage arising from its works on the land."
+  },
+  {
+   "p": "10.4 The Lessor undertakes to insure the land against major damage, and that is not insurance of the Lessee's structures or activity."
+  },
+  {
+   "p": "10.5 Each party undertakes to notify the other in writing within ............. days of any incident that may give rise to an insurance claim, and to enable it to take the steps of the claim."
+  },
+  {
+   "h": "Clause 11: Confidentiality and Data Protection"
+  },
+  {
+   "p": "11.1 Confidential information means any information a party learns of by reason of this Contract and that relates to the land, the rent, or the Lessee's activity, customers or data, whether written, oral or electronic."
+  },
+  {
+   "p": "11.2 Each party undertakes to keep that information confidential, not to disclose it and not to use it for purposes other than performing the Contract, during the term of the Contract and for five years after its end, whatever the cause of the end."
+  },
+  {
+   "p": "11.3 The Lessor undertakes not to enter the structures erected on the land or to look at their contents except in the manner agreed in this Contract."
+  },
+  {
+   "p": "11.4 Each party undertakes to report immediately any leak or unauthorised access to that information."
+  },
+  {
+   "p": "11.5 The provisions of this clause continue after the end of the Contract or its rescission, and are an obligation independent of the rest of the Contract's obligations."
+  },
+  {
+   "h": "Clause 12: Liability and Compensation"
+  },
+  {
+   "p": "12.1 Each party is liable for the direct damage caused to the other party as a result of its breach of its obligations under this Contract."
+  },
+  {
+   "p": "12.2 The Lessor undertakes to compensate the Lessee for direct damage resulting from disturbance of its use of the land, from a shortfall in its area, or from its failure to repair the utilities it is responsible for."
+  },
+  {
+   "p": "12.3 The Lessee undertakes to compensate the Lessor for direct damage to the land or its surroundings resulting from its works, its negligence or its breach of the licence conditions."
+  },
+  {
+   "p": "12.4 Neither party is liable for indirect or consequential damage or loss of profit, except in cases of deliberate breach or fraud."
+  },
+  {
+   "p": "12.5 No amount may be deducted from what is due to either party as compensation for damage except under a judgment or a written agreement between the two parties."
+  },
+  {
+   "h": "Clause 13: Termination and Vacating"
+  },
+  {
+   "p": "13.1 The Contract ends on the expiry of its term without renewal, or on the Lessee vacating the land and handing it to the Lessor."
+  },
+  {
+   "p": "13.2 Either party may terminate the Contract if the other breaches a fundamental obligation, and after notifying it in writing to correct the breach within ............. days of the date of the notice."
+  },
+  {
+   "p": "13.3 The Lessee may terminate the Contract if the licences required for its purpose cannot be obtained despite making the necessary effort, provided it notifies the Lessor ............. days in advance, and the rent is settled for the elapsed period only."
+  },
+  {
+   "p": "13.4 The Lessor may terminate the Contract if the Lessee uses the land for a contrary purpose, causes a danger to the neighbours, or stops paying for more than ............. days after being notified."
+  },
+  {
+   "p": "13.5 On termination, the value of the fixed structures erected with the Lessor's consent is assessed and settled between the two parties as they agree in writing, and if they do not agree they remain with the Lessor without consideration unless the Contract provides otherwise."
+  },
+  {
+   "p": "13.6 The end of the Contract does not affect the clauses that by their nature must survive it, in particular confidentiality, compensation, and the settlement of the deposit and the amounts due."
+  },
+  {
+   "h": "Clause 14: Force Majeure"
+  },
+  {
+   "p": "14.1 Neither party is liable for a delay or failure in performance arising from force majeure beyond its control, where it proves that it prevented performance."
+  },
+  {
+   "p": "14.2 Force majeure includes any event beyond control that prevents performance, such as natural disasters, fires, epidemics, or decisions that prevent building or cut off access to the land."
+  },
+  {
+   "p": "14.3 The affected party undertakes to notify the other in writing within ............. days of the event, and to make the effort needed to reduce its effects."
+  },
+  {
+   "p": "14.4 If the force majeure continues for more than ............. days and makes use of the land impossible, either party may terminate the Contract by written notice, and the rent is settled for the elapsed period only."
+  },
+  {
+   "h": "Clause 15: Correspondence and General Provisions"
+  },
+  {
+   "p": "15.1 Correspondence and notices under this Contract are in writing and sent to the addresses set out in the Contract particulars, and correspondence from the registered email or WhatsApp number is a valid notice and takes effect."
+  },
+  {
+   "p": "15.2 Each party undertakes to notify the other in writing of any change in its address, email or WhatsApp number within ............. days of the change, otherwise correspondence to the previous address remains valid."
+  },
+  {
+   "p": "15.3 Partial invalidity: if any clause of this Contract is void or cannot be performed, the rest of the Contract is not void, and the void clause is replaced by another that achieves its intended purpose as closely as possible."
+  },
+  {
+   "p": "15.4 Amendment: this Contract may not be amended except by a written annex signed by the two parties, and an oral amendment has no effect."
+  },
+  {
+   "p": "15.5 Courts: this Contract and its interpretation are subject to the law the two parties specify in writing, and the courts of the State of ............. have jurisdiction over any dispute arising from its performance or interpretation, unless the two parties agree in writing on arbitration."
+  },
+  {
+   "p": "15.6 Acknowledgement of review and copies of the Contract: the two parties acknowledge that they have read all the clauses of this Contract and understood their content, that signature followed negotiation and consent, and that the Contract is drawn up in two originals, each party holding a copy to act on."
+  }
+ ],
+ "link_slug": "land-lease"
+}
