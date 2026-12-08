@@ -8,8 +8,6 @@ var K='ca-'+(AR?'ar':'en');
 var b=document.createElement('button');b.type='button';b.className='totop';b.textContent=T.top;b.hidden=true;b.setAttribute('aria-label',T.top);
 b.onclick=function(){window.scrollTo({top:0,behavior:'smooth'})};document.body.appendChild(b);
 window.addEventListener('scroll',function(){b.hidden=window.scrollY<600},{passive:true});
-// external payhip links open in a new tab
-document.querySelectorAll('a[href^="https://payhip.com"]').forEach(function(a){a.target='_blank';a.rel='noopener'});
 // product page: remember visit
 var path=location.pathname.split('/').pop();
 var grid=document.getElementById('grid');
