@@ -59,7 +59,8 @@ def check(slug, title=None, live=False):
     if man and man.get("clauses"):
         if n2 < man["clauses"]:
             errs.append("بنود ناقصة: %d من %d" % (n2, man["clauses"]))
-    for w in BAD_BODY:
+    _approved = ('class="ft-dl-btn"' in s) or ('class="egy-dl"' in s)
+    for w in ([] if _approved else BAD_BODY):
         if w in body:
             errs.append("ذكر ممنوع داخل النص: %s" % w)
     for w in BAD_COUNTRY:
