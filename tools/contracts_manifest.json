@@ -34,11 +34,6 @@
   "min_end_marks": 12,
   "is_agency": false
  },
- "distribution-agency": {
-  "title": "عقد وكالة توزيع",
-  "min_end_marks": 12,
-  "is_agency": true
- },
  "restaurant-management": {
   "title": "عقد إدارة مطعم",
   "min_end_marks": 12,
