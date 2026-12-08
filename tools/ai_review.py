@@ -256,11 +256,15 @@ def cost_table(body_text=""):
 
 def print_cost_table(body_text=""):
     print("تقدير التوكنز: عربي ÷٢ حرف للتوكن + ٣٥٠ تعليمات + ٢٦٠ إخراج (تقدير، مش فاتورة)")
-    print("%-10s %-24s %8s %8s %12s %12s" % ("المزوّد", "الموديل", "إدخال", "إخراج", "الصفحة $", "١٠٠٠ صفحة $"))
-    for r in cost_table(body_text):
-        print("%-10s %-24s %8.2f %8.2f %12.6f %12.4f  %s" % (
+    print("%-10s %-24s %8s %8s %12s %12s" % ("provider", "model", "in $/M", "out $/M", "page $", "1000 pages $"))
+    rows = cost_table(body_text)
+    for r in rows:
+        print("%-10s %-24s %8.2f %8.2f %12.6f %12.4f" % (
             r["provider"], r["model"], r["in_price"], r["out_price"],
-            r["usd_per_page"], r["usd_per_1000"], r["note"]))
+            r["usd_per_page"], r["usd_per_1000"]))
+    print("ملاحظات:")
+    for r in rows:
+        print("  %s/%s: %s" % (r["provider"], r["model"], r["note"]))
     print("الأسعار من: " + "، ".join(sorted({PRICES[p][m][3] for p in PRICES for m in PRICES[p]})))
 
 
@@ -519,7 +523,7 @@ def print_result(r):
         print("توكنز: إدخال %s، إخراج %s%s" % (t.get("in_tokens"), t.get("out_tokens"),
                                               " (تقدير)" if t.get("estimated") or r.get("dry_run") else ""))
     if r.get("cost_usd") is not None:
-        print("تكلفة الصفحة: $%.6f | لكل ١٠٠٠ صفحة: $%.4f" % (r["cost_usd"], r["cost_usd"] * 1000))
+        print("تكلفة الصفحة: %.6f دولار | لكل ١٠٠٠ صفحة: %.4f دولار" % (r["cost_usd"], r["cost_usd"] * 1000))
     print("الحكم: %s" % r["verdict"])
 
 
