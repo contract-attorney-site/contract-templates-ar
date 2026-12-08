@@ -9,7 +9,8 @@ import os, re, sys, json, glob, hashlib, zipfile
 
 AR = '٠١٢٣٤٥٦٧٨٩'
 SITE = 'https://arabiccontracts.com'
-SKIP_PAGES = {'catalog.html', 'all-templates.html', 'index.html', '404.html', 'latest.html'}
+SKIP_PAGES = {'catalog.html', 'all-templates.html', 'index.html', '404.html', 'latest.html',
+              'googled47c16d407e5e39e.html'}   # ملف تحقق جوجل: نص خام مش صفحة
 
 RULES = {
  'أ': 'هيدر الـdocx فاضي',

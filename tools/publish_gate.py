@@ -18,6 +18,7 @@
 استثناءات (قرار المالك 2026-12-08):
 • المسار المحذوف (git status بحالة D) يتخطى الفحص — الحذف مش مخالفة.
 • قسم /en/ يتستثنى صريحًا من القواعد ١٤-١٧ (noindex بالتصميم، مش هدف حالي).
+• صفحة التحويل (meta refresh) مش صفحة منشورة — تتخطى الفحص.
 """
 import re
 import sys
@@ -68,6 +69,9 @@ def check(slug, seen_titles, seen_desc, seen_body, sitemap):
         return ["الملف غير موجود"]
 
     src = read(slug)
+    # صفحة تحويل (meta refresh) مش صفحة منشورة — تتخطى الفحص
+    if re.search(r'<meta\s+http-equiv="refresh"', src, re.I):
+        return errs
     head = src[:src.find("</head>")] if "</head>" in src else src
 
     # ١٤/١ ممنوع noindex
