@@ -25,6 +25,19 @@ CSS = os.path.join(ROOT, "assets", "mobile-fixes-v2.css")
 AGENCY_MARKERS = ["موضوع الوكالة", "التزامات الوكيل", "تزامات الموكل", "الأتعاب والمصروفات والسداد", "تجاوز حدود الوكالة", "انتهاء الوكالة"]
 WORD_MARKERS = ["ملف Word", "Word جاهز", "زر التحميل", "يُنزَّل", ".docx", "تحميل ملف", "تحميل العقد"]
 
+# قواعد المالك الدائمة في RULES.md (٨ ديسمبر ٩:٥٧ م) — تُضاف لعلامات الممنوع
+try:
+    import re as _re, json as _json
+    _md = open(os.path.join(ROOT, "RULES.md"), encoding="utf-8").read()
+    _m = _re.search(r"```json\s*(\{.*?\})\s*```", _md, _re.S)
+    if _m:
+        _R = _json.loads(_m.group(1))
+        for _w in _R.get("forbidden_in_body", []):
+            if _w not in WORD_MARKERS: WORD_MARKERS.append(_w)
+        # الدول الممنوعة تُفحص في check_batch.py للصيغ فقط، لا في نصوص العقود القائمة
+except Exception as _e:
+    print("تحذير: RULES.md لم يُقرأ:", _e)
+
 
 def strip_tags(html):
     t = re.sub(r"<script.*?</script>", " ", html, flags=re.S)
@@ -107,7 +120,9 @@ def check_page(slug, meta, all_titles, live=False):
         if page_hits:
             fails.append("نص عقد وكالة خارج الجسم: %s" % "، ".join(page_hits))
 
-    word = [m for m in WORD_MARKERS if m in text_of(html)]
+    # استثناء المالك: صفحة فيها أزرار تحميل معتمدة صراحةً (ft-dl-btn / egy-dl)
+    approved_dl = ('class="ft-dl-btn"' in html) or ('class="egy-dl"' in html)
+    word = [] if approved_dl else [m for m in WORD_MARKERS if m in text_of(html)]
     if word:
         fails.append("وعد بملف Word/تحميل: %s" % "، ".join(word))
 
@@ -119,9 +134,10 @@ def check_page(slug, meta, all_titles, live=False):
         if "%" not in val:
             continue
         d = urllib.parse.unquote(val)
-        for mk in WORD_MARKERS + ["Word"]:
-            if mk in d:
-                dec_hits.append(mk)
+        if not approved_dl:
+            for mk in WORD_MARKERS + ["Word"]:
+                if mk in d:
+                    dec_hits.append(mk)
         if not meta.get("is_agency") and not meta.get("allow_agency_markers"):
             for mk in AGENCY_MARKERS:
                 if mk in d:
