@@ -1,0 +1,29 @@
+name: t1cnt
+on:
+  push:
+    paths:
+      - .github/workflows/t1cnt.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add sections
+        run: |
+          mkdir -p /tmp/work
+          echo "H4sIAFHiF2sC/51UTW/bOBC961ewxSIk1zTV5NTaEILFYg9bLBqgaU91W9DUyGJCkQJJ2c06/u87lFo7ST8O64MpDGfmvXkzQ9P1PiTio4h3UQQQG+vXxdurq3cVGqQKm+2H84/F62tSkeesGZxOxjvG9ytHyFYF8ua6oiqotdHauxSUTpEu8+U3XxLtsLlqWBug4fsc0lXlalU2xkLEk31Q839fzF/NP874aiVrr7+UEr6AHiPu7ynlywBpCI50lx2SWbjB2uXhEUZrEruFu4kWISnc7UkDSbeMtin1cVGWaq30EOWNit5p1UHwTtawLTG0pLM31zOKBzjta3j/9u8/PQrjwE1pxb5D84I6P9c+RCpuAXplzRYWKQwgtNLtdB2TD0APfEkOWmV84PuR6mO+EVzNepVakUyyIJ5yNw3bGVf7ndx4TOMHlyCcnX1vk+PJ9z+7YfuMsjhBLSZA2GJtI3nkenhKlmQCI6ejsktyKgN7NHQYL1Vd/5UT/WNiAgeBUW2NvqXiOCiw/VZX7ryqYCsTDhWks7Pjp9TWR4jp8jsLo4ryqd+Z0TPFp0lYnlLmIamUxKA/UgpmPSTAnqOR8jw7Dzxj9XASl8c6I1Y59oOWtcUZiII9zYfSOutVnXNGLmht5+iHmnylQ06qlTuFU9xBKVMuYMQ6AewUAjDrUW5UR+a2OJxFGaC3SgMrP+FG3GOCNnX2t3Ij6FhG6zugiLtrVYqq7yl+qvn/z3TspsgTkLU4cJaP50XapMrHMZ+88cax/BYIqmIE3Oyx9Lzlt/ImUl74HhzDEORDxbg8xm0qOqRm/pJyuQsG5Xt9zQtXvSgaH0hDjCP5jZH5j/0A6feRMXKc/dJNhWQ0viD0QcSiyE1oq5FV8wM+AVTN+OR1UbVHsR5Wdbmtanv+uNLRdkGnSNNg8LOqndDy7yverzRoL1BzN6vOiz4YXEt6Ez/nG1wbKiyGo0iC9moD8fN66HqoqXC8+A9iRUoGnwUAAA==" | base64 -d | gunzip > /tmp/work/runner.py
+          echo "H4sIAFHiF2sC/6uuBQBDv6ajAgAAAA==" | base64 -d | gunzip > /tmp/work/content.json
+          python3 /tmp/work/runner.py . /tmp/work/content.json
+      - name: Commit
+        run: |
+          rm -f .github/workflows/t1cnt.yml .github/workflows/t1lic1.yml .github/workflows/t1p1.yml .github/workflows/t1p2.yml .github/workflows/t1p3.yml .github/workflows/t1r2.yml .github/workflows/t1r1.yml .github/workflows/t1stub.yml .github/workflows/t1cc.yml .github/workflows/t1cc2.yml .github/workflows/t1cc3.yml .github/workflows/t1lic3.yml .github/workflows/t1lic4.yml
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && echo "nothing to commit" && exit 0
+          git commit -m "task1: download counter via abacus (no-auth), dl-track v2 + cache bump"
+          git pull --rebase --autostash origin main
+          git push
