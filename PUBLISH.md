@@ -71,3 +71,21 @@
 
 - `_redirects` مش بيشتغل على GitHub Pages. التحويلات الحقيقية محتاجة Cloudflare Bulk Redirects أو صفحات HTML مولّدة — لسه ماتعملتش.
 - أي صورة معاينة أو og جديدة بتتقري من الكاش، فالمتصفح ممكن يوري القديم لحد ما `?v=` يتغير (الاسكربتات بتعمله تلقائي).
+
+## Cloudflare email obfuscation — any address typed in HTML is rewritten
+
+Measured on the live site 2026-12-09: an address written literally in a page comes back from the CDN as
+`href="/cdn-cgi/l/email-protection#..."` with the visible text replaced by `[email protected]`.
+Entity-encoding the address (`&#99;...`) does **not** survive either.
+
+Working pattern: keep no literal address in the HTML. Emit an element and build the address at runtime:
+
+```html
+<a id="support-mail" href="#"><span id="support-mail-text"></span></a>
+<script>(function(){var a=document.getElementById("support-mail"),t=document.getElementById("support-mail-text");
+if(!a||!t)return;var e=String.fromCharCode(99,111,110,116,114,97,99,116,115,116,111,114,101,50,48,50,55,64,111,117,116,108,111,111,107,46,99,111,109);
+t.textContent=e;a.setAttribute("href","mailto:"+e);})();</script>
+```
+
+Verified live: text and `mailto:` both correct, zero `/cdn-cgi/l/email-protection` references on the page.
+The alternative is turning Email Address Obfuscation off in the Cloudflare dashboard, which is the domain owner's setting, not the repo's.
