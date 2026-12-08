@@ -54,11 +54,6 @@
   "min_end_marks": 12,
   "is_agency": false
  },
- "software-development": {
-  "title": "عقد تطوير برمجيات",
-  "min_end_marks": 12,
-  "is_agency": false
- },
  "cloud-hosting": {
   "title": "عقد استضافة سحابية",
   "min_end_marks": 12,
@@ -84,11 +79,6 @@
   "min_end_marks": 12,
   "is_agency": false
  },
- "real-estate-brokerage": {
-  "title": "عقد وساطة عقارية",
-  "min_end_marks": 12,
-  "is_agency": false
- },
  "service-level-agreement": {
   "title": "اتفاقية مستوى الخدمة",
   "min_end_marks": 12,
@@ -101,11 +91,6 @@
  },
  "freight-logistics": {
   "title": "عقد خدمات لوجستيات شحن",
-  "min_end_marks": 12,
-  "is_agency": false
- },
- "toll-manufacturing": {
-  "title": "عقد تصنيع لحساب الغير",
   "min_end_marks": 12,
   "is_agency": false
  },
@@ -136,11 +121,6 @@
  },
  "graphic-design-branding": {
   "title": "عقد تصميم جرافيك وهوية",
-  "min_end_marks": 12,
-  "is_agency": false
- },
- "affiliate-marketing": {
-  "title": "عقد تسويق بالعمولة",
   "min_end_marks": 12,
   "is_agency": false
  },
@@ -416,11 +396,6 @@
   "min_end_marks": 12,
   "is_agency": false
  },
- "mutual-termination": {
-  "title": "اتفاقية إنهاء العقد بالتراضي",
-  "min_end_marks": 12,
-  "is_agency": false
- },
  "transport-vehicle-lease": {
   "title": "عقد إيجار وسيلة نقل",
   "min_end_marks": 12,
@@ -553,26 +528,6 @@
  },
  "security-guarding-services": {
   "title": "عقد خدمات حراسات أمنية",
-  "min_end_marks": 12,
-  "is_agency": false
- },
- "cleaning-services": {
-  "title": "عقد خدمات نظافة",
-  "min_end_marks": 12,
-  "is_agency": false
- },
- "real-estate-valuation": {
-  "title": "عقد خدمات تقييم عقاري",
-  "min_end_marks": 12,
-  "is_agency": false
- },
- "residential-complex-management": {
-  "title": "عقد إدارة مجمع سكني",
-  "min_end_marks": 12,
-  "is_agency": false
- },
- "elevator-maintenance": {
-  "title": "عقد صيانة مصاعد",
   "min_end_marks": 12,
   "is_agency": false
  },
