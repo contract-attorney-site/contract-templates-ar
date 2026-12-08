@@ -1,0 +1,32 @@
+name: t1ad2
+on:
+  push:
+    paths:
+      - .github/workflows/t1ad2.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add sections
+        run: |
+          mkdir -p /tmp/work
+          echo "H4sIAEbqF2sC/6VWS4/bNhC+61cwSndJrmWl67TA1ms5p/bYS3qzHYAWKYtZiRJI2vGm7SHtFujP6C3YAjn28VPsf9MhJdurfbgF6ov5mMc3880MJcu60hZpEVUmMtcmypnJCzkPKhOnOZeawGHM9GI1OZ/RIGU2qWqhCIYVK6pFnNuywJFQacWlWiR4abP+BaaxFowTp6C5SbSIM6k4Kwqi8YhpK9NCoLRgxiShEwnjs1ejF+3FGEdgPQKl1zSYX0uefA9rI5hOc9Dn4Lkvk5BM3oSzHg1BmsYLXS1rck6HKcoqjVIkFfK+fwxqLZXdA25OcVRAEH5JafAcnVOk5qYGLSO5QDVbiH5aLZVFda6ZEahSSKyEvvbqznizMznTgqNMFiLgIvNGSE6HAYJf7uI2yzlgJpPtb/3tLcBFZPPH9sPm0+b2h3bxcfM7BTysnHOGymG5j6WHT529S9zbnQ1olFNvWwu71ArlgH1AAQ8Xa0/FEDHOUSmNATaaWFEP+VBMINcteQf5I9TlbCUSIyzpsPcw+3INKWw9JhPj829cihx1SGawUZV1B87ibMeHx7BD2vDRbsAcaLWbJpXzokqvEozjt5VUxBmemNnB007Ry7rTkukrod3VBI+4XO1qbaElDxFUVLOCSnt4Pcazxqn7OSB7W3J9uPCX60SuIV11wVJBGrmo+et5xNE5vURzyOeV1xOFEQcLZXK3qh/tCp/coONuAgViLAgTOmuc9OBwfzacBcAT1Pq9pvO0ue7tEhfYyiYu9f+FY5U+IXoFW0BcKatZanfirh/SXNakbPvBsgWU+VwUyaHGo0NpexnFSnFom6k5m5Ip700prD4DsnBjgEK4Giw3OsCRV0vw5uP2Zvvz9gYPkUogtDbrIHAAih2TAMWJqPTAC2zbzMW+XYiz2Wk2fGLGJwaRE05HL+ZLays1xifEheVkI0Vdhx16ftTI7BmFXLiEnoWTN+PZ2Ss6hvyOZmd3jEVOxvPSLS3cmoDB7LGFY/Ly4oKOICMPbxw8fALR0+Bht+N3j3X8Oy2tIM5vpzmb8aEq0PHmnqOXFO3maA9BuvpWlADRCjNsBmgPXQlR7wYOyA4SPxNhtYPTfTmOAXLqNGDt0Oq4+7fh9bTKMYceKvMvwhcUiTXUs4nfQmzQmDDoNfLVF6Fcci4UghhlgWwutEDSIFOVwuZu7hoYdDwQLfC9nSN4RSL2bIcZW1WquB429fzL5tP2w/bXzd+bWwSLnzZ/4TC6LwMvyZ/bmzsS9BFzrx0s5NYdC9/AwoVv2qt7aFbMx53wKl2WQtk4BcxWfF0ItyPY5wTTS/iPfTV+65oRt+bxZRh1hub/tufOGwKSZyRbnZ5mqxjm0sLmjY6VthDJdzEoXIa7SrjDwbECgIbPk/YTKC75l+Shtp7vWaNxLtZcLoSByTsZXswC9/ZkzbPT6bp7Nf9oXfqNbXbtC+QmGzyd8C1WM5vHYi2NNSSjUJAwbKVaCi9mmkLLni4vLzW4M5uaiKYQ0vTVKqET1n//ef+rWQ9HMHUXo/Mx7uWR2c9XM3iWQBu0bo5l0AzgyWunyHxZ1oLjKHNfLe1Z4xi5HGN3/A/Vh4e0gQoAAA==" | base64 -d | gunzip > /tmp/work/runner.py
+          echo "H4sIAEbqF2sC/6uu5QIABrCh3QMAAAA=" | base64 -d | gunzip > /tmp/work/content.json
+          python3 /tmp/work/runner.py . /tmp/work/content.json
+      - name: Commit
+        run: |
+          rm -f .github/workflows/t1ad2.yml .github/workflows/t1lic1.yml .github/workflows/t1p1.yml .github/workflows/t1p2.yml .github/workflows/t1p3.yml .github/workflows/t1r2.yml .github/workflows/t1r1.yml .github/workflows/t1stub.yml .github/workflows/t1cc.yml .github/workflows/t1cc2.yml .github/workflows/t1cc3.yml .github/workflows/t1lic3.yml .github/workflows/t1lic4.yml
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && echo "nothing to commit" && exit 0
+          git commit -m "task1: index gets 92 new cards, clearer saved-only label, no-wrap page count"
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash origin main && git push && break
+            git rebase --abort || true
+            sleep 12
+          done
