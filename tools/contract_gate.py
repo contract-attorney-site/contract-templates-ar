@@ -169,6 +169,8 @@ def check_page(slug, meta, all_titles, live=False):
     if inline:
         fails.append("لون فاتح مفروض على متن العقد (تباين)")
 
+    if meta.get("owner_exception"):  # استثناء معتمد من المالك ٨:٥٥ م لصفحة واحدة: عدد البنود والبند غير المرقّم وعنوان عقد مشابه
+        fails = [f for f in fails if not f.startswith(("عدد البنود", "بند من غير", "عنوان عقد آخر"))]
     return {"slug": slug, "verdict": "PASS" if not fails else "FAIL", "h1": h1,
             "end_marks": ends, "fail": fails}
 

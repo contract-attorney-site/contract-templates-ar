@@ -2,6 +2,7 @@
 # -*- coding: utf-8 -*-
 """تنظيف وعد ملف Word/التحميل من النص الظاهر والميتا وJSON-LD (أمر ٨:٤١ م). صفحات en/ لها قسم منفصل."""
 import glob, re, sys, urllib.parse as up
+EXEMPT = {'fixed-term-employment-contract-egypt.html'}  # استثناء المالك: أزرار Word/PDF
 FULL = "النص الكامل على الصفحة، قابل للتعديل على بياناتك"
 R = [
  (r'ملف Word جاهز للتعديل', FULL),
@@ -132,6 +133,7 @@ if __name__ == '__main__':
     n=0
     for f in glob.glob('**/*.html', recursive=True):
         if f.startswith(('en/','tools/')): continue
+        if f in EXEMPT: continue
         s = open(f, encoding='utf-8').read()
         t = process(s)
         if t != s:

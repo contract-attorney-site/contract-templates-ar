@@ -11,7 +11,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MANIFEST = os.path.join(ROOT, "tools", "contracts_manifest.json")
 START, END = "<!--related-contracts:start-->", "<!--related-contracts:end-->"
 FAMILIES = {
- "توظيف وعمل": "fixed-term-employment temporary-employment part-time-employment employee-secondment domestic-worker-recruitment manpower-recruitment manpower-supply sales-rep-commission private-tutoring resignation-acceptance",
+ "توظيف وعمل": "fixed-term-employment fixed-term-employment-contract-egypt temporary-employment part-time-employment employee-secondment domestic-worker-recruitment manpower-recruitment manpower-supply sales-rep-commission private-tutoring resignation-acceptance",
  "إيجار عقاري": "office-lease vacant-land-lease chalet-lease villa-lease food-truck-lease furniture-lease stable-unit-lease shelf-space-lease billboard-roof-lease event-supplies-lease yacht-charter lease-to-own",
  "إدارة وتشغيل": "restaurant-management residential-complex-management elevator-maintenance cafe-management gym-management nursery-management medical-lab-management farm-management hotel-management company-management building-management e-store-management institutional-catering home-care security-guarding-services",
  "تقنية وبيانات": "it-services software-development cybersecurity cloud-hosting cloud-security-addendum software-license software-testing-services data-migration-services data-processing-agreement technical-support bpo-services project-management-services service-level-agreement document-archiving-services technical-changes-disclaimer",
@@ -107,6 +107,10 @@ def main():
             links[pa] = [g[(i + k) % n] for k in (1, 2, 3)]
 
     c = inbound()
+    # روابط مثبّتة بأمر المالك: الصفحتان تتبادلان الرابط
+    for _a, _b in (("fixed-term-employment", "fixed-term-employment-contract-egypt"), ("fixed-term-employment-contract-egypt", "fixed-term-employment")):
+        if _a in links and _b in man and _b not in links[_a]:
+            links[_a] = [_b] + links[_a][:2]
     short = [p for p in slugs if c[p] < 2]
     if short:
         print("فشل ضمان الروابط الداخلة: %s" % short[:5])

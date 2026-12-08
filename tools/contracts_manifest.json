@@ -620,5 +620,11 @@
   "title": "عقد توريد مواد غذائية",
   "min_end_marks": 12,
   "is_agency": false
+ },
+ "fixed-term-employment-contract-egypt": {
+  "title": "عقد عمل محدد المدة لمشروع خاضع لأحكام قانون العمل المصري رقم ١٤ لسنة ٢٠٢٥",
+  "min_end_marks": 12,
+  "is_agency": false,
+  "owner_exception": true
  }
 }
