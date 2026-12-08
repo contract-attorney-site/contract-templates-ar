@@ -122,14 +122,16 @@ def main():
     s = s[:i] + re.sub(r"<h2[^>]*>(.*?)</h2>", tag, s[i:], flags=re.S)
     lis = "".join("\n<li><a href=\"#sec-%d\">%s</a></li>" % (n + 1, h) for n, h in enumerate(heads))
     s = re.sub(r'<ul class="clauses">.*?</ul>', '<ul class="clauses">' + lis + "\n</ul>", s, flags=re.S, count=1)
-    # الأسئلة المتكررة: إجابة «ما الذي يغطيه النموذج؟» من عناوين الجسم الجديد، وأي سؤال فيه نص عقد تاني يتشال
+    # الأسئلة المتكررة: أي سؤال فيه نص عقد تاني يتشال، وسؤال «ما الذي يغطيه النموذج؟» يتكتب من بنود العقد نفسه
     _agency = ["موضوع الوكالة", "التزامات الوكيل", "تزامات الموكل", "الأتعاب والمصروفات والسداد", "تجاوز حدود الوكالة", "انتهاء الوكالة"]
-    for mk in _agency:
-        s = re.sub(r'<details>(?:(?!</details>).)*?%s(?:(?!</details>).)*?</details>' % re.escape(mk), "", s, flags=re.S)
+    pat = r'<details>(?:(?!</details>).)*?(?:%s)(?:(?!</details>).)*?</details>' % "|".join(re.escape(x) for x in _agency + ["ما الذي يغطيه النموذج"])
+    s = re.sub(pat, "", s, flags=re.S)
     cover = "يتضمن النموذج %d بندًا: %s." % (len(heads), "، ".join(heads))
-    s = re.sub(r'(<summary>ما الذي يغطيه النموذج\?</summary>)<p>.*?</p>',
-               lambda m: m.group(1) + "<p>" + cover + "</p>", s, flags=re.S, count=1)
-
+    newd = '<details><summary>ما الذي يغطيه النموذج؟</summary><p>' + cover + '</p></details>'
+    s2 = re.sub(r'(<h2[^>]*>أسئلة متكررة</h2>)', lambda m: m.group(1) + newd, s, count=1)
+    if s2 == s:
+        raise SystemExit("مش لاقي قسم «أسئلة متكررة» في الهيكل — وقفت")
+    s = s2
     # سكيما
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": a.title, "description": desc,
           "inLanguage": "ar", "mainEntityOfPage": {"@type": "WebPage", "@id": url}, "url": url,
