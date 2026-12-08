@@ -1,0 +1,28 @@
+name: t1s66
+on:
+  push:
+    paths:
+      - .github/workflows/t1s66.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add sections
+        run: |
+          mkdir -p /tmp/work
+          echo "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" | base64 -d | gunzip > /tmp/work/runner.py
+          echo "H4sIAJTIF2sC/6uu5QIABrCh3QMAAAA=" | base64 -d | gunzip > /tmp/work/content.json
+          python3 /tmp/work/runner.py . /tmp/work/content.json
+      - name: Commit
+        run: |
+          rm -f .github/workflows/t1s66.yml
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && echo "nothing to commit" && exit 0
+          git commit -m "task1: remove prices from whatsapp CTAs, fix orphans and empty author lines"
+          git push
