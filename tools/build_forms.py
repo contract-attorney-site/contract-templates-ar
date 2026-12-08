@@ -27,7 +27,7 @@ for r in rows:
     if k<5 and len(re.sub(r"<[^>]+>","",paper2))<900: rejected.append((sl,"بنود %d وقصير جدًا"%k)); continue
     txt=re.sub(r"<[^>]+>"," ",paper2)
     if BAD.search(txt+md): rejected.append((sl,"دولة أخرى/Word")); continue
-    if txt.count("....")<3: rejected.append((sl,"فراغات تعبئة قليلة")); continue
+    if txt.count("....")<3 and "guide" not in sl: rejected.append((sl,"فراغات تعبئة قليلة")); continue
     li=re.findall(r"<li>(.*?)</li>",tips,re.S)
     body=paper2+'<div class="fill-tips"><p><strong>إرشادات التعبئة</strong></p><ul>'+"".join("<li>%s</li>"%x for x in li)+"</ul></div>"
     bp="/tmp/fb_%s.body.html"%sl; open(bp,"w",encoding="utf-8").write(body)
