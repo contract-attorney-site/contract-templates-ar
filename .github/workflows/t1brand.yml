@@ -1,0 +1,28 @@
+name: t1brand
+on:
+  push:
+    paths:
+      - .github/workflows/t1brand.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add sections
+        run: |
+          mkdir -p /tmp/work
+          echo "H4sIAKDcF2sC/21OQWrDMBC86xXqaSVHlZucSmv5C4GSm+uAnci2wJaEJCf0WOhfAoUe+hv3N5UwvXUOwzC7zIyarHEBG8/8m2dOsn40LXrZ7w8iGrxx/aXa1kiLB2SbIJzkJzNZNUrioBhVdSzrrHz1WdEmXm4/H8tt+Vo+l++o39Mhb8vqWNRRjKoEijrjcGex0jhV8UQk9W0gz7I840OYRohLTrPz6iLFwc2SPiEcMQhjpSadZVKfzFnpXsAcuvtHoNzJ5kzo+rYTcSv3c0sA2LCaqov+nRjWpIS/LLjCP3lXp4Ikw44+Y70RW2Sd0oGAbXrpgWmKfgEGv99iOgEAAA==" | base64 -d | gunzip > /tmp/work/runner.py
+          echo "H4sIAKDcF2sC/6uuBQBDv6ajAgAAAA==" | base64 -d | gunzip > /tmp/work/content.json
+          python3 /tmp/work/runner.py . /tmp/work/content.json
+      - name: Commit
+        run: |
+          rm -f .github/workflows/t1brand.yml .github/workflows/t1lic1.yml .github/workflows/t1p1.yml .github/workflows/t1p2.yml .github/workflows/t1p3.yml .github/workflows/t1r2.yml .github/workflows/t1r1.yml .github/workflows/t1stub.yml .github/workflows/t1cc.yml .github/workflows/t1cc2.yml .github/workflows/t1cc3.yml .github/workflows/t1lic3.yml
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && echo "nothing to commit" && exit 0
+          git commit -m "task1: remove the professionalism line from every page"
+          git push
