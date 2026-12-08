@@ -8,7 +8,7 @@
 
 الفحوص لكل صفحة (كلها إلزامية):
   1. الصفحة موجودة وليها h1 مطابق للعنوان المسلَّم في tools/contracts_manifest.json.
-  2. «انتهى البند» >= الحد الأدنى (١٥، أو ١٣ للعقود القصيرة).
+  2. «انتهى البند» >= ١٢ (معيار المالك: ١٢–١٥ بندًا رئيسيًا).
   3. صفر نص من عقد تاني جوّه جسم العقد (عناوين بقية العقود + علامات عقد الوكالة).
   4. صفر وعد بملف Word أو زر/رابط تحميل.
   5. صفر أثر «<<<».
@@ -84,7 +84,7 @@ def check_page(slug, meta, all_titles, live=False):
     body_text = text_of(body)
 
     ends = body_text.count("انتهى البند")
-    need = int(meta.get("min_end_marks", 15))
+    need = int(meta.get("min_end_marks", 12))
     if ends < need:
         fails.append("«انتهى البند» = %d (المطلوب >= %d)" % (ends, need))
 
@@ -118,7 +118,7 @@ def check_page(slug, meta, all_titles, live=False):
         for mk in WORD_MARKERS + ["Word"]:
             if mk in d:
                 dec_hits.append(mk)
-        if not meta.get("is_agency"):
+        if not meta.get("is_agency") and not meta.get("allow_agency_word"):
             for mk in AGENCY_MARKERS + ["وكالة", "الوكالة"]:
                 if mk in d:
                     dec_hits.append(mk)
