@@ -1,0 +1,28 @@
+name: t1kind3
+on:
+  push:
+    paths:
+      - .github/workflows/t1kind3.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add sections
+        run: |
+          mkdir -p /tmp/work
+          echo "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" | base64 -d | gunzip > /tmp/work/runner.py
+          echo "H4sIAKnUF2sC/6uu5QIABrCh3QMAAAA=" | base64 -d | gunzip > /tmp/work/content.json
+          python3 /tmp/work/runner.py . /tmp/work/content.json
+      - name: Commit
+        run: |
+          rm -f .github/workflows/t1kind3.yml
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && echo "nothing to commit" && exit 0
+          git commit -m "task1: contracts chip + faded form badge + revert hubs/menu"
+          git push
