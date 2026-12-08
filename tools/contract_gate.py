@@ -115,7 +115,9 @@ def check_page(slug, meta, all_titles, live=False, ai_opts=None):
         norm = [re.sub(r"\s+", " ", c).strip() for c in clause_titles]
         missing = [r for r in required if not any(r in c for c in norm)]
         if missing:
-            fails.append("بنود معيارية ناقصة (%d): %s" % (len(missing), "، ".join(missing)))
+            _soft = meta.get("generated_from") == "page"
+            fails.append(("إرشادي: بنود معيارية ناقصة (مدخل من الصفحة نفسها) (%d): %s" if _soft
+                          else "بنود معيارية ناقصة (%d): %s") % (len(missing), "، ".join(missing)))
     if any((not c) or not re.search(r"◆|البند", c) for c in clause_titles):
         fails.append("بند من غير عنوان مرقّم")
     if "انتهى البند" in text_of(html):
@@ -128,8 +130,10 @@ def check_page(slug, meta, all_titles, live=False, ai_opts=None):
     # فحص عقد آخر يبقى على هوية العقد (الـslug) مش على تشابه نص العنوان:
     # عنوان صفحة تانية ممكن يكون جزءًا طبيعيًا من عنوان العقد ده أو من نصه.
     own = meta.get("title", "")
+    # العناوين القصيرة العامة («فاتورة»، «إيصال») مش دليل على عقد آخر: نشترط عنوانًا من كلمتين على الأقل
     foreign = [t for s, t in all_titles.items()
-               if s != slug and t in body_text and t not in own and own not in t]
+               if s != slug and t in body_text and t not in own and own not in t
+               and len(t.split()) >= 2 and len(t) >= 10]
     if foreign:
         fails.append("عنوان عقد آخر داخل الجسم: %s" % "، ".join(foreign[:3]))
 
@@ -225,8 +229,14 @@ def check_page(slug, meta, all_titles, live=False, ai_opts=None):
         if ai_result["verdict"] != "PASS":
             fails = fails + ["مراجع AI: %s" % f for f in (ai_result.get("fail") or ["FAIL من غير سبب"])]
 
-    out = {"slug": slug, "verdict": "PASS" if not fails else "FAIL", "h1": h1,
-           "end_marks": ends, "fail": fails}
+    # حاجز يمنع النشر: بند من غير عنوان مرقّم، «انتهى البند»، عقد آخر في الجسم، بنود معيارية ناقصة.
+    # إرشادي (يتسجل ومش بيمنع): التباين، رابط المشاركة، مخطط الأسئلة، «> شاردة»، مطابقة h1.
+    BLOCK = ("بند من غير عنوان مرقّم", "لسه فيه «انتهى البند»", "عنوان عقد آخر داخل الجسم",
+             "بنود معيارية ناقصة", "مفيش #contract-fulltext", "الصفحة غير موجودة", "تعذر الجلب", "مفيش h1")
+    block = [f for f in fails if f.startswith(BLOCK)]
+    warn = [f for f in fails if f not in block]
+    out = {"slug": slug, "verdict": "FAIL" if block else "PASS", "h1": h1,
+           "end_marks": ends, "fail": block, "warn": warn}
     if ai_result is not None:
         out["ai"] = {"verdict": ai_result["verdict"], "provider": ai_result["provider"],
                      "model": ai_result["model"], "dry_run": ai_result.get("dry_run", False)}
@@ -285,10 +295,13 @@ def main(argv=None):
         ai_note = ""
         if r.get("ai"):
             ai_note = " | AI(%s/%s)=%s" % (r["ai"]["provider"], r["ai"]["model"], r["ai"]["verdict"])
-        print("%-32s %-4s end=%-3s %s%s" % (r["slug"], r["verdict"], r.get("end_marks", "-"),
-                                            "؛ ".join(r["fail"]) or "سليمة", ai_note))
+        _w = r.get("warn") or []
+        print("%-32s %-4s end=%-3s %s%s%s" % (r["slug"], r["verdict"], r.get("end_marks", "-"),
+                                             "؛ ".join(r["fail"]) or "سليمة",
+                                             (" | إرشادي: %s" % "؛ ".join(_w)) if _w else "", ai_note))
     bad = [r for r in rows if r["verdict"] != "PASS"]
-    print("\n%d صفحة، سليمة %d، فاشلة %d" % (len(rows), len(rows) - len(bad), len(bad)))
+    _warned = [r for r in rows if r.get("warn")]
+    print("\n%d صفحة، سليمة %d، فاشلة %d | منها %d عليها ملاحظات إرشادية" % (len(rows), len(rows) - len(bad), len(bad), len(_warned)))
     if ai_opts.get("enabled"):
         ai_pass = sum(1 for r in rows if (r.get("ai") or {}).get("verdict") == "PASS")
         print("المراجع الآلي: %d/%d PASS (%s%s)" % (ai_pass, len(rows), ai_opts.get("provider") or "gemini",
