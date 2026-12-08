@@ -52,6 +52,12 @@ header{
 .nav{display:flex;align-items:center;flex-wrap:wrap}
 .nav a{color:var(--ac-on-navy);font-size:14px;font-weight:500;padding:8px 12px;border-radius:var(--ac-radius-sm);margin-inline-start:4px}
 .nav a:hover{color:#fff;background:rgba(255,255,255,.08)}
+/* روابط الهيدر: الهيدر كحلي ثابت (position:sticky، rgba(18,38,58,.95)) في أعلى الصفحة وبعد السكرول،
+   فالنص لازم يبقى فاتح في الحالتين. الصفحات فيها ستايل إنلاين .nav a{color:#12263A!important}
+   من وقت ما كان الهيدر كريمي، فالسطر ده بيكسبه بالخصوصية (header .nav a) + !important. */
+header .nav a{color:var(--ac-on-navy)!important}
+header .nav a:hover{color:#fff!important;background:rgba(255,255,255,.08)!important}
+
 
 /* crumbs */
 .crumbs{font-size:13px;color:var(--ac-muted);padding:24px 0 0}
