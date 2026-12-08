@@ -555,3 +555,9 @@ footer .disc{margin:2px 0 0;font-size:12.5px;color:#8b929a}
 .ac-actions .ac-btn--secondary:hover{background:#d4b483;color:#12263A}
 .ac-actions .ac-btn--ghost{color:#e9d9b4}
 .ac-actions .ac-btn{min-height:46px}
+
+/* ac-text v1: تباين متن العقد — خلفية فاتحة ونص غامق */
+#contract-fulltext{background:#ffffff!important;color:#12263A!important;border-radius:14px;padding:18px 14px;border:1px solid #e3e9f2}
+#contract-fulltext h2{color:#12263A!important}
+#contract-fulltext p,#contract-fulltext li,#contract-fulltext td,#contract-fulltext th{color:#12263A!important}
+#contract-fulltext .ft-table th{background:#f1e3bd!important}
