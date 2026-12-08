@@ -510,3 +510,9 @@ h1 + .kind{margin:6px 0 0}
  .chips::-webkit-scrollbar{display:none}
  .chips .chip{flex:0 0 auto;white-space:nowrap}
 }
+
+footer .disc{margin:2px 0 0;font-size:12.5px;color:#8b929a}
+.ccbar{position:fixed;inset-inline:0;bottom:0;z-index:1200;background:#0a234c;color:#fff;padding:12px 14px;display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap;font-size:14px;line-height:1.7;box-shadow:0 -4px 18px rgba(0,0,0,.18)}
+.ccbar a{color:#f0d9a8;text-decoration:underline}
+.ccbar button{background:#B08D57;color:#0a234c;border:0;border-radius:999px;padding:10px 22px;font-weight:700;font-size:14px;cursor:pointer;min-height:44px}
+@media (max-width:640px){.ccbar{font-size:13px;padding:10px 12px;gap:8px}}
