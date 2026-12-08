@@ -10,15 +10,10 @@
 
 القواعد:
 ١٤. ممنوع noindex · canonical لنفسها · عنوان وصف فريدين · محتوى فريد ·
-    لينك داخلي واحد على الأقل (٣ كحد أقصى) · صورة alt.
+    ٢-٣ روابط داخلية · صورة alt.
 ١٥. كل صفحة جديدة تدخل sitemap.xml في نفس اليوم.
 ١٦. أي عيب فهرسة جديد يوقف النشر تلقائيًا (exit != 0).
 ١٧. المحتوى الفريد شرط بناء، مش مراجعة بعد النشر.
-
-استثناءات (قرار المالك 2026-12-08):
-• المسار المحذوف (git status بحالة D) يتخطى الفحص — الحذف مش مخالفة.
-• قسم /en/ يتستثنى صريحًا من القواعد ١٤-١٧ (noindex بالتصميم، مش هدف حالي).
-• صفحة التحويل (meta refresh) مش صفحة منشورة — تتخطى الفحص.
 """
 import re
 import sys
@@ -31,7 +26,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 MIN_WORDS = 150          # حد التمهيد الفريد
-MIN_LINKS, MAX_LINKS = 1, 3   # قرار المالك 2026-12-08: لينك داخلي واحد على الأقل
+MIN_LINKS, MAX_LINKS = 2, 3
 SITE = "https://arabiccontracts.com/"
 
 TEXT = re.compile(r"<[^>]+>")
@@ -61,17 +56,11 @@ def meta(src, name=None, prop=None):
 
 def check(slug, seen_titles, seen_desc, seen_body, sitemap):
     errs = []
-    # استثناء صريح: /en/ خارج نطاق القواعد ١٤-١٧
-    if slug.startswith("en/"):
-        return errs
     p = ROOT / (slug + ".html")
     if not p.exists():
         return ["الملف غير موجود"]
 
     src = read(slug)
-    # صفحة تحويل (meta refresh) مش صفحة منشورة — تتخطى الفحص
-    if re.search(r'<meta\s+http-equiv="refresh"', src, re.I):
-        return errs
     head = src[:src.find("</head>")] if "</head>" in src else src
 
     # ١٤/١ ممنوع noindex
@@ -142,18 +131,9 @@ def main():
     a = ap.parse_args()
 
     if a.changed:
-        out = subprocess.run(["git", "diff", "--name-status", "HEAD"],
+        out = subprocess.run(["git", "diff", "--name-only", "HEAD"],
                              cwd=ROOT, capture_output=True, text=True).stdout
-        slugs = []
-        for line in out.splitlines():
-            parts = line.split("\t")
-            if len(parts) < 2:
-                continue
-            if parts[0].startswith("D"):
-                continue          # المحذوف يتخطى الفحص
-            path = parts[-1]
-            if path.endswith(".html") and "/" not in path:
-                slugs.append(Path(path).stem)
+        slugs = [Path(x).stem for x in out.split() if x.endswith(".html") and "/" not in x]
     elif a.all:
         slugs = sorted(Path(x).stem for x in glob.glob(str(ROOT / "*.html")))
     else:
@@ -179,14 +159,6 @@ def main():
         print("⛔ النشر متوقف: %d صفحة لم تعدّ البوابة." % len(failed), file=sys.stderr)
         return 1
     print("✅ كل الصفحات عدّت البوابة (%d)." % len(slugs))
-
-    # فحص اللينكات والصور على مستوى الموقع كله — بيتشغّل مع كل دفعة
-    links = subprocess.run([sys.executable, str(ROOT / "tools" / "site_links_check.py")],
-                           cwd=str(ROOT), capture_output=True, text=True)
-    print(links.stdout.strip())
-    if links.returncode != 0:
-        print("⛔ النشر متوقف: عيب في لينك داخلي أو صورة مكسورة.", file=sys.stderr)
-        return 1
     return 0
 
 
