@@ -73,7 +73,7 @@ def audit(slug):
         last = max([m.end() for m in re.finditer(r'<p>[٠-٩]+-[٠-٩]+', t)] or [0])
         if i < last: f.append(('SIG-PLACEMENT', slug))
     # governing law
-    if 'القانون الواجب التطبيق' not in t and 'القانون المعمول به' not in t:
+    if not any(k in t for k in ('القانون الواجب التطبيق', 'القانون المعمول به', 'النظام الحاكم')):
         f.append(('NO-GOVERNING-LAW', slug))
     return f
 
