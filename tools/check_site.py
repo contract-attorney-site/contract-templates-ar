@@ -483,18 +483,32 @@ def main():
         if k in seen: continue
         seen.add(k); uniq.append(o)
     out = uniq
+    bp = os.path.join(root, 'tools', 'baseline.json')
+    if '--update-baseline' in sys.argv:
+        json.dump(sorted([[o['target'], o['rule'], o['detail']] for o in out], key=str),
+                  open(bp, 'w'), ensure_ascii=False, indent=1)
+        print('baseline updated: %d' % len(out))
+        return 0
+    known = set()
+    if os.path.exists(bp):
+        try:
+            known = {tuple(x) for x in json.load(open(bp))}
+        except Exception:
+            known = set()
+    new = [o for o in out if (o['target'], o['rule'], o['detail']) not in known]
     if '--json' in sys.argv:
         j = sys.argv[sys.argv.index('--json') + 1]
         json.dump(out, open(j, 'w'), ensure_ascii=False, indent=1)
     from collections import Counter
     by_rule = Counter(o['rule'] for o in out)
-    print('صفحات: %d | ملفات docx: %d | مخالفات: %d' % (len(pages), len(docx), len(out)))
+    print('صفحات: %d | ملفات docx: %d | مخالفات: %d (معروفة في الـbaseline: %d | جديدة: %d)'
+          % (len(pages), len(docx), len(out), len(out) - len(new), len(new)))
     for r in sorted(by_rule):
         print('  %-3s %-55s %d' % (r, RULES.get(r, '?'), by_rule[r]))
-    print('\nأول 20 مخالفة:')
-    for o in out[:20]:
+    print('\nأول 20 مخالفة جديدة:')
+    for o in (new or out)[:20]:
         print('  %-32s %s  %s' % (o['target'], o['rule'], o['detail'][:90]))
-    return 1 if out else 0
+    return 1 if new else 0
 
 
 if __name__ == '__main__':
