@@ -72,7 +72,7 @@ a.thumb,a.thumb.tile,.card a,.cd a,.hero a,.hero p a,p a:not(.cta):not(.btn):not
 #cathead .crumbs{font-size:13px;color:#6B6B6B;margin:0 0 6px}
 #cathead .crumbs a{color:#12263A;text-decoration:none;font-weight:700}
 #cathead h1{font-size:24px;line-height:1.35;margin:0 0 6px;color:#12263A;font-weight:800}
-#cathead .catcount{font-size:15px;color:#8A8A8A;font-weight:600}
+#cathead .catcount{font-size:15px;color:#6B7280;font-weight:600}
 #cathead .catsub{margin:0 0 10px;font-size:14px;line-height:1.7;color:#5A5A5A}
 #cathead .search input{width:100%;padding:11px 14px;border:1px solid #DEDAD0;border-radius:10px;font-size:15px;background:#fff}
 @media(max-width:560px){#cathead{padding:10px 0 8px}#cathead h1{font-size:21px}#cathead .catsub{font-size:13px}}
