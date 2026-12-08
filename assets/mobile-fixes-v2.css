@@ -545,3 +545,7 @@ footer .disc{margin:2px 0 0;font-size:12.5px;color:#8b929a}
 .card .row>*{flex:1 1 0!important;min-width:0!important;width:auto!important}
 .card .row .fav-btn{flex-direction:row!important;white-space:nowrap!important;gap:6px!important;padding:8px 6px!important}
 .card .row .dlink{white-space:nowrap!important;padding:8px 6px!important}
+
+/* ac-buttons v1.2: شبكة عمودين متساويين لزرّي الكارت */
+.card .row{display:grid!important;grid-template-columns:1fr 1fr;gap:8px;align-items:stretch}
+.card .row>*{width:100%!important;min-width:0!important;justify-content:center;text-align:center;white-space:nowrap}
