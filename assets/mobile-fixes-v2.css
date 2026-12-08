@@ -565,3 +565,7 @@ footer .disc{margin:2px 0 0;font-size:12.5px;color:#8b929a}
 /* كارت إثبات المراجعة: خلفية فاتحة داخل الهيرو الكحلي، فالنص لازم يبقى غامق */
 #review-proof,#review-proof h2,#review-proof p,#review-proof a{color:#12203A!important}
 #review-proof a{text-decoration:underline}
+
+/* تباين بلوك الملاحظة داخل الهيرو الكحلي — أمر المالك ٨ ديسمبر: ٤.٥:١ على الأقل */
+.hero .note, .hero .note p, .hero .note span, .hero .note a, .hero .note strong {color:#F3E6C8!important;-webkit-text-fill-color:#F3E6C8!important;background:none!important}
+.hero .note a{text-decoration:underline!important;text-underline-offset:3px}
