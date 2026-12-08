@@ -135,7 +135,6 @@ if __name__ == '__main__':
         if f.startswith(('en/','tools/')): continue
         if f in EXEMPT: continue
         s = open(f, encoding='utf-8').read()
-        if 'class="egy-dl"' in s: continue  # استثناء المالك: أزرار Word/PDF لقسم الصيغ المصرية
         t = process(s)
         if t != s:
             open(f,'w',encoding='utf-8').write(t); n+=1
