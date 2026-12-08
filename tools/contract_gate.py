@@ -8,7 +8,7 @@
 
 الفحوص لكل صفحة (كلها إلزامية):
   1. الصفحة موجودة وليها h1 مطابق للعنوان المسلَّم في tools/contracts_manifest.json.
-  2. «انتهى البند» >= ١٢ (معيار المالك: ١٢–١٥ بندًا رئيسيًا).
+  2. عدد البنود من عناوين h3 («البند ... ◆») بين ١٢ و١٥، وكل بند له عنوان مرقّم. صفر «انتهى البند» (أمر المالك ٧:٣٧ م).
   3. صفر نص من عقد تاني جوّه جسم العقد (عناوين بقية العقود + علامات عقد الوكالة).
   4. صفر وعد بملف Word أو زر/رابط تحميل.
   5. صفر أثر «<<<».
@@ -83,10 +83,14 @@ def check_page(slug, meta, all_titles, live=False):
         body = ""
     body_text = text_of(body)
 
-    ends = body_text.count("انتهى البند")
-    need = int(meta.get("min_end_marks", 12))
-    if ends < need:
-        fails.append("«انتهى البند» = %d (المطلوب >= %d)" % (ends, need))
+    clause_titles = [re.sub(r"<[^>]+>", "", c).strip() for c in re.findall(r"<h3[^>]*>(.*?)</h3>", body, re.S)]
+    ends = len(clause_titles)
+    if ends < 12 or ends > 15:
+        fails.append("عدد البنود من العناوين = %d (المطلوب ١٢–١٥)" % ends)
+    if any((not c) or not re.search(r"◆|البند", c) for c in clause_titles):
+        fails.append("بند من غير عنوان مرقّم")
+    if "انتهى البند" in text_of(html):
+        fails.append("لسه فيه «انتهى البند» (أمر المالك ٧:٣٧ م)")
 
     if not meta.get("is_agency") and not meta.get("allow_agency_markers"):
         hits = [m for m in AGENCY_MARKERS if m in body_text]

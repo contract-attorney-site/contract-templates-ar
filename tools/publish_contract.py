@@ -59,6 +59,7 @@ def main():
     body = open(a.body, encoding="utf-8").read().strip()
     if not body:
         raise SystemExit("ملف الجسم فاضي")
+    body = re.sub(r'<div class="art">\s*<p>\s*<strong>\s*انتهى البند\.?\s*</strong>\s*</p>\s*</div>', '', body)
     head, txt = fingerprint(body)
     if not head:
         raise SystemExit("جسم العقد مفيهوش أي h2 — مش عقد صالح")
@@ -106,6 +107,10 @@ def main():
                '<p>النص كامل على الصفحة، جاهز للنسخ والتعديل.</p>', s, flags=re.S)
     s = s.replace("ملف Word جاهز للتعديل", "النص كامل على الصفحة، جاهز للنسخ والتعديل")
     s = s.replace("نموذج Word", "نموذج نصي كامل")
+    # أمر المالك ٧:٣٧ م: شيل سطر «انتهى البند» من كل صفحة
+    s = re.sub(r'<div class="art">\s*<p>\s*<strong>\s*انتهى البند\.?\s*</strong>\s*</p>\s*</div>', '', s)
+    s = re.sub(r'<p>\s*<strong>\s*انتهى البند\.?\s*</strong>\s*</p>', '', s)
+    s = s.replace("انتهى البند.", "").replace("انتهى البند", "")
     s = re.sub(r'>\s*(?:>\s*)+<', '><', s)  # > شاردة بين الوسوم
     # أقسام خارج متن العقد (فهرس البنود والأسئلة) جوّه الهيرو الكحلي: عناوينها تبقى فاتحة ومقروءة
     _sel = ".hero section:not(#contract-fulltext):not(#review-proof)"

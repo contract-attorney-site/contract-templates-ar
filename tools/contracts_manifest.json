@@ -380,5 +380,25 @@
   "title": "عقد رعاية منزلية",
   "min_end_marks": 12,
   "is_agency": false
+ },
+ "data-processing-agreement": {
+  "title": "اتفاقية معالجة بيانات شخصية",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "technical-changes-disclaimer": {
+  "title": "اتفاقية تغيير فني وإقرار مسؤولية",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "lease-to-own": {
+  "title": "عقد إيجار ينتهي بالتملك",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "sales-rep-commission": {
+  "title": "عقد عمولة مندوب مبيعات",
+  "min_end_marks": 12,
+  "is_agency": false
  }
 }
