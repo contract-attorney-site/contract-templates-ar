@@ -391,8 +391,8 @@
   "h1": "نموذج ملحق تعديل عقد تأجير تمويلي",
   "category": "التأجير التمويلي والتفريغ الائتماني",
   "clauses": 44,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-financial-lease-amendment-addendum.docx",
+  "pdf": "/files/egy-financial-lease-amendment-addendum.pdf",
   "status": "ok"
  },
  {
@@ -409,8 +409,8 @@
   "h1": "نموذج مخالصة وإعادة أصل عند انتهاء التأجير التمويلي",
   "category": "التأجير التمويلي والتفريغ الائتماني",
   "clauses": 50,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-financial-lease-end-release.docx",
+  "pdf": "/files/egy-financial-lease-end-release.pdf",
   "status": "ok"
  },
  {
@@ -418,8 +418,8 @@
   "h1": "نموذج عقد تأجير تمويلي وفق القانون المصري",
   "category": "التأجير التمويلي والتفريغ الائتماني",
   "clauses": 55,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-financial-leasing-contract.docx",
+  "pdf": "/files/egy-financial-leasing-contract.pdf",
   "status": "ok"
  },
  {
@@ -427,8 +427,8 @@
   "h1": "نموذج طلب موافقة الهيئة العامة للرقابة المالية على التنازل",
   "category": "التأجير التمويلي والتفريغ الائتماني",
   "clauses": 50,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-fra-assignment-approval-request.docx",
+  "pdf": "/files/egy-fra-assignment-approval-request.pdf",
   "status": "ok"
  },
  {
@@ -436,8 +436,8 @@
   "h1": "نموذج محضر تسليم أصل مؤجر تمويليًا",
   "category": "التأجير التمويلي والتفريغ الائتماني",
   "clauses": 50,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-leased-asset-handover-record.docx",
+  "pdf": "/files/egy-leased-asset-handover-record.pdf",
   "status": "ok"
  },
  {
@@ -445,8 +445,8 @@
   "h1": "نموذج إقرار استلام أصل مؤجر وفحصه",
   "category": "التأجير التمويلي والتفريغ الائتماني",
   "clauses": 50,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-leased-asset-receipt-inspection.docx",
+  "pdf": "/files/egy-leased-asset-receipt-inspection.pdf",
   "status": "ok"
  },
  {
@@ -454,8 +454,8 @@
   "h1": "نموذج طلب تمويل تأجيري",
   "category": "التأجير التمويلي والتفريغ الائتماني",
   "clauses": 51,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-leasing-finance-application.docx",
+  "pdf": "/files/egy-leasing-finance-application.pdf",
   "status": "ok"
  },
  {
@@ -463,8 +463,8 @@
   "h1": "نموذج إخطار المستأجر بالتنازل عن عقد التأجير التمويلي",
   "category": "التأجير التمويلي والتفريغ الائتماني",
   "clauses": 46,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-lessee-assignment-notice.docx",
+  "pdf": "/files/egy-lessee-assignment-notice.pdf",
   "status": "ok"
  },
  {
@@ -472,8 +472,8 @@
   "h1": "نموذج إقرار المستأجر بمطابقة رصيد الإيجارات",
   "category": "التأجير التمويلي والتفريغ الائتماني",
   "clauses": 50,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-lessee-balance-confirmation.docx",
+  "pdf": "/files/egy-lessee-balance-confirmation.pdf",
   "status": "ok"
  },
  {
@@ -508,8 +508,8 @@
   "h1": "نموذج محضر إثبات غيبة أمام مكتب التوثيق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 47,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-absence-record.docx",
+  "pdf": "/files/egy-notary-absence-record.pdf",
   "status": "ok"
  },
  {
@@ -517,8 +517,8 @@
   "h1": "نموذج محضر إخطار بالحضور إلى مكتب التوثيق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 47,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-attendance-notice-record.docx",
+  "pdf": "/files/egy-notary-attendance-notice-record.pdf",
   "status": "ok"
  },
  {
@@ -526,8 +526,8 @@
   "h1": "نموذج محضر إثبات حضور أمام مكتب التوثيق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 45,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-attendance-record.docx",
+  "pdf": "/files/egy-notary-attendance-record.pdf",
   "status": "ok"
  },
  {
@@ -535,8 +535,8 @@
   "h1": "نموذج محضر تصديق على توقيع وكيل بموجب توكيل",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 48,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-attorney-signature-certification.docx",
+  "pdf": "/files/egy-notary-attorney-signature-certification.pdf",
   "status": "ok"
  },
  {
@@ -544,8 +544,8 @@
   "h1": "نموذج توكيل خاص بالمرافعة أمام محكمة النقض موثق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 48,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-cassation-poa.docx",
+  "pdf": "/files/egy-notary-cassation-poa.pdf",
   "status": "ok"
  },
  {
@@ -553,8 +553,8 @@
   "h1": "نموذج محضر تسليم صورة من محرر رسمي",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 44,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-certified-copy-handover.docx",
+  "pdf": "/files/egy-notary-certified-copy-handover.pdf",
   "status": "ok"
  },
  {
@@ -562,8 +562,8 @@
   "h1": "نموذج توكيل خاص باستلام المستحقات موثق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 48,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-collect-dues-poa.docx",
+  "pdf": "/files/egy-notary-collect-dues-poa.pdf",
   "status": "ok"
  },
  {
@@ -571,8 +571,8 @@
   "h1": "نموذج محضر تصديق على توقيع ممثل شركة",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 47,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-company-representative-certification.docx",
+  "pdf": "/files/egy-notary-company-representative-certification.pdf",
   "status": "ok"
  },
  {
@@ -580,8 +580,8 @@
   "h1": "نموذج إقرار بالدين موثق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 51,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-debt-acknowledgment.docx",
+  "pdf": "/files/egy-notary-debt-acknowledgment.pdf",
   "status": "ok"
  },
  {
@@ -589,8 +589,8 @@
   "h1": "نموذج محضر إيداع وصية مغلقة لدى مكتب التوثيق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 47,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-deposit-closed-will.docx",
+  "pdf": "/files/egy-notary-deposit-closed-will.pdf",
   "status": "ok"
  },
  {
@@ -598,8 +598,8 @@
   "h1": "نموذج توكيل خاص بالطلاق موثق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 47,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-divorce-poa.docx",
+  "pdf": "/files/egy-notary-divorce-poa.pdf",
   "status": "ok"
  },
  {
@@ -607,8 +607,8 @@
   "h1": "نموذج محضر إثبات حالة مستند عند تسليمه",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 50,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-document-condition-record.docx",
+  "pdf": "/files/egy-notary-document-condition-record.pdf",
   "status": "ok"
  },
  {
@@ -616,8 +616,8 @@
   "h1": "نموذج طلب إيداع مستند لدى مكتب التوثيق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 41,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-document-deposit-request.docx",
+  "pdf": "/files/egy-notary-document-deposit-request.pdf",
   "status": "ok"
  },
  {
@@ -625,8 +625,8 @@
   "h1": "نموذج توكيل خاص باستلام المستندات الرسمية",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 43,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-documents-collection-poa.docx",
+  "pdf": "/files/egy-notary-documents-collection-poa.pdf",
   "status": "ok"
  },
  {
@@ -634,8 +634,8 @@
   "h1": "نموذج إقرار بالتنازل عن عداد كهرباء موثق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 47,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-electricity-meter-waiver.docx",
+  "pdf": "/files/egy-notary-electricity-meter-waiver.pdf",
   "status": "ok"
  },
  {
@@ -643,8 +643,8 @@
   "h1": "نموذج توكيل خاص بالتمثيل أمام الهيئة العامة للرقابة المالية",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 44,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-fra-representation-poa.docx",
+  "pdf": "/files/egy-notary-fra-representation-poa.pdf",
   "status": "ok"
  },
  {
@@ -652,8 +652,8 @@
   "h1": "نموذج توكيل رسمي عام موثق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 47,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-general-poa.docx",
+  "pdf": "/files/egy-notary-general-poa.pdf",
   "status": "ok"
  },
  {
@@ -661,8 +661,8 @@
   "h1": "نموذج إقرار بالتنازل عن حصة في تركة موثق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 42,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-inheritance-share-waiver.docx",
+  "pdf": "/files/egy-notary-inheritance-share-waiver.pdf",
   "status": "ok"
  },
  {
@@ -670,8 +670,8 @@
   "h1": "نموذج توكيل رسمي عام في القضايا موثق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 47,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-litigation-poa.docx",
+  "pdf": "/files/egy-notary-litigation-poa.pdf",
   "status": "ok"
  },
  {
@@ -679,8 +679,8 @@
   "h1": "نموذج توكيل خاص بالزواج موثق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 50,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-marriage-poa.docx",
+  "pdf": "/files/egy-notary-marriage-poa.pdf",
   "status": "ok"
  },
  {
@@ -688,8 +688,8 @@
   "h1": "نموذج عقد هبة منقول موثق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 50,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-movable-gift-contract.docx",
+  "pdf": "/files/egy-notary-movable-gift-contract.pdf",
   "status": "ok"
  },
  {
@@ -697,8 +697,8 @@
   "h1": "نموذج إقرار بعدم المطالبة موثق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 47,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-no-claim-declaration.docx",
+  "pdf": "/files/egy-notary-no-claim-declaration.pdf",
   "status": "ok"
  },
  {
@@ -706,8 +706,8 @@
   "h1": "نموذج إقرار بعدم وجود مانع من الزواج موثق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 45,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-no-marriage-obstacle.docx",
+  "pdf": "/files/egy-notary-no-marriage-obstacle.pdf",
   "status": "ok"
  },
  {
@@ -715,8 +715,8 @@
   "h1": "نموذج إقرار بعلم وإخطار موثق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 48,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-notice-acknowledgment.docx",
+  "pdf": "/files/egy-notary-notice-acknowledgment.pdf",
   "status": "ok"
  },
  {
@@ -724,8 +724,8 @@
   "h1": "نموذج طلب صورة من محرر رسمي",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 49,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-official-instrument-copy-request.docx",
+  "pdf": "/files/egy-notary-official-instrument-copy-request.pdf",
   "status": "ok"
  },
  {
@@ -733,8 +733,8 @@
   "h1": "نموذج عقد رهن رسمي موثق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 53,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-official-mortgage-contract.docx",
+  "pdf": "/files/egy-notary-official-mortgage-contract.pdf",
   "status": "ok"
  },
  {
@@ -742,8 +742,8 @@
   "h1": "نموذج عقد بيع رسمي موثق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 53,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-official-sale-contract.docx",
+  "pdf": "/files/egy-notary-official-sale-contract.pdf",
   "status": "ok"
  },
  {
@@ -751,8 +751,8 @@
   "h1": "نموذج محضر فتح وصية مودعة لدى مكتب التوثيق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 44,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-open-will.docx",
+  "pdf": "/files/egy-notary-open-will.pdf",
   "status": "ok"
  },
  {
@@ -760,8 +760,8 @@
   "h1": "نموذج عقد قسمة موثق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 45,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-partition-contract.docx",
+  "pdf": "/files/egy-notary-partition-contract.pdf",
   "status": "ok"
  },
  {
@@ -769,8 +769,8 @@
   "h1": "نموذج إقرار باستلام مبلغ موثق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 45,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-payment-receipt-declaration.docx",
+  "pdf": "/files/egy-notary-payment-receipt-declaration.pdf",
   "status": "ok"
  },
  {
@@ -778,8 +778,8 @@
   "h1": "نموذج إقرار بالكفالة الشخصية موثق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 49,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-personal-guarantee-declaration.docx",
+  "pdf": "/files/egy-notary-personal-guarantee-declaration.pdf",
   "status": "ok"
  },
  {
@@ -787,8 +787,8 @@
   "h1": "نموذج إقرار بإلغاء توكيل سابق موثق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 45,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-poa-revocation.docx",
+  "pdf": "/files/egy-notary-poa-revocation.pdf",
   "status": "ok"
  },
  {
@@ -796,8 +796,8 @@
   "h1": "نموذج طلب شهادة تصرفات عقارية",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 44,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-property-dispositions-certificate.docx",
+  "pdf": "/files/egy-notary-property-dispositions-certificate.pdf",
   "status": "ok"
  },
  {
@@ -805,8 +805,8 @@
   "h1": "نموذج عقد هبة عقار موثق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 49,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-property-gift-contract.docx",
+  "pdf": "/files/egy-notary-property-gift-contract.pdf",
   "status": "ok"
  },
  {
@@ -814,8 +814,8 @@
   "h1": "نموذج توكيل خاص في إدارة العقارات موثق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 51,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-property-management-poa.docx",
+  "pdf": "/files/egy-notary-property-management-poa.pdf",
   "status": "ok"
  },
  {
@@ -823,8 +823,8 @@
   "h1": "نموذج توكيل خاص بالشراء موثق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 48,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-purchase-poa.docx",
+  "pdf": "/files/egy-notary-purchase-poa.pdf",
   "status": "ok"
  },
  {
@@ -832,8 +832,8 @@
   "h1": "نموذج محضر إثبات رفض الاستلام أمام مكتب التوثيق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 49,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-refusal-to-receive.docx",
+  "pdf": "/files/egy-notary-refusal-to-receive.pdf",
   "status": "ok"
  },
  {
@@ -841,8 +841,8 @@
   "h1": "نموذج محضر امتناع عن التوقيع أمام مكتب التوثيق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 48,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-refusal-to-sign.docx",
+  "pdf": "/files/egy-notary-refusal-to-sign.pdf",
   "status": "ok"
  },
  {
@@ -850,8 +850,8 @@
   "h1": "نموذج عقد إيجار موثق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 50,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-registered-lease-contract.docx",
+  "pdf": "/files/egy-notary-registered-lease-contract.pdf",
   "status": "ok"
  },
  {
@@ -859,8 +859,8 @@
   "h1": "نموذج طلب شهر عقاري لتسجيل تصرف",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 51,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-registration-request.docx",
+  "pdf": "/files/egy-notary-registration-request.pdf",
   "status": "ok"
  },
  {
@@ -868,8 +868,8 @@
   "h1": "نموذج طلب تصحيح بيانات في السجل العقاري",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 49,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-registry-correction-request.docx",
+  "pdf": "/files/egy-notary-registry-correction-request.pdf",
   "status": "ok"
  },
  {
@@ -877,8 +877,8 @@
   "h1": "نموذج إقرار بالتنازل عن حق موثق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 48,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-right-waiver-declaration.docx",
+  "pdf": "/files/egy-notary-right-waiver-declaration.pdf",
   "status": "ok"
  },
  {
@@ -886,8 +886,8 @@
   "h1": "نموذج توكيل خاص بالبيع موثق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 49,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-sale-poa.docx",
+  "pdf": "/files/egy-notary-sale-poa.pdf",
   "status": "ok"
  },
  {
@@ -895,8 +895,8 @@
   "h1": "نموذج عقد صلح ومخالصة موثق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 47,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-settlement-contract.docx",
+  "pdf": "/files/egy-notary-settlement-contract.pdf",
   "status": "ok"
  },
  {
@@ -904,8 +904,8 @@
   "h1": "نموذج محضر تصديق على التوقيعات أمام مكتب التوثيق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 49,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-signature-certification.docx",
+  "pdf": "/files/egy-notary-signature-certification.pdf",
   "status": "ok"
  },
  {
@@ -913,8 +913,8 @@
   "h1": "نموذج توكيل خاص في التأمينات الاجتماعية موثق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 45,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-social-insurance-poa.docx",
+  "pdf": "/files/egy-notary-social-insurance-poa.pdf",
   "status": "ok"
  },
  {
@@ -922,8 +922,8 @@
   "h1": "نموذج توكيل خاص في المسائل الضريبية موثق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 44,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-tax-poa.docx",
+  "pdf": "/files/egy-notary-tax-poa.pdf",
   "status": "ok"
  },
  {
@@ -931,8 +931,8 @@
   "h1": "نموذج محضر تصديق على توقيع مترجم على ترجمة",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 43,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-translator-signature-certification.docx",
+  "pdf": "/files/egy-notary-translator-signature-certification.pdf",
   "status": "ok"
  },
  {
@@ -940,8 +940,8 @@
   "h1": "نموذج محضر تصديق على توقيع شاهدين",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 51,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-two-witnesses-certification.docx",
+  "pdf": "/files/egy-notary-two-witnesses-certification.pdf",
   "status": "ok"
  },
  {
@@ -949,8 +949,8 @@
   "h1": "نموذج عقد تنازل عن حق انتفاع موثق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 50,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-usufruct-waiver-contract.docx",
+  "pdf": "/files/egy-notary-usufruct-waiver-contract.pdf",
   "status": "ok"
  },
  {
@@ -958,8 +958,8 @@
   "h1": "نموذج إقرار بإخلاء وحدة وتسليمها موثق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 49,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-vacant-possession-handover.docx",
+  "pdf": "/files/egy-notary-vacant-possession-handover.pdf",
   "status": "ok"
  },
  {
@@ -967,8 +967,8 @@
   "h1": "نموذج توكيل خاص بنقل ملكية مركبة موثق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 51,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-vehicle-transfer-poa.docx",
+  "pdf": "/files/egy-notary-vehicle-transfer-poa.pdf",
   "status": "ok"
  },
  {
@@ -976,8 +976,8 @@
   "h1": "نموذج إقرار بالتنازل عن عداد مياه موثق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 46,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-water-meter-waiver.docx",
+  "pdf": "/files/egy-notary-water-meter-waiver.pdf",
   "status": "ok"
  },
  {
@@ -985,8 +985,8 @@
   "h1": "نموذج إقرار بالوصية موثق",
   "category": "أعمال التوثيق والشهر العقاري",
   "clauses": 48,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-notary-will-declaration.docx",
+  "pdf": "/files/egy-notary-will-declaration.pdf",
   "status": "ok"
  },
  {
@@ -1003,8 +1003,8 @@
   "h1": "نموذج عقد بيع وإعادة تأجير تمويلي",
   "category": "التأجير التمويلي والتفريغ الائتماني",
   "clauses": 46,
-  "download": null,
-  "pdf": null,
+  "download": "/files/egy-sale-leaseback-contract.docx",
+  "pdf": "/files/egy-sale-leaseback-contract.pdf",
   "status": "ok"
  },
  {
