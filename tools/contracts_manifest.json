@@ -280,5 +280,55 @@
   "title": "عقد توريد وتركيب أنظمة أمنية",
   "min_end_marks": 12,
   "is_agency": false
+ },
+ "chalet-lease": {
+  "title": "عقد إيجار شاليه",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "billboard-roof-lease": {
+  "title": "عقد إيجار سطح لوحة إعلانية",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "food-truck-lease": {
+  "title": "عقد إيجار عربة طعام",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "furniture-lease": {
+  "title": "عقد إيجار أثاث",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "stable-unit-lease": {
+  "title": "عقد إيجار إسطبول خيول",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "seed-round-agreement": {
+  "title": "اتفاقية جولة تمويل بذري",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "villa-lease": {
+  "title": "عقد إيجار فيلا",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "business-sale": {
+  "title": "عقد بيع نشاط تجاري",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "event-supplies-lease": {
+  "title": "عقد إيجار مستلزمات فعاليات",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "digital-campaign-management": {
+  "title": "عقد إدارة حملات رقمية",
+  "min_end_marks": 12,
+  "is_agency": false
  }
 }
