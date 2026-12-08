@@ -4,16 +4,19 @@
 import openpyxl, json, glob, html, re, subprocess, sys, os, collections
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); SL=os.environ.get("SECTION_SLUG","egyptian-legal-forms"); NAME=os.environ.get("SECTION_NAME","صيغ ونماذج قانونية مصرية"); JP=os.environ.get("SECTION_JSON","/tmp/forms_"); DIRECT=os.environ.get("SECTION_DIRECT")=="1"
 MAP=sys.argv[1]; XL=sys.argv[2]
-m=[r for r in openpyxl.load_workbook(MAP).active.iter_rows(values_only=True)][1:]
-plan=collections.OrderedDict(); 
+m=[] if DIRECT else [r for r in openpyxl.load_workbook(MAP).active.iter_rows(values_only=True)][1:]
+plan=collections.OrderedDict()
+for c in (os.environ.get('SECTION_CATS','').split('|') if DIRECT else []): plan[c]=collections.Counter()
 for r in m: plan.setdefault(r[1],collections.Counter())[r[2] or 'عام']+=1
 H=None; pub=[]
 for f in sorted(glob.glob(JP+'batch*.json')): pub+=json.load(open(f,encoding='utf-8'))
 CATMAP={'قرض':'القروض','شركات':'عقود الشركات','وصية':'الوصايا','هبة':'الهبة والتصرفات التبرعية','مقاولة':'عقود المقاولة والأعمال','صلح':'الصلح','ضمان/كفالة':'الضمان والكفالة','بيع':'عقود البيع','إقرار':'الإقرارات','رهن':'الرهون والتأمينات','إيجار':'عقود الإيجار','توكيل':'التوكيلات والوكالات'}
 byc=collections.OrderedDict((c,collections.OrderedDict()) for c in plan)
-for d in pub: byc[d['cat'] if DIRECT else CATMAP.get(d['cat'],'متفرقات')].setdefault(d['sub'] or 'عام',[]).append(d)
-out=['<div id="egy-idx"><p>فهرس الصيغ والنماذج القانونية المصرية، مرتبة بالتصنيف والتقسيم الفرعي. لكل صيغة صفحة بنصها الكامل القابل للتعبئة.</p>',
- '<p><input id="egy-q" type="search" placeholder="ابحث في الصيغ" aria-label="ابحث في الصيغ" style="width:100%;max-width:420px;padding:10px;border:1px solid #b8a577;border-radius:8px"></p><div id="egy-chips" style="display:flex;flex-wrap:wrap;gap:8px;margin:12px 0"><button type="button" class="egy-chip on" data-c="">الكل</button>']
+for d in pub:
+    if DIRECT: plan[d['cat']][d['sub'] or 'عام']+=1
+    byc[d['cat'] if DIRECT else CATMAP.get(d['cat'],'متفرقات')].setdefault(d['sub'] or 'عام',[]).append(d)
+out=['<div id="egy-idx"><p>'+('فهرس '+NAME+'، مرتبة بالتصنيف. لكل نموذج صفحة بنصه الكامل القابل للتعبئة.' if DIRECT else 'فهرس الصيغ والنماذج القانونية المصرية، مرتبة بالتصنيف والتقسيم الفرعي. لكل صيغة صفحة بنصها الكامل القابل للتعبئة.')+'</p>',
+ '<p><input id="egy-q" type="search" placeholder="ابحث" aria-label="ابحث" style="width:100%;max-width:420px;padding:10px;border:1px solid #b8a577;border-radius:8px"></p><div id="egy-chips" style="display:flex;flex-wrap:wrap;gap:8px;margin:12px 0"><button type="button" class="egy-chip on" data-c="">الكل</button>']
 for c in plan: out.append('<button type="button" class="egy-chip" data-c="%s">%s (%d)</button>'%(html.escape(c),html.escape(c),sum(plan[c].values())))
 out.append('</div>')
 for c in plan:
