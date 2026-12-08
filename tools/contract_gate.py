@@ -130,10 +130,10 @@ def check_page(slug, meta, all_titles, live=False, ai_opts=None):
     # فحص عقد آخر يبقى على هوية العقد (الـslug) مش على تشابه نص العنوان:
     # عنوان صفحة تانية ممكن يكون جزءًا طبيعيًا من عنوان العقد ده أو من نصه.
     own = meta.get("title", "")
-    # العناوين القصيرة العامة («فاتورة»، «إيصال») مش دليل على عقد آخر: نشترط عنوانًا من كلمتين على الأقل
+    # إرشادي مش حاجز: ذكر نوع عقد آخر ممكن يكون سليمًا («لا يُعدّ هذا العقد عقد شراكة») أو محقونًا.
+    # القرار هنا محتوى مش آلي، فالمطابقات بتتسجل للمراجعة ومش بتمنع النشر.
     foreign = [t for s, t in all_titles.items()
-               if s != slug and t in body_text and t not in own and own not in t
-               and len(t.split()) >= 2]
+               if s != slug and t in body_text and t not in own and own not in t]
     if foreign:
         fails.append("عنوان عقد آخر داخل الجسم: %s" % "، ".join(foreign[:3]))
 
@@ -231,8 +231,8 @@ def check_page(slug, meta, all_titles, live=False, ai_opts=None):
 
     # حاجز يمنع النشر: بند من غير عنوان مرقّم، «انتهى البند»، عقد آخر في الجسم، بنود معيارية ناقصة.
     # إرشادي (يتسجل ومش بيمنع): التباين، رابط المشاركة، مخطط الأسئلة، «> شاردة»، مطابقة h1.
-    BLOCK = ("بند من غير عنوان مرقّم", "لسه فيه «انتهى البند»", "عنوان عقد آخر داخل الجسم",
-             "بنود معيارية ناقصة", "مفيش #contract-fulltext", "الصفحة غير موجودة", "تعذر الجلب", "مفيش h1")
+    BLOCK = ("بند من غير عنوان مرقّم", "لسه فيه «انتهى البند»", "بنود معيارية ناقصة",
+             "مفيش #contract-fulltext", "الصفحة غير موجودة", "تعذر الجلب", "مفيش h1")
     block = [f for f in fails if f.startswith(BLOCK)]
     warn = [f for f in fails if f not in block]
     out = {"slug": slug, "verdict": "FAIL" if block else "PASS", "h1": h1,
