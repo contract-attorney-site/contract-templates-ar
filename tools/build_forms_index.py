@@ -1,0 +1,35 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""صفحة فهرس قسم «صيغ ونماذج قانونية مصرية»: الصيغ المنشورة فقط (روابط) + عدّ المخطط لكل تصنيف/تقسيم فرعي. تتحمّل ٢٧٧+ صفحة."""
+import openpyxl, json, glob, html, re, subprocess, sys, os, collections
+ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); SL="egyptian-legal-forms"
+MAP=sys.argv[1]; XL=sys.argv[2]
+m=[r for r in openpyxl.load_workbook(MAP).active.iter_rows(values_only=True)][1:]
+plan=collections.OrderedDict(); 
+for r in m: plan.setdefault(r[1],collections.Counter())[r[2] or 'عام']+=1
+H=None; pub=[]
+for f in sorted(glob.glob('/tmp/forms_batch*.json')): pub+=json.load(open(f,encoding='utf-8'))
+CATMAP={'بيع':'عقود البيع','إقرار':'الإقرارات','رهن':'الرهون والتأمينات','إيجار':'عقود الإيجار','توكيل':'التوكيلات والوكالات'}
+byc=collections.OrderedDict((c,collections.OrderedDict()) for c in plan)
+for d in pub: byc[CATMAP.get(d['cat'],'متفرقات')].setdefault(d['sub'] or 'عام',[]).append(d)
+out=['<div id="egy-idx"><p>فهرس الصيغ والنماذج القانونية المصرية، مرتبة بالتصنيف والتقسيم الفرعي. لكل صيغة صفحة بنصها الكامل القابل للتعبئة.</p>',
+ '<p><input id="egy-q" type="search" placeholder="ابحث في الصيغ" aria-label="ابحث في الصيغ" style="width:100%;max-width:420px;padding:10px;border:1px solid #b8a577;border-radius:8px"></p><div id="egy-chips" style="display:flex;flex-wrap:wrap;gap:8px;margin:12px 0"><button type="button" class="egy-chip on" data-c="">الكل</button>']
+for c in plan: out.append('<button type="button" class="egy-chip" data-c="%s">%s (%d)</button>'%(html.escape(c),html.escape(c),sum(plan[c].values())))
+out.append('</div>')
+for c in plan:
+    n=sum(plan[c].values()); k=sum(len(v) for v in byc[c].values())
+    out.append('<section class="egy-cat" data-c="%s"><h2>%s</h2><p>%d صيغة مخططة في هذا التصنيف، منشور منها %d.</p>'%(html.escape(c),html.escape(c),n,k))
+    for sub,cnt in plan[c].items():
+        items=byc[c].get(sub,[])
+        out.append('<h3>%s <small>(%d)</small></h3>'%(html.escape(sub),cnt))
+        if items: out.append('<ul>'+''.join('<li class="egy-it" data-t="%s"><a href="%s.html">%s</a></li>'%(html.escape(d['title']),d['slug'],html.escape(d['title'])) for d in items)+'</ul>')
+    for sub,items in byc[c].items():
+        if sub not in plan[c]: out.append('<h3>%s</h3><ul>'%html.escape(sub)+''.join('<li class="egy-it" data-t="%s"><a href="%s.html">%s</a></li>'%(html.escape(d['title']),d['slug'],html.escape(d['title'])) for d in items)+'</ul>')
+    out.append('</section>')
+out.append('<p><button type="button" id="egy-more" style="display:none">عرض المزيد</button></p></div>')
+out.append('<style>.egy-chip{padding:8px 12px;border:1px solid #b8a577;border-radius:20px;background:#fff;color:#12263A;cursor:pointer}.egy-chip.on{background:#12263A;color:#fff}#egy-idx,#egy-idx *{color:#12263A}#egy-idx .egy-chip.on{color:#fff}.egy-cat h3 small{font-weight:400;color:#5c6b7a}</style>')
+out.append('<script>(function(){var P=40,lim=P,cur="",q="";var its=[].slice.call(document.querySelectorAll(".egy-it")),secs=[].slice.call(document.querySelectorAll(".egy-cat")),mb=document.getElementById("egy-more");function ap(){var shown=0,tot=0;secs.forEach(function(s){var ok=!cur||s.getAttribute("data-c")===cur;s.style.display=ok?"":"none";if(!ok)return;[].slice.call(s.querySelectorAll(".egy-it")).forEach(function(i){var m=!q||i.getAttribute("data-t").indexOf(q)>-1;tot+=m?1:0;var v=m&&shown<lim;if(m&&v)shown++;i.style.display=v?"":"none"})});mb.style.display=tot>shown?"":"none"}[].slice.call(document.querySelectorAll(".egy-chip")).forEach(function(b){b.addEventListener("click",function(){cur=b.getAttribute("data-c");[].slice.call(document.querySelectorAll(".egy-chip")).forEach(function(x){x.classList.remove("on")});b.classList.add("on");lim=P;ap()})});document.getElementById("egy-q").addEventListener("input",function(e){q=e.target.value.trim();lim=P;ap()});mb.addEventListener("click",function(){lim+=P;ap()});ap()})();</script>')
+open('/tmp/egy_index.body.html','w',encoding='utf-8').write('<h2>صيغ ونماذج قانونية مصرية</h2>'+''.join(out))
+MAN=os.path.join(ROOT,'tools','contracts_manifest.json'); keep=open(MAN,encoding='utf-8').read()
+r=subprocess.run([sys.executable,os.path.join(ROOT,'tools','publish_contract.py'),'--slug',SL,'--body','/tmp/egy_index.body.html','--title','صيغ ونماذج قانونية مصرية','--category','صيغ ونماذج قانونية مصرية','--no-push'],capture_output=True,text=True)
+open(MAN,'w',encoding='utf-8').write(keep); print(r.stdout[-300:],r.stderr[-300:])
