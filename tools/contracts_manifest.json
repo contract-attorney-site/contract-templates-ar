@@ -560,5 +560,20 @@
   "title": "عقد خدمات نظافة",
   "min_end_marks": 12,
   "is_agency": false
+ },
+ "real-estate-valuation": {
+  "title": "عقد خدمات تقييم عقاري",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "residential-complex-management": {
+  "title": "عقد إدارة مجمع سكني",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "elevator-maintenance": {
+  "title": "عقد صيانة مصاعد",
+  "min_end_marks": 12,
+  "is_agency": false
  }
 }
