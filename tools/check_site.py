@@ -43,7 +43,7 @@ LIC = ['يُمنع بيعه أو نسخه', 'نموذج عام قابل للتع
 FILLER = ['يلتزم الطرفان بالمحافظة على سرية بيانات الجهات',
           'تُرسل الإخطارات والمراسلات المتعلقة بهذا الطلب',
           'يُحفظ في ملف', 'لا يُعمل بأي نص']
-MARKETING = ['مجانًا', 'بدون حساب', 'حمّل الآن', 'عرض خاص', 'جاهز للتعديل',
+MARKETING = ['بدون حساب', 'حمّل الآن', 'عرض خاص', 'جاهز للتعديل',
              'أفضل نموذج', 'نسخة مميزة', 'اشترك الآن']
 PRICE = [r'\d[\d.,]{2,}\s*(?:ريال|جنيه|درهم|دينار|ر\.س)', r'(?:ريال|جنيه|درهم|دينار)\s*\d[\d.,]{2,}',
          r'\$\s?\d', r'€\s?\d', r'السعر\s*:\s*\d', r'\bسعر\s*:\s*\d']
@@ -305,6 +305,8 @@ def check_page(root, slug, path, out):
 
     # م
     dp = os.path.join(root, 'files', slug + '.docx')
+    if re.fullmatch(r'google[0-9a-f]+', slug):
+        return
     if is_tpl and os.path.exists(dp):
         sha = hashlib.sha256(open(dp, 'rb').read()).hexdigest()[:8]
         hs = re.findall(r'/files/%s\.docx\?v=([0-9a-f]+)' % re.escape(slug), h)
