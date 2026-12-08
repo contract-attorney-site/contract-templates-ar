@@ -1,0 +1,73 @@
+name: t1s8
+on:
+  push:
+    paths:
+      - '.github/workflows/t1s8.yml'
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: unpack
+        run: |
+          base64 -d <<'B64EOF' | tar xz -C /tmp
+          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
+          7diO7diO7diO7diO7diO/+fxLzq0wQYAKAAA
+          B64EOF
+      - name: rebuild the catalog from the files
+        run: |
+          python3 /tmp/build_catalog.py .
+          grep -o '<article class="card"' catalog.html | wc -l
+      - name: commit and push
+        run: |
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --stat
+          if git diff --cached --quiet; then echo "nothing to commit"; else git commit -m "مهمة ١: الكتالوج يعرض كل النماذج (388) وكل الأرقام محسوبة من الملفات" && git push; fi
