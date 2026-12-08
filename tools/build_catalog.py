@@ -72,7 +72,14 @@ def inventory():
         name = re.sub(r'\s+Word.*$', '', name).strip()
         cover = sorted(glob.glob(os.path.join(ROOT, 'assets', 'preview', slug + '-cover*')))
         pv = os.path.join(ROOT, 'assets', 'preview', slug + '.png')
-        out.append(dict(slug=slug, name=name, docx=docx[0], name_file=name,
+        dpath = docx[0]
+        try:
+            import hashlib
+            with open(os.path.join(ROOT, dpath.lstrip('/')), 'rb') as fh:
+                dpath = dpath + '?v=' + hashlib.sha256(fh.read()).hexdigest()[:8]
+        except Exception:
+            pass
+        out.append(dict(slug=slug, name=name, docx=dpath, name_file=name,
                         preview=('assets/preview/%s.png' % slug) if os.path.exists(pv) else '',
                         cover=os.path.relpath(cover[0], ROOT).replace(os.sep, '/') if cover else '',
                         desc=one_line(slug, s), cat=category(slug, s)))
