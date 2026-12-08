@@ -1,0 +1,28 @@
+name: t1r2b
+on:
+  push:
+    paths:
+      - .github/workflows/t1r2b.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add sections
+        run: |
+          mkdir -p /tmp/work
+          echo "H4sIAB/aF2sC/5WTz46bMBDG7zyFxcUg/iRB3e2W4LzCSt3eVjlQMPFkwbaw02R7X1V9jKpqV91De2ilqm9C3qY2Iai7m0uREGDPfPMb5jM0UrQaCRWqWxWuleDO68vLN8R8xXm7enc9WzpXxK7HtchLT0jKvXEzWYaUF6IEviJ4o6voAvu+w8nUqUSLVL1ZhZ7M21yFDSid31DlI+DoKgZNG+X5qYPMVUkiVCxzzeK1AO5ZgNAmBzhmuqmx34dBhbiwqIdQujOSyquknyLZAtceNkWUQcF9sj9HheAa+Ib26Yz07JV8jhy31LQ2VsFQEpeWkalGXWyBWfpYCwiLK+Clh4s6V4q4NRSUKxM9ikA2Hbm4QDkvmGhPk61HtWwiFziEUWRtRR7Fvq1viIlTtNAgOPqXFCl9W1PiNmY0wNPkXO7QFE3nTb6LtlBqlr48K5i7wL0QQjhjyTGnMjUiBe9pOouTs5Y280HFCKDZVO7cRfdlf9c97D+i7qH7ae7v3Y/93f5DNmHJKBlgfBghzuQTnKPQvAZOI0ZhxbQp9srwBDI4dI6sa6T94b1p/OB/SGcXfb8D7GfD97u77z6h7pd5fO3+dN961GxTPyWby7y0foiA93DGqa1Ok+Qk7PNOazjR6rmlwEFjO6thaK2xrY0nwW5t6kU2GYa5GMzDCLtO18GLZWCGHbBr85ou+52jgfEWnzDxtjWnymPGXTwgM2fwHi3NaolD7jt/AWmTV3TsAwAA" | base64 -d | gunzip > /tmp/work/runner.py
+          echo "H4sIAB/aF2sC/5VX3VIiRxh9lSmukqplH8BX2doLC9loRcFS3FRqKxfgALPUXsRHSBlkmMCyI6KOT9L9Njnn+7p7ZhSMuYBmerq/n/Od73TzpXHa7jVbF+e97sHvzf3Wr53ub8ftg19O2p1eYy/68KFhMrPG57tZ2aEdRza2QzOLMJPZkR3YODJLOzEzc2vm8tMmZmZHe1yRYsUVXn6LzBTDCquKCNv/tgO8xey1TbhuDaMTO1TbmLNf3zfeRQ1Yxyz8jLl/ROcTs4SZFYzg1SiCJ25Zw2LCSAo3Z3JTYJwgJAknxpsY3hf+MbOXsndi+4gDm2GYNp1FrFrZPxlszAiXZkPr9zCba9C2jxRWGiVt3CPPuIwSMd3BGIYiMql5gNUB4RHXeCw0XY1lbRbcy58p4ngwObfGeAxovm98fBehFAWLwH0b29cdYQn93NlLWKJtfK7MLWL5CREl2Aew13bEQZBAZPOfJXxnE2EBWRaJUa98sGVpYUUiKxOZAo4FS1q1g2ULohex+DRWwzraVosHjrB1wzq4uhKIFXAt7NjM1P4MhvoEMkKefTtmsVIsSrh+irByWiEzEhDnimF9BGqNz+3Do9Zxu3nWbrWPTnvNT92zk63MJnsYeMlH5eeMqxQ0YpMjnZQYpBoqUenzJyh/J2/nmkhiHpVdQ0n/UmbF4zVwy4V3GO4U3EJSj3cT/x94zchFYjb31PfRKJaYWGJbIlXL6FBh+cvXrJAmXJG/5BhWP5a8dGlrQ4yZ+jUGSZoICDiKEb5upZll57V0BsB/Wz/kQHyzNYMNARHq1+Ylq3t5g4hQ9uAQpMaQkpP1FpHSLghotBMCgpM9y10zqPRXxVWqZXRMKLmnUWsDESKnILBe6wyqCNd5yRJAXZncnr6QHFIUVuH7ir2qhjKh9kRFxXnPGBzmvtMM0SheFNQ1Qmv//LDZO4PU+154VeCXxGii3FcSpDD6hNoLu6QFRG+f8JyTqiKMlxhI+JGZ70XSvxAT0R3gmDLmivBTWKVGQxr6rxYAPjngGITWkwJ5b15ORDZKejG1JQkSdD5UyTwhpPstypa/Vdp5qm24xSMeEkqqsi4oOIICoMzDpxEqrEov8C1HHCI1PGIeKpUWPcbrBNwMp9qQYlCj2Q94yGv5DV9gRSygAOwc+7UeB73zZ2g2qu6aJd55XMgBs3JF3QFlRaGpYyWRy3aItavW9ZTLw9jR+NNF+7jZ6nbOL05Oe0fdzm5BF8sKthJC3IylgUWNB3JSBa2ZeTlQWB1N2fM8cSKhX518dYsSLs+smATxgpxVpGArqxNSjD0vbp10Oz7durPUPVZavS5l4osrCHHmqO7i9mIge1N/qMnBHItepG8iOwiTOH3K6+Hhi+c1meVDL/Xb63IpyNW0tM47JLp2rxjyFqVS/0ooDqnnSArDFsztWbMs9QApF80AQnm2O7N8qJyKgrVcP+DiEb2d+9KDH4rlSGj7A5ecilLXSC+Ob8CnQBRCsAg0F7U+3O8cdD+3z17huLvxJcxG0g73mCmUOdYLE/1tOCtc/KZnX6q1CJedoFREOJa7yUqu0CSewDnffTtxxVEgRrwc69ZKS9DssNryWpAXsuz6TCQ0hdFx5IKVc4nigvqrsmrib9PqjCwLjBG9m/BfAiniW4I3VW7hXSMp1b3sSGl4AqP8DNT2f2CCmk+Rnd77qtfUyhWgb25o9pmohh7ZjkP5b+T/imrNz5RXVmXGM1QckdKXF4g//gXA6AmbKg4AAA==" | base64 -d | gunzip > /tmp/work/content.json
+          python3 /tmp/work/runner.py . /tmp/work/content.json
+      - name: Commit
+        run: |
+          rm -f .github/workflows/t1r2b.yml .github/workflows/t1lic1.yml .github/workflows/t1p1.yml .github/workflows/t1p2.yml .github/workflows/t1p3.yml .github/workflows/t1r2.yml .github/workflows/t1r1.yml .github/workflows/t1stub.yml .github/workflows/t1cc.yml .github/workflows/t1cc2.yml .github/workflows/t1cc3.yml .github/workflows/t1lic3.yml
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && echo "nothing to commit" && exit 0
+          git commit -m "task1: review round 2b - editorial depth (five forms)"
+          git push
