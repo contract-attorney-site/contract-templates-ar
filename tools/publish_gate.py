@@ -10,7 +10,7 @@
 
 القواعد:
 ١٤. ممنوع noindex · canonical لنفسها · عنوان وصف فريدين · محتوى فريد ·
-    ٢-٣ روابط داخلية · صورة alt.
+    لينك داخلي واحد على الأقل (٣ كحد أقصى) · صورة alt.
 ١٥. كل صفحة جديدة تدخل sitemap.xml في نفس اليوم.
 ١٦. أي عيب فهرسة جديد يوقف النشر تلقائيًا (exit != 0).
 ١٧. المحتوى الفريد شرط بناء، مش مراجعة بعد النشر.
@@ -30,7 +30,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 MIN_WORDS = 150          # حد التمهيد الفريد
-MIN_LINKS, MAX_LINKS = 2, 3
+MIN_LINKS, MAX_LINKS = 1, 3   # قرار المالك 2026-12-08: لينك داخلي واحد على الأقل
 SITE = "https://arabiccontracts.com/"
 
 TEXT = re.compile(r"<[^>]+>")
