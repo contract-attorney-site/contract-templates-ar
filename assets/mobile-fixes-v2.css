@@ -578,22 +578,22 @@ footer .disc{margin:2px 0 0;font-size:12.5px;color:#8b929a}
   }
   main [data-stack] thead{display:none!important}
   main [data-stack] tbody{display:block!important;width:100%!important}
-  main [data-stack] tr{
+  #contract-fulltext table[data-stack] tr,main table[data-stack] tr{
     display:block!important;width:100%!important;box-sizing:border-box;
     margin:0 0 14px!important;padding:0 0 12px!important;
     border:0!important;border-bottom:1px solid #e6e2d8!important;
   }
-  main [data-stack] td{
+  #contract-fulltext table[data-stack] tr td,main table[data-stack] tr td{
     display:block!important;width:100%!important;box-sizing:border-box;
     border:0!important;text-align:right!important;padding:4px 0!important;
     white-space:normal!important;word-break:normal!important;overflow-wrap:break-word!important;
   }
-  main [data-stack] td::before{
+  #contract-fulltext table[data-stack] tr td::before,main table[data-stack] tr td::before{
     content:attr(data-label);display:block;
     font-size:12px;line-height:1.5;font-weight:400;color:#6b7a8d;margin:0 0 2px;
   }
-  main [data-stack] td:empty{display:none!important}
-  main [data-stack] .dots{overflow-wrap:anywhere!important}
+  #contract-fulltext table[data-stack] tr td:empty,main table[data-stack] tr td:empty{display:none!important}
+  #contract-fulltext table[data-stack] tr .dots,main table[data-stack] tr .dots{overflow-wrap:anywhere!important}
   main table:not([data-stack]){
     width:100%!important;min-width:0!important;max-width:100%!important;
     table-layout:fixed!important;
