@@ -89,3 +89,10 @@ t.textContent=e;a.setAttribute("href","mailto:"+e);})();</script>
 
 Verified live: text and `mailto:` both correct, zero `/cdn-cgi/l/email-protection` references on the page.
 The alternative is turning Email Address Obfuscation off in the Cloudflare dashboard, which is the domain owner's setting, not the repo's.
+
+## ناڤ الموبايل: مسارَان شغّالان — لا تُوحَّدهما
+
+- `/sponsors/` بيفتح بمفتاحه القديم (`.open` على عنصر الناڤ) + معالجه القديم داخل الصفحة.
+- بقية الموقع بيفتح بـ`data-open` عن طريق `/assets/mobile-menu.js`.
+- الصفحة بتحمّل السكريبت الموحّد كمان (بياخد نسخة من الناڤ)، فالمسارَان شغّالان معًا. **قياس حقيقي عند ٣٩٠ بكسل: مقفول 0 → مفتوح 384.6 بكسل → مقفول 0.**
+- **قاعدة:** أي تنضيف جاي **مايشيلش** `.open` من CSS ولا من جافاسكريبت صفحة الرعاية، ومايشيلش معالجها الداخلي. توحيد الصفحة على `data-open` لوحده بيقتل ناڤها في صمت.
