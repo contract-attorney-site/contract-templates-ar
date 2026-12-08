@@ -1,0 +1,482 @@
+{
+ "title": "Engineering Consultancy Contract",
+ "slug": "engineering-consultancy-contract",
+ "lang": "en",
+ "meta_description": "Engineering consultancy contract between a client and a consultant: the scope of services and deliverables, stages and timings, fees and payment, ownership of the deliverables and intellectual property, conflict of interest and professional liability.",
+ "note_line": "This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.",
+ "cat": "services",
+ "kind": "contract",
+ "when": "An engineering consultancy contract defines the scope of the service, whether design, supervision or both, the fees and the delivery stages. Fixing the stages is what protects both sides from a delay in the design.",
+ "mistakes": "The mistake is writing the scope as \"full supervision\" with no number of visits and no defined responsibilities. The second mistake is not linking the fees to the delivery stages, so payment has no defined counterpart.",
+ "blocks": [
+  {
+   "h": "Engineering Consultancy Contract"
+  },
+  {
+   "p": "This Contract is concluded between:"
+  },
+  {
+   "table": [
+    [
+     "Contract No.: .............",
+     "Date of execution: ....../....../.........",
+     "Place of execution: ............."
+    ]
+   ]
+  },
+  {
+   "table": [
+    [
+     "First Party (Client)"
+    ],
+    [
+     "Name of party / company",
+     ".............",
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity / legal representative",
+     ".............",
+     "National address",
+     "............."
+    ],
+    [
+     "Email",
+     ".............",
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "table": [
+    [
+     "Second Party (Consultant)"
+    ],
+    [
+     "Name of party / company",
+     ".............",
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity / legal representative",
+     ".............",
+     "National address",
+     "............."
+    ],
+    [
+     "Email",
+     ".............",
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Preamble"
+  },
+  {
+   "p": "Whereas the First Party wishes to obtain engineering consultancy services for the project set out in Annex (1);"
+  },
+  {
+   "p": "Whereas the Second Party carries on the business of engineering consultancy, has the experience and the staff to perform it, and has acknowledged that it reviewed the First Party's requirements;"
+  },
+  {
+   "p": "The will of the two parties has met on the following:"
+  },
+  {
+   "h": "Clause 1: Preamble and Its Binding Effect"
+  },
+  {
+   "p": "1.1 The preamble at the head of this Contract forms an integral part of it and completes its provisions, and no clause of it may be construed in a way that conflicts with what it states."
+  },
+  {
+   "p": "1.2 The clauses of this Contract are read together as one whole, and each clause is construed in the light of the subject of the Contract and the parties' common intention as it appears from the whole of its texts."
+  },
+  {
+   "p": "1.3 The headings in this Contract are for reference and guidance only and do not restrict the content of the clauses or widen their scope."
+  },
+  {
+   "p": "1.4 Any statement, description, amount or period in this Contract left without specification is completed in writing on signature or in Annex (1), and what is written in the blank is read as part of the Contract."
+  },
+  {
+   "h": "Clause 2: Contract Documents and the Precedence of Their Texts"
+  },
+  {
+   "p": "2.1 This Contract consists of: (a) the body of this Contract; (b) Annex (1) signed by the two parties; (c) the change orders and additional annexes signed by the two parties; (d) the documents agreed in writing to be part of the Contract."
+  },
+  {
+   "p": "2.2 The Contract documents form one whole, each is read in the light of the others, and no clause of them is construed in isolation from the rest of the documents."
+  },
+  {
+   "p": "2.3 Where the body of this Contract and the annexes conflict in defining the scope of works, the specifications or the timings, the texts of the body prevail unless the two parties agree otherwise in writing."
+  },
+  {
+   "p": "2.4 This Contract is the entire agreement between the two parties on its subject and replaces all prior negotiations, offers, correspondence or oral or written agreements on it."
+  },
+  {
+   "h": "Clause 3: Subject of the Consultancy and Its Scope"
+  },
+  {
+   "p": "3.1 The First Party engages the Second Party to provide the engineering consultancy services set out in Annex (1) for the agreed project."
+  },
+  {
+   "p": "3.2 The scope of services is defined in Annex (1) by stating the deliverables, the stages and the acceptance criteria, and it prevails over any general description in the body of this Contract where they conflict."
+  },
+  {
+   "p": "3.3 No work or deliverable not stated in Annex (1) or in a change order signed by the two parties falls within the scope of services."
+  },
+  {
+   "p": "3.4 If additional work or a change in scope is requested, a signed change order is drawn up stating the work, the fees and its effect on the timings, and the Second Party is not bound by it before signature."
+  },
+  {
+   "p": "3.5 The Second Party provides its services as an independent consultant and chooses its methods of work in a way that does not conflict with the agreed deliverables and timings."
+  },
+  {
+   "h": "Clause 4: Deliverables and Reports"
+  },
+  {
+   "p": "4.1 Annex (1) states the deliverables required, including studies, reports, drawings, schedules and specifications, and the number of copies of each deliverable."
+  },
+  {
+   "p": "4.2 The deliverables are handed over on the agreed dates, and are accepted if they match the scope of services and the agreed acceptance criteria."
+  },
+  {
+   "p": "4.3 If the First Party raises specific comments on a deliverable, the Second Party undertakes to deal with them within ........ (........) days of receiving them, and the consideration covers two rounds of amendment on each deliverable."
+  },
+  {
+   "p": "4.4 If the First Party does not raise its comments on a deliverable within ........ (........) days of receiving it, the deliverable is deemed accepted."
+  },
+  {
+   "p": "4.5 The final deliverables are handed over in an editable format and a non-editable copy, with an index of the files and documents."
+  },
+  {
+   "h": "Clause 5: Term and Stages"
+  },
+  {
+   "p": "5.1 The term of this Contract is ........ (........), beginning on ....../....../......... and ending on ....../....../........., unless extended by written agreement."
+  },
+  {
+   "p": "5.2 The services are performed in the stages and to the timings set out in Annex (1), and the agreed date for the delivery of each deliverable is an obligation on the Second Party."
+  },
+  {
+   "p": "5.3 The timings are extended by the period for which performance is delayed by reasons attributable to the First Party, and by the period taken by force majeure."
+  },
+  {
+   "p": "5.4 If the Second Party delays the delivery of a deliverable beyond its date without an acceptable excuse, it undertakes to compensate the First Party for the direct loss proved."
+  },
+  {
+   "h": "Clause 6: Fees and Payment"
+  },
+  {
+   "p": "6.1 The agreed fees are ........ (only ........ and no other) in ........ currency, and are paid as set out in Annex (1)."
+  },
+  {
+   "p": "6.2 The fees are paid in instalments linked to the delivery of the deliverables or to the agreed completion percentages, and the Second Party issues an invoice when each instalment falls due."
+  },
+  {
+   "p": "6.3 The First Party pays each invoice within ........ (........) days of receiving it, and no return or interest is due on any amount whatever the reason for the delay."
+  },
+  {
+   "p": "6.4 The fees do not include the licence fees, tests, surveyors, laboratories and reviewers that the First Party bears, unless otherwise agreed in writing."
+  },
+  {
+   "p": "6.5 If the First Party delays payment of an instalment due for more than ........ (........) days from the invoice date, the Second Party may, after notifying it in writing, suspend the services until payment, and the timings are extended by the period of suspension."
+  },
+  {
+   "h": "Clause 7: Client's Obligations"
+  },
+  {
+   "p": "7.1 To deliver to the Second Party the data, documents, drawings and licences it needs on the agreed dates."
+  },
+  {
+   "p": "7.2 To appoint a representative to communicate, take decisions and give approvals, and to notify the Second Party of that representative's details and of any change in writing."
+  },
+  {
+   "p": "7.3 To respond to the deliverables and comments in writing with specific reasons within the agreed period."
+  },
+  {
+   "p": "7.4 To pay the fees on time, and to enable the Second Party to enter the site and meet whoever it needs from the staff and contractors."
+  },
+  {
+   "p": "7.5 To warrant its right to the data and documents it provides, and the accuracy of the information it provides that affects the services."
+  },
+  {
+   "h": "Clause 8: Consultant's Obligations"
+  },
+  {
+   "p": "8.1 To provide the services with the care and professionalism usual in similar work, and in accordance with approved engineering practice and the agreed deliverables."
+  },
+  {
+   "p": "8.2 To assign the qualified staff stated in Annex (1) to work on the project, and not to replace them with others of lesser qualification without notifying the First Party."
+  },
+  {
+   "p": "8.3 To notify the First Party immediately in writing of any matter affecting performance, the timings, the safety of the project or the estimated cost."
+  },
+  {
+   "p": "8.4 Not to use the data and documents it receives for anything other than performing this Contract, and not to disclose them to others."
+  },
+  {
+   "p": "8.5 To keep to the agreed timings, and to inform the First Party of any conflict or shortfall in the data that affects the deliverables."
+  },
+  {
+   "h": "Clause 9: Ownership of the Deliverables and Intellectual Property"
+  },
+  {
+   "p": "9.1 Ownership of the deliverables prepared in performance of this Contract passes to the First Party once their fees are paid, and it may use and modify them in the project and elsewhere."
+  },
+  {
+   "p": "9.2 The Second Party retains ownership of its tools, methods, standard calculations and earlier work prepared before or outside this Contract."
+  },
+  {
+   "p": "9.3 The Second Party may not use the deliverables, the First Party's name or its project in presenting its work or promoting itself without prior written consent."
+  },
+  {
+   "p": "9.4 The Second Party warrants that its deliverables do not infringe the intellectual property rights of others, and undertakes to indemnify the First Party against any claim arising from a breach of that."
+  },
+  {
+   "h": "Clause 10: Conflict of Interest and Independence"
+  },
+  {
+   "p": "10.1 The Second Party acknowledges that it does not act for another party on the same project in a way that conflicts with the First Party's interest, and undertakes to notify it in writing of any existing or potential conflict."
+  },
+  {
+   "p": "10.2 If a conflict of interest arises after signature, the Second Party undertakes to notify the First Party immediately and to take what preserves the interest of the project."
+  },
+  {
+   "p": "10.3 The Second Party may not accept work from a contractor or supplier on the same project in a way that affects its independence in providing its services to the First Party."
+  },
+  {
+   "h": "Clause 11: Professional Liability"
+  },
+  {
+   "p": "11.1 The Second Party is liable for professional errors in its deliverables and for breaches arising from its negligence or shortcoming within the limits of the direct loss proved."
+  },
+  {
+   "p": "11.2 The Second Party does not warrant an outcome relating to decisions of the competent authorities, market prices or the performance of others, and its obligation is limited to the agreed services."
+  },
+  {
+   "p": "11.3 The Second Party undertakes to notify the First Party of any error it discovers in its deliverables and to remedy it at its own expense within ........ (........) days of discovering it."
+  },
+  {
+   "p": "11.4 The Second Party is not liable for a defect arising from data or documents provided by the First Party or from a decision the First Party took contrary to its written recommendation."
+  },
+  {
+   "h": "Clause 12: Breach and Termination"
+  },
+  {
+   "p": "12.1 If either party breaches a fundamental obligation and does not remedy it within ........ (........) days of being notified in writing, the other party may terminate the Contract by written notice while keeping its right to compensation for the direct loss."
+  },
+  {
+   "p": "12.2 Either party may terminate the Contract before the end of its term without giving reasons by written notice at least ........ (........) days in advance, with what has fallen due for services performed remaining payable."
+  },
+  {
+   "p": "12.3 On termination the fees are settled proportionally for the work performed and accepted, and the completed deliverables are handed to the First Party after payment of what is due for them."
+  },
+  {
+   "h": "Clause 13: Effect of the End of the Contract and Handover of the Deliverables"
+  },
+  {
+   "p": "13.1 At the end of the Contract the Second Party undertakes to hand over to the First Party all the deliverables, files and data relating to the project, and not to keep copies of them."
+  },
+  {
+   "p": "13.2 Each party returns the documents and data belonging to the other that it holds, except what it must keep under a professional obligation."
+  },
+  {
+   "p": "13.3 The end of the Contract does not affect the rights and obligations that arose before it, or the clauses whose nature requires them to continue."
+  },
+  {
+   "h": "Clause 14: Confidentiality"
+  },
+  {
+   "p": "14.1 Each party undertakes to keep confidential every piece of information, statement, document or business data it learns of because of this Contract, not to disclose it to others and not to use it for anything other than performing the obligations arising from it, and this obligation continues during the term of the Contract and for ........ (........) after its end, whatever the cause of the end."
+  },
+  {
+   "p": "14.2 The obligation does not cover information that was public before disclosure, became public without any breach by the receiving party, came to it from another source entitled to disclose it, or whose disclosure was required under an order of a competent authority, provided that the party bound to disclose notifies the other party in writing before disclosure as far as possible."
+  },
+  {
+   "p": "14.3 Access to confidential information is limited to those of each party's staff, consultants and contractors who need it, and the party undertakes to bind them to the same obligation and remains liable for their breach of it."
+  },
+  {
+   "p": "14.4 The party whose Contract has ended undertakes to return to the other party the documents and data belonging to it that it holds, and to delete the electronic copies it holds, except what it must keep under a professional or regulatory obligation."
+  },
+  {
+   "h": "Clause 15: Force Majeure"
+  },
+  {
+   "p": "15.1 Force majeure is an external, unforeseen event that cannot be prevented and in which neither party had any part, and that prevents performance of the obligation in whole or in part."
+  },
+  {
+   "p": "15.2 The affected party is not liable for a delay or breach caused by force majeure to the extent that it prevented it, and it undertakes to notify the other party in writing within ........ (........) days of learning of it, to provide evidence of it, and to do what it can to reduce its effect."
+  },
+  {
+   "p": "15.3 The affected obligations are suspended for as long as the force majeure continues, and the agreed timings are extended by the period of suspension without that being a breach."
+  },
+  {
+   "p": "15.4 If the force majeure continues for more than ........ (........) days, either party may terminate the Contract by written notice without compensation, with what fell due before that remaining due and payable, and with the work performed up to the termination date settled."
+  },
+  {
+   "h": "Clause 16: Liability and Compensation"
+  },
+  {
+   "p": "16.1 Compensation is limited to the actual direct loss whose occurrence, cause and amount are proved, and no compensation is due for indirect loss or loss of profit except to the extent that it is proved to be a direct result of the breach."
+  },
+  {
+   "p": "16.2 No clause of this Contract limits liability for fraud, gross error or deliberate harm, or liability to compensate third-party claims arising from the disclosure of confidential information."
+  },
+  {
+   "p": "16.3 Except as otherwise provided, neither party's liability for the total claims arising from this Contract exceeds ........ (........) of the value of the consideration agreed in it."
+  },
+  {
+   "p": "16.4 Neither party is liable for a breach caused by an order of a competent authority or by force majeure under the force majeure clause."
+  },
+  {
+   "p": "16.5 The party causing the breach undertakes to indemnify the other party against claims brought by third parties as a result of its breach, and the costs of defending them, after notifying it in writing and enabling it to conduct the defence."
+  },
+  {
+   "h": "Clause 17: Notices and Correspondence"
+  },
+  {
+   "p": "17.1 Each party states at the head of this Contract its name, address, email and WhatsApp number, and these details are a chosen domicile for the exchange of correspondence and notices relating to this Contract."
+  },
+  {
+   "p": "17.2 Ordinary correspondence by email or by WhatsApp application to the details recorded in this Contract is valid, and is an approved means of notice, approval, consents and change requests, unless another clause requires a signed instrument."
+  },
+  {
+   "p": "17.3 Notices concerning termination, rescission, claims or amendment of the Contract must be in a written instrument by a means that can prove receipt, and may be exchanged by email with proof of sending and receipt."
+  },
+  {
+   "p": "17.4 A notice is deemed delivered on the date it is sent if sent on a business day, and otherwise on the next business day, and a WhatsApp notice is deemed delivered when the delivery mark appears."
+  },
+  {
+   "p": "17.5 Each party undertakes to notify the other in writing of any change in its details within ........ (........) days of the date of the change, and a notice sent to the previous details remains valid until the change arrives."
+  },
+  {
+   "h": "Clause 18: Amendment of the Contract"
+  },
+  {
+   "p": "18.1 This Contract may not be amended or completed except by a written instrument signed by the two parties or their representatives, and no oral amendment or correspondence not issued in the form of a signed amendment is given effect."
+  },
+  {
+   "p": "18.2 Any amendment to the scope of works, the specifications, the timings or the consideration is drawn up in a signed change order or annex stating the scope of the amendment and its effect on the consideration and the timings, and it is not binding before signature."
+  },
+  {
+   "p": "18.3 This Contract may not be amended on the basis of the conduct of the parties or a previous course of dealing between them or a custom that has arisen between them."
+  },
+  {
+   "h": "Clause 19: Partial Invalidity"
+  },
+  {
+   "p": "19.1 If a clause of this Contract is void or cannot be performed, the rest remains valid and effective, and the void clause is replaced by another that achieves the intention of the two parties within the limits the applicable rules allow."
+  },
+  {
+   "p": "19.2 The invalidity of an annex or of one of its documents does not affect the effectiveness of the rest of the Contract."
+  },
+  {
+   "h": "Clause 20: No Waiver and Transfer of Rights"
+  },
+  {
+   "p": "20.1 A party's overlooking of a right or delay in exercising it is not a waiver of it, and the right is not lost except by a written waiver."
+  },
+  {
+   "p": "20.2 Neither party may transfer this Contract or assign any of the rights or obligations arising from it to a third party without the other party's prior written consent."
+  },
+  {
+   "p": "20.3 This Contract creates no partnership, general agency or employment relationship between the two parties, and neither party may bind or act in the name of the other except under a written authorisation."
+  },
+  {
+   "h": "Clause 21: Language, Copies and Signature"
+  },
+  {
+   "p": "21.1 This Contract is drawn up in Arabic, which is the language authoritative for its interpretation and performance, and if it is translated into another language the translation is for reference only and is not relied on where they conflict."
+  },
+  {
+   "p": "21.2 This Contract is drawn up in copies, one for each party, all of which are one original, and the signature of the two parties on them is an acknowledgment of what is in them."
+  },
+  {
+   "p": "21.3 This Contract and its annexes may be signed by electronic signature, and a verifiable electronic signature is a substitute for a handwritten signature and has the same effects, and signed copies may be exchanged by email or by WhatsApp application."
+  },
+  {
+   "h": "Clause 22: Applicable Law and Settlement of Disputes"
+  },
+  {
+   "p": "22.1 This Contract and its interpretation are governed by the law applicable in the State of ............."
+  },
+  {
+   "p": "22.2 The two parties seek to settle any dispute arising from this Contract amicably within thirty days of one of them informing the other in writing, failing which the competent court has jurisdiction to hear it."
+  },
+  {
+   "h": "Annex (1): Engineering Consultancy Contract"
+  },
+  {
+   "table": [
+    [
+     "Project description and location:",
+     ".............",
+     "Scope of the consultancy services required:",
+     "............."
+    ],
+    [
+     "Deliverables, number of copies and acceptance criteria:",
+     ".............",
+     "Stages and timings:",
+     "............."
+    ],
+    [
+     "Fees and payment schedule:",
+     ".............",
+     "Staff assigned to the project:",
+     "............."
+    ],
+    [
+     "Data and documents the client must deliver:",
+     ".............",
+     "What falls outside the scope of services:",
+     "............."
+    ]
+   ]
+  },
+  {
+   "table": [
+    [
+     "First Party (Client)",
+     "Second Party (Consultant)"
+    ],
+    [
+     "Name: .............",
+     "Name: ............."
+    ],
+    [
+     "Signature and date: .............",
+     "Signature and date: ............."
+    ]
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "What does the template cover?",
+   "The template contains 22 clauses: preamble and its binding effect, contract documents and the primacy of their text, the subject of the consultancy and its scope, outputs and reports, term and stages, fees and payment, obligations of the client, obligations of the consultant, ownership of the outputs and intellectual property, conflict of interest and independence, professional liability, breach and termination, effect of termination and handover of the outputs, confidentiality, force majeure, liability and compensation, notices and correspondence, amendment of the contract, partial invalidity, no waiver and transfer of rights, language, copies and signature, and the governing law and settlement of disputes."
+  ],
+  [
+   "Is the template ready to use?",
+   "The template is made to be a clear starting point: you fill in the parties' details and change what applies to your case, and it may need changes to fit the facts of the contract."
+  ],
+  [
+   "Can I edit the clauses when I use it?",
+   "Yes, the text of the contract is editable, and the edit is your responsibility."
+  ],
+  [
+   "Is this legal advice?",
+   "No. The templates are for guidance and are not legal advice, and they do not replace review by a specialist lawyer where needed."
+  ]
+ ],
+ "related": [
+  {
+   "slug": "legal-fees-contract",
+   "title": "Legal Fees Agreement"
+  }
+ ]
+}

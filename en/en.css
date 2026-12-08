@@ -241,3 +241,12 @@ html[lang="en"] .hero-dark .doc-body p,html[lang="en"] .hero-dark .doc-body li,h
 html[lang="en"] .hero-dark .copy-note{color:#5b6270!important}
 html[lang="en"] main.wrap > div.hero-dark,html[lang="en"] body div.hero-dark.hero{background:none!important;background-image:none!important;border:0!important;box-shadow:none!important}
 html[lang="en"] .hero-dark{outline:0!important}
+
+/* narrow screens: keep table labels readable, let the table scroll sideways instead of crushing columns */
+@media (max-width:620px){
+  html[lang="en"] #contract-fulltext table{display:block!important;overflow-x:auto!important;max-width:100%!important}
+  html[lang="en"] #contract-fulltext table td,
+  html[lang="en"] #contract-fulltext table th{min-width:118px!important}
+  html[lang="en"] #contract-fulltext table td:first-child,
+  html[lang="en"] #contract-fulltext table th:first-child{min-width:132px!important}
+}

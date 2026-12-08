@@ -266,6 +266,23 @@
  "cat": "services",
  "kind": "contract",
  "lede": "A cleaning services contract - the full text is on this page for reading and reference. It is not legal advice.",
- "when": "Use it when a company engages a cleaning contractor for offices, buildings or facilities, whether the work is priced by the visit, by the month or by area. It covers the scope of the cleaning, the materials and equipment, the staff and supervision, and what happens when a site is missed.",
- "mistakes": "The usual failures are a scope of work that lists rooms but not standards, so nobody can tell whether the work was done, and no rule for consumables and equipment, which then become a running argument. A third is silence on the contractor's staff: who employs them, who supervises them and who is responsible for them on site."
+ "faq": [
+  [
+   "What does the template cover?",
+   "The template contains 12 clauses: preamble and definitions, scope of work and sites, team and supervision, materials and equipment, schedule and timings, quality and inspection, waste and disposal, safety and risks, consideration and invoicing, damage and liability, breach and termination, and term, correspondence and general provisions."
+  ],
+  [
+   "Is the template ready to use?",
+   "The template is made to be a clear starting point: you fill in the parties' details and change what applies to your case, and it may need changes to fit the facts of the contract."
+  ],
+  [
+   "Can I edit the clauses when I use it?",
+   "Yes, the text of the contract is editable, and the edit is your responsibility."
+  ],
+  [
+   "Is this legal advice?",
+   "No. The templates are for guidance and are not legal advice, and they do not replace review by a specialist lawyer where needed."
+  ]
+ ],
+ "related": []
 }

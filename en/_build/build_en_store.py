@@ -174,7 +174,7 @@ def blocks_html(d):
             head, body = rows[0], rows[1:]
             t = ['<div class="ft-scroll"><table class="ft-table" dir="ltr">']
             nonempty = [c for c in head if str(c).strip()]
-            if len(nonempty) == 1 and len(head) > 1:
+            if len(nonempty) == 1:
                 t.append('<thead><tr><th colspan="%d">%s</th></tr></thead>' % (cols, esc(nonempty[0])))
             else:
                 t.append('<thead><tr>' + ''.join('<th>%s</th>' % esc(c) for c in head) + '</tr></thead>')
@@ -197,9 +197,9 @@ def default_faq(d):
     return [
         ('What does the template cover?',
          'The template has %d clauses, covering %s.' % (len(toc_of(d)), ', '.join(n.lower() for n in names))),
-        ('Is the full text on this page?', 'Yes. The complete text is on this page, ready to copy with your own details filled in.'),
-        ('Is it free?', 'Yes. Every template on this site is free, with no payment and no account.'),
-        ('Is this legal advice?', 'No. The templates are for guidance and do not replace advice from a lawyer on your facts.'),
+        ('Is the template ready to use?', 'The template is made to be a clear starting point: you fill in the parties\' details and change what applies to your case, and it may need changes to fit the facts of the contract.'),
+        ('Can I edit the clauses when I use it?', 'Yes, the text of the contract is editable, and the edit is your responsibility.'),
+        ('Is this legal advice?', 'No. The templates are for guidance and are not legal advice, and they do not replace review by a specialist lawyer where needed.'),
     ]
 
 
@@ -221,21 +221,24 @@ def product_page(d):
         return re.sub(r'^Clause\s+\S+\s*[-\u2013\u2014:]\s*', '', h)
     toc_html = ''.join(('<li><a href="#clause-%d">%s</a></li>' % (n, esc(toc_label(h)))) if n else ('<li><a href="#preamble">%s</a></li>' % esc(toc_label(h))) for n, h in toc)
     wa_share = 'https://wa.me/?text=' + q('%s \u2014 %s' % (title, en_url))
-    faq = d.get('faq') or default_faq(d)
-    faq_html = ''.join('<details><summary>%s</summary><p>%s</p></details>' % (esc(a), esc(b)) for a, b in faq)
+    faq = None if d.get('no_faq') else (d.get('faq') or default_faq(d))
+    faq_html = ''.join('<details><summary>%s</summary><p>%s</p></details>' % (esc(a), esc(b)) for a, b in (faq or []))
     rel = [r for r in (d.get('related') or []) if r['slug'] in TRANSLATED]
     rel_html = ''.join('<li><a href="/en/%s.html">%s</a></li>' % (r['slug'], esc(r['title'])) for r in rel)
-    if not rel_html:
+    if not rel_html and (d.get('related') or d.get('related_pending')):
         rel_html = '<li><a href="/en/catalog.html">Every template available in English</a></li>'
-    jsonld = json.dumps([{
+    jsonld_items = [{
         "@context": "https://schema.org", "@type": "Article",
         "headline": title, "description": desc, "inLanguage": "en", "url": en_url,
         "isPartOf": {"@type": "WebSite", "name": "Arabic Contracts", "url": BASE + "/en/"},
         "publisher": {"@type": "Organization", "name": "Arabic Contracts", "url": BASE + "/en/"}
-    }, {
-        "@context": "https://schema.org", "@type": "FAQPage",
-        "mainEntity": [{"@type": "Question", "name": a, "acceptedAnswer": {"@type": "Answer", "text": b}} for a, b in faq]
-    }], ensure_ascii=False)
+    }]
+    if faq:
+        jsonld_items.append({
+            "@context": "https://schema.org", "@type": "FAQPage",
+            "mainEntity": [{"@type": "Question", "name": a, "acceptedAnswer": {"@type": "Answer", "text": b}} for a, b in faq]
+        })
+    jsonld = json.dumps(jsonld_items, ensure_ascii=False)
 
     head = ('<!doctype html><html lang="en" dir="ltr"><head>' + COMMON_HEAD +
             '<title>%s | free contract template | Arabic Contracts</title>' % esc(title) +
@@ -293,7 +296,8 @@ def product_page(d):
              '<a href="https://www.linkedin.com/sharing/share-offsite/?url=%s" target="_blank" rel="noopener">LinkedIn</a>'
              '</div>' % (esc(wa_share), q(en_url), q(en_url), q(en_url), q(en_url)))
     b.append('<div class="ad-slot" data-slot="page-bottom"></div>')
-    b.append('<section><h2>Frequently asked questions</h2>%s</section>' % faq_html)
+    if faq:
+        b.append('<section><h2>Frequently asked questions</h2>%s</section>' % faq_html)
     b.append('</div><aside class="doc-toc" aria-label="Contract clauses"><h2>Contract clauses</h2>'
              '<ul class="clauses">%s</ul></aside></div>' % toc_html)
     b.append('</main>')

@@ -245,5 +245,29 @@
  "kind": "contract",
  "lede": "A legal fees agreement - the full text is on this page for reading and reference. It is not legal advice.",
  "when": "Use it when a client engages a lawyer or a law firm and the fee has to be agreed in writing: a fixed fee, an hourly rate, a monthly retainer or a success fee. It sets out the scope of the engagement, how the fee is calculated, when it is payable, and what is outside the scope.",
- "mistakes": "The commonest mistake is a scope of engagement written so loosely that the client believes everything is included and the lawyer believes nothing is. The second is not saying when the fee becomes payable and what happens on late payment. The third is leaving out expenses and disbursements, which then arrive as a surprise on the first invoice."
+ "mistakes": "The commonest mistake is a scope of engagement written so loosely that the client believes everything is included and the lawyer believes nothing is. The second is not saying when the fee becomes payable and what happens on late payment. The third is leaving out expenses and disbursements, which then arrive as a surprise on the first invoice.",
+ "faq": [
+  [
+   "What does the template cover?",
+   "The template contains 15 clauses: the scope of the engagement and the matter, fees and method of payment, expenses, reports and communication, confidentiality and professional secrecy, liability, obligations of the client, obligations of the lawyer, term of the contract and termination, intellectual property rights, liability and compensation, force majeure, correspondence, the competent court and dispute settlement, and general provisions."
+  ],
+  [
+   "Is the template ready to use?",
+   "The template is made to be a clear starting point: you fill in the parties' details and change what applies to your case, and it may need changes to fit the facts of the contract."
+  ],
+  [
+   "Can I edit the clauses when I use it?",
+   "Yes, the text of the contract is editable, and the edit is your responsibility."
+  ],
+  [
+   "Is this legal advice?",
+   "No. The templates are for guidance and are not legal advice, and they do not replace review by a specialist lawyer where needed."
+  ]
+ ],
+ "related": [
+  {
+   "slug": "accounting-services-contract",
+   "title": "Accounting Services Contract"
+  }
+ ]
 }

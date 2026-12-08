@@ -1,0 +1,451 @@
+{
+ "title": "Full-Time Employment Contract",
+ "slug": "full-time",
+ "lang": "en",
+ "meta_description": "Full-time employment contract between an employer and an employee: the position and duties, term and probation, pay and allowances, working hours and leave, confidentiality and non-competition, sanctions, end-of-service benefit and insurance.",
+ "note_line": "This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.",
+ "cat": "employment",
+ "kind": "contract",
+ "when": "An employment contract fixes the job, the pay, the working hours and the term, and it is the basis a labour dispute is decided on. Every clause is read over the long term, so the details matter more than the wording.",
+ "mistakes": "The mistake is writing the job as a general title with no description of the duties, so the duties then change by word of mouth. The second mistake is not breaking the pay down into basic pay and allowances and fixing the payment dates, so any increase or deduction becomes a dispute.",
+ "blocks": [
+  {
+   "h": "Full-Time Employment Contract"
+  },
+  {
+   "p": "This Contract is concluded between:"
+  },
+  {
+   "table": [
+    [
+     "Contract No.: .............",
+     "Date of execution: ....../....../.........",
+     "Place of execution: ............."
+    ]
+   ]
+  },
+  {
+   "table": [
+    [
+     "First Party (Employer)"
+    ],
+    [
+     "Name of party / company",
+     ".............",
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity / legal representative",
+     ".............",
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     ".............",
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "table": [
+    [
+     "Second Party (Employee)"
+    ],
+    [
+     "Name of employee",
+     ".............",
+     "ID / residence No.",
+     "............."
+    ],
+    [
+     "Nationality",
+     ".............",
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     ".............",
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Preamble"
+  },
+  {
+   "p": "Whereas the Employer wishes to engage the Employee in the position set out in this Contract;"
+  },
+  {
+   "p": "Whereas the Employee has the qualifications and experience to perform it, and has accepted the work for the agreed pay and terms;"
+  },
+  {
+   "p": "The will of the two parties has met, in accordance with the applicable law, on the following:"
+  },
+  {
+   "h": "Clause 1: Preamble and Definitions"
+  },
+  {
+   "p": "1.1 The preamble above forms an integral part of this Contract and completes its provisions."
+  },
+  {
+   "p": "1.2 The following expressions in this Contract carry the meanings shown against them: \"State\": ............. ; \"Contract\": this employment contract and its annexes; \"Employer\": the First Party; \"Employee\": the Second Party; \"Work\": the duties and tasks set out in Clause 2 and Annex (1); \"Pay\": the basic pay and the allowances set out in Clause 4; \"Place of work\": the office or location set out in the Annex; \"Probation period\": the period set out in Clause 3; \"Confidential information\": the data and the technical, commercial or administrative secrets the Employee learns of because of the work; \"Working day\": every day other than the official holidays of the State."
+  },
+  {
+   "p": "1.3 The expressions in this Contract are construed according to their meaning in the applicable law and the related laws, and the headings in it are for guidance only."
+  },
+  {
+   "p": "1.4 If a term of this Contract conflicts with what the applicable law requires, the law is applied and the rest of the terms of the Contract remain in force."
+  },
+  {
+   "h": "Clause 2: Position and Duties"
+  },
+  {
+   "p": "2.1 The Employee works for the Employer in the position of ............. (job title) set out in Annex (1), which includes the duties and tasks stated in it and whatever the Employer adds that falls within the nature of the position."
+  },
+  {
+   "p": "2.2 The Employee performs the work personally and to the standards of the profession, and may not appoint another to perform it except with written consent."
+  },
+  {
+   "p": "2.3 The Employer may assign the Employee other temporary work that does not differ materially from the original work where needed, without any change to the pay or standing."
+  },
+  {
+   "p": "2.4 The place of work is set out in the Annex, and the Employer may transfer the Employee to another place within the State if the interest of the work requires it without material harm to the Employee, having regard to what the law requires and what is agreed."
+  },
+  {
+   "p": "2.5 The Employee undertakes to comply with the Employer's rules and lawful instructions on the organisation of work and safety, and with the rules and instructions issued by the competent authorities."
+  },
+  {
+   "p": "2.6 The Employee acknowledges that it reviewed the job description and the internal work rules before signing the Contract."
+  },
+  {
+   "h": "Clause 3: Term of the Contract and Probation Period"
+  },
+  {
+   "p": "3.1 The term of the Contract is ............. (.............) year, beginning on ....../....../........., the date the Employee starts work, and ending on ....../....../.........; it is renewed by written agreement of the two parties, and if the two parties continue performance after the end of the term the Contract is deemed renewed as the law requires."
+  },
+  {
+   "p": "3.2 The probation period is ............. (.............) days from the date work begins, does not exceed ninety (90) days, and is not extended except by written agreement and within the limits the law allows."
+  },
+  {
+   "p": "3.3 Either party may terminate the Contract during the probation period by written notice, without compensation or payment for the notice period, while what the Employee is due for the period worked is preserved."
+  },
+  {
+   "p": "3.4 The Contract is registered or attested with the competent authority wherever the law requires it, and within the period the law requires."
+  },
+  {
+   "h": "Clause 4: Pay, Allowances and Payment"
+  },
+  {
+   "p": "4.1 The basic pay is ............. in ............. currency monthly (only ............. and no other), and the allowances set out in the Annex are added to it."
+  },
+  {
+   "p": "4.2 The pay is paid by the Gregorian calendar at the end of each month and deposited in the bank account the Employee designates, and payment is deemed made on the date of deposit."
+  },
+  {
+   "p": "4.3 The Employer may not deduct from the Employee's pay except in the cases the law allows and to the extent its entitlement is proved."
+  },
+  {
+   "p": "4.4 Pay is paid for the days actually worked on the end of the Contract or on leave, and the pay of incomplete months is calculated in proportion to the days worked."
+  },
+  {
+   "p": "4.5 No return or interest is due on any amount stated in this Contract, whatever the reason for the delay in paying it, and that does not affect the Employee's right to claim what the law requires when pay is late."
+  },
+  {
+   "p": "4.6 Pay is increased by written agreement when the Employee is promoted or its duties change, and may not be reduced except as the law allows."
+  },
+  {
+   "p": "4.7 Each party bears the taxes and fees the law imposes on it in connection with this Contract."
+  },
+  {
+   "h": "Clause 5: Working Hours and Leave"
+  },
+  {
+   "p": "5.1 Working time is set within the daily and weekly hours the law requires, and the Annex sets out the distribution of working hours and days."
+  },
+  {
+   "p": "5.2 Overtime hours are counted as the law requires, and are paid as additional pay or as compensatory leave according to what is agreed in writing."
+  },
+  {
+   "p": "5.3 The Employee is entitled to paid annual leave of twenty-one (21) days, increased to thirty (30) days after five continuous years of service with the Employer, in accordance with the applicable law."
+  },
+  {
+   "p": "5.4 The Employee is entitled to the official holidays and public feast days, and to sick, maternity and other leave as the law requires."
+  },
+  {
+   "p": "5.5 The Employee applies for leave ahead of its date by the period the work rules set, and the date is set having regard to the interest of the work."
+  },
+  {
+   "p": "5.6 If the Contract ends before the Employee has used the balance of its annual leave, it is entitled to the pay for the remaining balance."
+  },
+  {
+   "h": "Clause 6: Employee's Obligations"
+  },
+  {
+   "p": "6.1 To perform the work at the agreed times, and to keep to the timings and to what the proper conduct of the work requires."
+  },
+  {
+   "p": "6.2 To obey lawful orders of the Employer relating to the work, to take the necessary care in performing it, and to preserve the Employer's money and property."
+  },
+  {
+   "p": "6.3 To observe the ethics of the profession, and not to use its position or information to obtain a personal benefit or to harm the Employer."
+  },
+  {
+   "p": "6.4 To inform the Employer of anything affecting its ability to work, such as an impediment or illness, and of any danger or accident affecting the work or its colleagues."
+  },
+  {
+   "p": "6.5 To preserve the secrets of the work and the confidential information, and not to disclose or use them other than for the Employer's interest during the Contract and after its end under Clause 8."
+  },
+  {
+   "p": "6.6 To return the documents, tools and money belonging to the Employer that it holds at the end of the Contract or when requested."
+  },
+  {
+   "p": "6.7 To comply with the occupational safety and health rules and the instructions of the competent authorities."
+  },
+  {
+   "h": "Clause 7: Employer's Obligations"
+  },
+  {
+   "p": "7.1 To pay the pay on the agreed dates, and to pay the entitlements relating to the Employee that the law requires."
+  },
+  {
+   "p": "7.2 To provide work for the Employee in accordance with the Contract, to enable it to perform its duties, and to provide the tools and information needed."
+  },
+  {
+   "p": "7.3 To treat the Employee well, not to affect its dignity, and to prevent any form of abuse or discrimination contrary to the law."
+  },
+  {
+   "p": "7.4 To provide safe working conditions and the means of occupational safety and health, and to carry out the examinations and training the law requires."
+  },
+  {
+   "p": "7.5 To register and insure the Employee under Clause 12."
+  },
+  {
+   "p": "7.6 To enable the Employee to take the leave due, and to perform the obligations the law imposes on it."
+  },
+  {
+   "h": "Clause 8: Confidentiality and Intellectual Property"
+  },
+  {
+   "p": "8.1 The Employee undertakes to keep confidential the confidential information it learns of because of its work, not to disclose it to others and not to use it other than for the Employer's interest, during the Contract and for five (5) years after its end."
+  },
+  {
+   "p": "8.2 That does not cover what became public without any act of the Employee, what the law or a competent authority requires to be disclosed, or what is needed to establish a right before a judicial body."
+  },
+  {
+   "p": "8.3 The rights in the works, compositions, programs and innovations the Employee produces within the scope of its work, or using the Employer's tools or information, pass to the Employer, and the Employee cooperates in completing what is needed to register them."
+  },
+  {
+   "p": "8.4 The Employee undertakes not to use the Employer's rights or data after the end of the Contract, and to return the copies and materials it holds."
+  },
+  {
+   "p": "8.5 The Employee is not liable for information that did not reach it or that it had no means of knowing."
+  },
+  {
+   "h": "Clause 9: Non-Competition"
+  },
+  {
+   "p": "9.1 After the end of the Contract the Employee undertakes not to carry on work competing with the Employer or to work for a direct competitor for ............. (.............) months from the date of the end of the Contract, within ............. , and in a way that does not conflict with the law and does not exceed the period it allows."
+  },
+  {
+   "p": "9.2 This obligation is limited to what is needed to protect the Employer's legitimate interests, and may not be such as to prevent the Employee from working in its profession altogether."
+  },
+  {
+   "p": "9.3 The Employer undertakes to pay the Employee consideration for this obligation where the law requires it or the two parties agree it, and the Annex states that."
+  },
+  {
+   "p": "9.4 If the Employee breaches this obligation, it undertakes to compensate the Employer for the direct loss proved, and the Employer may seek an order to stop the breach."
+  },
+  {
+   "p": "9.5 This obligation falls away if the Employer terminates the Contract in breach of its obligations, or does not pay what is due for the period of the restriction under Clause 9.3."
+  },
+  {
+   "h": "Clause 10: Sanctions and Discipline"
+  },
+  {
+   "p": "10.1 No sanction is imposed on the Employee except in a case of breach of this Contract or of the internal work rules, and after informing it in writing of what is attributed to it and holding a written investigation with it."
+  },
+  {
+   "p": "10.2 The sanctions are set out in the work organisation and sanctions rules approved as the law requires, and no sanction not stated in them may be imposed."
+  },
+  {
+   "p": "10.3 A sanction may not be doubled for the same act, and may not include a deduction from pay except in the cases the law allows."
+  },
+  {
+   "p": "10.4 The Employee may object to the sanction before the competent authority as the law requires."
+  },
+  {
+   "p": "10.5 Sanction decisions are kept in the Employee's file and communicated in writing."
+  },
+  {
+   "h": "Clause 11: End of the Contract and End-of-Service Benefit"
+  },
+  {
+   "p": "11.1 The Contract ends on the expiry of its term if it is for a fixed term, or by the will of either party under Clause 11.2, or by written agreement, or in the other cases the law provides."
+  },
+  {
+   "p": "11.2 The Contract is terminated by written notice ahead of the period the applicable law requires, and the Annex states the agreed notice period, which may not be shorter than that. The Employee continues to perform its work during the notice period unless otherwise agreed. If the Contract is for an indefinite term it may be terminated by that notice; if it is for a fixed term it may not be terminated before its end without a lawful reason except against the compensation the law requires. Either party may terminate the Contract without notice in the cases the law provides for it, and what the Employee is due is then settled as the law requires."
+  },
+  {
+   "p": "11.3 On the end of the employment relationship the Employee is entitled to an end-of-service benefit as the applicable law requires, calculated on its last pay and paid within the period the law sets."
+  },
+  {
+   "p": "11.4 On the settlement of entitlements the Employer pays the Employee the pay, leave and other entitlements due within the period the law sets, and may not withhold them except to the extent its entitlement is proved."
+  },
+  {
+   "p": "11.5 The Employer issues the Employee a certificate of experience at the end of the Contract stating the period of work and the position, without including anything that harms it."
+  },
+  {
+   "p": "11.6 The end of the Contract does not affect the obligations that arose before it, or the obligations of confidentiality, non-competition and intellectual property."
+  },
+  {
+   "h": "Clause 12: Health Care and Insurance"
+  },
+  {
+   "p": "12.1 The Employer registers the Employee in social insurance and pays the contributions it is bound to pay as the law requires."
+  },
+  {
+   "p": "12.2 The Employer provides health insurance for the Employee and those covered by the insurance as the law requires and the Annex states."
+  },
+  {
+   "p": "12.3 The Employer undertakes to compensate the Employee for work injuries and occupational illnesses as the law requires, without prejudice to its other rights."
+  },
+  {
+   "p": "12.4 The Employer bears the late registration or payment penalties resulting from its breach, and they may not be charged to the Employee."
+  },
+  {
+   "h": "Clause 13: Notices"
+  },
+  {
+   "p": "13.1 The addresses and contact details recorded at the head of this Contract are the place of notice between the two parties, and a notice sent to them is valid if the provisions of Clause 13.2 are observed."
+  },
+  {
+   "p": "13.2 Ordinary correspondence by email or WhatsApp is valid, but notices concerning termination, a sanction or claims must be in writing by a means that can prove receipt."
+  },
+  {
+   "p": "13.3 A notice is deemed delivered on the date it is sent if sent on a working day, and otherwise on the next working day, while a notice by registered post is deemed delivered seven days after the date it was sent."
+  },
+  {
+   "p": "13.4 Each party undertakes to notify the other in writing of any change in its details within five days of the date of the change, otherwise a notice sent to the previous details remains valid."
+  },
+  {
+   "h": "Clause 14: Force Majeure"
+  },
+  {
+   "p": "14.1 Force majeure is any external, unforeseen event that cannot be prevented and in which neither party had any part, and that prevents performance of the obligation in whole or in part."
+  },
+  {
+   "p": "14.2 The affected party is not liable for a breach caused by force majeure to the extent that it prevented it, and it undertakes to notify the other party in writing within fifteen (15) days of the date of the event, and to do what it can to reduce its effect."
+  },
+  {
+   "p": "14.3 The affected obligations are suspended for as long as the force majeure continues, and the suspension does not cover the obligation to pay what fell due before it occurred."
+  },
+  {
+   "p": "14.4 If the force majeure continues for more than sixty (60) days, either party may terminate the Contract by written notice without compensation, with what fell due before that remaining due, and without prejudice to what the Employee is entitled to under the applicable law."
+  },
+  {
+   "h": "Clause 15: General Provisions"
+  },
+  {
+   "p": "15.1 This Contract, including its annexes and schedules, is the entire agreement between the two parties on its subject and replaces all prior negotiations, correspondence or agreements on it. No statement, promise or undertaking not stated in this Contract or in an annex signed by the two parties is given effect. Where an annex conflicts with the body of the Contract, the body prevails as to what the annex does not expressly state that it amends. Annex (1) is excepted: it prevails where the conflict concerns the job title, the duties, the place of work, the allowances, the working hours, the consideration for non-competition or what the health insurance covers."
+  },
+  {
+   "p": "15.2 The clauses of this Contract are construed one by the other, and where they conflict the meaning that achieves the parties' common intention prevails, and clear words are not departed from on the pretext of interpretation. The headings in it are for guidance only and are not used in interpretation."
+  },
+  {
+   "p": "15.3 This Contract may not be amended or completed except in writing signed by the two parties, and no oral amendment or correspondence not issued in the form of a signed agreement is given effect."
+  },
+  {
+   "p": "15.4 A party's overlooking of a right or delay in exercising it is not a waiver of it, and the right is not lost except by a written waiver. Neither party may transfer this Contract or assign any of the rights or obligations arising from it to a third party without the other party's prior written consent."
+  },
+  {
+   "p": "15.5 Nothing in this Contract affects a party's right to invite the other to renegotiate where exceptional general circumstances arose that could not have been foreseen at the time of contracting and performance of the obligation has become burdensome enough to threaten it with grave loss; performance continues during the negotiation, and if no agreement is reached within a reasonable period the court may restore the burdensome obligation to a reasonable limit. No clause of this Contract is construed as waiving that right."
+  },
+  {
+   "p": "15.6 If a clause of this Contract is void or cannot be performed, the rest remains valid and effective, and the void clause is replaced by another that achieves the intention of the two parties within the limits the law allows."
+  },
+  {
+   "p": "15.7 This Contract is drawn up in copies, one for each party, all of which are one original. The Contract and its annexes may be signed by electronic signature, and an electronic signature meeting the conditions of the applicable law on electronic transactions is a substitute for a handwritten signature and has the same effects. Signed copies may be exchanged electronically, and electronic records and correspondence are evidence."
+  },
+  {
+   "p": "15.8 This Contract and its interpretation are governed by the law applicable in the State, and its provisions apply to what this Contract does not provide for. The two parties seek to settle any dispute arising from it amicably within thirty days of one of them notifying the other, failing which it is brought before the authority competent to hear labour disputes under the applicable law."
+  },
+  {
+   "p": "15.9 This Contract is drawn up in Arabic, which is the language authoritative for its interpretation and performance, and if it is translated into another language the translation is for reference only and is not relied on where they conflict."
+  },
+  {
+   "h": "Annex (1): Job and Pay Details"
+  },
+  {
+   "p": "Job title, duties and tasks: ............."
+  },
+  {
+   "p": "Place of work and work department: ............."
+  },
+  {
+   "p": "Start date: ............."
+  },
+  {
+   "p": "Allowances: ............."
+  },
+  {
+   "p": "Distribution of working hours and days: ............."
+  },
+  {
+   "p": "Notice period: ............."
+  },
+  {
+   "p": "Consideration for non-competition, the period of the restriction and its scope, if any: ............."
+  },
+  {
+   "p": "What the health insurance covers: ............."
+  },
+  {
+   "p": "The Employee's receipt of the work organisation and sanctions rules: ............."
+  },
+  {
+   "table": [
+    [
+     "First Party (Employer)",
+     "Second Party (Employee)"
+    ],
+    [
+     "Name: .............",
+     "Name: ............."
+    ],
+    [
+     "Signature and date: .............",
+     "Signature and date: ............."
+    ]
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "What does the template cover?",
+   "The template contains 10 clauses: preamble and definitions, position and duties, term of the contract and probation period, pay, allowances and payment, working hours and leave, obligations of the employee, obligations of the employer, confidentiality and intellectual property, non-competition, and sanctions and discipline."
+  ],
+  [
+   "Is the template ready to use?",
+   "The template is made to be a clear starting point: you fill in the parties' details and change what applies to your case, and it may need changes to fit the facts of the contract."
+  ],
+  [
+   "Can I edit the clauses when I use it?",
+   "Yes, the text of the contract is editable, and the edit is your responsibility."
+  ],
+  [
+   "Is this legal advice?",
+   "No. The templates are for guidance and are not legal advice, and they do not replace review by a specialist lawyer where needed."
+  ]
+ ],
+ "related": [
+  {
+   "slug": "legal-fees-contract",
+   "title": "Legal Fees Agreement"
+  }
+ ]
+}

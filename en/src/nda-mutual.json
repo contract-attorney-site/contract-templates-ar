@@ -385,5 +385,29 @@
  "kind": "agreement",
  "lede": "A mutual non-disclosure and confidentiality agreement - the full text is on this page for reading and reference. It is not legal advice.",
  "when": "Use it when two sides are about to exchange information before a deal, a partnership or a negotiation, and each of them wants the other bound to keep it confidential. It fits supplier talks, investor discussions, hiring conversations and joint work on a project, and it works in both directions at once, so neither side is the only one giving information away.",
- "mistakes": "The commonest mistake is defining \"confidential information\" so widely that ordinary know-how is caught, which makes the agreement unworkable in practice. The second is leaving out a term for how long the duty lasts after the agreement ends, so the obligation has no end date. The third is forgetting the return-or-destroy clause, which leaves the receiving party holding material it is no longer entitled to keep."
+ "mistakes": "The commonest mistake is defining \"confidential information\" so widely that ordinary know-how is caught, which makes the agreement unworkable in practice. The second is leaving out a term for how long the duty lasts after the agreement ends, so the obligation has no end date. The third is forgetting the return-or-destroy clause, which leaves the receiving party holding material it is no longer entitled to keep.",
+ "faq": [
+  [
+   "What does the template cover?",
+   "The template contains 10 clauses: preamble and definitions, the scope of the confidential information, what is excluded from confidentiality, obligations of the receiving party, compulsory disclosure, no grant of a licence, return or destruction of the information, term, the remedy for breach, and breach and termination."
+  ],
+  [
+   "Is the template ready to use?",
+   "The template is made to be a clear starting point: you fill in the parties' details and change what applies to your case, and it may need changes to fit the facts of the contract."
+  ],
+  [
+   "Can I edit the clauses when I use it?",
+   "Yes, the text of the contract is editable, and the edit is your responsibility."
+  ],
+  [
+   "Is this legal advice?",
+   "No. The templates are for guidance and are not legal advice, and they do not replace review by a specialist lawyer where needed."
+  ]
+ ],
+ "related": [
+  {
+   "slug": "legal-fees-contract",
+   "title": "Legal Fees Agreement"
+  }
+ ]
 }

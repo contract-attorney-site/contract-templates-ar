@@ -1,0 +1,491 @@
+{
+ "title": "Partnership Contract",
+ "slug": "partnership-contract",
+ "lang": "en",
+ "meta_description": "Partnership contract between two partners: the activity and its scope, capital, shares and valuation, profit and loss, management and reserved decisions, accounts and audit, confidentiality and non-competition, a partner's exit, deadlock and liquidation.",
+ "note_line": "This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.",
+ "cat": "business",
+ "kind": "contract",
+ "when": "A partnership contract fixes the partners' shares, the way the business is run and how profit and loss are split. Having one is what separates a documented partnership from an oral one that ends in a dispute.",
+ "mistakes": "The mistake is writing the shares as profit percentages without the capital each partner puts in. The second mistake is not writing the exit or dissolution mechanism, so decisions freeze at the first disagreement.",
+ "related": [
+  {
+   "slug": "partner-contributions-schedule",
+   "title": "Partners' Contributions Schedule"
+  },
+  {
+   "slug": "partners-dispute-notice",
+   "title": "Notice of a Dispute Between Partners"
+  },
+  {
+   "slug": "partners-profit-distribution",
+   "title": "Distribution of Partners' Profits"
+  },
+  {
+   "slug": "partner-withdrawal-notice",
+   "title": "Notice of a Partner's Withdrawal"
+  },
+  {
+   "slug": "shop-partnership-contract",
+   "title": "Partnership Contract Between Two Partners in a Commercial Shop"
+  }
+ ],
+ "faq": [
+  [
+   "What does the template cover?",
+   "The template contains 10 clauses: preamble and definitions, the subject of the partnership and its scope, capital, shares and valuation, profits and losses, management and decisions, obligations of the two partners, accounts, reports and audit, intellectual property and the trade name, confidentiality and data protection, and non-competition."
+  ],
+  [
+   "Is the template ready to use?",
+   "The template is made to be a clear starting point: you fill in the parties' details and change what applies to your case, and it may need changes to fit the facts of the contract."
+  ],
+  [
+   "Can I edit the clauses?",
+   "Yes, the full text is on the page and can be copied and edited, and the edit is your responsibility."
+  ],
+  [
+   "Is this legal advice?",
+   "No. The templates are for guidance and are not legal advice, and they do not replace review by a specialist lawyer where needed."
+  ]
+ ],
+ "blocks": [
+  {
+   "h": "Partnership Contract"
+  },
+  {
+   "p": "This Contract is concluded between:"
+  },
+  {
+   "table": [
+    [
+     "Contract No.: .............",
+     "Date of execution: ....../....../.........",
+     "Place of execution: ............."
+    ]
+   ]
+  },
+  {
+   "table": [
+    [
+     "First Party (First Partner)"
+    ],
+    [
+     "Name of first partner / company",
+     ".............",
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity / legal representative",
+     ".............",
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     ".............",
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "table": [
+    [
+     "Second Party (Second Partner)"
+    ],
+    [
+     "Name of second partner / company",
+     ".............",
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity / legal representative",
+     ".............",
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     ".............",
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Preamble"
+  },
+  {
+   "p": "Whereas the two parties wish to cooperate in the activity set out in this Contract, with the experience, capital or assets each of them brings, on the basis of sharing profit and loss;"
+  },
+  {
+   "p": "Whereas the two parties have agreed to organise their relationship, their rights and obligations, the way the activity is run, and the settlement of any dispute arising between them;"
+  },
+  {
+   "p": "The will of the two parties has met on the following:"
+  },
+  {
+   "h": "Clause 1: Preamble and Definitions"
+  },
+  {
+   "p": "1.1 The preamble above forms an integral part of this Contract and completes its provisions."
+  },
+  {
+   "p": "1.2 The following expressions in this Contract carry the meanings shown against them: \"Contract\": this contract and its annexes; \"Partnership\": the contractual relationship organised by this Contract between the two parties; \"Activity\": the business set out in Clause 2; \"Capital\": the total the two partners contribute in cash, in kind or in work under Clause 3; \"Share\": each partner's proportion of the capital and of the result of the activity; \"Profits\": the net amount realised from the activity after deducting expenses, obligations and the agreed reserves; \"Losses\": the net result of the activity where it is negative; \"Working day\": every day other than the official holidays of the State; \"Competent authority\": the body the law entrusts with attesting or registering partnership contracts."
+  },
+  {
+   "p": "1.3 If the Partnership is registered as a company under the applicable law, that is stated in an annex signed by the two parties, and this Contract runs together with the provisions of that law and the company's articles, and the law applies where they conflict."
+  },
+  {
+   "p": "1.4 The expressions in this Contract are construed according to their meaning in the applicable law and the related laws, and the headings in it are for guidance only."
+  },
+  {
+   "h": "Clause 2: Subject of the Partnership and Its Scope"
+  },
+  {
+   "p": "2.1 The two parties agree to cooperate in the activity of: ............. with its seat at ............."
+  },
+  {
+   "p": "2.2 The activity begins on ....../....../........., and whatever each partner provides before that by way of work, money or assets is treated as contributed to the Partnership if the other party accepts it in writing."
+  },
+  {
+   "p": "2.3 The activity is limited to what is stated in Clause 2.1 and what the two parties add by written agreement, and no partner may use the Partnership's money, assets or name in another activity."
+  },
+  {
+   "p": "2.4 No partner may appoint another to perform its obligations in the Partnership without the written consent of the other partner."
+  },
+  {
+   "p": "2.5 The term of the Contract is ............. (.............) year from the date the activity begins, and it is renewed by written agreement thirty (30) days before its end."
+  },
+  {
+   "h": "Clause 3: Capital, Shares and Valuation"
+  },
+  {
+   "p": "3.1 The First Party contributes to the capital: ............. valued at ............. in the agreed currency, and the Second Party contributes: ............. valued at ............. in the agreed currency."
+  },
+  {
+   "p": "3.2 The First Party's share is .............% (.............) of the capital and the Second Party's share is .............% (.............) of it, and an annex is drawn up stating what each partner contributed, its value and the date it was contributed."
+  },
+  {
+   "p": "3.3 Assets in kind contributed by a partner are valued by written agreement of the two parties before they are contributed, and the agreed valuation is final between them."
+  },
+  {
+   "p": "3.4 If a partner contributes work instead of or in addition to money, the annex on shares states the type of work, its value and its duration, and the agreed work counts as performance of its share within the limits stated in it. The value of the work falls due over the period stated in it, and if the partner stops performing it, the part of its value not yet due lapses, and what has fallen due alone is valued under Clause 11.3."
+  },
+  {
+   "p": "3.5 No partner may dispose of its share, pledge it or charge it with any obligation in favour of a third party without the written consent of the other partner."
+  },
+  {
+   "p": "3.6 If the Partnership needs an increase in capital, that is put to the two parties in writing, and each of them may take part in the increase in proportion to its share within thirty (30) days of the date of the offer; if one of them does not take part, the other may subscribe the whole increase after the two partners agree to it, the shares are adjusted at fair value under Clause 11.3 rather than by the amount of the increase, and the non-participating partner may match what the other subscribed within sixty (60) days of being notified of the subscription."
+  },
+  {
+   "h": "Clause 4: Profits and Losses"
+  },
+  {
+   "p": "4.1 Profits and losses are divided between the two parties according to their shares in the capital, unless another proportion is agreed in writing."
+  },
+  {
+   "p": "4.2 It may not be agreed to deprive a partner of profit or to exempt it from loss altogether, and the capital may not consist of the work of one partner alone."
+  },
+  {
+   "p": "4.3 The result of the activity is calculated annually at the end of the financial year, and the accounts are closed and approved by the two parties within sixty (60) days of its end."
+  },
+  {
+   "p": "4.4 No profit is distributed before the obligations due are paid and the agreed reserves are formed, and those reserves are set in the annex or by an annual decision of the two parties under Clause 5.3, and no partner may take from the Partnership's money except what is due to it under this Contract."
+  },
+  {
+   "p": "4.5 If the profits are not enough to cover the losses, the loss is borne by the two partners according to their shares, and no partner is bound beyond its share in the capital unless it agrees in writing. A partner whose capital was its work alone bears the loss by losing the value of its work and is not bound to pay cash. That limit stands between the two partners only, and towards third parties each partner is liable as the law provides, with its right to recourse against the other partner for what exceeds its own portion."
+  },
+  {
+   "h": "Clause 5: Management and Decisions"
+  },
+  {
+   "p": "5.1 The activity is managed by ............. , who is the representative before third parties within the limits of this Contract, and its appointment and any change in it are approved in writing by the two parties."
+  },
+  {
+   "p": "5.2 The manager may act in the ordinary day-to-day business, and may not go beyond it except with the written consent of the other party."
+  },
+  {
+   "p": "5.3 The following decisions are taken by written agreement of the two parties, and no act on them is valid from one alone: amending the Contract, the capital or the shares; entering a new activity or a project outside the activity; borrowing or giving a guarantee to a third party; selling or pledging substantial assets; admitting a new partner or removing a partner; approving the closing accounts and distributing profits; ending or liquidating the Partnership; paying any amount or advance to a partner or to the manager; concluding a contract with a relative of one of the partners or with a party connected to it, with the written consent of the partner not concerned; bringing or settling any claim; opening bank accounts and naming the signatories on them; approving the annual budget; disposing of intellectual property rights under Clause 8; changing the statutory auditor or the financial year; appointing or terminating the service of any key employee whose pay exceeds ............. in the agreed currency monthly; and concluding any contract whose value exceeds ............. in the agreed currency."
+  },
+  {
+   "p": "5.4 Apart from what is stated in Clause 5.3, if the two parties cannot agree on an ordinary management decision, it is put to them at a meeting called in writing five (5) working days in advance, and the decision is taken by a majority of the shares; if the shares are equal, Clause 12 applies."
+  },
+  {
+   "p": "5.5 Each partner is an agent of the other only within the ordinary business of the activity, and does not bind it beyond that."
+  },
+  {
+   "h": "Clause 6: Obligations of the Two Partners"
+  },
+  {
+   "p": "6.1 Each partner provides the money, work or assets it undertook to provide on the agreed dates, and its delay in doing so is a breach of the Contract."
+  },
+  {
+   "p": "6.2 Each partner devotes the time and experience needed for the activity to the extent agreed for each partner in the annex, and informs the other party of any other work that conflicts with that."
+  },
+  {
+   "p": "6.3 Each partner undertakes to preserve the Partnership's money and assets, not to use them for anything other than the activity, and not to charge them with obligations other than for its interest."
+  },
+  {
+   "p": "6.4 Each partner undertakes to give the other party the data and documents relating to the activity that it requests within ten (10) working days of the request."
+  },
+  {
+   "p": "6.5 Each partner undertakes to disclose in writing any direct or indirect interest it has in a party dealing with the Partnership, and is excluded from voting on the decision relating to it."
+  },
+  {
+   "h": "Clause 7: Accounts, Reports and Audit"
+  },
+  {
+   "p": "7.1 The accounts of the activity are kept according to the accounting standards approved in the applicable law, and their documents are kept for not less than the period the law requires."
+  },
+  {
+   "p": "7.2 The manager gives the other partner a monthly report on revenue, expenses and financial position within fifteen (15) days of the end of each month."
+  },
+  {
+   "p": "7.3 The partner who is not the manager may inspect the Partnership's books and documents during working hours and request copies of them at its own expense."
+  },
+  {
+   "p": "7.4 The closing accounts are audited annually by a certified public accountant appointed by the two parties at the Partnership's expense, and are approved at the date set in Clause 4.3."
+  },
+  {
+   "p": "7.5 If the audit shows an error or a shortfall in the accounts, it is corrected, each partner's portion is recalculated, and the difference is settled within thirty (30) days of approval of the correction."
+  },
+  {
+   "h": "Clause 8: Intellectual Property and Trade Name"
+  },
+  {
+   "p": "8.1 The Partnership owns the works, compositions, marks and programs produced in it during its term, and they are used for the activity alone."
+  },
+  {
+   "p": "8.2 Each partner keeps ownership of the marks, programs or earlier works it brought into the Partnership, and grants the Partnership a non-exclusive licence to use them within the limits of the activity and the term of the Partnership."
+  },
+  {
+   "p": "8.3 No partner may register the name of the activity, its mark or its domain in its own name or in another's, and whatever is registered contrary to that is owned by the Partnership, and the person who registered it undertakes to transfer it to the Partnership."
+  },
+  {
+   "p": "8.4 On the end of the Partnership, each partner takes back what it brought in, and the Partnership keeps the assets it owns, which are liquidated under Clause 13. The Partnership's intellectual assets are sold with its assets in the liquidation under Clause 13.4, each partner has the right to bid for them before others, and the use of the name of the activity and its mark remains for the Partnership alone."
+  },
+  {
+   "h": "Clause 9: Confidentiality and Data Protection"
+  },
+  {
+   "p": "9.1 Each partner undertakes to preserve the confidentiality of the Partnership's information and of the other partner's information it learns of because of it, not to disclose it to others and not to use it other than for the activity, during the term of the Partnership and for five (5) years after its end."
+  },
+  {
+   "p": "9.2 Information is not confidential where it was public before disclosure, became public without any breach by the recipient, came from another source entitled to disclose it, or the law required its disclosure."
+  },
+  {
+   "p": "9.3 The two parties comply with the applicable law on the protection of personal data in relation to any personal data either of them learns of because of the Partnership."
+  },
+  {
+   "p": "9.4 On the end of the Partnership, each partner returns the Partnership's documents and data it holds, deletes the copies it has, and what the law requires to be kept is excepted."
+  },
+  {
+   "h": "Clause 10: Non-Competition"
+  },
+  {
+   "p": "10.1 During the term of the Partnership and for twelve (12) months after its end, each partner undertakes not to carry on an activity competing with the activity in the State, and not to solicit the Partnership's customers or its staff."
+  },
+  {
+   "p": "10.2 This obligation is limited to the activity and the field of actual competition, and falls away if the Partnership ends because of the other partner's breach."
+  },
+  {
+   "p": "10.3 A partner is not prevented from carrying on another activity that does not compete, or from investing in listed joint stock companies in which it has no influence over management."
+  },
+  {
+   "p": "10.4 A breach of this clause is subject to agreed compensation of ............. in the agreed currency for each breach, while the affected partner keeps its right to claim the excess of actual loss proved."
+  },
+  {
+   "h": "Clause 11: A Partner's Exit and Transfer of the Share"
+  },
+  {
+   "p": "11.1 Either partner may exit the Partnership by written notice to the other partner at least ninety (90) days in advance, and its portion is settled under this clause."
+  },
+  {
+   "p": "11.2 The other partner has a right of first refusal to buy the exiting partner's share at fair value, and states its wish in writing within thirty (30) days of receiving the notice."
+  },
+  {
+   "p": "11.3 The fair value of the share is set on a going-concern basis and at the date of the notice of exit, without a discount for a minority share or for the share not being marketable. If the two parties do not agree, a certified public accountant is appointed by each of them, or by the body competent for the accounting profession where that is not possible, and each of them submits its valuation in writing within thirty (30) days. If the difference between the two valuations does not exceed ten per cent (10%), the average is taken; if it exceeds that, a third expert is appointed by agreement of the two parties or by the competent body within thirty (30) days to choose one of the two valuations and no other, and its choice is final for the two parties unless a calculation error is proved."
+  },
+  {
+   "p": "11.4 If the other partner does not exercise its right of first refusal and does not agree to the transfer within sixty (60) days of the notice, the exiting partner may choose between the Partnership buying its share at fair value under Clause 11.3 and entering liquidation under Clause 13.4."
+  },
+  {
+   "p": "11.5 The price of the share is paid within sixty (60) days of the date it is determined, or in instalments not exceeding twelve (12) months if the two parties agree in writing, and no return or interest is due on the price whatever the reason for the delay. The balance of the price falls due in full on late payment of any instalment, and the buyer gives written security for the deferred part."
+  },
+  {
+   "p": "11.6 A partner's exit or transfer does not cause the Partnership to end if two or more partners remain in it, and the Partnership continues with whoever succeeds it. If only one partner remains in the Partnership, the Partnership ends and enters liquidation under Clause 13.4, unless the remaining partner buys the share under Clauses 11.2 and 11.5."
+  },
+  {
+   "p": "11.7 If a partner dies or loses capacity to contract, its heirs or guardian take its place in the share, and the other partner is not bound to remain in partnership with them, and may within sixty (60) days buy the share at fair value under Clause 11.3. If it does not exercise its right to buy within that period, the heirs or guardian keep the share as non-managing owners with no right other than their share of the profits, and after ninety (90) days from the end of the purchase period they may choose to liquidate the Partnership under Clause 13.4."
+  },
+  {
+   "h": "Clause 12: Dispute Settlement and Deadlock"
+  },
+  {
+   "p": "12.1 Any disagreement arising from this Contract is settled by negotiation between the two parties within fifteen (15) days of one of them notifying the other of its existence."
+  },
+  {
+   "p": "12.2 If the disagreement is not settled by negotiation, it is put to an expert or mediator agreed by the two parties within fifteen (15) days, who gives its opinion within thirty (30) days of the disagreement being put to it, and its opinion binds only if the two parties agree to be bound by it."
+  },
+  {
+   "p": "12.3 If the disagreement is not resolved after the two preceding steps, either party may go to the competent court, or to arbitration if the two parties agree in writing to that."
+  },
+  {
+   "p": "12.4 The period of the two preceding steps is not counted against any contractual period, and during it no partner may dispose of the Partnership's assets alone, stop the activity or stop the payment of current entitlements."
+  },
+  {
+   "p": "12.5 The two parties continue to perform the obligations not related to the disagreement while the dispute is heard."
+  },
+  {
+   "p": "12.6 If the disagreement is a deadlock on one of the reserved decisions and is not resolved after the steps in 12.1 and 12.2, the proposal put forward on that matter lapses and the position continues as it was before it was put forward, the court is not resorted to on it, and either partner may begin the exit procedure under Clause 11."
+  },
+  {
+   "h": "Clause 13: Breach, Termination and Liquidation"
+  },
+  {
+   "p": "13.1 If a party breaches a material obligation in this Contract and does not remedy the breach within thirty (30) days of being notified of it in writing, the other party may terminate the Contract by written notice, while keeping its right to compensation for the direct loss proved. Instead of terminating the Contract, the other partner may continue in the Partnership and buy the share of the breaching partner at fair value under Clause 11.3 less .............% (.............)."
+  },
+  {
+   "p": "13.2 Either party may terminate the Contract before the end of its term without giving reasons by written notice to the other party at least ninety (90) days in advance, and the procedure in Clause 11 (purchase at fair value) is followed for the share of the partner notified of termination. If the purchase is not made, or the terminating partner chooses liquidation, the liquidation is carried out under Clause 13.4."
+  },
+  {
+   "p": "13.3 The Contract ends on the expiry of its term, on the achievement of its purpose, or by written agreement of the two parties, and its end leads to liquidation."
+  },
+  {
+   "p": "13.4 The liquidation is carried out by a committee of one partner from each side; if they do not agree, a liquidator is appointed by the competent court, and the Partnership's assets are sold, its debts paid, the shares returned, and then the surplus divided or the loss borne according to the shares."
+  },
+  {
+   "p": "13.5 On the end of the Partnership for any reason, each partner hands over the Partnership's money, documents and assets it holds within fifteen (15) days and refrains from disposing of any of them."
+  },
+  {
+   "p": "13.6 The end of the Contract does not affect the rights and obligations that arose before it, or the clauses whose nature requires them to continue, such as confidentiality, non-competition, intellectual property and liability."
+  },
+  {
+   "h": "Clause 14: Force Majeure"
+  },
+  {
+   "p": "14.1 Force majeure is an external, unforeseen event that cannot be prevented and in which neither party had any part, and that prevents performance of the obligation in whole or in part."
+  },
+  {
+   "p": "14.2 The affected party is not liable for a breach caused by force majeure to the extent that it prevented it, and it undertakes to notify the other party in writing within fifteen (15) days of learning of it, and to do what it can to reduce its effect."
+  },
+  {
+   "p": "14.3 The affected obligations are suspended for as long as the force majeure continues; if it continues for more than sixty (60) days, either party may terminate the Contract by written notice without compensation, with what fell due before that remaining due, and moving to liquidation under Clause 13.4."
+  },
+  {
+   "h": "Clause 15: Liability and Compensation"
+  },
+  {
+   "p": "15.1 Compensation between the two parties is limited to the actual direct loss whose occurrence, cause and amount are proved, and no compensation is due for indirect loss or loss of profit except to the extent it is proved to be a direct result of the breach. A partner that acts outside Clauses 5.2 and 5.3 undertakes to compensate the Partnership and the other partner for the loss they suffer because of that."
+  },
+  {
+   "p": "15.2 No agreed compensation stated in this Contract is due where the subject of the obligation is a sum of money."
+  },
+  {
+   "p": "15.3 No clause of this Contract limits a partner's liability for fraud or gross error, or its liability for disclosing confidential information or infringing intellectual property rights, or its liability for misappropriation or breach of trust in the Partnership's money or assets under Clause 6.3."
+  },
+  {
+   "p": "15.4 Apart from the cases in the preceding paragraph, a partner's liability towards the other partner for any breach of this Contract not covered by that paragraph does not exceed the value of its share in the capital, and the agreed compensation in Clause 10.4 is excepted from that cap."
+  },
+  {
+   "p": "15.5 This clause does not limit a partner's liability towards third parties within the limits the law imposes, or its obligations towards the competent authorities."
+  },
+  {
+   "h": "Clause 16: Notices"
+  },
+  {
+   "p": "16.1 Each party sets out at the head of this Contract its address, email and WhatsApp number, and those details are a chosen domicile for correspondence relating to the Contract."
+  },
+  {
+   "p": "16.2 Ordinary correspondence by email or WhatsApp is valid, but notices concerning termination, amendment, exit or claims must be in writing by a means that can prove receipt."
+  },
+  {
+   "p": "16.3 A notice is deemed delivered on the date it is sent if sent on a working day, and otherwise on the next working day, while a notice by registered post is deemed delivered seven days after the date it was sent."
+  },
+  {
+   "p": "16.4 Each party undertakes to notify the other in writing of any change in its details within five days of the date of the change, otherwise a notice sent to the previous details remains valid."
+  },
+  {
+   "h": "Clause 17: General Provisions"
+  },
+  {
+   "p": "17.1 This Contract, including its annexes and schedules, is the entire agreement between the two parties on its subject and replaces all prior negotiations, correspondence or agreements on it. No statement, promise or undertaking not stated in this Contract or in an annex signed by the two parties is given effect. Where an annex conflicts with the body of the Contract, the body prevails as to what the annex does not expressly state that it amends."
+  },
+  {
+   "p": "17.2 The clauses of this Contract are construed one by the other, and where they conflict the meaning that achieves the parties' common intention prevails, and clear words are not departed from on the pretext of interpretation. The headings in it are for guidance only and are not used in interpretation."
+  },
+  {
+   "p": "17.3 This Contract may not be amended or completed except in writing signed by the two parties, and no oral amendment or correspondence not issued in the form of a signed agreement is given effect."
+  },
+  {
+   "p": "17.4 A party's overlooking of a right or delay in exercising it is not a waiver of it, and the right is not lost except by a written waiver. Neither party may transfer this Contract or assign any of the rights or obligations arising from it to a third party without the other party's prior written consent."
+  },
+  {
+   "p": "17.5 This Contract does not create an employment relationship between the two parties, and no partner may bind the other's name outside the ordinary business of the activity except under a written power of attorney."
+  },
+  {
+   "p": "17.6 Nothing in this Contract affects a party's right to invite the other to renegotiate where circumstances have changed materially in a way that threatens performance of the obligations; performance continues during the negotiation, and no clause of it is construed as waiving that right."
+  },
+  {
+   "p": "17.7 No return or interest is due on any amount due under this Contract, whatever the reason for the delay in paying it."
+  },
+  {
+   "p": "17.8 If a clause of this Contract is void or cannot be performed, the rest remains valid and effective, and the void clause is replaced by another that achieves the intention of the two parties within the limits the law allows."
+  },
+  {
+   "p": "17.9 This Contract is drawn up in copies, one for each party, all of which are one original. The Contract and its annexes may be signed by electronic signature, and an electronic signature meeting the conditions of the applicable law on electronic transactions is a substitute for a handwritten signature and has the same effects. Signed copies may be exchanged electronically, and electronic records and correspondence are evidence."
+  },
+  {
+   "p": "17.10 This Contract and its interpretation are governed by the law applicable in the State of ............. and it applies to what this Contract does not provide for. The court competent by place and by subject matter has jurisdiction over any dispute arising from its performance, unless the two parties agree in writing on arbitration under Clause 12.3."
+  },
+  {
+   "p": "17.11 This Contract is drawn up in Arabic, which is the language authoritative for its interpretation and performance, and if it is translated into another language the translation is for reference only and is not relied on where they conflict."
+  },
+  {
+   "h": "Annex (1): Statement of the Shares and What Each Partner Contributed"
+  },
+  {
+   "p": "What the first partner contributed:"
+  },
+  {
+   "p": "What the second partner contributed:"
+  },
+  {
+   "p": "The value of what each partner contributed:"
+  },
+  {
+   "p": "The date each partner contributed what it undertook:"
+  },
+  {
+   "p": "Each partner's proportion of the capital:"
+  },
+  {
+   "p": "The type of work contributed by any partner, its value and its duration:"
+  },
+  {
+   "p": "The agreed reserves and their proportion:"
+  },
+  {
+   "p": "The extent of the time and experience each partner devotes (or none):"
+  },
+  {
+   "table": [
+    [
+     "First Party (First Partner)",
+     "Second Party (Second Partner)"
+    ],
+    [
+     "Name: .............",
+     "Name: ............."
+    ],
+    [
+     "Signature and date: .............",
+     "Signature and date: ............."
+    ]
+   ]
+  }
+ ]
+}
