@@ -575,5 +575,15 @@
   "title": "عقد صيانة مصاعد",
   "min_end_marks": 12,
   "is_agency": false
+ },
+ "institutional-catering": {
+  "title": "عقد تموين وإعاشة مؤسسية",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "gym-management": {
+  "title": "عقد إدارة صالة رياضية",
+  "min_end_marks": 12,
+  "is_agency": false
  }
 }
