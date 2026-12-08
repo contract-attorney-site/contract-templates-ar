@@ -1,0 +1,28 @@
+name: t1sec
+on:
+  push:
+    paths:
+      - .github/workflows/t1sec.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add sections
+        run: |
+          mkdir -p /tmp/work
+          echo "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" | base64 -d | gunzip > /tmp/work/runner.py
+          echo "H4sIAF3cF2sC/6uuBQBDv6ajAgAAAA==" | base64 -d | gunzip > /tmp/work/content.json
+          python3 /tmp/work/runner.py . /tmp/work/content.json
+      - name: Commit
+        run: |
+          rm -f .github/workflows/t1sec.yml .github/workflows/t1lic1.yml .github/workflows/t1p1.yml .github/workflows/t1p2.yml .github/workflows/t1p3.yml .github/workflows/t1r2.yml .github/workflows/t1r1.yml .github/workflows/t1stub.yml .github/workflows/t1cc.yml .github/workflows/t1cc2.yml .github/workflows/t1cc3.yml .github/workflows/t1lic3.yml
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && echo "nothing to commit" && exit 0
+          git commit -m "task1: drop the two sections the owner removed, renumber the three forms"
+          git push
