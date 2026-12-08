@@ -1,0 +1,29 @@
+name: t1cnt2
+on:
+  push:
+    paths:
+      - .github/workflows/t1cnt2.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add sections
+        run: |
+          mkdir -p /tmp/work
+          echo "H4sIAKbiF2sC/51UTW8bIRC9+1eQqDKgYLa9tbZWUVX10KhKpLg9xalE2LGXmIUVsHZSx/89w7qx89FeemI1zLz3Zuaxpml9SMRHEe/j4PLi4keJH1KFxerqw/XgbEpKcszmndPJeMf4ZuYIWalAzqclVUHdGK29S0HpFOkkXz7lkmi7xcWc1QHmfJNLmrKYzYq5sRDxZFdq9Pv96NPo+oTPZrLy+q6QcAe6r3h4oJRPAqQuONKcNihm7DprJ9sXHLVJbAn3O1mEpHC/IXNIuma0TqmN46JQN0p3Ud6q6J1WDQTvZAWrAksLenI+PaF4gNO+gp+X3754HIgDt4MVmwbDY+r8SPsQqVgCtMqaFYxT6EBopevddUw+AN3yCdlqlfmBb3qpL/VGcBVrVapFMsmCeK3dzNnauMqv5cIjjO9cgjAcvo3J/uSbf92wTWYZH6jGO0JYYW+9eNS6fS2WZAG9pv1kJ+TQBu6oa7Beqqr6moG+m5jAQWBUW6OXVOyNAqunvvLmVQkrmdBUkIbD/afU1keI6fRNhFFF+W7fWdGR4jsnTA6Q2SSlklj0OaVgbroEuHMMUp698ywzls+dONn3GbHLfh+0qCx6IAr2Gg9H66xXVcaMXNDKjjAPZ/JHDjlMrVgrdHEDhUy5gZ7rQLBWSMCsx3HjdGRei0MvygCtVRpY8QtfxAMC1Kmx74qFoH0btW+AIu+6VimqtqX4qUb/j7TfpsgOyLPYcpaP40FapNLHHk/eeuNY/hcIqmIEfNl96/mVL+VtpHzgbVX6FhzDMtE/HuMWJe3SfPSRchSjKoZZTxl0Tf+StQ4Gh3w25YM2GLQszQH0ExUW6zAuqK6VW0BFBRIelTn1EQC7ItexBAAA" | base64 -d | gunzip > /tmp/work/runner.py
+          echo "H4sIAKbiF2sC/6uuBQBDv6ajAgAAAA==" | base64 -d | gunzip > /tmp/work/content.json
+          python3 /tmp/work/runner.py . /tmp/work/content.json
+      - name: Commit
+        run: |
+          rm -f .github/workflows/t1cnt2.yml .github/workflows/t1lic1.yml .github/workflows/t1p1.yml .github/workflows/t1p2.yml .github/workflows/t1p3.yml .github/workflows/t1r2.yml .github/workflows/t1r1.yml .github/workflows/t1stub.yml .github/workflows/t1cc.yml .github/workflows/t1cc2.yml .github/workflows/t1cc3.yml .github/workflows/t1lic3.yml .github/workflows/t1lic4.yml
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && echo "nothing to commit" && exit 0
+          git commit -m "task1: dl-track.js v2 with abacus counter (no-auth)"
+          git pull --rebase --autostash origin main
+          git push
