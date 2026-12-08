@@ -118,7 +118,9 @@ def check_page(slug, meta, all_titles, live=False, ai_opts=None):
             _soft = meta.get("generated_from") == "page"
             fails.append(("إرشادي: بنود معيارية ناقصة (مدخل من الصفحة نفسها) (%d): %s" if _soft
                           else "بنود معيارية ناقصة (%d): %s") % (len(missing), "، ".join(missing)))
-    if any((not c) or not re.search(r"◆|البند", c) for c in clause_titles):
+    # الفحص يبدأ من أول عنوان «البند»: اللي قبله مقدمة ولافتات أقسام (أمر المالك ٨ ديسمبر)
+    _start = next((i for i, c in enumerate(clause_titles) if "البند" in c), 0)
+    if any((not c) or not re.search(r"◆|البند", c) for c in clause_titles[_start:]):
         fails.append("بند من غير عنوان مرقّم")
     if "انتهى البند" in text_of(html):
         fails.append("لسه فيه «انتهى البند» (أمر المالك ٧:٣٧ م)")
