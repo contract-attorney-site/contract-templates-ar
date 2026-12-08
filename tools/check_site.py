@@ -27,6 +27,7 @@ RULES = {
  'ن': 'بنود القانون/المحاكم: مشالة من النماذج، محايدة في العقود',
  'س': 'مفيش «القانون المصري»',
  'ع': 'مفيش بند مكرر/حشو/بند غريب/طرف مش موجود',
+ 'ت': 'قسم «التوقيعات» مش مرقّم ومش محسوب في العدّاد',
  'عرض': 'فحص العرض (PDF): الغلاف، الفوتر لكل صفحة، الهيدر، التوقيعات، الحدود',
 }
 
@@ -233,6 +234,14 @@ def check_page(root, slug, path, out):
             v(out, slug, 'ز', 'العدّاد %r=%d والأقسام %d' % (word, n, len(heads)))
     if is_tpl and heads and (len(heads) + len(subs)) != nli:
         v(out, slug, 'ز', 'الفهرس %d عنصر والأقسام %d (+%d عناوين فرعية)' % (nli, len(heads), len(subs)))
+
+    # ت: التوقيعات مش قسم مرقّم
+    if is_tpl:
+        for x in allh3:
+            bare = re.sub(r'^[' + AR + r'0-9]+\.\s*', '', x).strip()
+            if bare.startswith('التوقيعات') and bare != x:
+                v(out, slug, 'ت', 'قسم التوقيعات مرقّم: %r' % x[:40])
+                break
 
     # ح
     for a, b in (zip(heads, heads[1:]) if is_tpl else []):
