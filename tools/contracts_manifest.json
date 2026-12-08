@@ -472,5 +472,30 @@
   "title": "عقد تنفيذ مشروع طاقة شمسية (EPC)",
   "min_end_marks": 12,
   "is_agency": false
+ },
+ "cloud-security-addendum": {
+  "title": "ملحق أمن المعلومات السحابي",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "influencer-disclosure": {
+  "title": "إقرار إفصاح المؤثر",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "internal-audit-services": {
+  "title": "عقد خدمات مراجعة داخلية",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "direct-marketing-services": {
+  "title": "عقد خدمات تسويق مباشر",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "project-management-services": {
+  "title": "عقد خدمات إدارة مشاريع",
+  "min_end_marks": 12,
+  "is_agency": false
  }
 }
