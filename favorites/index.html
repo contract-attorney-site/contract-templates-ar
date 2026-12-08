@@ -6,7 +6,7 @@
 <title>المفضلة | محامي عقود</title>
 <meta name="description" content="النماذج التي حفظتها في المفضلة على هذا المتصفح: قائمة سريعة مع إمكانية الإزالة. لا حساب ولا تسجيل."><link rel="canonical" href="https://arabiccontracts.com/favorites/"><meta property="og:title" content="نموذج عقد وكالة خاصة جاهز للتعديل">
 <meta name="twitter:title" content="نموذج عقد وكالة خاصة جاهز للتعديل">
-<meta property="og:description" content="عقد وكالة خاصة جاهز للتعديل — النص الكامل للعقد على الصفحة، قابل للتعديل على بياناتك. يشمل: التمهيد والتعريفات، موضوع الوكالة ونطاقها، مدة الوكالة."><meta property="og:type" content="article">
+<meta property="og:description" content="عقد وكالة خاصة جاهز للتعديل — النص الكامل للعقد، قابل للتعديل على بياناتك. يشمل: التمهيد والتعريفات، موضوع الوكالة ونطاقها، مدة الوكالة."><meta property="og:type" content="article">
 <meta property="og:url" content="https://arabiccontracts.com/agency-contract.html">
 <meta property="og:locale" content="ar_AR">
 <meta property="og:image" content="https://arabiccontracts.com/og/arabiccontracts-og-86-agency-contract-1200x630.jpg">
@@ -99,44 +99,44 @@ a.thumb,a.thumb.tile,.card a,.cd a,.hero a,.hero p a,p a:not(.cta):not(.btn):not
 <p style="max-width:60ch">النماذج اللي حفظتها على المتصفح ده. التخزين محلي على جهازك، مفيش حساب ومفيش سيرفر.</p>
 <div id="fav-list" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin:18px 0"></div>
 <div id="fav-empty" hidden style="margin:26px auto;max-width:46rem;text-align:center;background:#f7f4ec;border:1px solid #d9cfae;border-radius:14px;padding:26px 18px">
-  <p style="font-size:18px;font-weight:700;margin:0 0 8px">مفيش نماذج في المفضلة لسه</p>
-  <p style="margin:0 0 16px;color:#3d4a5c">اضغط زر «المفضلة» على أي كارت في المتجر أو على صفحة أي نموذج، وهتلاقيه هنا.</p>
-  <a class="ac-btn ac-btn--primary" href="/catalog.html">تصفح النماذج</a>
+ <p style="font-size:18px;font-weight:700;margin:0 0 8px">مفيش نماذج في المفضلة لسه</p>
+ <p style="margin:0 0 16px;color:#3d4a5c">اضغط زر «المفضلة» على أي كارت في المتجر أو على صفحة أي نموذج، وهتلاقيه هنا.</p>
+ <a class="ac-btn ac-btn--primary" href="/catalog.html">تصفح النماذج</a>
 </div>
 <script>
 (function(){
-  var list=document.getElementById('fav-list'), empty=document.getElementById('fav-empty'), cards=null;
-  function render(){
-    var favs=(window.ACFav?ACFav.list():[]);
-    if(!cards){ empty.hidden = favs.length>0; return; }
-    list.innerHTML='';
-    if(!favs.length){ empty.hidden=false; return; }
-    empty.hidden=true;
-    favs.forEach(function(slug){
-      var c=cards.filter(function(x){return x.s===slug})[0]||{s:slug,t:slug,d:'',c:''};
-      var el=document.createElement('article');
-      el.className='card';
-      el.style.cssText='padding:14px;border:1px solid #e3e9f2;border-radius:14px;background:#fff;display:flex;flex-direction:column;gap:8px';
-      el.innerHTML='<h2 style="font-size:17px;margin:0"><a href="/'+c.s+'.html" style="text-decoration:none">'+c.t+'</a></h2>'+
-        '<p style="margin:0;color:#3d4a5c;font-size:14px;line-height:1.7">'+(c.d||'')+'</p>'+
-        '<div style="display:flex;gap:8px;margin-top:auto;flex-wrap:wrap">'+
-        '<a class="ac-btn ac-btn--secondary ac-btn--sm" href="/'+c.s+'.html" style="flex:1 1 0">استكشف التفاصيل</a>'+
-        '<button type="button" class="ac-btn ac-btn--sm ac-btn--ghost" data-remove="'+c.s+'" style="flex:1 1 0">شيل من المفضلة</button></div>';
-      list.appendChild(el);
-    });
-  }
-  document.addEventListener('ac:favs',render);
-  document.addEventListener('click',function(e){
-    var b=e.target.closest('[data-remove]');
-    if(b){ e.preventDefault(); ACFav.remove(b.getAttribute('data-remove')); render(); }
-  });
-  fetch('/assets/cards.json').then(function(r){return r.json()}).then(function(j){cards=j;render()}).catch(function(){empty.hidden=false});
-  render();
+ var list=document.getElementById('fav-list'), empty=document.getElementById('fav-empty'), cards=null;
+ function render(){
+ var favs=(window.ACFav?ACFav.list():[]);
+ if(!cards){ empty.hidden = favs.length>0; return; }
+ list.innerHTML='';
+ if(!favs.length){ empty.hidden=false; return; }
+ empty.hidden=true;
+ favs.forEach(function(slug){
+ var c=cards.filter(function(x){return x.s===slug})[0]||{s:slug,t:slug,d:'',c:''};
+ var el=document.createElement('article');
+ el.className='card';
+ el.style.cssText='padding:14px;border:1px solid #e3e9f2;border-radius:14px;background:#fff;display:flex;flex-direction:column;gap:8px';
+ el.innerHTML='<h2 style="font-size:17px;margin:0"><a href="/'+c.s+'.html" style="text-decoration:none">'+c.t+'</a></h2>'+
+ '<p style="margin:0;color:#3d4a5c;font-size:14px;line-height:1.7">'+(c.d||'')+'</p>'+
+ '<div style="display:flex;gap:8px;margin-top:auto;flex-wrap:wrap">'+
+ '<a class="ac-btn ac-btn--secondary ac-btn--sm" href="/'+c.s+'.html" style="flex:1 1 0">استكشف التفاصيل</a>'+
+ '<button type="button" class="ac-btn ac-btn--sm ac-btn--ghost" data-remove="'+c.s+'" style="flex:1 1 0">شيل من المفضلة</button></div>';
+ list.appendChild(el);
+ });
+ }
+ document.addEventListener('ac:favs',render);
+ document.addEventListener('click',function(e){
+ var b=e.target.closest('[data-remove]');
+ if(b){ e.preventDefault(); ACFav.remove(b.getAttribute('data-remove')); render(); }
+ });
+ fetch('/assets/cards.json').then(function(r){return r.json()}).then(function(j){cards=j;render()}).catch(function(){empty.hidden=false});
+ render();
 })();
 </script>
 </main>
 
-<div class="sticky-bar">  </div>
+<div class="sticky-bar"> </div>
 
 <div class="lightbox" id="lb" onclick="this.classList.remove('on')"><img id="lbimg" alt="معاينة مكبرة"></div>
 <script>
@@ -175,4 +175,4 @@ a.skip:focus{left:8px!important;width:auto;height:auto;overflow:visible;padding:
 <script defer src="/assets/dl-track.js?v=dl1"></script>
 <script defer src="/assets/ac-ui.js?v=1"></script>
 </body>
-</html>  
+</html> 
