@@ -1206,6 +1206,1257 @@
   "status": "ok"
  },
  {
+  "slug": "hr-admin-expenses-sheet",
+  "h1": "كشف المصاريف الإدارية",
+  "category": "النماذج الإدارية العامة",
+  "clauses": 27,
+  "download": "/files/hr-admin-expenses-sheet.docx",
+  "pdf": "/files/hr-admin-expenses-sheet.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-advance-payment-request",
+  "h1": "طلب صرف السلفة الخاصة",
+  "category": "الرواتب والأجور والمزايا",
+  "clauses": 27,
+  "download": "/files/hr-advance-payment-request.docx",
+  "pdf": "/files/hr-advance-payment-request.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-after-hours-access-permit",
+  "h1": "تصريح الدخول إلى المكاتب خارج وقت الدوام",
+  "category": "الإجازات والحضور والدوام",
+  "clauses": 27,
+  "download": "/files/hr-after-hours-access-permit.docx",
+  "pdf": "/files/hr-after-hours-access-permit.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-annual-leave-entitlement-sheet",
+  "h1": "كشف استحقاق الإجازة السنوية",
+  "category": "الإجازات",
+  "clauses": 27,
+  "download": "/files/hr-annual-leave-entitlement-sheet.docx",
+  "pdf": "/files/hr-annual-leave-entitlement-sheet.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-annual-leave-record",
+  "h1": "سجل الإجازات السنوية للموظف",
+  "category": "الإجازات والحضور والدوام",
+  "clauses": 27,
+  "download": "/files/hr-annual-leave-record.docx",
+  "pdf": "/files/hr-annual-leave-record.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-application-decline-letter",
+  "h1": "خطاب الاعتذار لطالب الوظيفة",
+  "category": "التوظيف والاختيار",
+  "clauses": 25,
+  "download": "/files/hr-application-decline-letter.docx",
+  "pdf": "/files/hr-application-decline-letter.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-application-initial-screening",
+  "h1": "التقييم المبدئي لطلب العمل",
+  "category": "التوظيف والاختيار",
+  "clauses": 27,
+  "download": "/files/hr-application-initial-screening.docx",
+  "pdf": "/files/hr-application-initial-screening.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-attendance-card",
+  "h1": "بطاقة الدوام",
+  "category": "الإجازات والحضور والدوام",
+  "clauses": 27,
+  "download": "/files/hr-attendance-card.docx",
+  "pdf": "/files/hr-attendance-card.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-authority-delegation-form",
+  "h1": "نموذج تفويض الصلاحيات",
+  "category": "نماذج إدارية عامة",
+  "clauses": 29,
+  "download": "/files/hr-authority-delegation-form.docx",
+  "pdf": "/files/hr-authority-delegation-form.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-bank-account-statement",
+  "h1": "بيان الحساب المصرفي للموظف",
+  "category": "الرواتب والأجور والمزايا",
+  "clauses": 27,
+  "download": "/files/hr-bank-account-statement.docx",
+  "pdf": "/files/hr-bank-account-statement.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-branch-transfer-letter",
+  "h1": "خطاب نقل بين الفروع",
+  "category": "النقل وإعادة التوزيع",
+  "clauses": 27,
+  "download": "/files/hr-branch-transfer-letter.docx",
+  "pdf": "/files/hr-branch-transfer-letter.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-candidate-reference-check-letter",
+  "h1": "خطاب الاستفسار عن المرشح للعمل",
+  "category": "التوظيف والاختيار",
+  "clauses": 27,
+  "download": "/files/hr-candidate-reference-check-letter.docx",
+  "pdf": "/files/hr-candidate-reference-check-letter.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-candidates-interview-schedule",
+  "h1": "كشف المرشحين للمقابلات",
+  "category": "التوظيف والاختيار",
+  "clauses": 27,
+  "download": "/files/hr-candidates-interview-schedule.docx",
+  "pdf": "/files/hr-candidates-interview-schedule.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-clearance-certificate",
+  "h1": "شهادة إخلاء طرف",
+  "category": "إنهاء الخدمة والتسويات",
+  "clauses": 27,
+  "download": "/files/hr-clearance-certificate.docx",
+  "pdf": "/files/hr-clearance-certificate.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-commencement-of-work-notice",
+  "h1": "إشعار مباشرة العمل",
+  "category": "التوظيف والاختيار",
+  "clauses": 27,
+  "download": "/files/hr-commencement-of-work-notice.docx",
+  "pdf": "/files/hr-commencement-of-work-notice.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-confidentiality-rules-acknowledgment",
+  "h1": "إقرار استلام لائحة المحظورات وحفظ الأسرار وتضارب المصالح",
+  "category": "التوظيف والاختيار",
+  "clauses": 27,
+  "download": "/files/hr-confidentiality-rules-acknowledgment.docx",
+  "pdf": "/files/hr-confidentiality-rules-acknowledgment.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-conflict-of-interest-declaration",
+  "h1": "إبلاغ عن تضارب في المصالح",
+  "category": "التوظيف والاختيار",
+  "clauses": 27,
+  "download": "/files/hr-conflict-of-interest-declaration.docx",
+  "pdf": "/files/hr-conflict-of-interest-declaration.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-contract-renewal-agreement",
+  "h1": "اتفاقية تجديد عقد العمل",
+  "category": "التوظيف والاختيار",
+  "clauses": 28,
+  "download": "/files/hr-contract-renewal-agreement.docx",
+  "pdf": "/files/hr-contract-renewal-agreement.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-contract-review-notice",
+  "h1": "إشعار مراجعة عقد العمل",
+  "category": "التوظيف والاختيار",
+  "clauses": 27,
+  "download": "/files/hr-contract-review-notice.docx",
+  "pdf": "/files/hr-contract-review-notice.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-course-evaluation",
+  "h1": "تقييم الدورة التدريبية",
+  "category": "التدريب والانتداب",
+  "clauses": 27,
+  "download": "/files/hr-course-evaluation.docx",
+  "pdf": "/files/hr-course-evaluation.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-course-report",
+  "h1": "تقرير الدورة التدريبية",
+  "category": "التدريب والانتداب",
+  "clauses": 27,
+  "download": "/files/hr-course-report.docx",
+  "pdf": "/files/hr-course-report.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-daily-absence-sheet",
+  "h1": "كشف الغياب اليومي",
+  "category": "الإجازات والحضور والدوام",
+  "clauses": 27,
+  "download": "/files/hr-daily-absence-sheet.docx",
+  "pdf": "/files/hr-daily-absence-sheet.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-daily-lateness-sheet",
+  "h1": "كشف التأخير اليومي",
+  "category": "الإجازات والحضور والدوام",
+  "clauses": 27,
+  "download": "/files/hr-daily-lateness-sheet.docx",
+  "pdf": "/files/hr-daily-lateness-sheet.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-death-report",
+  "h1": "بلاغ وفاة موظف",
+  "category": "إنهاء الخدمة والتسويات",
+  "clauses": 27,
+  "download": "/files/hr-death-report.docx",
+  "pdf": "/files/hr-death-report.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-disabled-workers-count",
+  "h1": "حصر العاملين ذوي الإعاقة",
+  "category": "نماذج التأمينات والاشتراكات",
+  "clauses": 27,
+  "download": "/files/hr-disabled-workers-count.docx",
+  "pdf": "/files/hr-disabled-workers-count.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-disciplinary-investigation",
+  "h1": "محضر تحقيق في مخالفة تأديبية",
+  "category": "الجزاءات والتأديب",
+  "clauses": 27,
+  "download": "/files/hr-disciplinary-investigation.docx",
+  "pdf": "/files/hr-disciplinary-investigation.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-disciplinary-record",
+  "h1": "سجل الجزاءات والإجراءات التأديبية للموظف",
+  "category": "الجزاءات والتأديب",
+  "clauses": 27,
+  "download": "/files/hr-disciplinary-record.docx",
+  "pdf": "/files/hr-disciplinary-record.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-dismissal-statutory-letter",
+  "h1": "الفصل من الخدمة بموجب نص قانوني",
+  "category": "إنهاء الخدمة والتسويات",
+  "clauses": 27,
+  "download": "/files/hr-dismissal-statutory-letter.docx",
+  "pdf": "/files/hr-dismissal-statutory-letter.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-document-receipt-notice",
+  "h1": "إشعار استلام وثيقة ثبوتية",
+  "category": "شئون العاملين وملفات الموظفين",
+  "clauses": 27,
+  "download": "/files/hr-document-receipt-notice.docx",
+  "pdf": "/files/hr-document-receipt-notice.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-documents-followup-register",
+  "h1": "سجل الوثائق المسلمة للتعقيب",
+  "category": "شئون العاملين وملفات الموظفين",
+  "clauses": 27,
+  "download": "/files/hr-documents-followup-register.docx",
+  "pdf": "/files/hr-documents-followup-register.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-dues-statement",
+  "h1": "بيان المستحقات",
+  "category": "الرواتب والأجور والمزايا",
+  "clauses": 27,
+  "download": "/files/hr-dues-statement.docx",
+  "pdf": "/files/hr-dues-statement.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-educational-assistance-request",
+  "h1": "طلب الحصول على المساعدات التعليمية",
+  "category": "نماذج إدارية عامة",
+  "clauses": 27,
+  "download": "/files/hr-educational-assistance-request.docx",
+  "pdf": "/files/hr-educational-assistance-request.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-emergency-hajj-leave-register",
+  "h1": "سجل الإجازات الطارئة وإجازة الحج",
+  "category": "الإجازات",
+  "clauses": 27,
+  "download": "/files/hr-emergency-hajj-leave-register.docx",
+  "pdf": "/files/hr-emergency-hajj-leave-register.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-employee-absconding-report",
+  "h1": "بلاغ هروب موظف",
+  "category": "النماذج الإدارية العامة",
+  "clauses": 27,
+  "download": "/files/hr-employee-absconding-report.docx",
+  "pdf": "/files/hr-employee-absconding-report.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-employee-absence-record",
+  "h1": "سجل غياب الموظف",
+  "category": "الإجازات والحضور والدوام",
+  "clauses": 27,
+  "download": "/files/hr-employee-absence-record.docx",
+  "pdf": "/files/hr-employee-absence-record.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-employee-absence-report",
+  "h1": "إبلاغ غياب موظف أو انقطاعه عن العمل",
+  "category": "شئون العاملين وملفات الموظفين",
+  "clauses": 27,
+  "download": "/files/hr-employee-absence-report.docx",
+  "pdf": "/files/hr-employee-absence-report.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-employee-commendation-letter",
+  "h1": "خطاب تكريم الموظف",
+  "category": "نماذج إدارية عامة",
+  "clauses": 26,
+  "download": "/files/hr-employee-commendation-letter.docx",
+  "pdf": "/files/hr-employee-commendation-letter.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-employee-data-update-form",
+  "h1": "نموذج تحديث بيانات الموظف",
+  "category": "شئون العاملين وملفات الموظفين",
+  "clauses": 27,
+  "download": "/files/hr-employee-data-update-form.docx",
+  "pdf": "/files/hr-employee-data-update-form.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-employee-file-completion",
+  "h1": "نموذج استكمال ملف الموظف",
+  "category": "شئون العاملين وملفات الموظفين",
+  "clauses": 27,
+  "download": "/files/hr-employee-file-completion.docx",
+  "pdf": "/files/hr-employee-file-completion.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-employee-general-record",
+  "h1": "السجل العام للموظف",
+  "category": "شئون العاملين وملفات الموظفين",
+  "clauses": 27,
+  "download": "/files/hr-employee-general-record.docx",
+  "pdf": "/files/hr-employee-general-record.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-employee-grievance-letter",
+  "h1": "خطاب التظلم",
+  "category": "نماذج إدارية عامة",
+  "clauses": 28,
+  "download": "/files/hr-employee-grievance-letter.docx",
+  "pdf": "/files/hr-employee-grievance-letter.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-employee-information-request",
+  "h1": "طلب معلومات عن الموظف",
+  "category": "شئون العاملين وملفات الموظفين",
+  "clauses": 27,
+  "download": "/files/hr-employee-information-request.docx",
+  "pdf": "/files/hr-employee-information-request.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-employee-number-allocation",
+  "h1": "نموذج تخصيص رقم الموظف",
+  "category": "شئون العاملين وملفات الموظفين",
+  "clauses": 27,
+  "download": "/files/hr-employee-number-allocation.docx",
+  "pdf": "/files/hr-employee-number-allocation.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-employee-performance-record",
+  "h1": "سجل تقييم الأداء للموظف",
+  "category": "التقييم والأداء",
+  "clauses": 27,
+  "download": "/files/hr-employee-performance-record.docx",
+  "pdf": "/files/hr-employee-performance-record.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-employee-personal-card",
+  "h1": "البطاقة الشخصية للموظف",
+  "category": "شئون العاملين وملفات الموظفين",
+  "clauses": 27,
+  "download": "/files/hr-employee-personal-card.docx",
+  "pdf": "/files/hr-employee-personal-card.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-employee-status-change",
+  "h1": "نموذج تعديل حالة موظف",
+  "category": "شئون العاملين وملفات الموظفين",
+  "clauses": 27,
+  "download": "/files/hr-employee-status-change.docx",
+  "pdf": "/files/hr-employee-status-change.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-employee-suggestions-form",
+  "h1": "نموذج مقترحات الموظفين العامة",
+  "category": "شئون العاملين وملفات الموظفين",
+  "clauses": 27,
+  "download": "/files/hr-employee-suggestions-form.docx",
+  "pdf": "/files/hr-employee-suggestions-form.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-employee-training-record",
+  "h1": "سجل الدورات التدريبية للموظف",
+  "category": "التدريب والانتداب",
+  "clauses": 27,
+  "download": "/files/hr-employee-training-record.docx",
+  "pdf": "/files/hr-employee-training-record.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-exit-interview",
+  "h1": "مقابلة خروج",
+  "category": "إنهاء الخدمة والتسويات",
+  "clauses": 27,
+  "download": "/files/hr-exit-interview.docx",
+  "pdf": "/files/hr-exit-interview.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-financial-guarantee-request",
+  "h1": "طلب الكفالة المالية",
+  "category": "الرواتب والأجور والمزايا",
+  "clauses": 27,
+  "download": "/files/hr-financial-guarantee-request.docx",
+  "pdf": "/files/hr-financial-guarantee-request.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-first-warning-letter",
+  "h1": "إنذار أول بعدم التكرار",
+  "category": "الجزاءات والتأديب",
+  "clauses": 27,
+  "download": "/files/hr-first-warning-letter.docx",
+  "pdf": "/files/hr-first-warning-letter.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-fixed-term-non-renewal",
+  "h1": "إشعار عدم تجديد عقد محدد المدة",
+  "category": "إنهاء الخدمة والتسويات",
+  "clauses": 27,
+  "download": "/files/hr-fixed-term-non-renewal.docx",
+  "pdf": "/files/hr-fixed-term-non-renewal.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-handbook-amendment-suggestions",
+  "h1": "نموذج مقترحات لتطوير دليل الموارد البشرية وتعديل لوائح العمل",
+  "category": "شئون العاملين وملفات الموظفين",
+  "clauses": 28,
+  "download": "/files/hr-handbook-amendment-suggestions.docx",
+  "pdf": "/files/hr-handbook-amendment-suggestions.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-handbook-distribution-register",
+  "h1": "سجل توزيع دليل الموارد البشرية وتعديلاته",
+  "category": "شئون العاملين وملفات الموظفين",
+  "clauses": 25,
+  "download": "/files/hr-handbook-distribution-register.docx",
+  "pdf": "/files/hr-handbook-distribution-register.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-handbook-receipt-acknowledgment",
+  "h1": "إقرار استلام دليل الموارد البشرية",
+  "category": "شئون العاملين وملفات الموظفين",
+  "clauses": 26,
+  "download": "/files/hr-handbook-receipt-acknowledgment.docx",
+  "pdf": "/files/hr-handbook-receipt-acknowledgment.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-hiring-decision-form",
+  "h1": "قرار تعيين موظف",
+  "category": "التوظيف والاختيار",
+  "clauses": 27,
+  "download": "/files/hr-hiring-decision-form.docx",
+  "pdf": "/files/hr-hiring-decision-form.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-housing-allowance-record",
+  "h1": "سجل بدل السكن للموظف",
+  "category": "الرواتب والأجور والمزايا",
+  "clauses": 27,
+  "download": "/files/hr-housing-allowance-record.docx",
+  "pdf": "/files/hr-housing-allowance-record.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-housing-allowance-request",
+  "h1": "طلب بدل السكن",
+  "category": "السكن والبدلات",
+  "clauses": 27,
+  "download": "/files/hr-housing-allowance-request.docx",
+  "pdf": "/files/hr-housing-allowance-request.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-housing-receipt",
+  "h1": "إقرار استلام مسكن",
+  "category": "السكن والبدلات",
+  "clauses": 27,
+  "download": "/files/hr-housing-receipt.docx",
+  "pdf": "/files/hr-housing-receipt.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-id-cards-print-request",
+  "h1": "طلب طباعة كروت التعريف",
+  "category": "شئون العاملين وملفات الموظفين",
+  "clauses": 27,
+  "download": "/files/hr-id-cards-print-request.docx",
+  "pdf": "/files/hr-id-cards-print-request.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-insurance-policies-register",
+  "h1": "سجل وثائق التأمين",
+  "category": "السيارات والتأمين",
+  "clauses": 27,
+  "download": "/files/hr-insurance-policies-register.docx",
+  "pdf": "/files/hr-insurance-policies-register.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-insurance-wage-statement",
+  "h1": "بيان أجر الاشتراك التأميني",
+  "category": "نماذج التأمينات والاشتراكات",
+  "clauses": 27,
+  "download": "/files/hr-insurance-wage-statement.docx",
+  "pdf": "/files/hr-insurance-wage-statement.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-insured-end-of-service-notice",
+  "h1": "إخطار انتهاء خدمة مؤمن عليه",
+  "category": "نماذج التأمينات والاشتراكات",
+  "clauses": 27,
+  "download": "/files/hr-insured-end-of-service-notice.docx",
+  "pdf": "/files/hr-insured-end-of-service-notice.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-internal-memo-form",
+  "h1": "نموذج مذكرة داخلية",
+  "category": "نماذج إدارية عامة",
+  "clauses": 27,
+  "download": "/files/hr-internal-memo-form.docx",
+  "pdf": "/files/hr-internal-memo-form.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-internal-training-program",
+  "h1": "وصف برنامج تدريبي داخلي",
+  "category": "التدريب والانتداب",
+  "clauses": 27,
+  "download": "/files/hr-internal-training-program.docx",
+  "pdf": "/files/hr-internal-training-program.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-internal-transfer-form",
+  "h1": "نموذج النقل الداخلي",
+  "category": "النقل وإعادة التوزيع",
+  "clauses": 27,
+  "download": "/files/hr-internal-transfer-form.docx",
+  "pdf": "/files/hr-internal-transfer-form.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-interview-agenda",
+  "h1": "برنامج المقابلات",
+  "category": "التوظيف والاختيار",
+  "clauses": 27,
+  "download": "/files/hr-interview-agenda.docx",
+  "pdf": "/files/hr-interview-agenda.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-issued-tickets-register",
+  "h1": "سجل التذاكر الصادرة",
+  "category": "تذاكر السفر",
+  "clauses": 27,
+  "download": "/files/hr-issued-tickets-register.docx",
+  "pdf": "/files/hr-issued-tickets-register.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-job-offer-letter",
+  "h1": "خطاب عرض عمل",
+  "category": "التوظيف والاختيار",
+  "clauses": 27,
+  "download": "/files/hr-job-offer-letter.docx",
+  "pdf": "/files/hr-job-offer-letter.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-job-specification",
+  "h1": "مواصفات شاغل الوظيفة",
+  "category": "التوظيف والاختيار",
+  "clauses": 27,
+  "download": "/files/hr-job-specification.docx",
+  "pdf": "/files/hr-job-specification.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-manpower-needs-estimate",
+  "h1": "كشف التقدير العام للاحتياجات من الموارد البشرية",
+  "category": "التوظيف والاختيار",
+  "clauses": 27,
+  "download": "/files/hr-manpower-needs-estimate.docx",
+  "pdf": "/files/hr-manpower-needs-estimate.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-medical-card-replacement",
+  "h1": "طلب بدل فاقد لبطاقة التأمين الطبي",
+  "category": "التأمين الطبي",
+  "clauses": 27,
+  "download": "/files/hr-medical-card-replacement.docx",
+  "pdf": "/files/hr-medical-card-replacement.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-medical-claims-followup",
+  "h1": "كشف متابعة المطالبات الطبية",
+  "category": "التأمين الطبي",
+  "clauses": 27,
+  "download": "/files/hr-medical-claims-followup.docx",
+  "pdf": "/files/hr-medical-claims-followup.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-medical-insurance-add-beneficiary",
+  "h1": "طلب إضافة مستفيد إلى التأمين الطبي",
+  "category": "التأمين الطبي",
+  "clauses": 27,
+  "download": "/files/hr-medical-insurance-add-beneficiary.docx",
+  "pdf": "/files/hr-medical-insurance-add-beneficiary.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-medical-insurance-members-sheet",
+  "h1": "كشف المشتركين في التأمين الطبي",
+  "category": "التأمين الطبي",
+  "clauses": 27,
+  "download": "/files/hr-medical-insurance-members-sheet.docx",
+  "pdf": "/files/hr-medical-insurance-members-sheet.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-medical-insurance-stop-letter",
+  "h1": "خطاب إيقاف التأمين الطبي",
+  "category": "التأمين الطبي",
+  "clauses": 27,
+  "download": "/files/hr-medical-insurance-stop-letter.docx",
+  "pdf": "/files/hr-medical-insurance-stop-letter.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-medical-referral-doctor",
+  "h1": "خطاب تحويل إلى طبيب",
+  "category": "التأمين الطبي",
+  "clauses": 27,
+  "download": "/files/hr-medical-referral-doctor.docx",
+  "pdf": "/files/hr-medical-referral-doctor.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-medical-referral-hospital",
+  "h1": "خطاب تحويل إلى مستشفى",
+  "category": "التأمين الطبي",
+  "clauses": 27,
+  "download": "/files/hr-medical-referral-hospital.docx",
+  "pdf": "/files/hr-medical-referral-hospital.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-medical-referral-lab",
+  "h1": "خطاب تحويل إلى معمل أو أشعة",
+  "category": "التأمين الطبي",
+  "clauses": 27,
+  "download": "/files/hr-medical-referral-lab.docx",
+  "pdf": "/files/hr-medical-referral-lab.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-new-insured-subscription",
+  "h1": "نموذج اشتراك عامل جديد في التأمين الاجتماعي",
+  "category": "نماذج التأمينات والاشتراكات",
+  "clauses": 27,
+  "download": "/files/hr-new-insured-subscription.docx",
+  "pdf": "/files/hr-new-insured-subscription.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-nosi-authorization",
+  "h1": "تفويض التعامل مع التأمين الاجتماعي",
+  "category": "نماذج التأمينات والاشتراكات",
+  "clauses": 27,
+  "download": "/files/hr-nosi-authorization.docx",
+  "pdf": "/files/hr-nosi-authorization.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-nosi-e-signature-authorization",
+  "h1": "تفويض التوقيع الإلكتروني لدى التأمينات",
+  "category": "نماذج التأمينات والاشتراكات",
+  "clauses": 27,
+  "download": "/files/hr-nosi-e-signature-authorization.docx",
+  "pdf": "/files/hr-nosi-e-signature-authorization.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-nosi-job-title-update",
+  "h1": "طلب تعديل المسمى الوظيفي في سجلات التأمين",
+  "category": "نماذج التأمينات والاشتراكات",
+  "clauses": 27,
+  "download": "/files/hr-nosi-job-title-update.docx",
+  "pdf": "/files/hr-nosi-job-title-update.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-offer-benefits-statement",
+  "h1": "بيان المزايا المقترحة للمرشح للعمل",
+  "category": "التوظيف والاختيار",
+  "clauses": 27,
+  "download": "/files/hr-offer-benefits-statement.docx",
+  "pdf": "/files/hr-offer-benefits-statement.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-overtime-assignment",
+  "h1": "بيان التكليف بالعمل الإضافي",
+  "category": "الرواتب والأجور والمزايا",
+  "clauses": 27,
+  "download": "/files/hr-overtime-assignment.docx",
+  "pdf": "/files/hr-overtime-assignment.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-payroll-calculator-tool",
+  "h1": "أداة حساب الرواتب الشهرية",
+  "category": "الرواتب والأجور والمزايا",
+  "clauses": 27,
+  "download": "/files/hr-payroll-calculator-tool.docx",
+  "pdf": "/files/hr-payroll-calculator-tool.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-payroll-data-tool",
+  "h1": "أداة بيانات الرواتب والمزايا",
+  "category": "الرواتب والأجور والمزايا",
+  "clauses": 27,
+  "download": "/files/hr-payroll-data-tool.docx",
+  "pdf": "/files/hr-payroll-data-tool.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-payroll-sheet",
+  "h1": "كشف الرواتب والأجور العام",
+  "category": "الرواتب والأجور والمزايا",
+  "clauses": 27,
+  "download": "/files/hr-payroll-sheet.docx",
+  "pdf": "/files/hr-payroll-sheet.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-penalties-register",
+  "h1": "صحيفة الجزاءات",
+  "category": "الجزاءات والتأديب",
+  "clauses": 27,
+  "download": "/files/hr-penalties-register.docx",
+  "pdf": "/files/hr-penalties-register.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-performance-guarantee",
+  "h1": "كفالة الغرم والأداء",
+  "category": "الرواتب والأجور والمزايا",
+  "clauses": 27,
+  "download": "/files/hr-performance-guarantee.docx",
+  "pdf": "/files/hr-performance-guarantee.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-preemployment-medical-referral",
+  "h1": "تحويل المرشح للفحص الطبي عند التوظيف",
+  "category": "التوظيف والاختيار",
+  "clauses": 27,
+  "download": "/files/hr-preemployment-medical-referral.docx",
+  "pdf": "/files/hr-preemployment-medical-referral.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-probation-termination",
+  "h1": "إنهاء عقد أثناء فترة الاختبار",
+  "category": "إنهاء الخدمة والتسويات",
+  "clauses": 27,
+  "download": "/files/hr-probation-termination.docx",
+  "pdf": "/files/hr-probation-termination.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-proposed-leave-plan",
+  "h1": "خطة الإجازات المقترحة",
+  "category": "الإجازات",
+  "clauses": 27,
+  "download": "/files/hr-proposed-leave-plan.docx",
+  "pdf": "/files/hr-proposed-leave-plan.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-reporting-for-duty-letter",
+  "h1": "خطاب توجيه الموظف لاستلام العمل",
+  "category": "التوظيف والاختيار",
+  "clauses": 25,
+  "download": "/files/hr-reporting-for-duty-letter.docx",
+  "pdf": "/files/hr-reporting-for-duty-letter.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-residence-declaration",
+  "h1": "إقرار محل الإقامة",
+  "category": "نماذج التأمينات والاشتراكات",
+  "clauses": 27,
+  "download": "/files/hr-residence-declaration.docx",
+  "pdf": "/files/hr-residence-declaration.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-resignation-acceptance",
+  "h1": "قبول الاستقالة",
+  "category": "إنهاء الخدمة والتسويات",
+  "clauses": 27,
+  "download": "/files/hr-resignation-acceptance.docx",
+  "pdf": "/files/hr-resignation-acceptance.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-retirement-termination",
+  "h1": "إنهاء الخدمة لبلوغ سن المعاش",
+  "category": "إنهاء الخدمة والتسويات",
+  "clauses": 27,
+  "download": "/files/hr-retirement-termination.docx",
+  "pdf": "/files/hr-retirement-termination.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-returned-tickets-register",
+  "h1": "سجل التذاكر المرتجعة",
+  "category": "تذاكر السفر",
+  "clauses": 27,
+  "download": "/files/hr-returned-tickets-register.docx",
+  "pdf": "/files/hr-returned-tickets-register.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-second-warning-letter",
+  "h1": "إنذار ثانٍ بالفصل",
+  "category": "الجزاءات والتأديب",
+  "clauses": 27,
+  "download": "/files/hr-second-warning-letter.docx",
+  "pdf": "/files/hr-second-warning-letter.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-secondment-advance",
+  "h1": "طلب صرف سلفة الانتداب",
+  "category": "التدريب والانتداب",
+  "clauses": 27,
+  "download": "/files/hr-secondment-advance.docx",
+  "pdf": "/files/hr-secondment-advance.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-secondment-allowance",
+  "h1": "بدل الانتداب",
+  "category": "التدريب والانتداب",
+  "clauses": 27,
+  "download": "/files/hr-secondment-allowance.docx",
+  "pdf": "/files/hr-secondment-allowance.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-secondment-assignment",
+  "h1": "بيان التكليف بالانتداب",
+  "category": "التدريب والانتداب",
+  "clauses": 27,
+  "download": "/files/hr-secondment-assignment.docx",
+  "pdf": "/files/hr-secondment-assignment.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-secondment-report",
+  "h1": "تقرير الانتداب",
+  "category": "التدريب والانتداب",
+  "clauses": 27,
+  "download": "/files/hr-secondment-report.docx",
+  "pdf": "/files/hr-secondment-report.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-service-certificate",
+  "h1": "شهادة خدمة",
+  "category": "إنهاء الخدمة والتسويات",
+  "clauses": 27,
+  "download": "/files/hr-service-certificate.docx",
+  "pdf": "/files/hr-service-certificate.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-service-extension-after-retirement",
+  "h1": "تمديد الخدمة بعد بلوغ سن المعاش",
+  "category": "إنهاء الخدمة والتسويات",
+  "clauses": 27,
+  "download": "/files/hr-service-extension-after-retirement.docx",
+  "pdf": "/files/hr-service-extension-after-retirement.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-shortlisted-candidates-sheet",
+  "h1": "كشف المرشحين لشغل الوظيفة",
+  "category": "التوظيف والاختيار",
+  "clauses": 27,
+  "download": "/files/hr-shortlisted-candidates-sheet.docx",
+  "pdf": "/files/hr-shortlisted-candidates-sheet.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-sick-leave-record",
+  "h1": "سجل الإجازات المرضية للموظف",
+  "category": "الإجازات والحضور والدوام",
+  "clauses": 27,
+  "download": "/files/hr-sick-leave-record.docx",
+  "pdf": "/files/hr-sick-leave-record.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-sick-leave-sheet",
+  "h1": "صحيفة الإجازات المرضية",
+  "category": "نماذج التأمينات والاشتراكات",
+  "clauses": 27,
+  "download": "/files/hr-sick-leave-sheet.docx",
+  "pdf": "/files/hr-sick-leave-sheet.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-social-status-sheet",
+  "h1": "صحيفة الحالة الاجتماعية",
+  "category": "نماذج التأمينات والاشتراكات",
+  "clauses": 27,
+  "download": "/files/hr-social-status-sheet.docx",
+  "pdf": "/files/hr-social-status-sheet.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-staff-cards-register",
+  "h1": "سجل البطاقات الشخصية للموظفين",
+  "category": "شئون العاملين وملفات الموظفين",
+  "clauses": 27,
+  "download": "/files/hr-staff-cards-register.docx",
+  "pdf": "/files/hr-staff-cards-register.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-temporary-custody-request",
+  "h1": "طلب عهدة مؤقتة لإنجاز المعاملات الحكومية",
+  "category": "نماذج إدارية عامة",
+  "clauses": 27,
+  "download": "/files/hr-temporary-custody-request.docx",
+  "pdf": "/files/hr-temporary-custody-request.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-termination-absence",
+  "h1": "إنهاء الخدمة بسبب الغياب",
+  "category": "إنهاء الخدمة والتسويات",
+  "clauses": 27,
+  "download": "/files/hr-termination-absence.docx",
+  "pdf": "/files/hr-termination-absence.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-termination-business-needs",
+  "h1": "إنهاء الخدمة لظروف واحتياجات العمل",
+  "category": "إنهاء الخدمة والتسويات",
+  "clauses": 27,
+  "download": "/files/hr-termination-business-needs.docx",
+  "pdf": "/files/hr-termination-business-needs.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-termination-disciplinary-outcome",
+  "h1": "إنهاء الخدمة بسبب إجراء جزائي",
+  "category": "إنهاء الخدمة والتسويات",
+  "clauses": 27,
+  "download": "/files/hr-termination-disciplinary-outcome.docx",
+  "pdf": "/files/hr-termination-disciplinary-outcome.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-termination-false-data",
+  "h1": "إنهاء الخدمة لتقديم بيانات غير صحيحة",
+  "category": "إنهاء الخدمة والتسويات",
+  "clauses": 27,
+  "download": "/files/hr-termination-false-data.docx",
+  "pdf": "/files/hr-termination-false-data.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-termination-grave-breach",
+  "h1": "إنهاء الخدمة للإخلال الجسيم",
+  "category": "إنهاء الخدمة والتسويات",
+  "clauses": 27,
+  "download": "/files/hr-termination-grave-breach.docx",
+  "pdf": "/files/hr-termination-grave-breach.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-termination-medical-unfitness",
+  "h1": "إنهاء الخدمة لعدم اللياقة الصحية",
+  "category": "إنهاء الخدمة والتسويات",
+  "clauses": 27,
+  "download": "/files/hr-termination-medical-unfitness.docx",
+  "pdf": "/files/hr-termination-medical-unfitness.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-termination-mutual-agreement",
+  "h1": "إنهاء العلاقة العمالية بالاتفاق",
+  "category": "إنهاء الخدمة والتسويات",
+  "clauses": 27,
+  "download": "/files/hr-termination-mutual-agreement.docx",
+  "pdf": "/files/hr-termination-mutual-agreement.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-termination-poor-performance",
+  "h1": "إنهاء الخدمة بسبب انخفاض الأداء",
+  "category": "إنهاء الخدمة والتسويات",
+  "clauses": 27,
+  "download": "/files/hr-termination-poor-performance.docx",
+  "pdf": "/files/hr-termination-poor-performance.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-ticket-change-request",
+  "h1": "طلب تعديل أو استبدال تذكرة",
+  "category": "تذاكر السفر",
+  "clauses": 27,
+  "download": "/files/hr-ticket-change-request.docx",
+  "pdf": "/files/hr-ticket-change-request.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-ticket-issuance-order",
+  "h1": "أمر إصدار تذكرة سفر",
+  "category": "تذاكر السفر",
+  "clauses": 27,
+  "download": "/files/hr-ticket-issuance-order.docx",
+  "pdf": "/files/hr-ticket-issuance-order.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-tickets-receipt-acknowledgment",
+  "h1": "إقرار استلام تذاكر السفر",
+  "category": "تذاكر السفر",
+  "clauses": 27,
+  "download": "/files/hr-tickets-receipt-acknowledgment.docx",
+  "pdf": "/files/hr-tickets-receipt-acknowledgment.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-training-attendance-sheet",
+  "h1": "كشف الحضور والغياب للدورة التدريبية",
+  "category": "التدريب والانتداب",
+  "clauses": 27,
+  "download": "/files/hr-training-attendance-sheet.docx",
+  "pdf": "/files/hr-training-attendance-sheet.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-training-nomination",
+  "h1": "طلب ترشيح للدورة التدريبية",
+  "category": "التدريب والانتداب",
+  "clauses": 27,
+  "download": "/files/hr-training-nomination.docx",
+  "pdf": "/files/hr-training-nomination.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-travel-ticket-allowance",
+  "h1": "بدل تذاكر السفر",
+  "category": "تذاكر السفر",
+  "clauses": 27,
+  "download": "/files/hr-travel-ticket-allowance.docx",
+  "pdf": "/files/hr-travel-ticket-allowance.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-treatment-expenses-request",
+  "h1": "طلب صرف مصاريف علاج",
+  "category": "التأمين الطبي",
+  "clauses": 27,
+  "download": "/files/hr-treatment-expenses-request.docx",
+  "pdf": "/files/hr-treatment-expenses-request.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-unit-staffing-needs",
+  "h1": "كشف تقدير الاحتياجات في الوحدات التنظيمية",
+  "category": "التوظيف والاختيار",
+  "clauses": 27,
+  "download": "/files/hr-unit-staffing-needs.docx",
+  "pdf": "/files/hr-unit-staffing-needs.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-vacancy-announcement",
+  "h1": "الإعلان عن الوظائف الشاغرة",
+  "category": "التوظيف والاختيار",
+  "clauses": 27,
+  "download": "/files/hr-vacancy-announcement.docx",
+  "pdf": "/files/hr-vacancy-announcement.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-vehicle-insurance-request",
+  "h1": "طلب التأمين على السيارة",
+  "category": "السيارات والتأمين",
+  "clauses": 27,
+  "download": "/files/hr-vehicle-insurance-request.docx",
+  "pdf": "/files/hr-vehicle-insurance-request.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-vehicle-receipt",
+  "h1": "إقرار استلام سيارة",
+  "category": "السيارات والتأمين",
+  "clauses": 27,
+  "download": "/files/hr-vehicle-receipt.docx",
+  "pdf": "/files/hr-vehicle-receipt.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-visitor-badge-form",
+  "h1": "نموذج بطاقة الزائر",
+  "category": "شئون العاملين وملفات الموظفين",
+  "clauses": 25,
+  "download": "/files/hr-visitor-badge-form.docx",
+  "pdf": "/files/hr-visitor-badge-form.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-visitor-register",
+  "h1": "سجل زوار المنشأة",
+  "category": "نماذج إدارية عامة",
+  "clauses": 27,
+  "download": "/files/hr-visitor-register.docx",
+  "pdf": "/files/hr-visitor-register.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-wage-progression-sheet",
+  "h1": "صحيفة تدرج الأجور",
+  "category": "نماذج التأمينات والاشتراكات",
+  "clauses": 27,
+  "download": "/files/hr-wage-progression-sheet.docx",
+  "pdf": "/files/hr-wage-progression-sheet.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-work-injuries-register",
+  "h1": "سجل إصابات العمل",
+  "category": "إصابات العمل",
+  "clauses": 27,
+  "download": "/files/hr-work-injuries-register.docx",
+  "pdf": "/files/hr-work-injuries-register.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-work-injury-investigation",
+  "h1": "محضر تحقيق في إصابة عمل",
+  "category": "إصابات العمل",
+  "clauses": 27,
+  "download": "/files/hr-work-injury-investigation.docx",
+  "pdf": "/files/hr-work-injury-investigation.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-work-injury-record",
+  "h1": "سجل إصابات العمل للموظف",
+  "category": "الرعاية الطبية والتأمينات",
+  "clauses": 27,
+  "download": "/files/hr-work-injury-record.docx",
+  "pdf": "/files/hr-work-injury-record.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-work-injury-report",
+  "h1": "بلاغ إصابة عمل",
+  "category": "إصابات العمل",
+  "clauses": 27,
+  "download": "/files/hr-work-injury-report.docx",
+  "pdf": "/files/hr-work-injury-report.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-work-rules-acknowledgment",
+  "h1": "إقرار استلام لائحة العمل ولائحة المكافآت والجزاءات",
+  "category": "شئون العاملين وملفات الموظفين",
+  "clauses": 26,
+  "download": "/files/hr-work-rules-acknowledgment.docx",
+  "pdf": "/files/hr-work-rules-acknowledgment.pdf",
+  "status": "ok"
+ },
+ {
+  "slug": "hr-working-hours-instructions",
+  "h1": "تعليمات الدوام الرسمي للموظف",
+  "category": "الإجازات والحضور والدوام",
+  "clauses": 27,
+  "download": "/files/hr-working-hours-instructions.docx",
+  "pdf": "/files/hr-working-hours-instructions.pdf",
+  "status": "ok"
+ },
+ {
   "slug": "incomplete-owners-association",
   "h1": "نموذج عقد بتكوين اتحاد ملاك لم يستكمل",
   "category": "متفرقات",

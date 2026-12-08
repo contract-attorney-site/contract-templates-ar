@@ -5,7 +5,7 @@
 import glob, json, os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 forms = {}
-for f in glob.glob('/tmp/forms_batch*.json'):
+for f in glob.glob('/tmp/forms_batch*.json')+glob.glob('/tmp/hr_batch*.json'):
     for d in json.load(open(f, encoding='utf-8')):
         forms[d['slug']] = d
 out = []

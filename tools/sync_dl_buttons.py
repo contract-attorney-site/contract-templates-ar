@@ -4,7 +4,7 @@
 صفحة بلا ملف بنفس الـslug = بلا أزرار (قاعدة المالك ٨ ديسمبر: ممنوع زر من غير ملف)."""
 import glob, re, os, json, hashlib
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-forms = set(d['slug'] for f in glob.glob('/tmp/forms_batch*.json') for d in json.load(open(f, encoding='utf-8')))
+forms = set(d['slug'] for f in glob.glob('/tmp/forms_batch*.json')+glob.glob('/tmp/hr_batch*.json') for d in json.load(open(f, encoding='utf-8')))
 sha = lambda p: hashlib.sha256(open(p, 'rb').read()).hexdigest()[:8]
 STY = ('style="display:inline-flex;align-items:center;padding:8px 14px;border:1px solid %s;'
        'border-radius:8px;text-decoration:none;color:%s;font-weight:700;background:#fff"')
