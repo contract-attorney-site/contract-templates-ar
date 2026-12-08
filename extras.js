@@ -1,7 +1,7 @@
 /* store extras: synonyms, typo-tolerant search, favorites, recently viewed, back-to-top, search URL sync. No external calls; localStorage only. */
 (function(){
 var AR=document.documentElement.lang=='ar';
-var T=AR?{save:'حفظ',saved:'محفوظ',fav:'المفضلة',recent:'شاهدتها مؤخرا',top:'أعلى',favonly:'المحفوظة فقط'}:{save:'Save',saved:'Saved',fav:'Favorites',recent:'Recently viewed',top:'Top',favonly:'Saved only'};
+var T=AR?{save:'حفظ',saved:'محفوظ',fav:'المفضلة',recent:'شاهدتها مؤخرا',top:'أعلى',favonly:'المفضلة فقط'}:{save:'Save',saved:'Saved',fav:'Favorites',recent:'Recently viewed',top:'Top',favonly:'Favorites only'};
 function ls(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem(k)||'[]');localStorage.setItem(k,JSON.stringify(v))}catch(e){return []}}
 var K='ca-'+(AR?'ar':'en');
 // back to top
@@ -29,7 +29,7 @@ if(q.value)q.dispatchEvent(new Event('input'));
 var fv=ls(K+'-fav');
 function paint(c){var f=c.querySelector('.fav'),on=fv.indexOf(c.querySelector('a.btn').getAttribute('href'))>-1;f.textContent=on?'\u2605 '+T.saved:'\u2606 '+T.save;f.setAttribute('aria-pressed',on)}
 cards.forEach(function(c){var a=c.querySelector('a.btn');if(!a)return;var f=document.createElement('button');f.type='button';f.className='fav';f.onclick=function(){var h=a.getAttribute('href'),i=fv.indexOf(h);if(i>-1)fv.splice(i,1);else fv.push(h);ls(K+'-fav',fv);cards.forEach(paint);if(fo.checked)filt()};c.appendChild(f);paint(c)});
-var lab=document.createElement('label');lab.className='favonly';var fo=document.createElement('input');fo.type='checkbox';lab.appendChild(fo);lab.appendChild(document.createTextNode(' '+T.favonly));
+var lab=document.createElement('label');lab.className='favonly';lab.hidden=!(fv&&fv.length);lab.title=T.fav;var fo=document.createElement('input');fo.type='checkbox';lab.appendChild(fo);lab.appendChild(document.createTextNode(' '+T.favonly));
 var sb=document.querySelector('.sortbar');(sb||grid.parentNode).insertBefore(lab,sb?null:grid);
 function filt(){cards.forEach(function(c){var a=c.querySelector('a.btn');if(fo.checked&&(!a||fv.indexOf(a.getAttribute('href'))<0))c.hidden=true});if(!fo.checked)q.dispatchEvent(new Event('input'))}
 fo.onchange=function(){if(fo.checked)filt();else{var ch=document.querySelector('.chip.on');if(ch)ch.click()}};
