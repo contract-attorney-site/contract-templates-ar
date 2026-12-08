@@ -542,5 +542,25 @@
   "title": "عقد خدمات ترحيل بيانات",
   "min_end_marks": 12,
   "is_agency": false
+ },
+ "compliance-governance": {
+  "title": "عقد خدمات التزام وحوكمة",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "cafe-management": {
+  "title": "عقد إدارة مقهى",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "security-guarding-services": {
+  "title": "عقد خدمات حراسات أمنية",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "cleaning-services": {
+  "title": "عقد خدمات نظافة",
+  "min_end_marks": 12,
+  "is_agency": false
  }
 }
