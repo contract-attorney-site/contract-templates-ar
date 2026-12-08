@@ -1,0 +1,43 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""قسم «صيغ ونماذج قانونية مصرية»: نشر دفعة صيغ في قالب الموقع (بدون بوابة العقود، بفحص form: ٥ بنود+)."""
+import re, sys, os, json, subprocess, html, openpyxl
+ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SRC, XLSX, TAG = sys.argv[1], sys.argv[2], sys.argv[3]   # مجلد الصيغ، xlsx، وسم (batch1)
+CAT="صيغ ونماذج قانونية مصرية"; RENAME={"commercial-lease":"egy-commercial-lease-form","vacant-land-lease":"egy-vacant-land-lease-form"}
+MAN=os.path.join(ROOT,"tools","contracts_manifest.json"); keep=open(MAN,encoding="utf-8").read()
+rows=list(openpyxl.load_workbook(XLSX).active.iter_rows(values_only=True))[1:]
+done=[]; rejected=[]
+BAD=re.compile(r"السعود|الإمارات|الكويت|قطر|الأردن|لبنان|عُمان|البحرين|العراق|ليبيا|تونس|الجزائر|المغرب|سوريا|Word|وورد")
+for r in rows:
+    n,title,cat,sub,seo,mt,md,kw,fn,wc=r[:10]; fn=str(fn); old=fn[:-5]; sl=RENAME.get(old,old)
+    s=open(os.path.join(SRC,fn),encoding="utf-8").read()
+    m=re.search(r'<div class="paper">(.*?)</div>\s*<aside class="tips">(.*?)</aside>',s,re.S)
+    if not m: rejected.append((sl,"لا يوجد paper/tips")); continue
+    paper,tips=m.group(1),m.group(2)
+    paper2,k=re.subn(r'<p><strong>(البند [^<]*?)</strong>\s*',lambda x:'<h3>%s</h3><p>'%x.group(1),paper)
+    if k<5: rejected.append((sl,"بنود %d (<5)"%k)); continue
+    txt=re.sub(r"<[^>]+>"," ",paper2)
+    if BAD.search(txt+md): rejected.append((sl,"دولة أخرى/Word")); continue
+    if txt.count("....")<3: rejected.append((sl,"فراغات تعبئة قليلة")); continue
+    li=re.findall(r"<li>(.*?)</li>",tips,re.S)
+    body=paper2+'<div class="fill-tips"><p><strong>إرشادات التعبئة</strong></p><ul>'+"".join("<li>%s</li>"%x for x in li)+"</ul></div>"
+    bp="/tmp/fb_%s.body.html"%sl; open(bp,"w",encoding="utf-8").write(body)
+    r2=subprocess.run([sys.executable,os.path.join(ROOT,"tools","publish_contract.py"),"--slug",sl,"--body",bp,"--title",str(title),"--category",CAT,"--no-push"],capture_output=True,text=True)
+    open(MAN,"w",encoding="utf-8").write(keep)
+    if r2.returncode: rejected.append((sl,"publish: "+(r2.stdout+r2.stderr)[-200:])); continue
+    p=os.path.join(ROOT,sl+".html"); h=open(p,encoding="utf-8").read(); d=html.escape(str(md),quote=True)
+    h=re.sub(r'(<meta name="description" content=")[^"]*',lambda x:x.group(1)+d,h,count=1)
+    h=re.sub(r'(<meta property="og:description" content=")[^"]*',lambda x:x.group(1)+d,h,count=1)
+    h=h.replace('"description": "%s — النص كامل على الصفحة، جاهز للنسخ والتعديل، وليس استشارة قانونية."'%title,'"description": "%s"'%str(md).replace('"',"'"))
+    h2s=[re.sub(r"<[^>]+>","",x).strip() for x in re.findall(r"<h2[^>]*>(.*?)</h2>",body,re.S)]
+    cover="يشمل النموذج: "+"، ".join(h2s)+"."
+    h=re.sub(r"(<summary>ما الذي يغطيه النموذج؟</summary><p>)[^<]*",lambda x:x.group(1)+cover,h)
+    h=re.sub(r'("name": "ما الذي يغطيه النموذج؟", "acceptedAnswer": \{"@type": "Answer", "text": ")[^"]*',lambda x:x.group(1)+cover,h)
+    if 'fill-tips' not in h: rejected.append((sl,"الاستبدال لم يتم")); os.remove(p); continue
+    css='<style id="fill-tips-css">.fill-tips{margin:22px 0;padding:14px 18px;border:1px dashed #b8a577;border-radius:10px;background:#fbf7ec;color:#12263A}.fill-tips *{color:#12263A}.fill-tips ul{margin:6px 0 0;padding-inline-start:20px}.dl-slot[hidden]{display:none}</style>'
+    h=h.replace("</head>",css+"</head>",1)
+    open(p,"w",encoding="utf-8").write(h)
+    done.append(dict(slug=sl,title=str(title),sub=str(sub),cat=str(cat),desc=str(md),clauses=k))
+json.dump(done,open("/tmp/forms_%s.json"%TAG,"w",encoding="utf-8"),ensure_ascii=False,indent=1)
+print("نُشر",len(done),"مرفوض",len(rejected)); [print(" ✗",x) for x in rejected]
