@@ -516,3 +516,5 @@ footer .disc{margin:2px 0 0;font-size:12.5px;color:#8b929a}
 .ccbar a{color:#f0d9a8;text-decoration:underline}
 .ccbar button{background:#B08D57;color:#0a234c;border:0;border-radius:999px;padding:10px 22px;font-weight:700;font-size:14px;cursor:pointer;min-height:44px}
 @media (max-width:640px){.ccbar{font-size:13px;padding:10px 12px;gap:8px}}
+/* mob: الجداول العريضة تتظبط على الشاشة بدل ما تعمل تمرير أفقي */
+@media (max-width:640px){.ft-scroll table.ft-table.ft-wide{min-width:0;width:100%}.ft-scroll table.ft-table.ft-wide th,.ft-scroll table.ft-table.ft-wide td{min-width:0;word-break:break-word;overflow-wrap:anywhere}}
