@@ -122,8 +122,8 @@ def check_page(slug, meta, all_titles, live=False):
         for mk in WORD_MARKERS + ["Word"]:
             if mk in d:
                 dec_hits.append(mk)
-        if not meta.get("is_agency") and not meta.get("allow_agency_word"):
-            for mk in AGENCY_MARKERS + ["وكالة", "الوكالة"]:
+        if not meta.get("is_agency") and not meta.get("allow_agency_markers"):
+            for mk in AGENCY_MARKERS:
                 if mk in d:
                     dec_hits.append(mk)
     if dec_hits:

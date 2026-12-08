@@ -167,8 +167,7 @@
  "joint-venture": {
   "title": "عقد مشروع مشترك",
   "min_end_marks": 12,
-  "is_agency": false,
-  "allow_agency_word": true
+  "is_agency": false
  },
  "office-lease": {
   "title": "عقد إيجار مكتب",
@@ -330,7 +329,6 @@
   "title": "عقد إدارة حملات رقمية",
   "min_end_marks": 12,
   "is_agency": false,
-  "allow_agency_word": true,
   "allow_agency_markers": true
  },
  "software-license": {
