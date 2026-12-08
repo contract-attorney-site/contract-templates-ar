@@ -321,6 +321,9 @@ header .logo i{color:#D8B877!important;border-color:#B08D57!important}
 /* ثيم الهيرو للصفحات اللي بتحمّل product-blog.css (مش style.css) — أمر المالك ٨ ديسمبر.
    كان الهيرو شفاف على خلفية #f7f5f0 فأزرار «شارك/اطبع/رجوع» الذهبية كانت ١.١٧:١ (المطلوب ٤.٥:١).
    محصور هنا مش في mobile-fixes-v2.css عشان صفحات style.css (٦٨٠ صفحة) متتأثرش. */
-.hero{background:linear-gradient(135deg,#12263A,#16396f);color:#fff}
-.hero h1{color:#fff}
-.hero p{color:#dfe6f3}
+/* الهيرو الكحلي محصور في بلوك العنوان (الابن الأول) — مش على .hero كلها،
+   عشان فهرس «بنود العقد» (<section> جوه نفس الجريد) يفضل على الخلفية الكريمية زي الأصل.
+   أمر المالك ٨ ديسمبر: أي نص جوه الهيرو مقروء، وأي نص برّه يفضل كريمي. */
+.hero>*:first-child{background:linear-gradient(135deg,#12263A,#16396f);color:#fff;padding:26px 24px;border-radius:14px}
+.hero>*:first-child h1{color:#fff}
+.hero>*:first-child p{color:#dfe6f3}
