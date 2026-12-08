@@ -231,10 +231,24 @@ def check_page(slug, meta, all_titles, live=False, ai_opts=None):
         if ai_result["verdict"] != "PASS":
             fails = fails + ["مراجع AI: %s" % f for f in (ai_result.get("fail") or ["FAIL من غير سبب"])]
 
+    # حاجز ملفات التحميل (المراجع المستقل): الملف موجود، و?v= = أول ٨ حروف من sha256 الملف،
+    # ونص الـWord مطابق لنص الصفحة كلمة بكلمة، وتغطية الـPDF ≥ 0.97، ومفيش طريق تحميل بيتخطى البوابة.
+    try:
+        import word_link_gate, dl_links
+        fails = fails + word_link_gate.check_page(slug, ROOT)
+        _pp = os.path.join(ROOT, slug + ".html")
+        if os.path.exists(_pp):
+            fails = fails + dl_links.bypass_downloads(open(_pp, encoding="utf-8", errors="ignore").read(), slug)
+    except Exception as _dl_err:
+        fails = fails + ["حاجز ملفات التحميل اتوقف: %s" % _dl_err]
+
     # حاجز يمنع النشر: بند من غير عنوان مرقّم، «انتهى البند»، عقد آخر في الجسم، بنود معيارية ناقصة.
     # إرشادي (يتسجل ومش بيمنع): التباين، رابط المشاركة، مخطط الأسئلة، «> شاردة»، مطابقة h1.
     BLOCK = ("بند من غير عنوان مرقّم", "لسه فيه «انتهى البند»", "بنود معيارية ناقصة",
-             "مفيش #contract-fulltext", "الصفحة غير موجودة", "تعذر الجلب", "مفيش h1")
+             "مفيش #contract-fulltext", "الصفحة غير موجودة", "تعذر الجلب", "مفيش h1",
+             # حاجز ملفات التحميل
+             "ملف التحميل مش موجود", "هاش اللينك غلط", "الـWord", "أول سطر في الـWord", "الـPDF",
+             "طريق تحميل بيتخطى البوابة", "لينك تحميل لعقد تاني", "حاجز ملفات التحميل اتوقف")
     block = [f for f in fails if f.startswith(BLOCK)]
     warn = [f for f in fails if f not in block]
     out = {"slug": slug, "verdict": "FAIL" if block else "PASS", "h1": h1,
