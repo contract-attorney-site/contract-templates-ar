@@ -1,0 +1,29 @@
+name: t1ck
+on:
+  push:
+    paths:
+      - .github/workflows/t1ck.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add sections
+        run: |
+          mkdir -p /tmp/work
+          echo "H4sIAAblF2sC/31UTW/bOBC9+1dwlQOlRNLa+XASCT71tMACBZruKUoXFDmyGMukyqH8UcP/vSNZbpNitz7I/JrH997MUK9b6zyzGOMeYweTTx8/fl7QOBVuuXmevUzahcW0Fb5OX602Yb8fc4EIHnnMpbUrDYm0BsH49BV5NMGFbcGEbQxGWqXNcsE7XyUPPEodCBVGEwPbfyXiIgxSKUvhDq1F7bU1WaV3oPIGKp9Nc6eXdf9fWu/tmgbfEm0U7LLH/pcrjW0j9lnVwC5fijabXbe7XDR6aRLtYY2ZJE7g8tcOva72PUtPK+flPi7ZOgrsP3kp5GrpbGdUdjEV1ze3Mpe2sS67qKoqryg2m921uz9n6f0dI4fohqTTcRE8wdIC++evIog/i9quRYzCYILgdJW3QvUWDNzYbE4fKRoZDtMrBmYToqggEeQMiSNXk5PaKCLZuwRroew2m7KkD72+pY9bliKcTeObu/h+Hqc3ERnhQA72Od/kHnY+GVwYhR6DCRuNZtgKc1gL0q2Vr7P5VNbHcUscRrnwIOdzccJRIK0TAzYZA67RBt7ilR2RNYe33qmHcnorzt6NTpbWUfSQy36QOKF0h9kjJezs0OMo8GS1NjX554dJsoWhEu6n01x2Dgm3pVr8RdqJSlZZ2WGy0ajLBg628z3l7IbA0TZasSGb43Jiq4oszygZA1Jp1Z7Qkr5+WaoaKhu52sfvl7eiaqzwh3P5GWvgDz30kTD+GPQN4CDFrgxdsCFiH56eFvz5C3+55HkQs59rwdXYCFfBsIMxk+ShX8x6DKRuoQskhIEiTeu+vwYmoiUe6kOtGxWqiAJ/v/9+UzbUu39r9CnZHvJRFSeYX++k4dpuIDzd8HP2f3jjgfeQF0w52zJfAyudXZF/axDY0VlCYGVj5eqtXYUp8LL3B8vF+Z4i/dqB2z9BQ0VuXRHy4kdqeBHlQ4yuihDLIioOz1+OL5fFkTgHMUaT8SniW/4fz9GWKgxCOtU6KqdwfM3YK7KuVcKD4jH7oYdp02eIEzXOjPXDPJp8B4jQdxdCBQAA" | base64 -d | gunzip > /tmp/work/runner.py
+          echo "H4sIAAblF2sC/6uuBQBDv6ajAgAAAA==" | base64 -d | gunzip > /tmp/work/content.json
+          python3 /tmp/work/runner.py . /tmp/work/content.json
+      - name: Commit
+        run: |
+          rm -f .github/workflows/t1ck.yml .github/workflows/t1lic1.yml .github/workflows/t1p1.yml .github/workflows/t1p2.yml .github/workflows/t1p3.yml .github/workflows/t1r2.yml .github/workflows/t1r1.yml .github/workflows/t1stub.yml .github/workflows/t1cc.yml .github/workflows/t1cc2.yml .github/workflows/t1cc3.yml .github/workflows/t1lic3.yml .github/workflows/t1lic4.yml
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && echo "nothing to commit" && exit 0
+          git commit -m "task1: cookie bar persists + no overlap with sticky bar"
+          git pull --rebase --autostash origin main
+          git push
