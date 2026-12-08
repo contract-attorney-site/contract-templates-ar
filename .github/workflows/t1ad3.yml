@@ -1,0 +1,32 @@
+name: t1ad3
+on:
+  push:
+    paths:
+      - .github/workflows/t1ad3.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add sections
+        run: |
+          mkdir -p /tmp/work
+          echo "H4sIAPfqF2sC/21Ry27DIBC8+ytoLtiq7TS3yolz6SfkGOVAYTGrEEBA4kRV/73YzlMqt9nZnR1m8eCsj8SGMlxCZkPNlUCfJ1Az3522i12RfW02LV2FeNFAULQzLipje8/cbF1z5gWpufjpFUaogmMcmol9w1GbmbgUGJxml+ZbW75/qtsTeKlt3ygUAswTE+EcqzsNWqMLGJ4aDmgqBdip2Hw8yr+r+ehzTTNpPZEEDdlSziLTtqtVPGhaUjQCzjegWYQQJ7RrMpIeSmLskEntWFQ1nDHEkMuiIdyaiOYIY5tqrQOTyxIMtwJN19JjlNUnLWoPTOTFTYy+hkYHU6ohzqOJOQ17dLSUxfJVfZhbzVUSWtPRzsuQsWSg/plTrUrrU9oc8rtAmU74/kCLydrVPu3pP1/ofbpnrqbO69YUB1cwbs3+ANRBAyg5AgAA" | base64 -d | gunzip > /tmp/work/runner.py
+          echo "H4sIAPfqF2sC/6uu5QIABrCh3QMAAAA=" | base64 -d | gunzip > /tmp/work/content.json
+          python3 /tmp/work/runner.py . /tmp/work/content.json
+      - name: Commit
+        run: |
+          rm -f .github/workflows/t1ad3.yml .github/workflows/t1lic1.yml .github/workflows/t1p1.yml .github/workflows/t1p2.yml .github/workflows/t1p3.yml .github/workflows/t1r2.yml .github/workflows/t1r1.yml .github/workflows/t1stub.yml .github/workflows/t1cc.yml .github/workflows/t1cc2.yml .github/workflows/t1cc3.yml .github/workflows/t1lic3.yml .github/workflows/t1lic4.yml
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && echo "nothing to commit" && exit 0
+          git commit -m "task1: keep the card info line on one line"
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash origin main && git push && break
+            git rebase --abort || true
+            sleep 12
+          done
