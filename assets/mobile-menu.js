@@ -62,7 +62,9 @@ document.querySelectorAll('main table').forEach(function(tb){
   for(var r=0;r<rows.length;r++){ var row=rows[r];
     if(row.parentNode&&row.parentNode.tagName==='THEAD') continue;
     for(var c=0;c<row.cells.length;c++){ var lab=head[c]||'';
-      if(lab&&row.cells[c].textContent.trim()!==lab) row.cells[c].setAttribute('data-label',lab);
+      var cell=row.cells[c];
+      if(!cell.textContent.replace(/\u00a0/g,'').trim()){ cell.setAttribute('data-empty','1'); continue; }
+      if(lab&&cell.textContent.trim()!==lab) cell.setAttribute('data-label',lab);
     }
   }
 });
