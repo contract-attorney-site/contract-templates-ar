@@ -1,0 +1,50 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>المفضلة | محامي عقود</title><meta name="description" content="النماذج التي حفظتها في المفضلة على هذا المتصفح: قائمة سريعة مع إمكانية الإزالة. لا حساب ولا تسجيل.">><link rel="canonical" href="https://arabiccontracts.com/favorites/">><link rel="icon" href="/icon-192.png" type="image/png"><link rel="stylesheet" href="/style.css?v=20261207b"><link rel="stylesheet" href="../assets/mobile-fixes-v2.css?v=8173ba10"><script defer src="../assets/mobile-menu.js?v=b29f2811"></script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7169278292124775" crossorigin="anonymous"></script><style id="wa-float-fix">.wafloat{position:fixed;bottom:22px;left:22px;width:56px;height:56px;border-radius:50%;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(0,0,0,.28);z-index:9998;text-decoration:none;transition:transform .18s ease,background .18s ease}@media(min-width:768px){.wafloat{width:60px;height:60px;bottom:26px;left:26px}}.wafloat:hover,.wafloat:focus{background:#1EBE5D;transform:scale(1.06)}.wafloat svg{width:30px;height:30px;fill:#fff}body{padding-bottom:96px}</style><meta property="og:image" content="https://arabiccontracts.com/og/cookies.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://arabiccontracts.com/og/cookies.jpg">
+</head><body><main class="wrap">
+<h1>المفضلة</h1>
+<p style="max-width:60ch">النماذج اللي حفظتها على المتصفح ده. التخزين محلي على جهازك، مفيش حساب ومفيش سيرفر.</p>
+<div id="fav-list" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin:18px 0"></div>
+<div id="fav-empty" hidden style="margin:26px auto;max-width:46rem;text-align:center;background:#f7f4ec;border:1px solid #d9cfae;border-radius:14px;padding:26px 18px">
+  <p style="font-size:18px;font-weight:700;margin:0 0 8px">مفيش نماذج في المفضلة لسه</p>
+  <p style="margin:0 0 16px;color:#3d4a5c">اضغط زر «المفضلة» على أي كارت في المتجر أو على صفحة أي نموذج، وهتلاقيه هنا.</p>
+  <a class="ac-btn ac-btn--primary" href="/catalog.html">تصفح النماذج</a>
+</div>
+<script>
+(function(){
+  var list=document.getElementById('fav-list'), empty=document.getElementById('fav-empty'), cards=null;
+  function render(){
+    var favs=(window.ACFav?ACFav.list():[]);
+    if(!cards){ empty.hidden = favs.length>0; return; }
+    list.innerHTML='';
+    if(!favs.length){ empty.hidden=false; return; }
+    empty.hidden=true;
+    favs.forEach(function(slug){
+      var c=cards.filter(function(x){return x.s===slug})[0]||{s:slug,t:slug,d:'',c:''};
+      var el=document.createElement('article');
+      el.className='card';
+      el.style.cssText='padding:14px;border:1px solid #e3e9f2;border-radius:14px;background:#fff;display:flex;flex-direction:column;gap:8px';
+      el.innerHTML='<h2 style="font-size:17px;margin:0"><a href="/'+c.s+'.html" style="text-decoration:none">'+c.t+'</a></h2>'+
+        '<p style="margin:0;color:#3d4a5c;font-size:14px;line-height:1.7">'+(c.d||'')+'</p>'+
+        '<div style="display:flex;gap:8px;margin-top:auto;flex-wrap:wrap">'+
+        '<a class="ac-btn ac-btn--secondary ac-btn--sm" href="/'+c.s+'.html" style="flex:1 1 0">استكشف التفاصيل</a>'+
+        '<button type="button" class="ac-btn ac-btn--sm ac-btn--ghost" data-remove="'+c.s+'" style="flex:1 1 0">شيل من المفضلة</button></div>';
+      list.appendChild(el);
+    });
+  }
+  document.addEventListener('ac:favs',render);
+  document.addEventListener('click',function(e){
+    var b=e.target.closest('[data-remove]');
+    if(b){ e.preventDefault(); ACFav.remove(b.getAttribute('data-remove')); render(); }
+  });
+  fetch('/assets/cards.json').then(function(r){return r.json()}).then(function(j){cards=j;render()}).catch(function(){empty.hidden=false});
+  render();
+})();
+</script>
+</main>
+<footer style="padding:18px 16px 8px">
+<p class="legal-note" style="max-width:46rem;margin:0 auto 12px;padding:0 16px;font-size:13.5px;line-height:1.85;color:#d7e0ee;text-align:center">هذا الموقع يقدّم نماذج ووثائق جاهزة للاستخدام ومحتوى تثقيفي عام، وليس استشارة قانونية أو رأيًا قانونيًا في واقعة معينة.</p></footer>
+<p class="langsw-wrap"></p><a class="wafloat" href="https://wa.me/201094475294" aria-label="تواصل واتساب" title="تواصل واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.5 12.4c-.3-.2-1.7-.9-2-1s-.5-.1-.7.2-.8 1-.9 1.2-.3.2-.6.1a7.9 7.9 0 0 1-2.3-1.4 8.6 8.6 0 0 1-1.6-2c-.2-.3 0-.5.1-.6l.5-.6.3-.5v-.5l-.9-2.1c-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4a3.1 3.1 0 0 0-1 2.3 5.4 5.4 0 0 0 1.1 2.9 12 12 0 0 0 4.6 4.1 15 15 0 0 0 1.5.6 3.7 3.7 0 0 0 1.7.1 2.8 2.8 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3z"/></svg></a><script src="/assets/cookie-consent.js?v=cc2" defer></script>
+<script defer src="/assets/dl-track.js?v=dl1"></script>
+<script defer src="/assets/ac-ui.js?v=1"></script>
+</body></html>
