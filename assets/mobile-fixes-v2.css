@@ -461,6 +461,8 @@ footer a[href^="mailto:"],footer a[href*="email-protection"],footer span.__cf_em
    الشريط فيه زر واتساب خاص به، فالعائم يتشال على الشاشات الصغيرة في صفحات النماذج. */
 @media (max-width:820px){
   body:has(.dlsticky) .wafloat{display:none!important}
+  /* مهمة ١ (تكملة): شريط الكوكيز كان بيغطي الزر العائم عند ٣٩٠ — يتخفى طول ما الشريط ظاهر ويرجع بعد الموافقة */
+  body:has(.ccbar) .wafloat{display:none!important}
 }
 @supports not selector(:has(*)){
   @media (max-width:820px){
