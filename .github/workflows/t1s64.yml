@@ -1,0 +1,28 @@
+name: t1s64
+on:
+  push:
+    paths:
+      - .github/workflows/t1s64.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add sections
+        run: |
+          mkdir -p /tmp/work
+          echo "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" | base64 -d | gunzip > /tmp/work/runner.py
+          echo "H4sIAALHF2sC/6uu5QIABrCh3QMAAAA=" | base64 -d | gunzip > /tmp/work/content.json
+          python3 /tmp/work/runner.py . /tmp/work/content.json
+      - name: Commit
+        run: |
+          rm -f .github/workflows/t1s64.yml
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && echo "nothing to commit" && exit 0
+          git commit -m "task1: clean duplicate line under the request CTA"
+          git push
