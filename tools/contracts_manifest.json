@@ -447,5 +447,30 @@
   "title": "خطاب إشعار بمطالبة سداد متأخر",
   "min_end_marks": 12,
   "is_agency": false
+ },
+ "shareholders-agreement": {
+  "title": "اتفاقية مساهمين",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "franchise-disclosure": {
+  "title": "وثيقة إفصاح قبل الامتياز",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "domestic-worker-recruitment": {
+  "title": "عقد توسط عمالة منزلية",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "murabaha": {
+  "title": "عقد مرابحة",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "solar-epc": {
+  "title": "عقد تنفيذ مشروع طاقة شمسية (EPC)",
+  "min_end_marks": 12,
+  "is_agency": false
  }
 }
