@@ -113,15 +113,17 @@ def main():
         return 1
 
     def block(slug):
-        items = "".join(
-            '<li><a href="%s.html" style="display:block;padding:12px 14px;background:#fff;border:1px solid #E4E0D6;'
-            'border-radius:10px;color:#12263A;text-decoration:none;font-weight:700;font-size:15px;line-height:1.5">%s</a></li>'
-            % (t, man[t]["title"]) for t in links[slug])
+        items = "".join('<li><a href="%s.html">%s</a></li>' % (t, man[t]["title"]) for t in links[slug])
         return (
-            '%s<section id="related-contracts" style="max-width:56rem;margin:30px auto 10px;padding:0 16px">'
-            '<h2 style="font-size:1.15rem;color:#12263A;margin:0 0 12px">عقود ذات صلة</h2>'
-            '<ul style="list-style:none;padding:0;margin:0;display:grid;gap:10px">%s</ul></section>%s'
-            % (START, items, END))
+            '%s<style id="related-css">'
+            '#related-contracts,#related-contracts *{color:#12263A!important}'
+            '#related-contracts{max-width:56rem;margin:30px auto 10px;padding:0 16px}'
+            '#related-contracts h2{font-size:1.15rem;margin:0 0 12px}'
+            '#related-contracts ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}'
+            '#related-contracts a{display:block;padding:12px 14px;background:#fff!important;border:1px solid #E4E0D6;'
+            'border-radius:10px;text-decoration:none;font-weight:700;font-size:15px;line-height:1.5}'
+            '</style><section id="related-contracts" aria-labelledby="related-h">'
+            '<h2 id="related-h">عقود ذات صلة</h2><ul>%s</ul></section>%s' % (START, items, END))
 
     changed = 0
     for slug in slugs:
