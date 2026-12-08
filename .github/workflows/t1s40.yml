@@ -1,0 +1,28 @@
+name: t1s40
+on:
+  push:
+    paths:
+      - .github/workflows/t1s40.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add sections
+        run: |
+          mkdir -p /tmp/work
+          echo "H4sIAP6xF2sC/4VV3YrbRhS+11McXJaRdm053lAorq1SSnuZhTR3WifMSmNrYnlGzIyyu4RctWnIY5TSpAmlbUih9E3kt+k5I9le709qkDVzNOf/O998BoPDAWQ6l2oxhtrNB1+QJOj1el/nObhC4GOEgFxUrgArMie1shA2v65fNu/Xr6F533zE54/mz/XL9SsYQvMLbv5p3jY/Q/M3vt40/zbvUL7+CTXeNn81vwMuPqDOb3jsXRQ4DRzOuMsK0HNwYlWV3Amo+ELYGB4K2uVQSrW0wA0GxJdCwdzolY+PzjEL+lwFpjt7Vups2QerQWmQ6plQJLVlvbAxZhbIVaWNA6n78NRq1Qdt+2AEalzaIHh4cvIIprSOuVk8S0czkHMohQo3oggSGIEorQAWs0DbOCtyaULSjILgm5MHj759QDbIelxqnoe6uqKfHt9q8rgzOXSraniuzXLoq/L56EmmMQPlYrLH+iBU27Ep8x1jEToNcjGHrgChjcYB4G+FMRgRW8FNVoSGTboGQlZya6c9K/RgpbGmneKAHBmeOdtL4sOvJnWZhPiOJkNcoWNfpvj7yBvXtUPz6cxvMJ1V65N+c20AYTPvg7vAOivSmkuV87KkKLj/OO2F6ePe7CjqpY+T2eHGEydHq3hhdF2Fo6jzuLNNP9flVZ+huVN7hBoMWH8nm5DJI7LEmA8iimLrjKzCaM8Qhk2hAFcIdv/vt0r7qFOd3pv5ZAhGlPBsP46uDDGvsL15GHY5R60TI1xtvFo6vj+jFmlFIFtKPJ5jCs9f9PEJyAGhuA8ZuengE0scBRt2mcs2KIRaxV0RiwtpnQ1J60ppOsspiWdon62ktYgT9iVQY6WqhT9r8ZvUscdk6/gGomIjELXRxjeTeYsWzwMDx+1y1GMUrf2Ee16SlUsouN1Sx/VYEHmEIldXpQgvIl/tCzKcpaxDJZv5ccnihXDhVhi107KD/CZWGiuURjCB+58ITqvyEg7yjYGWYBgcbPWvBepJBRXD3RTdVpRkUhwnd7DjZIjfJlVyYCfDKmH7UGJe8Tby/H+1O7i1VcTRJU18TYZd5MmpumbmAEIseG0Fm/Wp9Igc4lmL2xuIZyx+qqXCQpQy2Q7zAXIG+eHoBuVUybCgYWjZAFctEZRRNx7FHeSUnNrDrhYfmzfrH/H28NX8ARP70CVFXLRteHGly8fE3Om4wGnnxoXRDI66zh2hfCset6xFCNopU3dtbIioMLfhikuVsB1foKclYurePgXcwBVeOVxlhTbXkX41vuV+XMsunv2hZOe3cX18bpAZQnvcRkacsnWemg1hma7YSDuVkcqF/irK61Vlw+eM5zlO0NhDnQwgyzJ/36LM4tWI87QRd/nRh3b1gmKytRFPuM2knH7HsYh9dJfjDTUdYXP/A9YmdK9VCAAA" | base64 -d | gunzip > /tmp/work/add_sections.py
+          echo "H4sIAP6xF2sC/7VYWW4bRxD91ykG/DZ1gNyGocb2IFwSLjYCIx9cxQzykyMYijzUmBQ9oBaPTtJ9m7xX3T2bOCEjJRBEkJzu6ldVr15V89NZ4924NbgIWr1mqz0KPgSjX5vtfm/o90bNt/1B9/z9qNtp/OB9OvMa46GPdw0V6ble6oVeqW9q46mdvvTUWocq1is91X+q1MPDpYdPcx16XK6u9EIlnp5i3RxP1Z2KVKJn6sY8fpTXtacn2KCX8vhR/QETxrDa6on6bh8vYHZS2nduzt+rDazL2whGIhV7BquxR2v8uIC9R26TFeZLlag98C74cQuPVmpn9i7k+QTIb84bbxCEbjActX7yhy4S6hYorjx1DY+rO4AFZ8U455b21irlU57C+KgnAE0yvFWswHkrYUj0JUMxEWMPsDHx9Kx0DJbuEf0l7QGn88ki49uYJzAZArPOQ8kMX7AAfzf5sTBPHwidOUA+CfSRLlrTjM/Zb2/OGu9bPwYj/HdIpQv/rd8eNXv9UdD2a7ikrgVpxFjkXGK0mJ65ZIxAZx58XxJ2igUgS0i/PXUPExEYElo2mRTSG+xFWmfY9JxKC0NTRyW3qUQlfHnvqGbPZFoiD8/XemrTeE1SA8HTaQQpumsRIWtJiRNyiMDAMQxJdoYn+fqKbEluaG8DftyU0ixpwcYVywHnYkFkbJLyiGuCrbG6O86U3HNX4SYiNVS+x/OERmOp7xCGDYVoAoB+xxIcv6ZDX00B6kvHm/54GPTeNVudTv9jq9f2mwP/l7E/HNXRRmq4RBkbyLkJHwP1ncUSuqVrLEZE6iiRqwtMCkHg5dTWidlVVhqkh2ZzMNZiUX2sCTy5xpvE5N3VHeCdSBrngSRhaiqxGHkLVEBWOFIIfiQk2ovLU3yaFgjHfMRHGYGFO8e2siXJ+gbIQknJYSmR2MXSDIx0m4yw1neUEusNH23l1alKcNFso0+9nBNg3D2AmLKTxjE16sVqCIHtsES4VBuwZlvEOBV5ELMSQf4wW2kl3QYzopSRlGp3YroLCCm/RF5WCBP4TINKrGPkSGNUfa7gjExKa8WlwiTK6M1pUpDHMPOM6ZzzwCzjEhRYXdbVfmzU3ZXBhErFyJhE9xCaTqfLAeTnDsaSl2echbJn9RMV9fPJdkrhbE1LmKk7J/lbrI2q0wUZvnJ53mFjWhwj/n2mc5AWjDGwK2c7O7V8IsaB7cEivwUbF1AFOMNlX3R4PMFXkIDkGagUOTqkHLnA5U3HMgAxZKNY5xkdD0TQ251W0H1lQoWvPMnOfqaIMV86xh0qYjP2yYwk/I3dV39RrSpd/1g5Vyy9NPNlF2RQPCTsx6DnFR5LW3/gcLYyRXaFM5Pjic+atZuEmN60kM9KM7FSUpllOKwmvA8YeK5L0E0xus61PCPEwO/5H1ud11DCtRxPUIZO1S0h3JVDFC8WRfzidLGOKJmd/1vkc+wWSTampGbocJA/V4BVS56TC1suh7pE2EQ80k9hMzxV3aX9yh1CeD1xl7fMjKWWXOg469m7HF++YfBY8fAiHzfs/RXsmaLU9CFHkQ/9gIrRHwxwgQj6r+oDaDy8HmxlYhZtkijdM1cOcx0bSjuc53MT1H+kR+HUlxPEmbCD38IIRSrRmh8DmA28hdHnGte2VCo149AD/tOi/Od6c5w3hRG44HC5DxzsUBnZHFvZo5mxCgP+i4GvHCPLv1QUYm45LZeoOh5c5QPrnVTHZ7NLxtsH96gwC1V/kFjm1+0ilBcTo3gbOHB9zE48dJU3s+Rz6qyFOEv+FlC4FVDc10YMT5EQew2yopBg68pMNhml3M69zIiLo/fDA6MHGYK/vwG05F/rvBIAAA==" | base64 -d | gunzip > /tmp/work/content.json
+          python3 /tmp/work/add_sections.py . /tmp/work/content.json
+      - name: Commit
+        run: |
+          rm -f .github/workflows/t1s40.yml
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && echo "nothing to commit" && exit 0
+          git commit -m "batch 58 part 2: depth sections on 9 pages"
+          git push
