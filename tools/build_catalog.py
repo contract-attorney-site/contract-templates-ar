@@ -97,6 +97,16 @@ def card(c):
             % (c['slug'], c['cat'], c['name'], s_attr, thumb, c['name'], c['desc'], c['docx'], c['name_file'], c['slug']))
 
 
+
+OVER_CSS = """<style id="catalog-fix-css">
+.card .thumb,.thumb{height:auto!important;max-height:none!important;background:transparent!important;align-items:stretch!important}
+.card .thumb.tile,.thumb.tile{background:linear-gradient(160deg,#0a234c,#16233c)!important;min-height:150px}
+.cpager{display:flex!important;flex-wrap:wrap!important;gap:6px!important;align-items:center!important;justify-content:center!important;margin:16px auto!important;font-size:.95rem;line-height:1.7;padding:0 12px}
+.cpager a,.cpager b{display:inline-block;min-width:2.2em;padding:4px 8px;border:1px solid #DEDAD0;border-radius:8px;text-decoration:none;text-align:center}
+.cpager b.cur{background:#0a234c;color:#fff;border-color:#0a234c}
+@media(max-width:560px){.cpager{font-size:.78rem!important;gap:4px!important;margin:12px auto 84px!important}.cpager a,.cpager b{min-width:1.7em;padding:3px 5px}}
+</style>"""
+
 TILE_CSS = """<style id="cat-tile-css">.thumb.tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;overflow:hidden;padding:12px;text-align:center;text-decoration:none;background:linear-gradient(160deg,#0a234c,#16233c)}.thumb.tile .tcat{font-size:11px;font-weight:700;color:#d8b877;letter-spacing:.3px;line-height:1.2}.thumb.tile b{font-size:13.5px;line-height:1.45;font-weight:800;color:#fff;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin:0}.thumb.tile .tword{font-size:10px;color:#b9c4d6;line-height:1.2}.card .thumb{height:190px!important;aspect-ratio:auto!important;overflow:hidden;display:flex}.card .thumb img{width:100%;height:100%;object-fit:cover;display:block}.card .thumb.tile{aspect-ratio:910/1286}
 .card .cd{min-height:3.1em}#grid:not(.lists){display:grid!important;gap:18px!important;align-items:stretch;grid-template-columns:repeat(3,minmax(0,1fr))!important}@media(max-width:1000px){#grid:not(.lists){grid-template-columns:repeat(2,minmax(0,1fr))!important}}@media(max-width:700px){#grid:not(.lists){grid-template-columns:minmax(0,1fr)!important}}</style>"""
 
@@ -216,6 +226,13 @@ def build_page(tmpl, path, cards, page_no, total, limit=None, all_cards=None):
         rels += '<link rel="next" href="https://arabiccontracts.com/catalog-%d.html">' % (page_no + 1)
     if rels:
         t = t.replace('</head>', rels + '</head>', 1)
+    # كروت بيضاء: القاعدة القديمة كانت بتغلب التدرّج
+    t = t.replace('.card .thumb,.thumb{height:260px!important;max-height:260px!important;background:#fff!important;',
+                  '.card .thumb,.thumb{height:auto!important;max-height:none!important;background:transparent!important;')
+    if 'id="cat-tile-css"' not in t:
+        t = t.replace('</head>', TILE_CSS + '</head>', 1)
+    t = re.sub(r'<style id="catalog-fix-css">[\s\S]*?</style>', '', t)
+    t = t.replace('</head>', OVER_CSS + '</head>', 1)
     open(path, 'w', encoding='utf-8').write(t)
     return counts
 
@@ -239,6 +256,12 @@ def main():
     h = re.sub(r'<link rel="canonical" href="[^"]*">',
                '<link rel="canonical" href="https://arabiccontracts.com/">', h, count=1)
     h = re.sub(r'<nav class="cpager"[\s\S]*?</nav>', '', h)
+    t_home = 'عقود ونماذج قانونية جاهزة للتحميل مجانًا | محامي عقود'
+    h = re.sub(r'<title>[\s\S]*?</title>', lambda m: '<title>%s</title>' % t_home, h, count=1)
+    h = re.sub(r'<meta[^>]*property="og:title"[^>]*content="[^"]*"[^>]*>', lambda m: '<meta property="og:title" content="%s">' % t_home, h, count=1)
+    h = re.sub(r'<meta[^>]*property="og:image:alt"[^>]*content="[^"]*"[^>]*>', lambda m: '<meta property="og:image:alt" content="%s">' % t_home, h, count=1)
+    h = re.sub(r'<meta name="description" content="[^"]*">',
+               lambda m: '<meta name="description" content="أحدث عقود ونماذج قانونية جاهزة للتعديل والتحميل بصيغة Word، مرتبة بالتصنيف، مع كتالوج كامل لكل النماذج.">', h, count=1)
     open(ip, 'w', encoding='utf-8').write(h)
     print('cards', len(cards), counts)
     print('catalog pages', total)
