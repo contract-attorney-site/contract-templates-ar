@@ -65,7 +65,7 @@ ABOUT = """
 <h2>Why it is free</h2>
 <p>The first aim is that the right template reaches the person who needs it before they sign, not that a download is sold. Every template is free, with no account and no payment step anywhere on the site.</p>
 <h2>Contact</h2>
-<p>For questions about a template, or about custom drafting, write to us on WhatsApp from the <a href="/en/contact/">contact page</a>.</p>
+<p>For questions about a template, write to us on WhatsApp from the <a href="/en/contact/">contact page</a>.</p>
 <p class="license">All templates are for personal use only. Selling them, copying them or republishing them in any form is not allowed.</p>
 """
 
@@ -74,9 +74,6 @@ CONTACT = """
 <h1>Contact</h1>
 <h2>Support and enquiries</h2>
 <p>For any question about a template, or if a page does not look right: <a href="https://wa.me/201094475294" rel="noopener">message us on WhatsApp</a>.</p>
-<h2>Custom drafting</h2>
-<p>For a contract written from scratch on your own facts, the templates are free and custom drafting is a separate paid service. Message us on WhatsApp with the type of contract, the parties and the main terms, and you receive the draft to review before anything is paid.</p>
-<p><a class="btn" href="https://wa.me/201094475294?text=Hello%2C%20I%20would%20like%20a%20custom%20contract." rel="noopener">Request custom drafting</a></p>
 <h2>About the store</h2>
 <p>The store publishes ready-to-use contract templates with the full text of each one on its page. Read more <a href="/en/about/">about the store</a>.</p>
 <h2>Follow</h2>
@@ -93,7 +90,7 @@ def main():
             continue
         B.write(p, frame(slug, title, ar_path, desc, inner))
     B.write(os.path.join(EN, 'about', 'index.html'), frame('about', 'About', '/about/', 'Who writes the templates, how they are reviewed, and why the store is free.', ABOUT))
-    B.write(os.path.join(EN, 'contact', 'index.html'), frame('contact', 'Contact', '/contact/', 'How to reach the store on WhatsApp for questions about a template or about custom drafting.', CONTACT))
+    B.write(os.path.join(EN, 'contact', 'index.html'), frame('contact', 'Contact', '/contact/', 'How to reach the store on WhatsApp for questions about a template.', CONTACT))
 
 
 if __name__ == '__main__':

@@ -93,7 +93,6 @@ def header(ar_href):
             '<a href="/en/catalog.html">Templates</a>'
             '<a href="/en/all-templates.html">A&ndash;Z list</a>'
             '<a href="/en/#how">How it works</a>'
-            '<a href="/en/#custom">Custom drafting</a>'
             '<a href="/en/about/">About</a>'
             '<a class="langsw" href="' + ar_href + '" hreflang="ar" lang="ar">العربية</a>'
             '</nav></div></header>')
@@ -378,15 +377,6 @@ def home_page(items):
              '<div class="stat2"><b>1000</b><span>templates in the Arabic catalogue</span></div>'
              '<div class="stat2"><b>Full text</b><span>on every template page</span></div>'
              '<div class="stat2"><b>+20</b><span>years of contract practice</span></div></div>' % n)
-    b.append('<section class="cust2" id="custom"><p class="kick">Separate service</p><h2>A contract written for your own case</h2>'
-             '<p class="cmp">The ready templates are general and you edit them yourself. <b>Custom drafting</b> is a new contract written for your facts from the ground up: you receive it and review it first.</p>'
-             '<p class="cmp">The templates are free. Custom drafting is a separate paid service.</p>'
-             '<div class="cgrid"><div class="cc"><h3>Custom contract drafting</h3><div class="pr">On request <small>one contract</small></div>'
-             '<ul><li>We draft the contract from scratch on your facts.</li><li>You receive it and review it before you use it.</li><li>Nothing is delivered without your review and acceptance.</li></ul>'
-             '<a class="cb2" href="https://wa.me/201094475294?text=Hello%2C%20I%20would%20like%20a%20custom%20contract." rel="noopener">Request your contract</a></div>'
-             '<div class="cc"><h3>Review of a contract you have</h3><div class="pr">On request <small>one contract</small></div>'
-             '<ul><li>Send the contract you already have.</li><li>A lawyer examines it and sends you the weak points.</li><li>You pay after you receive the notes and accept them.</li></ul>'
-             '<a class="cb2" href="https://wa.me/201094475294?text=Hello%2C%20I%20would%20like%20a%20contract%20review." rel="noopener">Request a review</a></div></div></section>')
     b.append('<main id="main" class="wrap"><h2 id="catalog">Contract templates available in English</h2>'
              '<nav class="popular" aria-label="Most requested"><h2>Most requested</h2><ul>%s</ul></nav>' % pop_html)
     if planned_html:
