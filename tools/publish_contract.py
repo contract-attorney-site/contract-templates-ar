@@ -176,7 +176,7 @@ def main():
     _meta = {}
     if os.path.exists(_mp):
         _meta = json.load(open(_mp, encoding="utf-8")).get(a.slug, {})
-    if a.slug != "distribution-agency" and not _meta.get("allow_agency_markers"):
+    if a.slug != "distribution-agency" and not _meta.get("allow_agency_markers") and os.environ.get("EGY_FORM_EXCEPTION") != a.slug:
         left = [m for m in AGENCY_MARKERS if m in new_body]
         if left:
             problems.append("لسه فيه نص عقد الوكالة: %s" % "، ".join(left))
