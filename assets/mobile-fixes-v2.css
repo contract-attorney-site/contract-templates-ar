@@ -468,9 +468,9 @@ footer a[href^="mailto:"],footer a[href*="email-protection"],footer span.__cf_em
 body:has(.ccbar) .wafloat{display:none!important}
 
 /* فقرة «مجانًا — بدون حساب ولا بريد»: ستايل إنلاين color:#b9c8de (فاتح) في ٧٥٧ صفحة،
-   وبرّه بلوك الهيرو الكحلي بتبقى فاتح على كريمي = ١.٥٦:١. غامق هنا، وفاتح جوّه بلوك العنوان بس. */
+   وبرّه بلوك الهيرو الكحلي بتبقى فاتح على كريمي = ١.٥٦:١. غامق هنا. الحالة الفاتحة جوّه بلوك العنوان
+   محصورة في product-blog.css (صفحات الهيرو الكحلي بس) — مش هنا، عشان صفحات style.css هيروها فاتح. */
 .b7-free{color:#3d4a5c!important}
-.hero>*:first-child .b7-free{color:#dfe6f3!important}
 @supports not selector(:has(*)){
   @media (max-width:820px){
     .wafloat{bottom:calc(124px + env(safe-area-inset-bottom))!important}
