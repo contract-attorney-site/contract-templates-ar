@@ -4,7 +4,7 @@
 import re, sys, os, json, subprocess, html, openpyxl
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC, XLSX, TAG = sys.argv[1], sys.argv[2], sys.argv[3]   # مجلد الصيغ، xlsx، وسم (batch1)
-CAT="صيغ ونماذج قانونية مصرية"; RENAME={"commercial-lease":"egy-commercial-lease-form","vacant-land-lease":"egy-vacant-land-lease-form"}
+CAT=os.environ.get("SECTION_NAME","صيغ ونماذج قانونية مصرية"); PFX=os.environ.get("SECTION_PREFIX","egy-"); JP=os.environ.get("SECTION_JSON","/tmp/forms_"); RENAME={"commercial-lease":"egy-commercial-lease-form","vacant-land-lease":"egy-vacant-land-lease-form"}
 MAN=os.path.join(ROOT,"tools","contracts_manifest.json"); keep=open(MAN,encoding="utf-8").read()
 _all=list(openpyxl.load_workbook(XLSX).active.iter_rows(values_only=True)); H=_all[0]; rows=[]
 for _r in _all[1:]:
@@ -14,10 +14,10 @@ done=[]; rejected=[]; COLL=[]; AG=[]
 BAD=re.compile(r"السعود|الإمارات|الكويت|قطر|الأردن|لبنان|عُمان|البحرين|العراق|ليبيا|تونس|الجزائر|المغرب|سوريا|Word|وورد")
 for r in rows:
     n,title,cat,sub,seo,mt,md,kw,fn,wc=r[:10]; fn=str(fn); old=fn[:-5]; sl=RENAME.get(old,old)
-    PUB=set(d["slug"] for f in __import__("glob").glob("/tmp/forms_batch*.json") for d in json.load(open(f,encoding="utf-8")))
+    PUB=set(d["slug"] for f in __import__("glob").glob(JP+"batch*.json") for d in json.load(open(f,encoding="utf-8")))
     if sl in PUB: continue
     if os.path.exists(os.path.join(ROOT,sl+".html")):
-        sl=sl if sl.startswith("egy-") else "egy-"+sl+"-form"; COLL.append((old,sl))
+        sl=sl if sl.startswith(PFX) else PFX+sl+"-form"; COLL.append((old,sl))
         if sl in PUB or os.path.exists(os.path.join(ROOT,sl+".html")): continue
     s=open(os.path.join(SRC,fn),encoding="utf-8").read()
     m=re.search(r'<div class="paper">(.*?)</div>\s*<aside class="tips">(.*?)</aside>',s,re.S)
@@ -50,5 +50,5 @@ for r in rows:
     h=h.replace("</head>",css+"</head>",1)
     open(p,"w",encoding="utf-8").write(h)
     done.append(dict(slug=sl,title=str(title),sub=str(sub),cat=str(cat),desc=str(md),clauses=k))
-json.dump(done,open("/tmp/forms_%s.json"%TAG,"w",encoding="utf-8"),ensure_ascii=False,indent=1)
+json.dump(done,open(JP+"%s.json"%TAG,"w",encoding="utf-8"),ensure_ascii=False,indent=1)
 print("تعارض أسماء",COLL,"استثناء تشابه",AG); print("نُشر",len(done),"مرفوض",len(rejected)); [print(" ✗",x) for x in rejected]
