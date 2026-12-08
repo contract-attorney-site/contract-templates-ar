@@ -126,7 +126,8 @@ def main():
     _agency = ["موضوع الوكالة", "التزامات الوكيل", "تزامات الموكل", "الأتعاب والمصروفات والسداد", "تجاوز حدود الوكالة", "انتهاء الوكالة"]
     pat = r'<details>(?:(?!</details>).)*?(?:%s)(?:(?!</details>).)*?</details>' % "|".join(re.escape(x) for x in _agency + ["ما الذي يغطيه النموذج"])
     s = re.sub(pat, "", s, flags=re.S)
-    cover = "يتضمن النموذج %d بندًا: %s." % (len(heads), "، ".join(heads))
+    _ends = body.count("انتهى البند")
+    cover = "يتضمن النموذج %d بندًا في %d أقسام: %s." % (_ends, len(heads), "، ".join(heads))
     newd = '<details><summary>ما الذي يغطيه النموذج؟</summary><p>' + cover + '</p></details>'
     s2 = re.sub(r'(<h2[^>]*>أسئلة متكررة</h2>)', lambda m: m.group(1) + newd, s, count=1)
     if s2 == s:
