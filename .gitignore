@@ -1,3 +1,6 @@
 build/
 .gate/
 __pycache__/
+.env
+*.key
+secrets/
