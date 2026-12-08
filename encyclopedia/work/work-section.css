@@ -37,3 +37,6 @@
 .wk-callout.wk-info{border-inline-start:3px solid #B08D57}
 
 .wk-src-line{margin:14px 0 0;padding-top:12px;border-top:1px dashed rgba(15,32,54,.18);font-size:12.5px;line-height:1.9;color:#5a6472}
+
+/* فهرس الصفحة: عنوان صغير مش عنوان قسم — شيل خط الزخرفة العام h2:after اللي كان بيقع على أول بند */
+.wk-toc h2:after{display:none}
