@@ -134,3 +134,9 @@ html[lang="en"] .clauses{gap:6px 18px}
   html[lang="en"] header.top .bar .logo{flex:0 1 auto!important;min-width:0!important}
   html[lang="en"] header.top .bar .menu-btn{flex:0 0 auto!important}
 }
+
+@media (max-width:820px){
+  html[lang="en"] header.top .bar{flex-wrap:nowrap!important;overflow:visible!important}
+  html[lang="en"] header.top .bar .logo{margin:0!important;max-width:none!important}
+  html[lang="en"] header.top .bar .menu-btn{margin:0 0 0 auto!important}
+}
