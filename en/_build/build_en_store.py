@@ -270,7 +270,6 @@ def product_page(d):
     b.append('<p class="trust-line">Drafted to clear English drafting standards, and editable before use.</p>')
     b.append('<p class="assure">The full text of the contract is published on this page. Templates are for guidance and are not legal advice.</p>')
     b.append('</div><div class="doc-body">')
-    b.append('<div class="note"><p style="margin:6px 0 0">Templates are for guidance and are not legal advice. For a contract drafted on your own facts: <a href="/en/#custom">custom drafting</a>.</p></div>')
     b.append('<p class="copy-note">Full text on the page, ready to copy and edit with your own details.</p>')
     b.append('<section id="review-proof"><h2 style="margin:0 0 8px">Editorial review</h2><p style="margin:0">This agreement was reviewed for language and drafting before publication, its clauses were corrected, and the text published here is the approved version.</p></section>')
     b.append(blocks_html(d))
