@@ -427,5 +427,25 @@
   "title": "عقد إيجار وسيلة نقل",
   "min_end_marks": 12,
   "is_agency": false
+ },
+ "approved-supplier": {
+  "title": "نموذج اعتماد مورد",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "resignation-acceptance": {
+  "title": "خطاب قبول استقالة",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "breach-notice": {
+  "title": "خطاب إشعار بإخلال",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "overdue-payment-notice": {
+  "title": "خطاب إشعار بمطالبة سداد متأخر",
+  "min_end_marks": 12,
+  "is_agency": false
  }
 }
