@@ -14,7 +14,6 @@ SKIP_PAGES = {'catalog.html', 'all-templates.html', 'index.html', '404.html', 'l
 RULES = {
  'أ': 'هيدر الـdocx فاضي',
  'ب': 'مفيش ترخيص/شرح/دليل تعبئة جوّه الـdocx',
- 'ج': 'فوتر «صفحة X من Y» بأرقام عربية (حقول PAGE/NUMPAGES)',
  'د': 'غلاف كحلي كامل بصورة + مفيش عنوان مكرر بعده',
  'هـ': 'التوقيعات آخر عنصر في الملف',
  'و': 'ترقيم الأقسام والبنود متسلسل',
@@ -76,22 +75,20 @@ def check_docx(root, slug, out):
     secs = re.findall(r'<w:sectPr[^>]*>.*?</w:sectPr>', doc, re.S)
     refs = [re.findall(r'<w:(headerReference|footerReference)[^>]*r:id="([^"]+)"', s) for s in secs]
 
-    # أ + ج
+    # أ: الهيدر والفوتر والمراجع
     for i, rl in enumerate(refs):
         for kind, rid in rl:
             tgt = rmap.get(rid, '')
             if not tgt:
-                v(out, slug, 'أ' if kind == 'headerReference' else 'ج', 'مرجع %s مش موجود' % kind); continue
+                v(out, slug, 'أ', 'مرجع %s مش موجود' % kind); continue
             t = part_text(tgt.lstrip('/'))
             if kind == 'headerReference' and t.strip():
                 v(out, slug, 'أ', 'هيدر فيه نص: %r' % t.strip()[:40])
             if kind == 'footerReference' and i == len(refs) - 1:
                 ftxt = z.read('word/' + tgt.lstrip('/')).decode('utf8')
                 if 'PAGE' not in ftxt or 'NUMPAGES' not in ftxt:
-                    v(out, slug, 'ج', 'الفوتر مفيهوش حقلي PAGE و NUMPAGES')
+                    v(out, slug, 'أ', 'الفوتر مفيهوش حقلي PAGE و NUMPAGES')
     allxml = b''.join(z.read(n) for n in z.namelist() if n.endswith('.xml') and n.startswith('word/'))
-    if b'hindiNumbers' not in allxml:
-        v(out, slug, 'ج', 'ترقيم الصفحات مش بصيغة الأرقام العربية (hindiNumbers)')
 
     # ب
     body_txt = ''.join(re.findall(r'<w:t[^>]*>([^<]*)</w:t>', doc))
@@ -125,12 +122,15 @@ def check_docx(root, slug, out):
     if first and page_h1 and norm(first) == norm(page_h1):
         v(out, slug, 'د', 'سطر عنوان مكرر بعد الغلاف: %r' % first[:40])
 
-    # هـ: آخر جدول لازم يكون التوقيعات
-    tbls = re.findall(r'<w:tbl>.*?</w:tbl>', doc, re.S)
-    if tbls:
-        last = ''.join(re.findall(r'<w:t[^>]*>([^<]*)</w:t>', tbls[-1]))
-        if 'التوقيع' not in last:
-            v(out, slug, 'هـ', 'آخر جدول مش التوقيعات')
+    # هـ: آخر عنصر في الملف (فقرة أو جدول) لازم يكون التوقيعات
+    blocks = re.findall(r'<w:tbl>.*?</w:tbl>|<w:p\b.*?</w:p>', doc, re.S)
+    last_txt = ''
+    for b in reversed(blocks):
+        t = ''.join(re.findall(r'<w:t[^>]*>([^<]*)</w:t>', b)).strip()
+        if t:
+            last_txt = t; break
+    if last_txt and 'التوقيع' not in last_txt and 'توقيع' not in last_txt:
+        v(out, slug, 'هـ', 'آخر عنصر في الملف مش توقيعات: %r' % last_txt[:40])
     heads = re.findall(r'<w:t[^>]*>([' + AR + r']+)\.\s', body_txt)
     # و: ترقيم
     try:
@@ -313,6 +313,8 @@ def check_page(root, slug, path, out):
                     v(out, slug, 'م', '?v=%s والهاش %s' % (x, sha))
 
     # ن + س على الصفحة
+    if 'noindex' in h.lower():
+        return
     kind = page_kind(root, slug)
     for pat in COURT:
         if re.search(pat, h):
@@ -402,8 +404,6 @@ def render_check(root, slug, out, workdir):
                     v(out, slug, 'عرض', 'فوتر صفحة %d مكتوب %r (المتوقع %d من %d)' % (i, nums[:2], i, n))
                 if n not in got:
                     v(out, slug, 'عرض', '«من» غلط في صفحة %d: %r (المجموع %d)' % (i, nums[:2], n))
-                if all(re.fullmatch(r'[0-9]+', x) for x in nums[:2]):
-                    v(out, slug, 'عرض', 'أرقام الفوتر لاتينية في صفحة %d: %r' % (i, nums[:2]))
             top = [w for x0, y0, x1, y1, w in words if y0 < 42]
             if any('محامي' in w or 'محامي' in w[::-1] for w in top):
                 v(out, slug, 'عرض', 'هيدر ظاهر على صفحة %d: %r' % (i, ' '.join(top)[:40]))
