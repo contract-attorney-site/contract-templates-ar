@@ -9,7 +9,7 @@ plan=collections.OrderedDict();
 for r in m: plan.setdefault(r[1],collections.Counter())[r[2] or 'عام']+=1
 H=None; pub=[]
 for f in sorted(glob.glob('/tmp/forms_batch*.json')): pub+=json.load(open(f,encoding='utf-8'))
-CATMAP={'بيع':'عقود البيع','إقرار':'الإقرارات','رهن':'الرهون والتأمينات','إيجار':'عقود الإيجار','توكيل':'التوكيلات والوكالات'}
+CATMAP={'قرض':'القروض','شركات':'عقود الشركات','وصية':'الوصايا','هبة':'الهبة والتصرفات التبرعية','مقاولة':'عقود المقاولة والأعمال','صلح':'الصلح','ضمان/كفالة':'الضمان والكفالة','بيع':'عقود البيع','إقرار':'الإقرارات','رهن':'الرهون والتأمينات','إيجار':'عقود الإيجار','توكيل':'التوكيلات والوكالات'}
 byc=collections.OrderedDict((c,collections.OrderedDict()) for c in plan)
 for d in pub: byc[CATMAP.get(d['cat'],'متفرقات')].setdefault(d['sub'] or 'عام',[]).append(d)
 out=['<div id="egy-idx"><p>فهرس الصيغ والنماذج القانونية المصرية، مرتبة بالتصنيف والتقسيم الفرعي. لكل صيغة صفحة بنصها الكامل القابل للتعبئة.</p>',
