@@ -13,13 +13,13 @@ START, END = "<!--related-contracts:start-->", "<!--related-contracts:end-->"
 FAMILIES = {
  "توظيف وعمل": "fixed-term-employment temporary-employment part-time-employment employee-secondment domestic-worker-recruitment manpower-recruitment manpower-supply sales-rep-commission private-tutoring resignation-acceptance",
  "إيجار عقاري": "office-lease vacant-land-lease chalet-lease villa-lease food-truck-lease furniture-lease stable-unit-lease shelf-space-lease billboard-roof-lease event-supplies-lease yacht-charter lease-to-own",
- "إدارة وتشغيل": "restaurant-management cafe-management gym-management nursery-management medical-lab-management farm-management hotel-management company-management building-management e-store-management institutional-catering home-care security-guarding-services",
- "تقنية وبيانات": "it-services cybersecurity cloud-hosting cloud-security-addendum software-license software-testing-services data-migration-services data-processing-agreement technical-support bpo-services project-management-services service-level-agreement document-archiving-services technical-changes-disclaimer",
- "خدمات مهنية": "tax-advisory internal-audit-services compliance-governance direct-marketing-services digital-campaign-management content-writing-translation graphic-design-branding photo-video website-design-development content-licence training-development event-management government-transactions travel-agency car-workshop",
- "مقاولات وعقار": "fitout-contract construction-works architectural-design interior-design real-estate-development solar-epc real-estate-partnership",
- "بيع وتوريد": "used-car-sale goods-supply catering-supply installment-sale business-sale food-truck-sale share-sale security-systems-supply approved-supplier sponsorship",
+ "إدارة وتشغيل": "restaurant-management residential-complex-management elevator-maintenance cafe-management gym-management nursery-management medical-lab-management farm-management hotel-management company-management building-management e-store-management institutional-catering home-care security-guarding-services",
+ "تقنية وبيانات": "it-services software-development cybersecurity cloud-hosting cloud-security-addendum software-license software-testing-services data-migration-services data-processing-agreement technical-support bpo-services project-management-services service-level-agreement document-archiving-services technical-changes-disclaimer",
+ "خدمات مهنية": "tax-advisory cleaning-services internal-audit-services compliance-governance direct-marketing-services digital-campaign-management content-writing-translation graphic-design-branding photo-video website-design-development content-licence training-development event-management government-transactions travel-agency car-workshop",
+ "مقاولات وعقار": "fitout-contract real-estate-brokerage real-estate-valuation construction-works architectural-design interior-design real-estate-development solar-epc real-estate-partnership",
+ "بيع وتوريد": "used-car-sale toll-manufacturing goods-supply catering-supply installment-sale business-sale food-truck-sale share-sale security-systems-supply approved-supplier sponsorship",
  "شركات واستثمار": "investment-contract joint-venture seed-round-agreement safe-agreement angel-investor term-sheet founders-agreement shareholders-agreement company-incorporation murabaha interest-free-loan personal-guarantee debt-acknowledgment",
- "خطابات وإفصاح": "breach-notice overdue-payment-notice influencer-disclosure franchise-disclosure distribution-agreement settlement-release delay-compensation",
+ "خطابات وإفصاح": "breach-notice mutual-termination overdue-payment-notice influencer-disclosure franchise-disclosure distribution-agreement settlement-release delay-compensation",
  "نقل ولوجستيات": "school-transport freight-logistics customs-clearance delivery-rider transport-vehicle-lease warehousing warehouse-lease",
 }
 

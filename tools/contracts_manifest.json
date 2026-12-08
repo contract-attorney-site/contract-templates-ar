@@ -535,5 +535,45 @@
   "title": "عقد إدارة صالة رياضية",
   "min_end_marks": 12,
   "is_agency": false
+ },
+ "toll-manufacturing": {
+  "title": "عقد تصنيع لحساب الغير",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "software-development": {
+  "title": "عقد تطوير برمجيات",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "real-estate-brokerage": {
+  "title": "عقد وساطة عقارية",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "cleaning-services": {
+  "title": "عقد خدمات نظافة",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "residential-complex-management": {
+  "title": "عقد إدارة مجمع سكني",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "elevator-maintenance": {
+  "title": "عقد صيانة مصاعد",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "real-estate-valuation": {
+  "title": "عقد خدمات تقييم عقاري",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "mutual-termination": {
+  "title": "اتفاقية إنهاء العقد بالتراضي",
+  "min_end_marks": 12,
+  "is_agency": false
  }
 }
