@@ -122,6 +122,14 @@ def main():
     s = s[:i] + re.sub(r"<h2[^>]*>(.*?)</h2>", tag, s[i:], flags=re.S)
     lis = "".join("\n<li><a href=\"#sec-%d\">%s</a></li>" % (n + 1, h) for n, h in enumerate(heads))
     s = re.sub(r'<ul class="clauses">.*?</ul>', '<ul class="clauses">' + lis + "\n</ul>", s, flags=re.S, count=1)
+    # الأسئلة المتكررة: إجابة «ما الذي يغطيه النموذج؟» من عناوين الجسم الجديد، وأي سؤال فيه نص عقد تاني يتشال
+    _agency = ["موضوع الوكالة", "التزامات الوكيل", "تزامات الموكل", "الأتعاب والمصروفات والسداد", "تجاوز حدود الوكالة", "انتهاء الوكالة"]
+    for mk in _agency:
+        s = re.sub(r'<details>(?:(?!</details>).)*?%s(?:(?!</details>).)*?</details>' % re.escape(mk), "", s, flags=re.S)
+    cover = "يتضمن النموذج %d بندًا: %s." % (len(heads), "، ".join(heads))
+    s = re.sub(r'(<summary>ما الذي يغطيه النموذج\?</summary>)<p>.*?</p>',
+               lambda m: m.group(1) + "<p>" + cover + "</p>", s, flags=re.S, count=1)
+
     # سكيما
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": a.title, "description": desc,
           "inLanguage": "ar", "mainEntityOfPage": {"@type": "WebPage", "@id": url}, "url": url,
