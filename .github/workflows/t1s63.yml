@@ -1,0 +1,28 @@
+name: t1s63
+on:
+  push:
+    paths:
+      - .github/workflows/t1s63.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add sections
+        run: |
+          mkdir -p /tmp/work
+          echo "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" | base64 -d | gunzip > /tmp/work/runner.py
+          echo "H4sIAIPGF2sC/6uu5QIABrCh3QMAAAA=" | base64 -d | gunzip > /tmp/work/content.json
+          python3 /tmp/work/runner.py . /tmp/work/content.json
+      - name: Commit
+        run: |
+          rm -f .github/workflows/t1s63.yml
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && echo "nothing to commit" && exit 0
+          git commit -m "task1: mou/commission/sale/mulhaq become request pages + sitemap"
+          git push
