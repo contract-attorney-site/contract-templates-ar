@@ -531,3 +531,8 @@ footer .disc{color:#A9B8CB!important}
 
 /* template index: 44px touch rows */
 @media (max-width:820px){.tplindex a{display:inline-block;min-height:44px;line-height:44px}}
+
+/* design pass: footer links get a real touch target */
+@media (max-width:820px){
+  footer .wrap>p:last-child a,footer .wrap>p a,footer a{display:inline-flex!important;align-items:center;min-height:44px!important}
+}
