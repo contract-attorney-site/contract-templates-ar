@@ -400,5 +400,20 @@
   "title": "عقد عمولة مندوب مبيعات",
   "min_end_marks": 12,
   "is_agency": false
+ },
+ "angel-investor": {
+  "title": "اتفاقية استثمار مستثمر ملائكي",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "term-sheet": {
+  "title": "ورقة شروط استثمار",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "founders-agreement": {
+  "title": "اتفاقية مؤسسي شركة",
+  "min_end_marks": 12,
+  "is_agency": false
  }
 }
