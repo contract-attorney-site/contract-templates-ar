@@ -1,0 +1,32 @@
+name: t1c
+on:
+  push:
+    paths:
+      - .github/workflows/t1c.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add sections
+        run: |
+          mkdir -p /tmp/work
+          echo "H4sIAHPlF2sC/31V3W4jNRS+z1N4vUptb6bTpIiySuKuFlQkJKRdsXtFKdJ0xplxmdiO7WmTbSuBBIg3WS0/ghvEBXd9ivRtOJ6ZpE1/mIvYPufzd359IqdGW4+0i9zCRVZEeamPo3fSTGQpOl+9evWWgyJObH56ODjqZGKCTJILR11Z5WzYQfAZrl1sEl/EJ1oqGi5FJNx3JAqwHokznc4Jq9HeLppr4ct4ayr+WprPYaWGxVYkGSVw5bXVxu0kxsTzaUlYnIlUZ4KSyk+2n7d04ZtyK2InEpsW1JLx6+DgPv0m67HxTnMgUXYDt8JXViGpPJ3GudWVoQPGkJygKRKlE6hfQ8U8Fcajg3qRWg3vEvQ7aeIfih3ESanzuPDB7U7BtRGKgjQSCiKQKuerGJpgWZ3YNLEZnbZJTfjKt37juZMbUWZgY1tyTA+/xUc9hkmUsBFy6X1QcLKBPWtgNR1Eq7QH1uEqnKSWK97WV96kplaUxyWnZPn39Q/LP5Yf0PUvy/ew+XP5gdRcnA+a5FHSzVALe7/8lXRVrd9v1YS0fCl36dpEgLh0hWjsSSU46bquI12aRpSgq38Q6YEbNRrWNWHnVlFC+NVxaAOD0jJxjuM0w/vxsxfjHQN9cEfedbW4G6xFSZTqSnk+iCZlkruQyjdQvl1+Q5pYL9NSrCmgZLjmbhVgIciiYoMC/CUy49gKV1vApE6+VKjYbcoNRopdaAZTJil0+DiTpysbuZUZRuF6vWtj2KBbQW8EiZXJdilPBcdGl9ILvB8C/X/eQVsZ0JKx8wsI5+mK8nyild928p0YDj4281F9PBMyL/zwk35/lOpS2+HTwe7u3kcvR1MYGFIN98wc9dGgb+aXa6KhmBq/OM+kg1gXQ6WVuBzvNNaayp84aLSxS600fp9OKpWG50fZ+WliUc5hMFRToXycC39QirD9dPFFRpswWDR7HDEDtX5cvU4fG5H1YydyQp/kFxdPNGtabLTyCFWtT57T2dbWLD5NykpcXGDMYm/llLJRuOvZuY69mPvPIGVgi2M8apkub5kJRIrn8awSdvFGlCL12r4sS4rj0FGQKE8PC5llQh0xsFAKlftitEmtehjhHoXXyAcv8PXP1z/BO/1r+Tse3j4wQF3/eP391W+453v46l+84Qk4PWOzOMmyg1Mg/VI64BaWYqlM5XF0qyJO+LdyKnTlaRXt9dnlRubWib5PlZYy/e4WlWDnYFbEHhpH+K2t1S5OS+2Ee0AS8lJIgxnbcOJ5n43ACygNLPADrdU0Ujsm7j60nQIGcHi1zvVuToNHwMc6W4D6pMa2B8Cu5zs5Iw/M+DMLD5AWu6xjbPjXWf1B1BPfocrAnBbZCK36j0T3xkU9KljnP7MN78GvBwAA" | base64 -d | gunzip > /tmp/work/runner.py
+          echo "H4sIAHPlF2sC/6uuBQBDv6ajAgAAAA==" | base64 -d | gunzip > /tmp/work/content.json
+          python3 /tmp/work/runner.py . /tmp/work/content.json
+      - name: Commit
+        run: |
+          rm -f .github/workflows/t1c.yml .github/workflows/t1lic1.yml .github/workflows/t1p1.yml .github/workflows/t1p2.yml .github/workflows/t1p3.yml .github/workflows/t1r2.yml .github/workflows/t1r1.yml .github/workflows/t1stub.yml .github/workflows/t1cc.yml .github/workflows/t1cc2.yml .github/workflows/t1cc3.yml .github/workflows/t1lic3.yml .github/workflows/t1lic4.yml
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && echo "nothing to commit" && exit 0
+          git commit -m "task1: catalog cards category+pages, search result counter"
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash origin main && git push && break
+            git rebase --abort || true
+            sleep 12
+          done
