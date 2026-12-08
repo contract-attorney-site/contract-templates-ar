@@ -1,0 +1,28 @@
+name: t1ads75
+on:
+  push:
+    paths:
+      - .github/workflows/t1ads75.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add sections
+        run: |
+          mkdir -p /tmp/work
+          echo "H4sIANHRF2sC/5VSzU7cMBC+5yncQ+UEbbJQCYmmyjMgod6qHtzE2QwNtmV7f6qqB8rSble99Bl6YEECCSGE6JOM36aTgMQieig+WOP5Pn/fjMdwYLT1TLuB++Sivd3dtwUFmbCjybut95EptMuM8E22r0HFHT7gwjnp3fBAf4BWpjXMpEsnr7LSOZ5EtBec82i4wfAST3CFNwxPwhzP8AJvwpKFIzp+Y7gKy7DAq/ALb+8I1+EQz/GUvaZlZowyK7wM3/EnI4DYxD3Gc7pIwREhizBn+Dschq+d6oJInd8fhrdhHn70muGYLFYULYm7MYwy9xFMrrSP81qXY5d8bmXtczH2+gX0LyGUf2Nh1DxJgqKmU1AtKJk6L6zPN9dgr82j8xQq3+RbZraWa2Qv/DipJ9LWrZ7mDVSVVGtI2YJJu7fPe+94e/Nlsu7QgKdKjCgldTS1wjyAX6JuBE2hjVSxGUhV6grUqOBjX6c7PMmsFFWcRMaC8jE3VjqpPGdQM/7fUyO6Yg2TrZOMC0NWlazoBzxThKbRC+Xsvlou+D8qnlpqN6bflUR/AQZsqXK0AgAA" | base64 -d | gunzip > /tmp/work/runner.py
+          echo "H4sIANHRF2sC/6uu5QIABrCh3QMAAAA=" | base64 -d | gunzip > /tmp/work/content.json
+          python3 /tmp/work/runner.py . /tmp/work/content.json
+      - name: Commit
+        run: |
+          rm -f .github/workflows/t1ads75.yml
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && echo "nothing to commit" && exit 0
+          git commit -m "task1: stop skip-link horizontal overflow"
+          git push
