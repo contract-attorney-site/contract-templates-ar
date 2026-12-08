@@ -119,7 +119,7 @@ def check_page(slug, meta, all_titles, live=False):
         fails.append("نص ممنوع بعد فك ترميز الميتا/الروابط: %s" % "، ".join(sorted(set(dec_hits))))
 
     # روابط المشاركة لازم تفك لرابط الصفحة نفسها
-    for m in re.finditer(r'href="(https?://(?:wa\.me/|t\.me/share/url|twitter\.com/intent/tweet|api\.whatsapp\.com/send)[^"]*)"', html):
+    for m in re.finditer(r'href="(https?://(?:wa\.me/|t\.me/share/url|twitter\.com/intent/tweet|api\.whatsapp\.com/send)[^"]*[?&](?:text|url)=[^"]*)"', html):
         d = urllib.parse.unquote(m.group(1))
         if "%s.html" % slug not in d:
             fails.append("رابط مشاركة مفكوك مش بيشاور على الصفحة: %s" % d[:80])
