@@ -144,62 +144,108 @@ window.addEventListener('scroll',function(){if(btn&&!btn.hidden&&window.innerHei
 })();</script>"""
 
 
-def build_page(path, cards, full, limit=50):
-    s = open(path, encoding='utf-8').read()
-    counts = {c: sum(1 for x in cards if x['cat'] == c) for c in CATS}
-    chips = ['<button class="chip on" data-c="الكل">الكل (%d)</button>' % len(cards)]
+AR_D = '٠١٢٣٤٥٦٧٨٩'
+def ar(n):
+    return ''.join(AR_D[int(c)] for c in str(n))
+
+PER = 80
+
+def grid_region(t):
+    a = t.find('<div class="grid" id="grid">')
+    if a < 0:
+        return None, None
+    cands = [t.find(x, a) for x in ('<script type="application/json"', '<script id="more-js">',
+                                    '<button id="more"', '</main>')]
+    cands = [c for c in cands if c > a]
+    return a, (min(cands) if cands else len(t))
+
+def strip_engines(t):
+    for pat in (r'<script type="application/json" id="cards-json">[\s\S]*?</script>',
+                r'<script id="more-js">[\s\S]*?</script>',
+                r'<button id="more"[^>]*>[^<]*</button>'):
+        t = re.sub(pat, '', t, count=1)
+    return t
+
+def build_page(tmpl, path, cards, page_no, total, limit=None, all_cards=None):
+    allc = all_cards if all_cards is not None else cards
+    counts = {c: sum(1 for x in allc if x['cat'] == c) for c in CATS}
+    chips = ['<button class="chip on" data-c="الكل">الكل (%d)</button>' % len(allc)]
     for c in CATS:
         chips.append('<button class="chip" data-c="%s">%s (%d)</button>' % (c, c, counts[c]))
     chips_html = '<div class="chips">' + ''.join(chips) + '</div>'
-    s = re.sub(r'<div class="chips">[\s\S]*?</div>', chips_html, s, count=1)
-    s = re.sub(r'<h2 id="catalog">.*?</h2>', '<h2 id="catalog">%s</h2>' % HEADING, s, count=1)
-    shown = cards if full is False else cards[:limit]
-    grid_html = ('<div class="grid" id="grid">' + ''.join(card(c) for c in shown) + '</div>'
-                 + '<script type="application/json" id="cards-json">' + cards_json(cards) + '</script>'
-                 + MORE_JS)
-    s = re.sub(r'<div class="grid" id="grid">[\s\S]*?</div>\s*<button id="more"',
-               grid_html + '<button id="more"', s, count=1)
-    # remove old engines that fight the new one
-    s = re.sub(r'<script id="lists-js">[\s\S]*?</script>', '', s)
-    for pat in [r'<script>\(function\(\)\{var g=document\.getElementById\(.grid.\)[\s\S]*?</script>',
-                r'<script>\(function\(\)\{var K=.ca-ar-saved.[\s\S]*?</script>',
-                r'<script>\(function\(\)\{var cat=[\s\S]*?</script>',
-                r'<script>\(function\(\)\{var D=\{[\s\S]*?</script>']:
-        s = re.sub(pat, '', s)
-    def drop(m):
-        body = m.group(2)
-        if any(k in body for k in ('applyPage', 'var D={"خدمات"', 'ca-ar-saved', 'lists-js')):
-            return ''
-        return m.group(0)
-    s = re.sub(r'(<script([^>]*)>)([\s\S]*?)</script>',
-               lambda m: '' if any(k in m.group(3) for k in ('applyPage', 'var D={"خدمات"', 'ca-ar-saved')) else m.group(0), s)
-    s = re.sub(r'<style id="cat-tile-css">[\s\S]*?</style>', TILE_CSS, s)
-    if 'id="cat-tile-css"' not in s:
-        s = s.replace('</head>', TILE_CSS + '</head>')
-    if 'id="cat-engine"' not in s:
-        s = s.replace('</body>', ENGINE + '</body>')
-    open(path, 'w', encoding='utf-8').write(s)
+    t = strip_engines(tmpl)
+    t = re.sub(r'<div class="chips">[\s\S]*?</div>', lambda m: chips_html, t, count=1)
+    shown = cards if limit is None else cards[:limit]
+    a, b = grid_region(t)
+    if a is None:
+        raise SystemExit('grid marker missing in template')
+    pager = ''
+    if total > 1:
+        links = []
+        for k in range(1, total + 1):
+            u = 'catalog.html' if k == 1 else 'catalog-%d.html' % k
+            if k == page_no:
+                links.append('<b class="cur">%s</b>' % ar(k))
+            else:
+                links.append('<a href="%s">%s</a>' % (u, ar(k)))
+        pager = ('<nav class="cpager" aria-label="صفحات الكتالوج">صفحة %s من %s '
+                 % (ar(page_no), ar(total)) + ' '.join(links) + '</nav>')
+    grid = '<div class="grid" id="grid">' + ''.join(card(c) for c in shown) + '</div>'
+    t = t[:a] + pager + grid + pager + t[b:]
+    name = 'catalog.html' if page_no == 1 else 'catalog-%d.html' % page_no
+    url = 'https://arabiccontracts.com/' + name
+    if total == 1 or page_no == 1:
+        title = 'كل النماذج — %s عقدًا ونموذجًا جاهزًا للتحميل | محامي عقود' % ar(len(cards))
+    else:
+        title = 'كل النماذج — صفحة %s من %s | محامي عقود' % (ar(page_no), ar(total))
+    desc = ('كتالوج كل نماذج الموقع مرتبة بالتصنيف، صفحة %s من %s، مع معاينة كل نموذج وملف Word '
+            'للتحميل مجانًا وبدون حساب.' % (ar(page_no), ar(total)))
+    t = re.sub(r'<title>[\s\S]*?</title>', lambda m: '<title>%s</title>' % title, t, count=1)
+    t = re.sub(r'<meta name="description" content="[^"]*">',
+               lambda m: '<meta name="description" content="%s">' % desc, t, count=1)
+    t = re.sub(r'<link rel="canonical" href="[^"]*">',
+               lambda m: '<link rel="canonical" href="%s">' % url, t, count=1)
+    t = re.sub(r'<meta[^>]*property="og:title"[^>]*content="[^"]*"[^>]*>',
+               lambda m: '<meta property="og:title" content="%s">' % title, t, count=1)
+    t = re.sub(r'<meta[^>]*property="og:image:alt"[^>]*content="[^"]*"[^>]*>',
+               lambda m: '<meta property="og:image:alt" content="%s">' % title, t, count=1)
+    rels = ''
+    if page_no > 1:
+        rels += '<link rel="prev" href="https://arabiccontracts.com/%s">' % ('catalog.html' if page_no == 2 else 'catalog-%d.html' % (page_no - 1))
+    if page_no < total:
+        rels += '<link rel="next" href="https://arabiccontracts.com/catalog-%d.html">' % (page_no + 1)
+    if rels:
+        t = t.replace('</head>', rels + '</head>', 1)
+    open(path, 'w', encoding='utf-8').write(t)
     return counts
 
 
 def main():
     cards = inventory()
     cards.sort(key=lambda c: (CATS.index(c['cat']), c['name']))
-    counts = build_page(os.path.join(ROOT, 'catalog.html'), cards, True, limit=30)
-    # الرئيسية = نفس الشبكة، canonical مختلف
-    build_page(os.path.join(ROOT, 'index.html'), cards, True, limit=36)
-    ip = os.path.join(ROOT, 'index.html'); h = open(ip, encoding='utf-8').read()
-    h = re.sub(r'<script type="application/json" id="cards-json">[\s\S]*?</script>', '', h, count=1)
-    h = re.sub(r'<script id="more-js">[\s\S]*?</script>', '', h, count=1)
-    h = re.sub(r'<button id="more"[^>]*>[^<]*</button>',
-               '<p style="text-align:center;margin:26px auto"><a class="cta2" href="catalog.html">كل النماذج (%d) ←</a></p>' % len(cards), h, count=1)
+    total = (len(cards) + PER - 1) // PER
+    tmpl = open(os.path.join(ROOT, 'catalog.html'), encoding='utf-8').read()
+    tmpl = re.sub(r'<nav class="cpager"[\s\S]*?</nav>', '', tmpl)
+    counts = None
+    for k in range(1, total + 1):
+        chunk = cards[(k - 1) * PER: k * PER]
+        name = 'catalog.html' if k == 1 else 'catalog-%d.html' % k
+        counts = build_page(tmpl, os.path.join(ROOT, name), chunk, k, total, limit=None, all_cards=cards)
+    # الرئيسية: ٣٦ كارت مختار + تصنيفات، من غير JSON
+    home_tmpl = strip_engines(tmpl)
+    build_page(home_tmpl, os.path.join(ROOT, 'index.html'), cards, 1, 1, limit=36, all_cards=cards)
+    ip = os.path.join(ROOT, 'index.html')
+    h = open(ip, encoding='utf-8').read()
+    h = re.sub(r'<link rel="canonical" href="[^"]*">',
+               '<link rel="canonical" href="https://arabiccontracts.com/">', h, count=1)
+    h = re.sub(r'<nav class="cpager"[\s\S]*?</nav>', '', h)
     open(ip, 'w', encoding='utf-8').write(h)
-    cat = open(os.path.join(ROOT, 'catalog.html'), encoding='utf-8').read()
-    home = re.sub(r'<link rel="canonical" href="[^"]*">',
-                  '<link rel="canonical" href="https://arabiccontracts.com/">', cat, count=1)
-    open(os.path.join(ROOT, 'index.html'), 'w', encoding='utf-8').write(home)
     print('cards', len(cards), counts)
-    print('index.html bytes', len(home), '| catalog.html bytes', len(cat))
+    print('catalog pages', total)
+    for k in range(1, total + 1):
+        name = 'catalog.html' if k == 1 else 'catalog-%d.html' % k
+        print(name, os.path.getsize(os.path.join(ROOT, name)), 'bytes')
+    print('index.html', os.path.getsize(ip), 'bytes')
 
 
 if __name__ == '__main__':
