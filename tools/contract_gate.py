@@ -14,11 +14,22 @@
   5. صفر أثر «<<<».
   6. تباين: جسم العقد على خلفية فاتحة ونص غامق (فحص CSS + فحص داخلي).
 
+خطوة اختيارية (tools/ai_review.py): مراجع آلي مستقل على Gemini/OpenAI/Anthropic بيفحص ٤ حاجات
+(مطابقة العنوان، عقد تاني محقون، ذكر Word/تحميل، مرجع قانوني غير مصري). بتشتغل بس لو مفتاح
+المزوّد موجود في البيئة، وأي FAIL منها بيوقف النشر. --ai-dry-run بيختبرها برد ثابت من غير مفتاح.
+
 أي فشل = كود خروج غير صفري، فالنشر يتوقف.
 """
 import argparse, json, os, re, sys, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+try:
+    import ai_review          # المراجع الآلي المستقل (Gemini/OpenAI/Anthropic) — خطوة اختيارية
+    AI_AVAILABLE = True
+except Exception as _ai_err:  # لو الملف مش موجود، البوابة تكمل من غيره
+    ai_review, AI_AVAILABLE = None, False
+    print("تحذير: tools/ai_review.py مش محمّل:", _ai_err)
 MANIFEST = os.path.join(ROOT, "tools", "contracts_manifest.json")
 CSS = os.path.join(ROOT, "assets", "mobile-fixes-v2.css")
 
@@ -69,8 +80,9 @@ def fetch(url):
         return r.read().decode("utf-8", "ignore")
 
 
-def check_page(slug, meta, all_titles, live=False):
+def check_page(slug, meta, all_titles, live=False, ai_opts=None):
     fails = []
+    ai_result = None
     url = "https://arabiccontracts.com/%s.html" % slug
     if live:
         try:
@@ -187,8 +199,25 @@ def check_page(slug, meta, all_titles, live=False):
 
     if meta.get("owner_exception"):  # استثناء معتمد من المالك ٨:٥٥ م لصفحة واحدة: عدد البنود والبند غير المرقّم وعنوان عقد مشابه
         fails = [f for f in fails if not f.startswith(("عدد البنود", "بند من غير", "عنوان عقد آخر"))]
-    return {"slug": slug, "verdict": "PASS" if not fails else "FAIL", "h1": h1,
-            "end_marks": ends, "fail": fails}
+
+    # خطوة المراجع الآلي المستقل — تشتغل بس لو مفتاح المزوّد موجود في البيئة (أو --ai-dry-run)
+    if ai_opts and ai_opts.get("enabled"):
+        try:
+            ai_result = ai_review.review_html(
+                html, slug, meta.get("title", ""),
+                provider=ai_opts.get("provider"), model=ai_opts.get("model"),
+                dry_run=ai_opts.get("dry_run", False))
+        except Exception as e:
+            ai_result = {"verdict": "FAIL", "fail": ["المراجع الآلي اتوقف: %s" % e], "checks": []}
+        if ai_result["verdict"] != "PASS":
+            fails = fails + ["مراجع AI: %s" % f for f in (ai_result.get("fail") or ["FAIL من غير سبب"])]
+
+    out = {"slug": slug, "verdict": "PASS" if not fails else "FAIL", "h1": h1,
+           "end_marks": ends, "fail": fails}
+    if ai_result is not None:
+        out["ai"] = {"verdict": ai_result["verdict"], "provider": ai_result["provider"],
+                     "model": ai_result["model"], "dry_run": ai_result.get("dry_run", False)}
+    return out
 
 
 def main(argv=None):
@@ -197,6 +226,10 @@ def main(argv=None):
     ap.add_argument("--all", action="store_true")
     ap.add_argument("--url", action="store_true", help="افحص النسخة المنشورة")
     ap.add_argument("--json", action="store_true")
+    ap.add_argument("--no-ai", action="store_true", help="اقفل خطوة المراجع الآلي")
+    ap.add_argument("--ai-provider", choices=["gemini", "openai", "anthropic"], help="مزوّد المراجع الآلي")
+    ap.add_argument("--ai-model", help="موديل المراجع الآلي")
+    ap.add_argument("--ai-dry-run", action="store_true", help="خطوة المراجع برد ثابت من غير مفتاح (اختبار التوصيل)")
     a = ap.parse_args(argv)
     man = json.load(open(MANIFEST, encoding="utf-8"))
     titles = {k: v["title"] for k, v in man.items()}
@@ -207,11 +240,29 @@ def main(argv=None):
     if unknown:
         print("مش في المانيفست: %s" % "، ".join(unknown))
         return 2
-    rows = [check_page(s, man[s], titles, live=a.url) for s in slugs]
+    # المراجع الآلي: يشتغل لو مفتاح المزوّد في البيئة، أو بالرد الثابت مع --ai-dry-run
+    ai_opts = {"enabled": False}
+    if not a.no_ai and AI_AVAILABLE:
+        provider = (a.ai_provider or os.environ.get("AI_REVIEW_PROVIDER") or "gemini").strip().lower()
+        if a.ai_dry_run:
+            ai_opts = {"enabled": True, "provider": provider, "model": a.ai_model, "dry_run": True}
+        elif ai_review.key_for(provider):
+            ai_opts = {"enabled": True, "provider": provider, "model": a.ai_model, "dry_run": False}
+        else:
+            print("المراجع الآلي: متخطّى — مفيش %s في البيئة (المفتاح مستني المالك)" % ai_review.ENV_KEY[provider])
+    rows = [check_page(s, man[s], titles, live=a.url, ai_opts=ai_opts) for s in slugs]
     for r in rows:
-        print("%-32s %-4s end=%-3s %s" % (r["slug"], r["verdict"], r.get("end_marks", "-"), "؛ ".join(r["fail"]) or "سليمة"))
+        ai_note = ""
+        if r.get("ai"):
+            ai_note = " | AI(%s/%s)=%s" % (r["ai"]["provider"], r["ai"]["model"], r["ai"]["verdict"])
+        print("%-32s %-4s end=%-3s %s%s" % (r["slug"], r["verdict"], r.get("end_marks", "-"),
+                                            "؛ ".join(r["fail"]) or "سليمة", ai_note))
     bad = [r for r in rows if r["verdict"] != "PASS"]
     print("\n%d صفحة، سليمة %d، فاشلة %d" % (len(rows), len(rows) - len(bad), len(bad)))
+    if ai_opts.get("enabled"):
+        ai_pass = sum(1 for r in rows if (r.get("ai") or {}).get("verdict") == "PASS")
+        print("المراجع الآلي: %d/%d PASS (%s%s)" % (ai_pass, len(rows), ai_opts.get("provider") or "gemini",
+                                                   "، رد ثابت dry-run" if ai_opts.get("dry_run") else ""))
     if a.json:
         print(json.dumps(rows, ensure_ascii=False, indent=1))
     return 0 if not bad else 1
