@@ -536,3 +536,47 @@ footer .disc{color:#A9B8CB!important}
 @media (max-width:820px){
   footer .wrap>p:last-child a,footer .wrap>p a,footer a{display:inline-flex!important;align-items:center;min-height:44px!important}
 }
+
+/* ===== design pass 2026-12: cards, headings, buttons, motion ===== */
+html{scroll-behavior:smooth}
+:target{scroll-margin-top:96px}
+
+#grid{gap:22px!important}
+
+/* cards */
+.card{border-radius:16px!important;border:1px solid #E7E1D3!important;box-shadow:0 6px 18px rgba(18,38,58,.07)!important;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease!important}
+.card .card-title,.card h3,.card .ctitle{font-size:17px!important;font-weight:800!important;line-height:1.55!important;color:#12263A!important}
+@media (min-width:821px){
+  .card .cd{font-size:15px!important;color:#5B6470!important;line-height:1.7!important}
+}
+@media (hover:hover) and (pointer:fine){
+  .card:hover{transform:translateY(-4px)!important;box-shadow:0 16px 34px rgba(18,38,58,.16)!important;border-color:#D9D2C2!important}
+}
+
+/* section headings get the gold rule the site already uses */
+section>h2{position:relative;padding-bottom:10px}
+section>h2:after{content:"";position:absolute;inset-inline-start:0;bottom:0;width:56px;height:3px;border-radius:2px;background:linear-gradient(90deg,#D8B95C,#C9A94E)}
+
+/* buttons */
+.cta,.dlink{background:linear-gradient(135deg,#D8B95C,#C9A94E)!important;border-radius:12px!important;box-shadow:0 4px 12px rgba(201,169,78,.28)!important;transition:transform .16s ease,box-shadow .16s ease,filter .16s ease!important}
+.cta:hover,.dlink:hover{filter:brightness(1.05)!important;box-shadow:0 10px 22px rgba(201,169,78,.38)!important;transform:translateY(-1px)!important}
+.cta:active,.dlink:active{transform:scale(.985)!important}
+.btn.lite{border-radius:12px!important;transition:background-color .16s ease,transform .16s ease!important}
+.btn.lite:hover{background:#EAE4D6!important}
+
+/* chips */
+.chip{border-radius:999px!important;transition:background-color .16s ease,color .16s ease,border-color .16s ease,transform .16s ease!important}
+.chip:hover{border-color:#C9A94E!important;color:#12263A!important;transform:translateY(-1px)!important}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .card,.cta,.dlink,.btn,.chip{transition:none!important}
+  .card:hover,.chip:hover,.cta:hover,.dlink:hover{transform:none!important}
+}
+
+/* phone: one card per row so Arabic titles and descriptions are readable */
+@media (max-width:560px){
+  #grid:not(.lists){grid-template-columns:minmax(0,1fr)!important;gap:14px!important}
+  #grid .card h3,.card h3{font-size:16px!important;line-height:1.6!important}
+}
+#grid .card .cd,.card .cd{white-space:normal!important;overflow-wrap:anywhere!important}
