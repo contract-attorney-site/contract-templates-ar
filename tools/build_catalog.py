@@ -172,6 +172,7 @@ def grid_region(t):
 def strip_engines(t):
     for pat in (r'<script type="application/json" id="cards-json">[\s\S]*?</script>',
                 r'<script id="chip-counts">[\s\S]*?</script>',
+                r'<script id="catcount">[\s\S]*?</script>',
                 r'<script id="more-js">[\s\S]*?</script>',
                 r'<button id="more"[^>]*>[^<]*</button>'):
         t = re.sub(pat, '', t, count=1)
@@ -182,6 +183,8 @@ def build_page(tmpl, path, cards, page_no, total, limit=None, all_cards=None):
     counts = {c: sum(1 for x in allc if x['cat'] == c) for c in CATS}
     chips = ['<button class="chip on" data-c="الكل">الكل (%d)</button>' % len(allc)]
     for c in CATS:
+        if counts[c] == 0:
+            continue
         chips.append('<button class="chip" data-c="%s">%s (%d)</button>' % (c, c, counts[c]))
     chips_html = '<div class="chips">' + ''.join(chips) + '</div>'
     t = strip_engines(tmpl)
@@ -227,6 +230,10 @@ def build_page(tmpl, path, cards, page_no, total, limit=None, all_cards=None):
         rels += '<link rel="next" href="https://arabiccontracts.com/catalog-%d.html">' % (page_no + 1)
     if rels:
         t = t.replace('</head>', rels + '</head>', 1)
+    # عدّاد العنوان لازم يعرض الإجمالي مش كروت الصفحة
+    t = re.sub(r'(<span[^>]*id="catcount"[^>]*>)[^<]*(</span>)',
+               lambda m: m.group(1) + ar(len(allc)) + m.group(2), t, count=1)
+    t = t.replace('if(cnt)cnt.textContent=', 'if(0)cnt.textContent=')
     # كروت بيضاء: القاعدة القديمة كانت بتغلب التدرّج
     t = t.replace('.card .thumb,.thumb{height:260px!important;max-height:260px!important;background:#fff!important;',
                   '.card .thumb,.thumb{height:auto!important;max-height:none!important;background:transparent!important;')
