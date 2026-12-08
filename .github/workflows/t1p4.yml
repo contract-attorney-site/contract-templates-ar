@@ -1,0 +1,28 @@
+name: t1p4
+on:
+  push:
+    paths:
+      - .github/workflows/t1p4.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add sections
+        run: |
+          mkdir -p /tmp/work
+          echo "H4sIAPTVF2sC/2WPwWrDMAyG73kK3+wwz9CdRiDPUCi9lTBMLLdqE0tY7rK9/dwEcplOQt//S/pxZspF3YWSJbHyK83peDz3tXE+X78vh6GJOIH0L4mbyAdDDMnsgo/BQhopYLr2+lni+6du2yZSVmxHhUmtdocFZjFt16hannt2UnwusmC5Gf2m2xVgrKxTFV8O3bCOIvckjn25uTthMq/3LG/ysKOAOfkZTOR9UehUpbN/QIVigoUflPJFj/6cn7DJ1iiRrfZ6u61gElB60f9DuSXXEGbcnJwxFaOXTAW0ZTvVRWMN/gdxFjQbUQEAAA==" | base64 -d | gunzip > /tmp/work/runner.py
+          echo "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" | base64 -d | gunzip > /tmp/work/content.json
+          python3 /tmp/work/runner.py . /tmp/work/content.json
+      - name: Commit
+        run: |
+          rm -f .github/workflows/t1p4.yml .github/workflows/t1lic1.yml .github/workflows/t1p1.yml .github/workflows/t1p2.yml .github/workflows/t1p3.yml
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && echo "nothing to commit" && exit 0
+          git commit -m "task1: about page part 2"
+          git push
