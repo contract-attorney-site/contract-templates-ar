@@ -491,3 +491,14 @@ footer a[href^="mailto:"],footer a[href*="email-protection"],footer span.__cf_em
 .k-form{background:#e8eef7;color:#0a234c;border:1px solid #cfd9e6}
 .card .kind{margin:0 0 6px;font-size:11px;padding:1px 8px}
 h1 + .kind{margin:6px 0 0}
+
+/* محورا العقود والنماذج */
+.hubs{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin:22px 0}
+.hubsec{border:1px solid #e3e6ea;border-radius:12px;padding:14px 16px;background:#fff}
+.hubsec h2{font-size:1.05rem;margin:0 0 8px}
+.hubn{font-size:.85rem;color:#6b7280;font-weight:400}
+.hublist{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.hublist a{display:block;padding:4px 0;line-height:1.7}
+.hubcount{margin:10px 0 0;color:#4b5563}
+.hubback{margin:26px 0 0}
+@media (max-width:640px){.hubs{grid-template-columns:1fr;gap:16px}.hublist a{padding:8px 0}}
