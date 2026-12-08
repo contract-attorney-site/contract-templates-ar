@@ -208,7 +208,12 @@ def check_page(slug, meta, all_titles, live=False, ai_opts=None):
                 provider=ai_opts.get("provider"), model=ai_opts.get("model"),
                 dry_run=ai_opts.get("dry_run", False))
         except Exception as e:
-            ai_result = {"verdict": "FAIL", "fail": ["المراجع الآلي اتوقف: %s" % e], "checks": []}
+            _prov = ai_opts.get("provider") or "gemini"
+            ai_result = {"verdict": "FAIL",
+                         "fail": ["المراجع الآلي اتوقف: %s" % ai_review._scrub(e)],
+                         "checks": [], "provider": _prov,
+                         "model": ai_opts.get("model") or ai_review.DEFAULT_MODEL.get(_prov, "-"),
+                         "dry_run": ai_opts.get("dry_run", False)}
         if ai_result["verdict"] != "PASS":
             fails = fails + ["مراجع AI: %s" % f for f in (ai_result.get("fail") or ["FAIL من غير سبب"])]
 
