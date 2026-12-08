@@ -1,0 +1,182 @@
+{
+ "fixed-term-employment": {
+  "title": "عقد عمل محدد المدة",
+  "min_end_marks": 15,
+  "is_agency": false
+ },
+ "fitout-contract": {
+  "title": "عقد مقاولة تشطيبات",
+  "min_end_marks": 15,
+  "is_agency": false
+ },
+ "investment-contract": {
+  "title": "عقد استثمار",
+  "min_end_marks": 15,
+  "is_agency": false
+ },
+ "real-estate-partnership": {
+  "title": "عقد شراكة عقارية",
+  "min_end_marks": 15,
+  "is_agency": false
+ },
+ "used-car-sale": {
+  "title": "عقد بيع سيارة مستعملة",
+  "min_end_marks": 15,
+  "is_agency": false
+ },
+ "goods-supply": {
+  "title": "عقد توريد بضائع",
+  "min_end_marks": 15,
+  "is_agency": false
+ },
+ "it-services": {
+  "title": "عقد خدمات تقنية معلومات",
+  "min_end_marks": 15,
+  "is_agency": false
+ },
+ "distribution-agency": {
+  "title": "عقد وكالة توزيع",
+  "min_end_marks": 15,
+  "is_agency": true
+ },
+ "restaurant-management": {
+  "title": "عقد إدارة مطعم",
+  "min_end_marks": 15,
+  "is_agency": false
+ },
+ "personal-guarantee": {
+  "title": "عقد ضمان شخصي (كفالة)",
+  "min_end_marks": 15,
+  "is_agency": false
+ },
+ "website-design-development": {
+  "title": "عقد تصميم وتطوير موقع إلكتروني",
+  "min_end_marks": 15,
+  "is_agency": false
+ },
+ "software-development": {
+  "title": "عقد تطوير برمجيات",
+  "min_end_marks": 15,
+  "is_agency": false
+ },
+ "cloud-hosting": {
+  "title": "عقد استضافة سحابية",
+  "min_end_marks": 15,
+  "is_agency": false
+ },
+ "delivery-rider": {
+  "title": "عقد مندوب توصيل",
+  "min_end_marks": 15,
+  "is_agency": false
+ },
+ "manpower-recruitment": {
+  "title": "عقد توريد عمالة",
+  "min_end_marks": 15,
+  "is_agency": false
+ },
+ "private-tutoring": {
+  "title": "عقد دروس خصوصية",
+  "min_end_marks": 15,
+  "is_agency": false
+ },
+ "interest-free-loan": {
+  "title": "عقد قرض حسن بدون فوائد",
+  "min_end_marks": 15,
+  "is_agency": false
+ },
+ "real-estate-brokerage": {
+  "title": "عقد وساطة عقارية",
+  "min_end_marks": 15,
+  "is_agency": false
+ },
+ "service-level-agreement": {
+  "title": "اتفاقية مستوى الخدمة",
+  "min_end_marks": 15,
+  "is_agency": false
+ },
+ "cybersecurity": {
+  "title": "عقد خدمات أمن سيبراني",
+  "min_end_marks": 15,
+  "is_agency": false
+ },
+ "freight-logistics": {
+  "title": "عقد خدمات لوجستيات شحن",
+  "min_end_marks": 15,
+  "is_agency": false
+ },
+ "toll-manufacturing": {
+  "title": "عقد تصنيع لحساب الغير",
+  "min_end_marks": 15,
+  "is_agency": false
+ },
+ "customs-clearance": {
+  "title": "عقد خدمات تخليص جمركي",
+  "min_end_marks": 15,
+  "is_agency": false
+ },
+ "catering-supply": {
+  "title": "عقد توريد إعاشة",
+  "min_end_marks": 15,
+  "is_agency": false
+ },
+ "government-transactions": {
+  "title": "عقد إنجاز معاملات حكومية",
+  "min_end_marks": 15,
+  "is_agency": false
+ },
+ "training-development": {
+  "title": "عقد خدمات تدريب وتطوير",
+  "min_end_marks": 15,
+  "is_agency": false
+ },
+ "content-writing-translation": {
+  "title": "عقد كتابة وترجمة محتوى",
+  "min_end_marks": 15,
+  "is_agency": false
+ },
+ "graphic-design-branding": {
+  "title": "عقد تصميم جرافيك وهوية",
+  "min_end_marks": 15,
+  "is_agency": false
+ },
+ "affiliate-marketing": {
+  "title": "عقد تسويق بالعمولة",
+  "min_end_marks": 15,
+  "is_agency": false
+ },
+ "sponsorship": {
+  "title": "عقد رعاية",
+  "min_end_marks": 15,
+  "is_agency": false
+ },
+ "construction-works": {
+  "title": "عقد أعمال إنشاءات",
+  "min_end_marks": 15,
+  "is_agency": false
+ },
+ "employee-secondment": {
+  "title": "عقد انتداب موظف",
+  "min_end_marks": 15,
+  "is_agency": false
+ },
+ "manpower-supply": {
+  "title": "عقد توريد عمالة مؤقتة",
+  "min_end_marks": 15,
+  "is_agency": false
+ },
+ "joint-venture": {
+  "title": "عقد مشروع مشترك",
+  "min_end_marks": 15,
+  "is_agency": false
+ },
+ "office-lease": {
+  "title": "عقد إيجار مكتب",
+  "min_end_marks": 15,
+  "is_agency": false
+ },
+ "company-management": {
+  "title": "عقد إدارة شركة",
+  "min_end_marks": 15,
+  "is_agency": false
+ }
+}

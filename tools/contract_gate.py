@@ -1,0 +1,146 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""بوابة صفحات العقود — القواعد الدائمة في STANDARDS.md (أمر المالك 2026-12-08 7:02 م).
+
+    python3 tools/contract_gate.py --pages slug1 slug2
+    python3 tools/contract_gate.py --all
+    python3 tools/contract_gate.py --pages slug --url      # يفحص النسخة المنشورة
+
+الفحوص لكل صفحة (كلها إلزامية):
+  1. الصفحة موجودة وليها h1 مطابق للعنوان المسلَّم في tools/contracts_manifest.json.
+  2. «انتهى البند» >= الحد الأدنى (١٥، أو ١٣ للعقود القصيرة).
+  3. صفر نص من عقد تاني جوّه جسم العقد (عناوين بقية العقود + علامات عقد الوكالة).
+  4. صفر وعد بملف Word أو زر/رابط تحميل.
+  5. صفر أثر «<<<».
+  6. تباين: جسم العقد على خلفية فاتحة ونص غامق (فحص CSS + فحص داخلي).
+
+أي فشل = كود خروج غير صفري، فالنشر يتوقف.
+"""
+import argparse, json, os, re, sys, urllib.request
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+MANIFEST = os.path.join(ROOT, "tools", "contracts_manifest.json")
+CSS = os.path.join(ROOT, "assets", "mobile-fixes-v2.css")
+
+AGENCY_MARKERS = ["موضوع الوكالة", "التزامات الوكيل", "تزامات الموكل", "الأتعاب والمصروفات والسداد", "تجاوز حدود الوكالة", "انتهاء الوكالة"]
+WORD_MARKERS = ["ملف Word", "Word جاهز", "زر التحميل", "يُنزَّل", ".docx", "تحميل ملف", "تحميل العقد"]
+
+
+def strip_tags(html):
+    t = re.sub(r"<script.*?</script>", " ", html, flags=re.S)
+    t = re.sub(r"<style.*?</style>", " ", t, flags=re.S)
+    return re.sub(r"<[^>]+>", "\n", t)
+
+
+def text_of(html):
+    return "\n".join(l.strip() for l in strip_tags(html).split("\n") if l.strip())
+
+
+def body_of(html):
+    m = re.search(r'<div[^>]*id="contract-fulltext"[^>]*>', html)
+    if not m:
+        return None
+    start = m.end()
+    depth, end = 1, None
+    for mm in re.finditer(r"<(/?)div\b[^>]*>", html[start:]):
+        depth += -1 if mm.group(1) == "/" else 0 if html[start+mm.start():start+mm.end()].endswith("/>") else 1
+        if depth == 0:
+            end = start + mm.start()
+            break
+    return html[start:end] if end else None
+
+
+def fetch(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (contract-gate)"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return r.read().decode("utf-8", "ignore")
+
+
+def check_page(slug, meta, all_titles, live=False):
+    fails = []
+    url = "https://arabiccontracts.com/%s.html" % slug
+    if live:
+        try:
+            html = fetch(url)
+        except Exception as e:
+            return {"slug": slug, "verdict": "FAIL", "fail": ["تعذر الجلب: %s" % e]}
+    else:
+        path = os.path.join(ROOT, slug + ".html")
+        if not os.path.exists(path):
+            return {"slug": slug, "verdict": "FAIL", "fail": ["الصفحة غير موجودة محليًا"]}
+        html = open(path, encoding="utf-8", errors="ignore").read()
+
+    h1 = re.search(r"<h1[^>]*>(.*?)</h1>", html, re.S)
+    h1 = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", h1.group(1))).strip() if h1 else ""
+    if not h1:
+        fails.append("مفيش h1")
+    elif h1 != meta["title"]:
+        fails.append("h1 = «%s» بدل «%s»" % (h1, meta["title"]))
+
+    body = body_of(html)
+    if body is None:
+        fails.append("مفيش #contract-fulltext")
+        body = ""
+    body_text = text_of(body)
+
+    ends = body_text.count("انتهى البند")
+    need = int(meta.get("min_end_marks", 15))
+    if ends < need:
+        fails.append("«انتهى البند» = %d (المطلوب >= %d)" % (ends, need))
+
+    if not meta.get("is_agency"):
+        hits = [m for m in AGENCY_MARKERS if m in body_text]
+        if hits:
+            fails.append("نص عقد وكالة داخل الجسم: %s" % "، ".join(hits))
+    foreign = [t for s, t in all_titles.items() if s != slug and t in body_text]
+    if foreign:
+        fails.append("عنوان عقد آخر داخل الجسم: %s" % "، ".join(foreign[:3]))
+
+    word = [m for m in WORD_MARKERS if m in text_of(html)]
+    if word:
+        fails.append("وعد بملف Word/تحميل: %s" % "، ".join(word))
+
+    if re.search(r"<<<", html):
+        fails.append("أثر «<<<» في الصفحة")
+
+    # تباين: قاعدة CSS عامة + مفيش لون فاتح مفروض على متن العقد
+    if not live and os.path.exists(CSS):
+        css = open(CSS, encoding="utf-8").read()
+        if not re.search(r"#contract-fulltext\s*\{[^}]*background:\s*#fff", css):
+            fails.append("قاعدة تباين متن العقد مش موجودة في CSS")
+    inline = re.search(r'id="contract-fulltext"[^>]*style="[^"]*color:\s*#(f|e)[0-9a-f]{5}', html, re.I)
+    if inline:
+        fails.append("لون فاتح مفروض على متن العقد (تباين)")
+
+    return {"slug": slug, "verdict": "PASS" if not fails else "FAIL", "h1": h1,
+            "end_marks": ends, "fail": fails}
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--pages", nargs="*", default=[])
+    ap.add_argument("--all", action="store_true")
+    ap.add_argument("--url", action="store_true", help="افحص النسخة المنشورة")
+    ap.add_argument("--json", action="store_true")
+    a = ap.parse_args(argv)
+    man = json.load(open(MANIFEST, encoding="utf-8"))
+    titles = {k: v["title"] for k, v in man.items()}
+    slugs = list(man) if a.all else a.pages
+    if not slugs:
+        ap.error("مرّر --pages أو --all")
+    unknown = [s for s in slugs if s not in man]
+    if unknown:
+        print("مش في المانيفست: %s" % "، ".join(unknown))
+        return 2
+    rows = [check_page(s, man[s], titles, live=a.url) for s in slugs]
+    for r in rows:
+        print("%-32s %-4s end=%-3s %s" % (r["slug"], r["verdict"], r.get("end_marks", "-"), "؛ ".join(r["fail"]) or "سليمة"))
+    bad = [r for r in rows if r["verdict"] != "PASS"]
+    print("\n%d صفحة، سليمة %d، فاشلة %d" % (len(rows), len(rows) - len(bad), len(bad)))
+    if a.json:
+        print(json.dumps(rows, ensure_ascii=False, indent=1))
+    return 0 if not bad else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())
