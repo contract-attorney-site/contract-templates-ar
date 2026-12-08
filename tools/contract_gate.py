@@ -100,6 +100,31 @@ def check_page(slug, meta, all_titles, live=False):
     if word:
         fails.append("وعد بملف Word/تحميل: %s" % "، ".join(word))
 
+    # فحص الميتا والروابط بعد فك الترميز (url-decode) — مش HTML خام بس
+    import urllib.parse
+    dec_hits = []
+    for m in re.finditer(r'(?:href|content|action|value)="([^"]*)"', html):
+        val = m.group(1)
+        if "%" not in val:
+            continue
+        d = urllib.parse.unquote(val)
+        for mk in WORD_MARKERS + ["Word"]:
+            if mk in d:
+                dec_hits.append(mk)
+        if not meta.get("is_agency"):
+            for mk in AGENCY_MARKERS + ["وكالة", "الوكالة"]:
+                if mk in d:
+                    dec_hits.append(mk)
+    if dec_hits:
+        fails.append("نص ممنوع بعد فك ترميز الميتا/الروابط: %s" % "، ".join(sorted(set(dec_hits))))
+
+    # روابط المشاركة لازم تفك لرابط الصفحة نفسها
+    for m in re.finditer(r'href="(https?://(?:wa\.me/|t\.me/share/url|twitter\.com/intent/tweet|api\.whatsapp\.com/send)[^"]*)"', html):
+        d = urllib.parse.unquote(m.group(1))
+        if "%s.html" % slug not in d:
+            fails.append("رابط مشاركة مفكوك مش بيشاور على الصفحة: %s" % d[:80])
+            break
+
     if re.search(r"<<<", html):
         fails.append("أثر «<<<» في الصفحة")
 

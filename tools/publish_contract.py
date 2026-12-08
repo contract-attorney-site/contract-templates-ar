@@ -85,6 +85,19 @@ def main():
     s = re.sub(r'<section class="faq">.*?</section>', "", s, flags=re.S)
     for h in ("إمتى تستخدمه", "أخطاء شائعة", "نماذج مرتبطة"):
         s = re.sub(r"<section[^>]*>(?:(?!</section>).)*?%s(?:(?!</section>).)*?</section>" % h, "", s, flags=re.S)
+    # نصوص المشاركة والميتا: لا وعد Word ولا عنوان عقد آخر (القاعدة ٢)
+    import urllib.parse as _up
+    share_txt = "نموذج %s — النص كامل على الصفحة، جاهز للنسخ والتعديل %s" % (a.title, url)
+    def _fix_share(m):
+        base, q = m.group(1), m.group(2)
+        parts = []
+        for kv in q.split("&"):
+            if kv.startswith("text="):
+                kv = "text=" + _up.quote(share_txt)
+            parts.append(kv)
+        return base + "&".join(parts)
+    s = re.sub(r'(https?://(?:wa\.me/|t\.me/share/url|twitter\.com/intent/tweet|api\.whatsapp\.com/send)\?)([^"\'<>]+)', _fix_share, s)
+    s = re.sub(r'<meta\s+name="twitter:title"[^>]*>', '<meta name="twitter:title" content="%s">' % a.title, s)
     # إزالة أي وعد بملف Word أو تحميل (STANDARDS.md القاعدة ٢)
     s = re.sub(r'<section[^>]*>(?:(?!</section>).)*?(?:كيف تستلم النموذج|زر التحميل)(?:(?!</section>).)*?</section>', "", s, flags=re.S)
     s = re.sub(r'<p[^>]*class="[^"]*assure[^"]*"[^>]*>(?:(?!</p>).)*?(?:Word|تحميل)(?:(?!</p>).)*?</p>',
