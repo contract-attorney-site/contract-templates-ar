@@ -605,3 +605,5 @@ footer .disc{margin:2px 0 0;font-size:12.5px;color:#8b929a}
   main .ft-scroll,
   main [style*="overflow-x:auto"]{overflow:visible!important}
 }
+
+@media (max-width:640px){ .ft-hint{display:none!important} }
