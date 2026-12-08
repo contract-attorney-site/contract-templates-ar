@@ -6,17 +6,21 @@ ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC, XLSX, TAG = sys.argv[1], sys.argv[2], sys.argv[3]   # مجلد الصيغ، xlsx، وسم (batch1)
 CAT="صيغ ونماذج قانونية مصرية"; RENAME={"commercial-lease":"egy-commercial-lease-form","vacant-land-lease":"egy-vacant-land-lease-form"}
 MAN=os.path.join(ROOT,"tools","contracts_manifest.json"); keep=open(MAN,encoding="utf-8").read()
-rows=list(openpyxl.load_workbook(XLSX).active.iter_rows(values_only=True))[1:]
+_all=list(openpyxl.load_workbook(XLSX).active.iter_rows(values_only=True)); H=_all[0]; rows=[]
+for _r in _all[1:]:
+    g=dict(zip(H,_r)); rows.append((g['م'],g['العنوان'],g['التصنيف'],g['التصنيف الفرعي'],g['وصف SEO'],g['الميتا: العنوان'],g['الميتا: الوصف'],g['الكلمات المفتاحية'],g['ملف HTML'],g['عدد الكلمات']))
+SKIP=set(json.load(open("/tmp/forms_batch1.json",encoding="utf-8"))[i]["slug"] for i in range(17)) if os.path.exists("/tmp/forms_batch1.json") and TAG!="batch1" else set()
 done=[]; rejected=[]
 BAD=re.compile(r"السعود|الإمارات|الكويت|قطر|الأردن|لبنان|عُمان|البحرين|العراق|ليبيا|تونس|الجزائر|المغرب|سوريا|Word|وورد")
 for r in rows:
     n,title,cat,sub,seo,mt,md,kw,fn,wc=r[:10]; fn=str(fn); old=fn[:-5]; sl=RENAME.get(old,old)
+    if sl in SKIP or os.path.exists(os.path.join(ROOT,sl+".html")): continue
     s=open(os.path.join(SRC,fn),encoding="utf-8").read()
     m=re.search(r'<div class="paper">(.*?)</div>\s*<aside class="tips">(.*?)</aside>',s,re.S)
     if not m: rejected.append((sl,"لا يوجد paper/tips")); continue
     paper,tips=m.group(1),m.group(2)
     paper2,k=re.subn(r'<p><strong>(البند [^<]*?)</strong>\s*',lambda x:'<h3>%s</h3><p>'%x.group(1),paper)
-    if k<5: rejected.append((sl,"بنود %d (<5)"%k)); continue
+    if k<5 and len(re.sub(r"<[^>]+>","",paper2))<900: rejected.append((sl,"بنود %d وقصير جدًا"%k)); continue
     txt=re.sub(r"<[^>]+>"," ",paper2)
     if BAD.search(txt+md): rejected.append((sl,"دولة أخرى/Word")); continue
     if txt.count("....")<3: rejected.append((sl,"فراغات تعبئة قليلة")); continue
