@@ -140,3 +140,58 @@ html[lang="en"] .clauses{gap:6px 18px}
   html[lang="en"] header.top .bar .logo{margin:0!important;max-width:none!important}
   html[lang="en"] header.top .bar .menu-btn{margin:0 0 0 auto!important}
 }
+
+/* one left edge on the store home: the ways-in block sits flush with the filters and cards */
+html[lang="en"] #collections.egy-forms{text-align:left}
+html[lang="en"] #collections.egy-forms h2,html[lang="en"] #collections.egy-forms p{text-align:left;margin-left:0}
+
+/* the clause list runs beside the document as a sticky sidebar */
+html[lang="en"] .hero .doc-main{min-width:0}
+html[lang="en"] .doc-toc{position:sticky;top:16px;align-self:start;max-height:calc(100vh - 32px);overflow:auto}
+html[lang="en"] .doc-toc h2{margin-top:0}
+
+@media (max-width:820px){
+  html[lang="en"] header.top .bar{height:auto!important;min-height:56px!important;align-items:center!important}
+  html[lang="en"] .doc-toc{position:static;max-height:none;overflow:visible}
+}
+
+/* one left edge for the whole home page: everything below the hero uses the hero's own inset */
+html[lang="en"] #collections.egy-forms,
+html[lang="en"] .chips,
+html[lang="en"] #homecount,
+html[lang="en"] #grid{
+  padding-inline:max(24px,calc((100% - var(--max))/2 + 24px));
+  text-align:left
+}
+html[lang="en"] #collections.egy-forms h2,
+html[lang="en"] #collections.egy-forms p{margin-inline:0;text-align:left}
+html[lang="en"] #grid .card .cd{-webkit-line-clamp:3!important}
+
+html[lang="en"] .hero{grid-template-columns:minmax(0,1.55fr) minmax(260px,.85fr)!important}
+html[lang="en"] .note,html[lang="en"] .note p{color:#4A463F!important}
+
+@media (max-width:820px){
+  html[lang="en"] header.top{position:relative}
+  html[lang="en"] header.top .menu-btn{position:absolute!important;top:50%!important;transform:translateY(-50%)!important;
+    right:12px!important;left:auto!important;display:inline-flex!important;order:0!important;margin:0!important;z-index:5}
+  html[lang="en"] main .note p{color:#4A463F!important;opacity:1!important}
+}
+
+html[lang="en"] main .note,html[lang="en"] main .note p,html[lang="en"] main .note a{color:#3F3B35!important;opacity:1!important}
+
+/* document page: intro and body in one column, the clause list beside them as a sticky sidebar */
+html[lang="en"] .hero.doc-grid{grid-template-columns:minmax(0,1.55fr) minmax(270px,.85fr)!important;align-items:start!important}
+html[lang="en"] .doc-intro{grid-column:1;grid-row:1;min-width:0}
+html[lang="en"] .doc-body{grid-column:1;grid-row:2;min-width:0}
+html[lang="en"] .doc-toc{grid-column:2;grid-row:1 / span 2;position:sticky;top:16px;align-self:start;max-height:calc(100vh - 32px);overflow:auto}
+@media (max-width:820px){
+  html[lang="en"] .hero.doc-grid{grid-template-columns:1fr!important}
+  html[lang="en"] .doc-intro,html[lang="en"] .doc-body{grid-column:1;grid-row:auto}
+  html[lang="en"] .doc-toc{grid-column:1;grid-row:auto;position:static;max-height:none;overflow:visible}
+}
+
+@media (max-width:820px){
+  html[lang="en"] .doc-intro{grid-row:1!important}
+  html[lang="en"] .doc-toc{grid-row:2!important}
+  html[lang="en"] .doc-body{grid-row:3!important}
+}

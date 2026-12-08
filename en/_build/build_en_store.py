@@ -149,9 +149,8 @@ def clause_summary(d, limit=6):
 
 
 def card_desc(d):
-    # same shape as the Arabic cards: the title, then what the reader gets
-    return ('%s. The full text is on the page, ready to copy and edit with your own details.'
-            % d['title'])
+    # short enough for the card, and the title already sits above it
+    return 'Free to read and copy. The full text is on this page.'
 
 
 def blocks_html(d):
@@ -257,7 +256,7 @@ def product_page(d):
     b = ['<a class="skip" href="#main">Skip to content</a>', header(ar_url)]
     b.append('<main class="wrap" id="main">')
     b.append('<div class="crumbs"><a href="/en/" class="muted">Store</a> <span>/</span> <a href="/en/catalog.html" class="muted">Templates</a> <span>/</span> %s</div>' % esc(title))
-    b.append('<div class="hero"><div>')
+    b.append('<div class="hero doc-grid"><div class="doc-intro">')
     b.append('<h1>%s</h1>' % esc(title))
     b.append('<div class="ac-actions" role="group" aria-label="Template tools">'
              '<button type="button" class="ac-btn ac-btn--primary ac-btn--sm" data-copy-text="1">Copy the text</button>'
@@ -270,10 +269,10 @@ def product_page(d):
     b.append('<p class="license">This template is for personal use only. Selling it, copying it or republishing it in any form is not allowed. All rights reserved. arabiccontracts.com</p>')
     b.append('<p class="trust-line">Drafted to clear English drafting standards, and editable before use.</p>')
     b.append('<p class="assure">The full text of the contract is published on this page. Templates are for guidance and are not legal advice.</p>')
-    b.append('</div><section><h2>Contract clauses</h2><ul class="clauses">%s</ul></section></div>' % toc_html)
+    b.append('</div><div class="doc-body">')
     b.append('<div class="note"><p style="margin:6px 0 0">Templates are for guidance and are not legal advice. For a contract drafted on your own facts: <a href="/en/#custom">custom drafting</a>.</p></div>')
     b.append('<p class="copy-note">Full text on the page, ready to copy and edit with your own details.</p>')
-    b.append('<section id="review-proof"><h2 style="margin:0 0 8px">Editorial review</h2><p style="margin:0">This agreement was reviewed for language and drafting before publication, its clauses were corrected against the review notes, and it was then reviewed again and approved. The text published here is the approved text itself.</p></section>')
+    b.append('<section id="review-proof"><h2 style="margin:0 0 8px">Editorial review</h2><p style="margin:0">This agreement was reviewed for language and drafting before publication, its clauses were corrected, and the text published here is the approved version.</p></section>')
     b.append(blocks_html(d))
     b.append('<section id="seo-depth"><h2>When to use it</h2><p>%s</p><h2>Common mistakes</h2><p>%s</p><h2>Related templates</h2><ul>%s</ul></section>'
              % (esc(d.get('when', '')), esc(d.get('mistakes', '')), rel_html))
@@ -286,6 +285,8 @@ def product_page(d):
              '</div>' % (esc(wa_share), q(en_url), q(en_url), q(en_url), q(en_url)))
     b.append('<div class="ad-slot" data-slot="page-bottom"></div>')
     b.append('<section><h2>Frequently asked questions</h2>%s</section>' % faq_html)
+    b.append('</div><aside class="doc-toc" aria-label="Contract clauses"><h2>Contract clauses</h2>'
+             '<ul class="clauses">%s</ul></aside></div>' % toc_html)
     b.append('</main>')
     b.append(footer())
     b.append(SCRIPTS)
@@ -362,10 +363,9 @@ def home_page(items):
              '<p class="freebanner goldnote">Every contract and form on this site is completely free right now. There is no payment and no checkout.</p>'
              '<p class="trust2">&#10003; The full text on the contract page, editable with your own details, free and with no account.</p>'
              '<div class="hchips"><span>New templates</span><span>Free</span><span>Full text on the page</span></div></section>')
-    b.append('<section id="collections" class="egy-forms" style="max-width:56rem;margin:24px auto;padding:0 16px;color:#12263A">'
+    b.append('<section id="collections" class="egy-forms" style="margin:24px 0;color:#12263A">'
              '<h2>Two ways into the store</h2><p>Browse by category, or take the alphabetical list of everything available in English.</p>'
              '<a class="cta2" href="/en/catalog.html">Browse the catalogue &rarr;</a> <a class="cta2" href="/en/all-templates.html">A&ndash;Z list &rarr;</a></section>')
-    b.append('<div class="allmodels"><a class="cta2" href="/en/catalog.html">See all templates</a></div>')
     b.append(chips_html(items, extra_kind=False))
     b.append('<p id="homecount" class="catdesc" aria-live="polite"></p>')
     b.append('<div class="grid" id="grid">%s</div>' % ''.join(card_html(d) for d in items))
