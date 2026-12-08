@@ -1,0 +1,28 @@
+name: t1s60
+on:
+  push:
+    paths:
+      - .github/workflows/t1s60.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add sections
+        run: |
+          mkdir -p /tmp/work
+          echo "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" | base64 -d | gunzip > /tmp/work/runner.py
+          echo "H4sIAPjBF2sC/6uu5QIABrCh3QMAAAA=" | base64 -d | gunzip > /tmp/work/content.json
+          python3 /tmp/work/runner.py . /tmp/work/content.json
+      - name: Commit
+        run: |
+          rm -f .github/workflows/t1s60.yml
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && echo "nothing to commit" && exit 0
+          git commit -m "task1: wafloat on missing pages, mobile circle fix, nav dup"
+          git push
