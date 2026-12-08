@@ -14,6 +14,10 @@
 ١٥. كل صفحة جديدة تدخل sitemap.xml في نفس اليوم.
 ١٦. أي عيب فهرسة جديد يوقف النشر تلقائيًا (exit != 0).
 ١٧. المحتوى الفريد شرط بناء، مش مراجعة بعد النشر.
+
+استثناءات (قرار المالك 2026-12-08):
+• المسار المحذوف (git status بحالة D) يتخطى الفحص — الحذف مش مخالفة.
+• قسم /en/ يتستثنى صريحًا من القواعد ١٤-١٧ (noindex بالتصميم، مش هدف حالي).
 """
 import re
 import sys
@@ -56,6 +60,9 @@ def meta(src, name=None, prop=None):
 
 def check(slug, seen_titles, seen_desc, seen_body, sitemap):
     errs = []
+    # استثناء صريح: /en/ خارج نطاق القواعد ١٤-١٧
+    if slug.startswith("en/"):
+        return errs
     p = ROOT / (slug + ".html")
     if not p.exists():
         return ["الملف غير موجود"]
@@ -131,9 +138,18 @@ def main():
     a = ap.parse_args()
 
     if a.changed:
-        out = subprocess.run(["git", "diff", "--name-only", "HEAD"],
+        out = subprocess.run(["git", "diff", "--name-status", "HEAD"],
                              cwd=ROOT, capture_output=True, text=True).stdout
-        slugs = [Path(x).stem for x in out.split() if x.endswith(".html") and "/" not in x]
+        slugs = []
+        for line in out.splitlines():
+            parts = line.split("\t")
+            if len(parts) < 2:
+                continue
+            if parts[0].startswith("D"):
+                continue          # المحذوف يتخطى الفحص
+            path = parts[-1]
+            if path.endswith(".html") and "/" not in path:
+                slugs.append(Path(path).stem)
     elif a.all:
         slugs = sorted(Path(x).stem for x in glob.glob(str(ROOT / "*.html")))
     else:
