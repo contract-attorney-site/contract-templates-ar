@@ -61,7 +61,7 @@ def inventory():
     out = []
     for p in sorted(glob.glob(os.path.join(ROOT, '*.html'))):
         slug = os.path.basename(p)[:-5]
-        if slug in ('catalog', 'index'):
+        if slug in ('catalog', 'index') or re.match(r'^catalog-\d+$', slug):
             continue
         s = open(p, encoding='utf-8').read()
         docx = re.findall(r'href="(/files/[^"]+?\.docx)(?:\?[^"]*)?"', s)
@@ -205,7 +205,7 @@ def build_page(tmpl, path, cards, page_no, total, limit=None, all_cards=None):
     name = 'catalog.html' if page_no == 1 else 'catalog-%d.html' % page_no
     url = 'https://arabiccontracts.com/' + name
     if total == 1 or page_no == 1:
-        title = 'كل النماذج — %s عقدًا ونموذجًا جاهزًا للتحميل | محامي عقود' % ar(len(cards))
+        title = 'كل النماذج — %s عقدًا ونموذجًا جاهزًا للتحميل | محامي عقود' % ar(len(allc))
     else:
         title = 'كل النماذج — صفحة %s من %s | محامي عقود' % (ar(page_no), ar(total))
     desc = ('كتالوج كل نماذج الموقع مرتبة بالتصنيف، صفحة %s من %s، مع معاينة كل نموذج وملف Word '
