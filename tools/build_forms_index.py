@@ -13,7 +13,8 @@ for f in sorted(glob.glob(JP+'batch*.json')): pub+=json.load(open(f,encoding='ut
 CATMAP={'قرض':'القروض','شركات':'عقود الشركات','وصية':'الوصايا','هبة':'الهبة والتصرفات التبرعية','مقاولة':'عقود المقاولة والأعمال','صلح':'الصلح','ضمان/كفالة':'الضمان والكفالة','بيع':'عقود البيع','إقرار':'الإقرارات','رهن':'الرهون والتأمينات','إيجار':'عقود الإيجار','توكيل':'التوكيلات والوكالات'}
 byc=collections.OrderedDict((c,collections.OrderedDict()) for c in plan)
 for d in pub:
-    if DIRECT: plan[d['cat']][d['sub'] or 'عام']+=1
+    if DIRECT:
+        plan.setdefault(d['cat'],collections.Counter())[d['sub'] or 'عام']+=1; byc.setdefault(d['cat'],collections.OrderedDict())
     byc[d['cat'] if DIRECT else CATMAP.get(d['cat'],'متفرقات')].setdefault(d['sub'] or 'عام',[]).append(d)
 out=['<div id="egy-idx"><p>'+('فهرس '+NAME+'، مرتبة بالتصنيف. لكل نموذج صفحة بنصه الكامل القابل للتعبئة.' if DIRECT else 'فهرس الصيغ والنماذج القانونية المصرية، مرتبة بالتصنيف والتقسيم الفرعي. لكل صيغة صفحة بنصها الكامل القابل للتعبئة.')+'</p>',
  '<p><input id="egy-q" type="search" placeholder="ابحث" aria-label="ابحث" style="width:100%;max-width:420px;padding:10px;border:1px solid #b8a577;border-radius:8px"></p><div id="egy-chips" style="display:flex;flex-wrap:wrap;gap:8px;margin:12px 0"><button type="button" class="egy-chip on" data-c="">الكل</button>']
