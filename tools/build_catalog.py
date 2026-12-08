@@ -121,7 +121,7 @@ function apply(){var term=(q&&q.value||'').trim().toLowerCase(),n=0;
 cards.forEach(function(c){var ok=(cur==='الكل'||c.getAttribute('data-cat')===cur);
 if(ok&&term){var hay=((c.getAttribute('data-syn')||'')+' '+(c.getAttribute('data-s')||'')).toLowerCase();ok=hay.indexOf(term)>-1;}
 c.hidden=!ok;if(ok)n++;});
-if(desc)desc.textContent=(cur==='الكل'?'كل النماذج':cur)+' — '+n+' نموذج';
+if(desc)desc.textContent=(cur==='الكل'?'كل النماذج':cur)+' — '+n+' في هذه الصفحة';
 if(none)none.hidden=n>0;}
 chips.forEach(function(b){b.addEventListener('click',function(){
 chips.forEach(function(x){x.classList.remove('on')});b.classList.add('on');cur=b.getAttribute('data-c');apply();});});
@@ -171,6 +171,7 @@ def grid_region(t):
 
 def strip_engines(t):
     for pat in (r'<script type="application/json" id="cards-json">[\s\S]*?</script>',
+                r'<script id="chip-counts">[\s\S]*?</script>',
                 r'<script id="more-js">[\s\S]*?</script>',
                 r'<button id="more"[^>]*>[^<]*</button>'):
         t = re.sub(pat, '', t, count=1)
@@ -229,6 +230,8 @@ def build_page(tmpl, path, cards, page_no, total, limit=None, all_cards=None):
     # كروت بيضاء: القاعدة القديمة كانت بتغلب التدرّج
     t = t.replace('.card .thumb,.thumb{height:260px!important;max-height:260px!important;background:#fff!important;',
                   '.card .thumb,.thumb{height:auto!important;max-height:none!important;background:transparent!important;')
+    t = t.replace("desc.textContent=(cur==='الكل'?'كل النماذج':cur)+' — '+n+' نموذج'",
+                  "desc.textContent=(cur==='الكل'?'كل النماذج':cur)+' — '+n+' في هذه الصفحة'")
     if 'id="cat-tile-css"' not in t:
         t = t.replace('</head>', TILE_CSS + '</head>', 1)
     t = re.sub(r'<style id="catalog-fix-css">[\s\S]*?</style>', '', t)
