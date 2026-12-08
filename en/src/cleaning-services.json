@@ -1,6 +1,6 @@
 {
  "title": "Cleaning Services Contract",
- "slug": "cleaning-services-contract",
+ "slug": "cleaning-services",
  "lang": "en",
  "meta_description": "Cleaning services contract between a client and a service provider: scope of services, fee, schedule, quality, liability and termination.",
  "note_line": "This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.",
@@ -262,5 +262,10 @@
     ]
    ]
   }
- ]
+ ],
+ "cat": "services",
+ "kind": "contract",
+ "lede": "A cleaning services contract - the full text is on this page for reading and reference. It is not legal advice.",
+ "when": "Use it when a company engages a cleaning contractor for offices, buildings or facilities, whether the work is priced by the visit, by the month or by area. It covers the scope of the cleaning, the materials and equipment, the staff and supervision, and what happens when a site is missed.",
+ "mistakes": "The usual failures are a scope of work that lists rooms but not standards, so nobody can tell whether the work was done, and no rule for consumables and equipment, which then become a running argument. A third is silence on the contractor's staff: who employs them, who supervises them and who is responsible for them on site."
 }

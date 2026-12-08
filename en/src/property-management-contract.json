@@ -1,0 +1,500 @@
+{
+ "slug": "property-management-contract",
+ "lang": "en",
+ "title": "Property Management Contract",
+ "cat": "property",
+ "kind": "contract",
+ "meta_description": "Property management contract: the properties covered, the manager's authority and spending limits, letting and rent collection, maintenance, the trust account, fees, liability and termination.",
+ "lede": "A property management contract - the full text is on this page for reading and reference. It is not legal advice.",
+ "when": "Use it when an owner hands the day to day running of buildings or units to a manager: letting the vacant units, collecting rent, keeping the property maintained and reporting on the money. It fits a single building or a portfolio, and it keeps the owner's money in a separate trust account with a ceiling on what the manager may spend without approval.",
+ "mistakes": "The usual failure is a contract that names the manager's duties but never fixes a spending limit, so the owner discovers commitments made on their behalf after the fact. The second is leaving the rent roll and the minimum rent per unit out of the schedule, which makes every letting a negotiation. The third is not saying how collected money is held and reported, which is the point where trust in a manager usually breaks.",
+ "mistakes_note": "",
+ "blocks": [
+  {
+   "h": "Property Management Contract"
+  },
+  {
+   "p": "This Contract is concluded between:"
+  },
+  {
+   "table": [
+    [
+     "Contract No.: .............",
+     "Date of Execution: ....../....../.............",
+     "Place of Execution: ............."
+    ]
+   ]
+  },
+  {
+   "table": [
+    [
+     "First Party (the Owner)"
+    ],
+    [
+     "Party / Company name",
+     ".............",
+     "Identity Document No. / Commercial Registration No.",
+     "............."
+    ],
+    [
+     "Capacity / Legal representative",
+     ".............",
+     "National address",
+     "............."
+    ],
+    [
+     "Email",
+     ".............",
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "table": [
+    [
+     "Second Party (the Property Manager)"
+    ],
+    [
+     "Party / Company name",
+     ".............",
+     "Identity Document No. / Commercial Registration No.",
+     "............."
+    ],
+    [
+     "Capacity / Legal representative",
+     ".............",
+     "National address",
+     "............."
+    ],
+    [
+     "Email",
+     ".............",
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Recitals"
+  },
+  {
+   "p": "Whereas the First Party owns the properties set out in Schedule 1 and wishes to entrust their management, operation and the collection of their revenue to a specialist."
+  },
+  {
+   "p": "And whereas the Second Party carries on the business of property management and has the experience and staff that enable it to do so, and has acknowledged that it has inspected the properties and the First Party's requirements."
+  },
+  {
+   "p": "The Parties have agreed as follows:"
+  },
+  {
+   "h": "Clause 1: Preamble and Its Binding Effect"
+  },
+  {
+   "p": "1.1 The Recitals at the head of this Contract form an integral part of it and supplement its provisions, and no clause of it may be construed in a way that conflicts with them."
+  },
+  {
+   "p": "1.2 The clauses of this Contract are read together as a single whole, and each clause is construed in the light of the subject of the Contract and the common intention of the Parties as it appears from the whole of its text."
+  },
+  {
+   "p": "1.3 The headings in this Contract are indicative and for guidance only, and do not restrict the content of the clauses or widen their scope."
+  },
+  {
+   "p": "1.4 Any data, descriptions, amounts or periods left blank in this Contract are completed in writing at signature or in Schedule 1, and whatever is written in a blank is read as part of the Contract."
+  },
+  {
+   "h": "Clause 2: Contract Documents and the Precedence of Its Text"
+  },
+  {
+   "p": "2.1 This Contract consists of: (a) the body of this Contract; (b) Schedule 1 signed by the Parties; (c) supplementary schedules and amendments signed by the Parties; (d) documents that the Parties agree in writing to treat as part of the Contract."
+  },
+  {
+   "p": "2.2 The Contract documents form a single whole, each is read in the light of the others, and no clause of one is construed in isolation from the rest."
+  },
+  {
+   "p": "2.3 Where the body of this Contract and the schedules conflict on the scope of obligations, specifications or dates, the body prevails unless the Parties agree otherwise in writing."
+  },
+  {
+   "p": "2.4 This Contract is the entire agreement between the Parties on its subject and replaces all prior negotiations, offers, correspondence and oral or written arrangements concerning it."
+  },
+  {
+   "h": "Clause 3: Subject of the Management and the Properties Covered"
+  },
+  {
+   "p": "3.1 The First Party engages the Second Party to manage, operate, maintain and collect the revenue of the properties set out in Schedule 1, in accordance with this Contract."
+  },
+  {
+   "p": "3.2 Schedule 1 identifies each property, its units, its condition, the leases in force over it and anything excluded from the management."
+  },
+  {
+   "p": "3.3 No property or unit that is not listed in Schedule 1, and no work not agreed in writing, falls within the scope of the management."
+  },
+  {
+   "p": "3.4 The Second Party performs the management as an independent manager, and may choose its working methods provided they do not exceed the authority agreed."
+  },
+  {
+   "h": "Clause 4: Financial Authority and Limits of Expenditure"
+  },
+  {
+   "p": "4.1 Schedule 1 states the spending ceiling that the Second Party may commit to without prior approval; anything above it requires the First Party's written approval."
+  },
+  {
+   "p": "4.2 The Second Party may not commit to any capital expenditure or contract above the agreed ceiling without prior written approval."
+  },
+  {
+   "p": "4.3 In urgent cases that threaten the safety of the property or its occupants, the Second Party may take the necessary urgent steps up to ............. (.............), provided it notifies the First Party immediately and submits the supporting documents."
+  },
+  {
+   "p": "4.4 The Second Party may not waive any of the First Party's rights or release any amounts due to it without written approval."
+  },
+  {
+   "h": "Clause 5: Letting, Marketing and Concluding Leases"
+  },
+  {
+   "p": "5.1 The Second Party markets the vacant units, presents them to prospective tenants and submits candidates to the First Party for approval."
+  },
+  {
+   "p": "5.2 The Second Party may not sign, renew or amend a lease except on a form approved by the First Party and within the rent agreed."
+  },
+  {
+   "p": "5.3 Schedule 1 states the minimum rent for each unit, and no letting below it is permitted without written approval."
+  },
+  {
+   "p": "5.4 The Second Party collects security deposits from tenants, keeps them separately for the First Party's account, and does not use them for any other purpose."
+  },
+  {
+   "h": "Clause 6: Collection of Rent and Amounts Due"
+  },
+  {
+   "p": "6.1 The Second Party issues rent notices, follows up their collection and takes the steps required for amicable demand."
+  },
+  {
+   "p": "6.2 The Second Party notifies the First Party in writing of any tenant more than ............. (.............) days in arrears, and states its recommendation on the matter."
+  },
+  {
+   "p": "6.3 The Second Party may not take any demand step in the First Party's name against a third party without a separate written power of attorney."
+  },
+  {
+   "p": "6.4 Amounts are collected in the First Party's name and for its account, and the Second Party may not deduct anything from them except the fees agreed in this Contract."
+  },
+  {
+   "h": "Clause 7: Maintenance and Repairs"
+  },
+  {
+   "p": "7.1 The Second Party supervises the maintenance of the properties, the cleaning and the shared services, and contracts for them within the agreed ceiling."
+  },
+  {
+   "p": "7.2 The Second Party prepares a schedule of periodic preventive maintenance and reports on it every ............. (.............)."
+  },
+  {
+   "p": "7.3 Maintenance work above the agreed ceiling is put to the First Party for approval, and the Second Party may recommend the most suitable provider."
+  },
+  {
+   "p": "7.4 The Second Party obtains several quotations for work above ............. (.............) and attaches them to the request for approval."
+  },
+  {
+   "h": "Clause 8: Trust Account and Financial Reports"
+  },
+  {
+   "p": "8.1 Rent, deposits and expenses are paid into an account dedicated to the properties listed in Schedule 1, and kept separate from the Second Party's own money."
+  },
+  {
+   "p": "8.2 The Second Party submits a monthly report within ............. (.............) days of the end of each month, showing revenue, expenses, arrears and the status of the units."
+  },
+  {
+   "p": "8.3 The Second Party submits an audited or detailed annual report on the properties' revenue, expenses and its commission whenever the First Party asks."
+  },
+  {
+   "p": "8.4 The Second Party allows the First Party, or anyone it appoints, to review its records and documents relating to the management at any time."
+  },
+  {
+   "h": "Clause 9: Fees and Commission"
+  },
+  {
+   "p": "9.1 The Second Party receives fees of ............. (.............), calculated as set out in Schedule 1, and payable ............."
+  },
+  {
+   "p": "9.2 The Second Party is entitled to nothing beyond the agreed fees and approved expenses, and may not take a commission from a tenant or a supplier by reason of the management."
+  },
+  {
+   "p": "9.3 The fees are paid within ............. (.............) days of the monthly report being submitted, and may be deducted from collections with the First Party's written approval."
+  },
+  {
+   "p": "9.4 No return or interest is due on any amount stated in this Contract, whatever the reason for late payment."
+  },
+  {
+   "h": "Clause 10: Obligations of the Owner"
+  },
+  {
+   "p": "10.1 To deliver to the Second Party the title documents, the leases in force, the unit data, the keys and the means of access."
+  },
+  {
+   "p": "10.2 To pay the expenses and commitments above the Second Party's authority once it has approved them in writing."
+  },
+  {
+   "p": "10.3 To answer requests for approval and recommendations within ............. (.............) days of receiving them."
+  },
+  {
+   "p": "10.4 To notify the Second Party of any change in the ownership of the properties, in the condition of any unit, or of a wish to sell."
+  },
+  {
+   "p": "10.5 Not to deal directly with the tenants of the properties covered in a way that interferes with the management, unless otherwise agreed in writing."
+  },
+  {
+   "h": "Clause 11: Obligations of the Property Manager"
+  },
+  {
+   "p": "11.1 To manage the properties with the care and professional skill usual in the field, and in the First Party's interest within the limits of this Contract."
+  },
+  {
+   "p": "11.2 To keep the data of the properties and tenants confidential and not to use it for anything other than performing this Contract."
+  },
+  {
+   "p": "11.3 To notify the First Party immediately of any risk, damage, dispute or encroachment affecting the properties or its rights."
+  },
+  {
+   "p": "11.4 To observe the agreed financial limits and not exceed them without written approval."
+  },
+  {
+   "p": "11.5 To hand over the documents, amounts and keys in its possession at the end of the Contract, and to submit a final report on the period elapsed."
+  },
+  {
+   "h": "Clause 12: Liability for Damage"
+  },
+  {
+   "p": "12.1 The Second Party is liable for damage arising from its negligence or default in the management, or from exceeding its authority."
+  },
+  {
+   "p": "12.2 The Second Party is not liable for damage arising from a defect in the property, from the acts of tenants, or from force majeure, if it shows that it did what it could to avoid the damage or reduce its effect."
+  },
+  {
+   "p": "12.3 The First Party insures the properties covered, unless it is agreed in writing that the Second Party insures them at its own expense."
+  },
+  {
+   "p": "12.4 Amounts established against the Second Party are set off against its fees or the collections after it has been notified in writing of the statement."
+  },
+  {
+   "h": "Clause 13: Breach and Termination"
+  },
+  {
+   "p": "13.1 If either Party breaches a material obligation and does not remedy it within ............. (.............) days of written notice, the other Party may terminate the Contract by written notice, keeping its right to compensation for direct damage."
+  },
+  {
+   "p": "13.2 Either Party may terminate the Contract before its term expires without giving reasons on at least ............. (.............) days written notice."
+  },
+  {
+   "p": "13.3 On termination the Second Party hands over the properties, their documents, keys, tenant data and collected amounts to the First Party within ............. (.............) days, and closes the dedicated account."
+  },
+  {
+   "h": "Clause 14: Effect of Expiry and Settlement of Accounts"
+  },
+  {
+   "p": "14.1 The accounts between the Parties are settled at the end of the Contract on the basis of revenue collected, expenses approved and fees due."
+  },
+  {
+   "p": "14.2 The obligations of confidentiality and of liability for past work continue after the Contract ends, as their nature requires."
+  },
+  {
+   "p": "14.3 The end of the Contract does not affect the leases in force with tenants, and the tenants are notified in writing of the change of manager."
+  },
+  {
+   "h": "Clause 15: Confidentiality"
+  },
+  {
+   "p": "15.1 Each Party keeps confidential every piece of information, data, document and business record it learns of by reason of this Contract, does not disclose it to others and does not use it for anything other than performing its obligations. This obligation continues during the Contract and for ............. (.............) after it ends, whatever the reason for ending."
+  },
+  {
+   "p": "15.2 The obligation does not cover information that was public before disclosure, that became public without breach by the receiving Party, that reached it from another source entitled to disclose it, or whose disclosure is required by an order of a competent authority, provided the Party required to disclose notifies the other in writing before disclosing as far as possible."
+  },
+  {
+   "p": "15.3 Access to confidential information is limited to the employees, advisers and contractors of each Party who need it; each Party binds them to the same obligation and remains liable for their breach of it."
+  },
+  {
+   "p": "15.4 The Party whose role has ended returns the other Party's documents and data in its possession and deletes its electronic copies, except what it must keep under a professional or regulatory obligation."
+  },
+  {
+   "h": "Clause 16: Force Majeure"
+  },
+  {
+   "p": "16.1 Force majeure is an external, unforeseen event that cannot be repelled and in which neither Party had a hand, and that prevents performance of an obligation in whole or in part."
+  },
+  {
+   "p": "16.2 The affected Party is not liable for delay or breach caused by force majeure to the extent it prevented performance, and must notify the other Party in writing within ............. (.............) days of learning of it, submit evidence of it, and do what it can to reduce its effect."
+  },
+  {
+   "p": "16.3 The affected obligations are suspended for as long as the force majeure lasts, and the agreed dates are extended by the period of suspension without that being a breach."
+  },
+  {
+   "p": "16.4 If the force majeure lasts more than ............. (.............) days, either Party may terminate the Contract by written notice without compensation, while what fell due before that remains payable and the work performed up to the date of termination is settled."
+  },
+  {
+   "h": "Clause 17: Liability and Indemnity"
+  },
+  {
+   "p": "17.1 Compensation is limited to actual direct damage whose occurrence, cause and amount are established, and no compensation is due for indirect damage or loss of profit except to the extent it is shown to be a direct result of the breach."
+  },
+  {
+   "p": "17.2 No clause of this Contract limits liability for fraud, gross error or deliberate harm, or liability to indemnify third-party claims arising from disclosure of confidential information."
+  },
+  {
+   "p": "17.3 Apart from that, neither Party's liability for the total of claims arising from this Contract exceeds ............. (.............) of the value of the consideration agreed in it."
+  },
+  {
+   "p": "17.4 Neither Party is liable for a breach caused by an order of a competent authority or by force majeure under the force majeure clause."
+  },
+  {
+   "p": "17.5 The Party at fault indemnifies the other against claims brought by third parties as a result of its breach, and against the cost of defending them, after notifying it in writing and enabling it to conduct the defence."
+  },
+  {
+   "h": "Clause 18: Notices and Correspondence"
+  },
+  {
+   "p": "18.1 Each Party states at the head of this Contract its name, address, email and WhatsApp number, and these details are the elected domicile for correspondence and notices relating to this Contract."
+  },
+  {
+   "p": "18.2 Correspondence by email or WhatsApp to the details recorded in this Contract is valid, and is an accepted means for notices, approvals, consents and requests for change, unless another clause requires a signed instrument."
+  },
+  {
+   "p": "18.3 Notices of termination, rescission, claims or amendment of the Contract are in writing by a means that proves receipt, and may be exchanged by email with proof of sending and receipt."
+  },
+  {
+   "p": "18.4 A notice is deemed delivered on the date it is sent if sent on a working day, and otherwise on the next working day; a WhatsApp notice is deemed delivered when the delivery mark appears."
+  },
+  {
+   "p": "18.5 Each Party notifies the other in writing of any change in its details within ............. (.............) days of the change, and a notice sent to the previous details remains valid until the change arrives."
+  },
+  {
+   "h": "Clause 19: Amendment"
+  },
+  {
+   "p": "19.1 This Contract is not amended or supplemented except by a written instrument signed by the Parties or their representatives, and no oral amendment or correspondence not issued as a signed amendment is effective."
+  },
+  {
+   "p": "19.2 Any amendment to the scope of obligations, specifications, dates or consideration is drawn up in a signed schedule stating the extent of the amendment and its effect on the consideration and the dates, and is not binding before signature."
+  },
+  {
+   "p": "19.3 This Contract may not be amended on the basis of the Parties' conduct, an earlier course of dealing between them, or a custom that has arisen between them."
+  },
+  {
+   "h": "Clause 20: Partial Invalidity"
+  },
+  {
+   "p": "20.1 If a clause of this Contract is void or cannot be performed, the rest remains valid and effective, and the void clause is replaced by another that achieves the Parties' intention within the limits the applicable rules allow."
+  },
+  {
+   "p": "20.2 The invalidity of a schedule or one of its documents does not affect the validity of the rest of the Contract."
+  },
+  {
+   "h": "Clause 21: No Waiver and Assignment of Rights"
+  },
+  {
+   "p": "21.1 A Party's forbearance from a right, or delay in exercising it, is not a waiver of it, and a right is lost only by a written waiver."
+  },
+  {
+   "p": "21.2 Neither Party may assign this Contract, or transfer any of the rights or obligations arising from it, to a third party without the other Party's prior written approval."
+  },
+  {
+   "p": "21.3 This Contract does not create a partnership, a general agency or an employment relationship between the Parties, and neither Party may commit or act in the other's name except under a written authority."
+  },
+  {
+   "h": "Clause 22: Language, Copies and Signature"
+  },
+  {
+   "p": "22.1 This Contract is drawn up in Arabic, which is the language used to construe and perform it; a translation into another language is for information only and is not relied on in case of conflict."
+  },
+  {
+   "p": "22.2 This Contract is made in a copy for each Party, all of which form a single original, and the signature of the Parties on them is an acknowledgment of their contents."
+  },
+  {
+   "p": "22.3 This Contract and its schedules may be signed by electronic signature, and a verifiable electronic signature stands in place of a handwritten one with the same effect; signed copies may be exchanged by email or WhatsApp."
+  },
+  {
+   "h": "Clause 23: Governing Law and Settlement of Disputes"
+  },
+  {
+   "p": "23.1 This Contract and its construction are governed by the law in force in the State of ............."
+  },
+  {
+   "p": "23.2 The Parties seek to settle any dispute arising from this Contract amicably within thirty days of one notifying the other in writing; failing that, the competent court has jurisdiction."
+  },
+  {
+   "h": "Schedule 1: Property Management Contract"
+  },
+  {
+   "table": [
+    [
+     "The properties covered, their units and condition:",
+     ".............",
+     "The leases in force, their terms and rents:",
+     "............."
+    ],
+    [
+     "The minimum rent for each unit:",
+     ".............",
+     "The authorised spending ceiling:",
+     "............."
+    ],
+    [
+     "The trust account and its details:",
+     ".............",
+     "The fees, how they are calculated and when they fall due:",
+     "............."
+    ],
+    [
+     "The preventive maintenance schedule:",
+     ".............",
+     "What falls outside the scope of the management:",
+     "............."
+    ]
+   ]
+  },
+  {
+   "table": [
+    [
+     "First Party (the Owner)",
+     "Second Party (the Property Manager)"
+    ],
+    [
+     "Name: .............",
+     "Name: ............."
+    ],
+    [
+     "Signature and date: .............",
+     "Signature and date: ............."
+    ]
+   ]
+  }
+ ],
+ "related": [
+  {
+   "slug": "commercial-lease",
+   "title": "Commercial Lease"
+  },
+  {
+   "slug": "residential-lease",
+   "title": "Residential Lease"
+  },
+  {
+   "slug": "real-estate-brokerage",
+   "title": "Real Estate Brokerage Contract"
+  }
+ ],
+ "faq": [
+  [
+   "What does the property management contract cover?",
+   "The properties and units in the schedule, the manager's authority and spending ceiling, letting and rent collection, maintenance, the trust account, the monthly and annual reports, the fees, liability and how the contract ends."
+  ],
+  [
+   "Can the manager spend money without the owner?",
+   "Only up to the ceiling stated in Schedule 1, plus urgent safety work up to the stated amount with immediate notice and documents. Anything above that needs the owner's written approval."
+  ],
+  [
+   "Who holds the rent that is collected?",
+   "It is collected in the owner's name and for the owner's account, into an account dedicated to the properties and kept separate from the manager's own money. The manager may deduct only the agreed fees."
+  ],
+  [
+   "Is this legal advice?",
+   "No. It is a template for guidance and does not replace advice from a lawyer on your facts."
+  ]
+ ]
+}

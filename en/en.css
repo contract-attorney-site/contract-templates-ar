@@ -1,0 +1,114 @@
+/* English store (/en) — Latin typography on the same design system.
+   Colours, spacing and components come from the shared stylesheets; nothing in
+   this file changes an Arabic page. Loaded last so it wins on direction and type. */
+
+:root{
+  --en-body:"Inter","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  --en-head:"Source Serif 4",Georgia,"Times New Roman",serif;
+}
+
+html[lang="en"] body{font-family:var(--en-body);font-size:16.5px;line-height:1.72;direction:ltr;text-align:left}
+html[lang="en"] h1,html[lang="en"] h2,html[lang="en"] h3,html[lang="en"] h4,
+html[lang="en"] .price b,html[lang="en"] .sticky-bar b{font-family:var(--en-head);font-weight:600;letter-spacing:-.005em}
+
+/* header / nav */
+html[lang="en"] .bar{gap:24px}
+html[lang="en"] .logo .bn b{font-family:var(--en-head);letter-spacing:0}
+html[lang="en"] .logo .bn small{font-family:var(--en-body);letter-spacing:.02em}
+html[lang="en"] .nav a{letter-spacing:0}
+html[lang="en"] .langsw{font-family:"Tajawal","Noto Kufi Arabic",sans-serif;font-weight:700}
+
+/* home hero */
+html[lang="en"] .hero2 h1{font-size:clamp(2rem,4.2vw,3.1rem);line-height:1.14;letter-spacing:-.015em;max-width:22ch}
+html[lang="en"] .hero2 .lead2{font-size:1.09rem;line-height:1.7;max-width:56ch}
+html[lang="en"] .kick2{letter-spacing:.14em}
+html[lang="en"] .hchips span{letter-spacing:.02em}
+
+/* cards */
+html[lang="en"] .card h3{font-size:1.06rem;line-height:1.35}
+html[lang="en"] .card .cd{line-height:1.62}
+html[lang="en"] .tag,html[lang="en"] .kind{letter-spacing:.01em}
+
+/* product page */
+html[lang="en"] .crumbs{text-align:left}
+html[lang="en"] .hero{text-align:left}
+html[lang="en"] .hero h1{font-size:clamp(1.85rem,3.4vw,2.6rem);line-height:1.18;letter-spacing:-.012em}
+html[lang="en"] .hero p.lede{font-size:1.04rem;line-height:1.7;max-width:62ch}
+html[lang="en"] .hero .ac-actions{justify-content:flex-start}
+html[lang="en"] .hero ul.clauses{padding-left:20px;text-align:left}
+html[lang="en"] .hero ul.clauses li{text-align:left;line-height:1.5}
+html[lang="en"] .hero section h2{font-size:1.05rem;letter-spacing:.01em}
+html[lang="en"] .b7-free,html[lang="en"] .license{text-align:left;margin-left:0!important;margin-right:0!important;max-width:74ch!important}
+html[lang="en"] .license{border-radius:10px}
+html[lang="en"] #contract-fulltext{direction:ltr;text-align:left;max-width:74ch;margin-left:auto;margin-right:auto}
+html[lang="en"] #contract-fulltext > h2{font-size:1.7rem;line-height:1.25;margin:0 0 18px}
+html[lang="en"] #contract-fulltext p{margin:0 0 13px;line-height:1.78}
+html[lang="en"] #contract-fulltext .art h3{font-size:1.12rem;margin:26px 0 10px;line-height:1.35}
+html[lang="en"] #contract-fulltext table.ft-table th,
+html[lang="en"] #contract-fulltext table.ft-table td{text-align:left}
+html[lang="en"] .ft-hint{font-size:12.5px;color:#5b6270;margin:6px 0 18px}
+html[lang="en"] .note,html[lang="en"] .copy-note,html[lang="en"] #review-proof{text-align:left}
+html[lang="en"] #seo-depth h2{font-size:1.35rem;margin:30px 0 10px}
+html[lang="en"] #seo-depth p{line-height:1.75;max-width:74ch}
+html[lang="en"] #seo-depth ul{padding-left:20px}
+html[lang="en"] .share{justify-content:flex-start}
+html[lang="en"] details{margin:0 0 10px;border:1px solid var(--ac-border,#e5e7eb);border-radius:10px;padding:10px 14px;background:#fff}
+html[lang="en"] details summary{cursor:pointer;font-weight:600;font-family:var(--en-head);font-size:1.02rem}
+html[lang="en"] details p{margin:8px 0 2px;line-height:1.7}
+
+/* catalogue + home lists */
+html[lang="en"] .catsub{max-width:70ch}
+html[lang="en"] .popular h2,html[lang="en"] .popular li{text-align:left}
+html[lang="en"] .popular ul{padding-left:20px}
+html[lang="en"] .nextlist{padding-left:20px;columns:2;column-gap:32px;line-height:1.9;color:#3d4a5c}
+html[lang="en"] .nextlist li{break-inside:avoid}
+@media(max-width:700px){html[lang="en"] .nextlist{columns:1}}
+html[lang="en"] .azlist{padding-left:20px;columns:3;column-gap:32px;line-height:1.9}
+@media(max-width:900px){html[lang="en"] .azlist{columns:2}}
+@media(max-width:560px){html[lang="en"] .azlist{columns:1}}
+html[lang="en"] .azlist li{break-inside:avoid}
+html[lang="en"] .morenote{color:#5b6270;font-size:14px}
+html[lang="en"] .steps2 li p,html[lang="en"] .cc li{text-align:left}
+html[lang="en"] .cust2 .cgrid{text-align:left}
+html[lang="en"] .freebanner{max-width:64ch}
+
+/* clause list numbers sit at the start of the line in LTR */
+html[lang="en"] ul.clauses li{padding:12px 0 12px 40px}
+html[lang="en"] ul.clauses li:before{right:auto;left:0}
+html[lang="en"] ul.clauses{column-fill:balance}
+
+/* kind badges: the Arabic stylesheet only carries .k-contract */
+html[lang="en"] .k-agreement{background:#1c3a56;color:#fff}
+html[lang="en"] .k-form{background:#F1EDE3;color:#12263A;border:1px solid #E0D8C6}
+html[lang="en"] .k-letter,html[lang="en"] .k-request,html[lang="en"] .k-minutes,html[lang="en"] .k-declaration{background:#F1EDE3;color:#12263A;border:1px solid #E0D8C6}
+
+/* the product hero is cream, so the outline buttons keep dark text */
+html[lang="en"] .hero .ac-btn--secondary{color:#12263A;border-color:#12263A;background:#fff}
+html[lang="en"] .hero .ac-btn--secondary:hover{background:#12263A;color:#f1e3bd}
+html[lang="en"] .hero .ac-btn--ghost{color:#12263A}
+
+/* the hero carries a long clause list on the right, so both columns start at the top */
+html[lang="en"] .hero{align-items:start;padding-top:28px}
+html[lang="en"] .hero > section{margin-top:4px}
+html[lang="en"] header .nav a{color:#E9D9B4}
+html[lang="en"] header .nav a:hover{color:#fff;background:rgba(255,255,255,.08)}
+html[lang="en"] #grid .card .tag{display:inline-block!important}
+
+/* the shared design system hard-codes RTL on cards; the English copy reads left to right */
+html[lang="en"] .card{direction:ltr}
+html[lang="en"] .card h3,html[lang="en"] .card .cd,html[lang="en"] .card .tag{text-align:start!important}
+html[lang="en"] .allmodels{padding-inline-start:16px}
+
+/* the kind badge sits under the title as a small pill, not a stretched flex item */
+html[lang="en"] .card .kind{align-self:flex-start;margin:0 24px 4px}
+html[lang="en"] .card h3{margin:0 24px 6px;font-size:1.05rem}
+html[lang="en"] .card .cd{padding:0 24px 12px}
+
+/* the product-page stylesheet paints header text dark; keep it legible on the navy bar */
+html[lang="en"] header.top .logo,html[lang="en"] header.top .logo b,html[lang="en"] header.top .logo small,
+html[lang="en"] header.top .nav a{color:#E9D9B4!important}
+html[lang="en"] header.top .nav a:hover{color:#fff!important}
+/* English clause titles run longer than the Arabic ones, so the list gets more room and a tighter rhythm */
+html[lang="en"] .hero{grid-template-columns:1.15fr .85fr;gap:36px}
+html[lang="en"] .clauses li a{font-size:12.5px;line-height:1.45}
+html[lang="en"] .clauses{gap:6px 18px}

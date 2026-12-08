@@ -380,5 +380,10 @@
     ]
    ]
   }
- ]
+ ],
+ "cat": "companies",
+ "kind": "agreement",
+ "lede": "A mutual non-disclosure and confidentiality agreement - the full text is on this page for reading and reference. It is not legal advice.",
+ "when": "Use it when two sides are about to exchange information before a deal, a partnership or a negotiation, and each of them wants the other bound to keep it confidential. It fits supplier talks, investor discussions, hiring conversations and joint work on a project, and it works in both directions at once, so neither side is the only one giving information away.",
+ "mistakes": "The commonest mistake is defining \"confidential information\" so widely that ordinary know-how is caught, which makes the agreement unworkable in practice. The second is leaving out a term for how long the duty lasts after the agreement ends, so the obligation has no end date. The third is forgetting the return-or-destroy clause, which leaves the receiving party holding material it is no longer entitled to keep."
 }

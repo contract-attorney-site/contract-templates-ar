@@ -1,0 +1,33 @@
+{
+ "chips": [
+  {"key": "all", "ar": "الكل", "en": "All"},
+  {"key": "custody", "ar": "عهد وتسليم ومستندات", "en": "Custody, Handover and Documents"},
+  {"key": "trade", "ar": "تجارة وتوريد", "en": "Trade and Supply"},
+  {"key": "leases", "ar": "إيجارات ووحدات", "en": "Leases and Units"},
+  {"key": "services", "ar": "خدمات واستشارات", "en": "Services and Consultancy"},
+  {"key": "employment", "ar": "توظيف وعقود عمل", "en": "Employment and Contracts of Work"},
+  {"key": "leave", "ar": "إجازات وطلبات الموظف", "en": "Leave and Employee Requests"},
+  {"key": "property", "ar": "عقارات وبيع", "en": "Property and Sales"},
+  {"key": "admin", "ar": "نماذج إدارية", "en": "Administrative Forms"},
+  {"key": "payroll", "ar": "تقييم ورواتب", "en": "Appraisal and Payroll"},
+  {"key": "companies", "ar": "شركات وسرية تجارية", "en": "Companies and Commercial Secrecy"},
+  {"key": "minutes", "ar": "محاضر وتقارير", "en": "Minutes and Reports"},
+  {"key": "contracting", "ar": "مقاولات وإنشاءات", "en": "Contracting and Construction"},
+  {"key": "penalties", "ar": "جزاءات وتحقيق", "en": "Penalties and Investigations"},
+  {"key": "education", "ar": "تعليم وصحة", "en": "Education and Health"},
+  {"key": "tech", "ar": "تقنية وملكية فكرية", "en": "Technology and Intellectual Property"},
+  {"key": "egyptian", "ar": "صيغ ونماذج قانونية مصرية", "en": "Egyptian Legal Forms"},
+  {"key": "hr", "ar": "نماذج الموارد البشرية والإدارية", "en": "HR and Administrative Forms"},
+  {"key": "letters", "ar": "خطابات المقاولات", "en": "Contracting Letters"},
+  {"key": "other", "ar": "نماذج أخرى", "en": "Other Forms"}
+ ],
+ "kinds": [
+  {"key": "contract", "ar": "عقد", "en": "Contract"},
+  {"key": "agreement", "ar": "اتفاقية", "en": "Agreement"},
+  {"key": "form", "ar": "نموذج", "en": "Form"},
+  {"key": "letter", "ar": "خطاب", "en": "Letter"},
+  {"key": "request", "ar": "طلب", "en": "Request"},
+  {"key": "minutes", "ar": "محضر", "en": "Minutes"},
+  {"key": "declaration", "ar": "إقرار", "en": "Declaration"}
+ ]
+}
