@@ -1,0 +1,28 @@
+name: t1s22
+on:
+  push:
+    paths:
+      - .github/workflows/t1s22.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add sections
+        run: |
+          mkdir -p /tmp/work
+          echo "H4sIAF6qF2sC/4VVbY/bRBD+7l8xCjqtfZc4TSokFBIjhOBjTyr95kurPXtz3sbetXbXvZ6qfoKC+BkI0dIKAVWREP/E+TfMrJ3c5V5KJMe745155uWZ2U9gdDiCTOdSnc2gcavRZyQJBoPBl3kOrhD4GCEgF7UrwIrMSa0shO2vm1ftu81P0L5rP+DzR/vn5tXmRxhD+wtu/mnftD9D+ze+Xrf/tm9RvvkBNd60f7W/Ay7eo85veOxtFDgNHE65ywrQK3CiqkvuBNT8TNgYHgra5VBKtbbADTrE10LByujK+0fnmAV9rgLTnz0tdbYegtWgNEj1TCiS2rI5szFGFsiq1saB1EN4arUagrZDMAI1LmwQPDw+fgQLWsfcnD1LJ0uQKyiFCreiCBKYgCitABazQNs4K3JpQtKMguCr4wePvn5ANsh6XGqeh7q+op9ObzU57U2OXVWPz7VZj31WPp08yTRGoFxM9tgQhOoqtmC+YixC0CAXK+gTENpoFgD+KvTBiNgKbrIiNGzeFxCyklu7GFihR5XGnPaKIwIyPHN2kMSHX8ybMgnxHc3HuEJgn6b428gb141D8+nSbzCcqsOk30obQNqshuCeY54Vaa2kynlZkhfcf1wMwvTxYHkUDdLHyfJwi8QJqIrPjG7qcBL1iJe26ef6uJpTNHdij1CDARteyuZk8ogsMeadiKLYOiPrMNozhG6TK8AVkt3/+63S3utUp/eWPhiiEQW83PejT0PMayxvHoZ9zFEHYoRrjFdLZ/eXVCKtiGRricdzDOHFyyE+AQEQi4eQEUxPn1hiK9iwj1x2TiHVau6KWDyX1tmQtK6kpreckniJ9lklrUWesM+BCitVI/xZi9+kjj0nO+AbjIqNQNZGW2wm844tfg6MHLfryYCRt/Yj8LwkKxdQcLsbHdd9Qeb5Ym6Ju0Wk5kBpBHO4/xEIrcoLOMi3BroxweBgp38Nzo8GVAwve+G20JJ5MU3umHHzMX6b18mBnY/rhO0TgnnF20bg/6vdMSE7RWxA0sTXfNx7npyoa2YOIMxS1ljBlkimlOpP09Li9gZvGYufaqkwEaVMdi15gJ1POBxhUE6ZDAuidNfTuOrauYx6khd3jJjkxB72ufjQvt58j3eAz+Z3GNj7PiiaKLuCF1eqPKX5m84K7FluXBgt4aiv3BHKd+JZN3toal4qU3VtbGjcYGzjikuVsMuuR6Q1curefiPf4BVeHFxlhTbX+XrVv/W+X+ven/3WYue3Tez43GB/h3baeUaTYQeemu3YMX2ycXjURioX+gslb6rahi8Yz3ORs5mnOhnAWcn8rYkyixcc9tNW3MdHH7rVS/LJNkY84TaTcvENxyQOES7He2YxweL+BxVwsRcbCAAA" | base64 -d | gunzip > /tmp/work/add_sections.py
+          echo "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" | base64 -d | gunzip > /tmp/work/content.json
+          python3 /tmp/work/add_sections.py . /tmp/work/content.json
+      - name: Commit
+        run: |
+          rm -f .github/workflows/t1s22.yml
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && echo "nothing to commit" && exit 0
+          git commit -m "batch 52 part 2: depth sections on 10 pages"
+          git push
