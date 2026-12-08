@@ -415,5 +415,15 @@
   "title": "اتفاقية مؤسسي شركة",
   "min_end_marks": 12,
   "is_agency": false
+ },
+ "mutual-termination": {
+  "title": "اتفاقية إنهاء العقد بالتراضي",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "transport-vehicle-lease": {
+  "title": "عقد إيجار وسيلة نقل",
+  "min_end_marks": 12,
+  "is_agency": false
  }
 }
