@@ -19,6 +19,9 @@ for slug, d in sorted(forms.items()):
     h1 = re.sub(r'<[^>]+>', '', m.group(1)).strip() if m else None
     docx = '/files/%s.docx' % slug if os.path.exists(os.path.join(ROOT, 'files', slug + '.docx')) else None
     pdf = '/files/%s.pdf' % slug if os.path.exists(os.path.join(ROOT, 'files', slug + '.pdf')) else None
-    out.append(dict(slug=slug, h1=h1, category=d.get('cat'), clauses=len(re.findall(r'<h3[^>]*>', s)), download=docx, pdf=pdf, status='ok'))
+    _b = re.search(r'<div[^>]*id="contract-fulltext"[^>]*>(.*?)</div>\s*<div class="b7-dl2"', s, re.S)
+    _body = _b.group(1) if _b else ''
+    _n = len(re.findall(r'<(?:p|h2|h3|li)[ >]', _body))
+    out.append(dict(slug=slug, h1=h1, category=d.get('cat'), clauses=_n, download=docx, pdf=pdf, status='ok'))
 json.dump(out, open(os.path.join(ROOT, 'manifest.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('manifest.json:', len(out), 'صفحة؛ بملف تحميل', sum(1 for x in out if x['download']), '؛ بلا ملف', sum(1 for x in out if not x['download']))

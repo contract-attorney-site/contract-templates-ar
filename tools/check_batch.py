@@ -21,6 +21,12 @@ def load_rules():
     return json.loads(m.group(1))
 
 R = load_rules()
+MAN = {}
+try:
+    for _m in json.load(open(os.path.join(ROOT, "manifest.json"), encoding="utf-8")):
+        MAN[_m["slug"]] = _m
+except Exception:
+    pass
 BAD_BODY = [w for w in R["forbidden_in_body"]]
 BAD_COUNTRY = [w for w in R["forbidden_countries"]]
 
@@ -44,9 +50,15 @@ def check(slug, title=None, live=False):
     elif title and h1 != title.strip():
         errs.append("h1 لا يطابق العنوان: %r ≠ %r" % (h1[:60], title[:60]))
     body = body_text(s)
+    _b = re.search(r'<div[^>]*id="contract-fulltext"[^>]*>(.*?)</div>\s*<div class="b7-dl2"', s, re.S)
+    n2 = len(re.findall(r'<(?:p|h2|h3|li)[ >]', _b.group(1) if _b else ''))
     n = len(re.findall(r"<h3[^>]*>", s))
     if n < R["min_clauses"] and len(body) < R["short_form_min_chars"]:
         errs.append("بنود %d ونص %d حرف" % (n, len(body)))
+    man = MAN.get(slug)
+    if man and man.get("clauses"):
+        if n2 < man["clauses"]:
+            errs.append("بنود ناقصة: %d من %d" % (n2, man["clauses"]))
     for w in BAD_BODY:
         if w in body:
             errs.append("ذكر ممنوع داخل النص: %s" % w)
