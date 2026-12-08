@@ -12,6 +12,8 @@
       d.remove();
     });
     document.body.appendChild(d);
+    var sb=document.querySelector('.dlsticky');
+    if(sb){ var bh=sb.getBoundingClientRect().height; if(bh>0) d.style.bottom=Math.round(bh+10)+'px'; }
   }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',build); else build();
 })();
