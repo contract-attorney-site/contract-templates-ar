@@ -49,3 +49,21 @@
 
 /* GA4 — Google Analytics 4 (real visitors) */
 (function(){var ID='G-B74GCS4F54';if(document.getElementById('ga4tag'))return;var s=document.createElement('script');s.id='ga4tag';s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+ID;document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=window.gtag||function(){window.dataLayer.push(arguments)};gtag('js',new Date());gtag('config',ID);})();
+
+/* تكديس جداول العقود على الموبايل: يضيف اسم العمود فوق كل خلية في الجداول 3 أعمدة أو أكتر */
+(function(){try{
+document.querySelectorAll('main table').forEach(function(tb){
+  var rows=tb.rows; if(!rows.length) return;
+  var hd=tb.tHead?tb.tHead.rows[0]:rows[0]; var head=[];
+  for(var i=0;i<hd.cells.length;i++) head.push(hd.cells[i].textContent.trim());
+  var maxc=0; for(var r=0;r<rows.length;r++) maxc=Math.max(maxc,rows[r].cells.length);
+  if(maxc<3) return;
+  tb.setAttribute('data-stack','1');
+  for(var r=0;r<rows.length;r++){ var row=rows[r];
+    if(row.parentNode&&row.parentNode.tagName==='THEAD') continue;
+    for(var c=0;c<row.cells.length;c++){ var lab=head[c]||'';
+      if(lab&&row.cells[c].textContent.trim()!==lab) row.cells[c].setAttribute('data-label',lab);
+    }
+  }
+});
+}catch(e){}})();

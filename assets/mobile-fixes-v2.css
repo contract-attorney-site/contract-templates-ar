@@ -570,27 +570,38 @@ footer .disc{margin:2px 0 0;font-size:12.5px;color:#8b929a}
 .hero .note, .hero .note p, .hero .note span, .hero .note a, .hero .note strong {color:#F3E6C8!important;-webkit-text-fill-color:#F3E6C8!important;background:none!important}
 .hero .note a{text-decoration:underline!important;text-underline-offset:3px}
 
-/* تكديس جداول العقود على الموبايل: كل صف بلوك، التسمية فوق والقيمة تحتها */
+/* جداول العقود على الموبايل (<=640px): الجداول 3 أعمدة أو أكتر تتحول بلوكات بأسماء الأعمدة فوق كل قيمة */
 @media (max-width:640px){
-  #contract-fulltext table,
-  #contract-fulltext .ft-table,
-  #contract-fulltext table.data{
+  main [data-stack]{
     display:block!important;width:100%!important;min-width:0!important;max-width:100%!important;
     border:0!important;border-collapse:collapse!important;
   }
-  #contract-fulltext thead,#contract-fulltext tbody,#contract-fulltext tfoot{display:block!important;width:100%!important}
-  #contract-fulltext tr{
+  main [data-stack] thead{display:none!important}
+  main [data-stack] tbody{display:block!important;width:100%!important}
+  main [data-stack] tr{
     display:block!important;width:100%!important;box-sizing:border-box;
-    margin:0 0 12px!important;padding:0 0 10px!important;
+    margin:0 0 14px!important;padding:0 0 12px!important;
     border:0!important;border-bottom:1px solid #e6e2d8!important;
   }
-  #contract-fulltext td,#contract-fulltext th{
+  main [data-stack] td{
     display:block!important;width:100%!important;box-sizing:border-box;
-    border:0!important;text-align:right!important;padding:3px 0!important;
-    white-space:normal!important;overflow-wrap:anywhere!important;word-break:normal!important;
+    border:0!important;text-align:right!important;padding:4px 0!important;
+    white-space:normal!important;word-break:normal!important;overflow-wrap:break-word!important;
   }
-  #contract-fulltext td:first-child,#contract-fulltext th:first-child{font-weight:700}
-  #contract-fulltext td:empty{display:none!important}
-  #contract-fulltext .ft-scroll,
-  #contract-fulltext [style*="overflow-x:auto"]{overflow:visible!important}
+  main [data-stack] td::before{
+    content:attr(data-label);display:block;
+    font-size:12px;line-height:1.5;font-weight:400;color:#6b7a8d;margin:0 0 2px;
+  }
+  main [data-stack] td:empty{display:none!important}
+  main [data-stack] .dots{overflow-wrap:anywhere!important}
+  main table:not([data-stack]){
+    width:100%!important;min-width:0!important;max-width:100%!important;
+    table-layout:fixed!important;
+  }
+  main table:not([data-stack]) td,
+  main table:not([data-stack]) th{
+    white-space:normal!important;word-break:normal!important;overflow-wrap:break-word!important;
+  }
+  main .ft-scroll,
+  main [style*="overflow-x:auto"]{overflow:visible!important}
 }
