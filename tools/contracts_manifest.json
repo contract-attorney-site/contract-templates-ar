@@ -512,5 +512,15 @@
   "title": "عقد خدمات أرشفة مستندات",
   "min_end_marks": 12,
   "is_agency": false
+ },
+ "software-testing-services": {
+  "title": "عقد خدمات اختبار برمجيات",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "nursery-management": {
+  "title": "عقد إدارة حضانة أطفال",
+  "min_end_marks": 12,
+  "is_agency": false
  }
 }
