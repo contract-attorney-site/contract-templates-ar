@@ -1,0 +1,449 @@
+{
+ "title": "Construction Supervision Contract",
+ "slug": "construction-supervision-contract",
+ "lang": "en",
+ "meta_description": "Construction supervision contract between an owner and an engineering supervisor: scope of supervision, powers and their limits, reports and site visits, fees, tests and acceptance, liability and confidentiality.",
+ "note_line": "This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.",
+ "cat": "contracting",
+ "kind": "contract",
+ "lede": "An owner engages an engineering office to supervise the execution of a project: to follow up conformity with the drawings and specifications, to test and accept the works, and to report on progress, within powers defined in writing.",
+ "when": "Use it when a project is executed by a contractor and the owner wants an independent technical body to follow it up: checking that the execution matches the drawings and specifications, testing and accepting each phase, and reporting on progress and breaches. It sets out what the supervisor may decide alone, what needs the owner's written consent, and what the supervisor is and is not liable for.",
+ "mistakes": "The usual failures are leaving the scope of supervision undefined, so the works covered and the powers attached to them are disputed later; giving the supervisor authority to change the works, the value or the duration without the owner's written consent, which binds the owner to costs it never approved; and fixing a fee with no link to reports and site visits, so supervision becomes a signature on paper.",
+ "blocks": [
+  {
+   "h": "Construction Supervision Contract"
+  },
+  {
+   "p": "This Contract is concluded between:"
+  },
+  {
+   "table": [
+    [
+     "Contract No.: .............",
+     "Date: ....../....../.........",
+     "Place: ............."
+    ]
+   ]
+  },
+  {
+   "table": [
+    [
+     "First Party (Owner)",
+     "Name: ............."
+    ],
+    [
+     "National ID / Commercial register No.: .............",
+     "Address: ............."
+    ],
+    [
+     "Phone: .............",
+     "Email: ............."
+    ],
+    [
+     "Represented by: .............",
+     "Capacity: ............."
+    ]
+   ]
+  },
+  {
+   "table": [
+    [
+     "Second Party (Supervisor)",
+     "Name: ............."
+    ],
+    [
+     "National ID / Commercial register No.: .............",
+     "Address: ............."
+    ],
+    [
+     "Phone: .............",
+     "Email: ............."
+    ],
+    [
+     "Represented by: .............",
+     "Capacity: ............."
+    ]
+   ]
+  },
+  {
+   "h": "Preamble"
+  },
+  {
+   "p": "Whereas the First Party is carrying out the project set out in Annex (1) and wishes to entrust the supervision of its execution to a specialist;"
+  },
+  {
+   "p": "Whereas the Second Party carries on the business of engineering supervision of execution, has the experience and the staff to perform the task, and has confirmed that it has reviewed the project documents;"
+  },
+  {
+   "p": "The two parties have agreed as follows:"
+  },
+  {
+   "h": "Clause 1: Preamble and Its Binding Effect"
+  },
+  {
+   "p": "1.1 The preamble at the head of this Contract forms an integral part of it and completes its provisions, and no clause of it may be construed in a way that conflicts with it."
+  },
+  {
+   "p": "1.2 The clauses of this Contract are read together as one whole, and each clause is construed in the light of the subject of the Contract and the parties' common intention as it appears from the whole of its texts."
+  },
+  {
+   "p": "1.3 The headings in this Contract are for reference and guidance only and do not restrict the content of the clauses or widen their scope."
+  },
+  {
+   "p": "1.4 Any statement, description, amount or period in this Contract left blank is completed in writing on signature or in Annex (1), and what is written in the blank is read as part of the Contract."
+  },
+  {
+   "p": "1.5 In this Contract, \"Owner\" means the First Party, and \"Contractor\" means the party that contracts with the Owner to execute the works of the project under supervision."
+  },
+  {
+   "h": "Clause 2: Contract Documents and the Precedence of Their Texts"
+  },
+  {
+   "p": "2.1 This Contract consists of: (a) the body of this Contract; (b) Annex (1) signed by both parties; (c) the change orders and additional annexes signed by both parties; (d) the documents agreed in writing to be part of the Contract."
+  },
+  {
+   "p": "2.2 The Contract documents form one whole, each is read in the light of the others, and no clause of them is construed in isolation from the rest."
+  },
+  {
+   "p": "2.3 Where the body of this Contract and the annexes conflict in defining the scope of works, the specifications or the timings, the texts of the body prevail unless the two parties agree otherwise in writing."
+  },
+  {
+   "p": "2.4 This Contract is the entire agreement between the two parties on its subject and replaces all prior negotiations, offers, correspondence or oral or written agreements on it."
+  },
+  {
+   "h": "Clause 3: Subject of Supervision and Its Scope"
+  },
+  {
+   "p": "3.1 The First Party engages the Second Party to supervise the execution of the works of the project set out in Annex (1), and to follow up the conformity of the execution with the drawings, the specifications and the time schedule."
+  },
+  {
+   "p": "3.2 The scope of supervision is defined in Annex (1) by stating the works covered, the phases and the deliverables, and it prevails over any general description in the body of this Contract."
+  },
+  {
+   "p": "3.3 No work not stated in Annex (1) or in a change order signed by both parties falls within the scope of supervision."
+  },
+  {
+   "p": "3.4 The Second Party performs the supervision as an independent technical body and undertakes the care and professionalism usual in similar work."
+  },
+  {
+   "p": "3.5 Supervision does not include executing the works, supplying materials or supervising labour, unless otherwise agreed in writing."
+  },
+  {
+   "h": "Clause 4: Powers and Their Limits"
+  },
+  {
+   "p": "4.1 Annex (1) states the powers the Second Party has to approve, inspect and require rectification, and what requires the First Party's written consent."
+  },
+  {
+   "p": "4.2 The Second Party may not issue an order changing the scope of works, the value or the duration without the First Party's prior written consent."
+  },
+  {
+   "p": "4.3 The Second Party may not bind the First Party to any amount or obligation before its written consent, and its role is limited to recommending and reporting."
+  },
+  {
+   "p": "4.4 The First Party may amend the scope of powers in writing at any time, without prejudice to the Second Party's rights for work performed."
+  },
+  {
+   "h": "Clause 5: Deliverables, Reports and Minutes"
+  },
+  {
+   "p": "5.1 The Second Party undertakes to submit periodic reports on the progress of the execution every ............. (.............), including completion percentages, technical observations, breaches and the decisions required."
+  },
+  {
+   "p": "5.2 The Second Party draws up minutes of meetings, inspections, tests and acceptance works, and they form part of the project documents."
+  },
+  {
+   "p": "5.3 The Second Party undertakes to submit a closing report at the end of the works stating the conformity of the execution with the drawings, the specifications and the outstanding observations."
+  },
+  {
+   "p": "5.4 The Second Party undertakes to notify the First Party immediately of any serious breach or risk threatening the safety of the building, the workers or the neighbours."
+  },
+  {
+   "h": "Clause 6: Term and Site Visits"
+  },
+  {
+   "p": "6.1 The term of this Contract is ............. (.............), beginning on ....../....../......... and ending on ....../....../........., or on completion of the execution works, whichever is earlier."
+  },
+  {
+   "p": "6.2 The Second Party undertakes to make regular site visits of not less than ............. (.............) visits every ............. and to attend the periodic project meetings."
+  },
+  {
+   "p": "6.3 The term is extended by the period for which the execution works are delayed for a reason in which the Second Party had no part, and by the period taken by force majeure."
+  },
+  {
+   "p": "6.4 If the execution stops for more than ............. (.............) days for a reason in which the Second Party had no part, it may terminate the Contract by written notice, while what has fallen due for work performed remains payable."
+  },
+  {
+   "h": "Clause 7: Fees and Payment"
+  },
+  {
+   "p": "7.1 The agreed fee is ............. (only ............. and no other) in ............. currency, and is paid as set out in Annex (1)."
+  },
+  {
+   "p": "7.2 The fee is paid in monthly instalments or linked to completion percentages as stated in Annex (1), and the Second Party issues an invoice when each instalment falls due."
+  },
+  {
+   "p": "7.3 The First Party pays each invoice within ............. (.............) days of receiving it, and no return or interest is due on any amount whatever the reason for late payment."
+  },
+  {
+   "p": "7.4 The First Party bears the costs of travel, accommodation, tests, surveyors and laboratories unless otherwise agreed in writing."
+  },
+  {
+   "h": "Clause 8: Owner's Obligations"
+  },
+  {
+   "p": "8.1 To deliver to the Second Party the drawings, specifications, contractor contracts and project documents before supervision begins."
+  },
+  {
+   "p": "8.2 To appoint a representative to communicate, take decisions and give approvals, and to notify the Second Party of that representative's details and of any change in writing."
+  },
+  {
+   "p": "8.3 To respond to the Second Party's reports and recommendations in writing within ............. (.............) days of receiving them."
+  },
+  {
+   "p": "8.4 To pay the fees on time, and to enable the Second Party to enter the site and review its documents."
+  },
+  {
+   "p": "8.5 To notify the Second Party of any change in the scope of works or in the contractor's engagement before it is carried out."
+  },
+  {
+   "h": "Clause 9: Supervisor's Obligations"
+  },
+  {
+   "p": "9.1 To follow up the conformity of the execution with the drawings, the specifications and the acceptance criteria, and to submit periodic reports on the progress of the work."
+  },
+  {
+   "p": "9.2 Not to accept any work that conflicts with the specifications, and to notify the contractor and the Owner in writing of the breach and of what is needed to remedy it."
+  },
+  {
+   "p": "9.3 To maintain confidentiality and not to use the project documents and data for anything other than performing the task."
+  },
+  {
+   "p": "9.4 To assign the qualified staff stated in Annex (1), and not to replace them with others of lesser qualification without notifying the First Party."
+  },
+  {
+   "p": "9.5 To hand over the project technical file, its reports and its minutes at the end of the supervision."
+  },
+  {
+   "h": "Clause 10: Quality, Tests and Acceptance of Works"
+  },
+  {
+   "p": "10.1 The Second Party supervises the tests and inspections specified by the specifications, and attends them or appoints someone to attend on its behalf."
+  },
+  {
+   "p": "10.2 Acceptance of the works is within the Second Party's competence as regards technical conformity, and acceptance is recorded in a signed minute."
+  },
+  {
+   "p": "10.3 If a defect or shortfall appears, the contractor is notified in writing, its rectification is followed up until completed, and the First Party is informed."
+  },
+  {
+   "p": "10.4 The Second Party's acceptance of the works does not release the contractor from liability for latent defects, and creates no liability on the Second Party for the execution of others."
+  },
+  {
+   "h": "Clause 11: Liability and Coordination"
+  },
+  {
+   "p": "11.1 The Second Party is liable for professional errors in its supervision and for its negligence or shortcoming within the limits of the direct loss proved."
+  },
+  {
+   "p": "11.2 The Second Party is not liable for defects of execution attributable to the contractor, to supplied materials or to instructions issued by the First Party."
+  },
+  {
+   "p": "11.3 The Second Party undertakes to cooperate with the contractor and the other technical offices in the interest of the project, without this creating a contractual relationship between it and them."
+  },
+  {
+   "p": "11.4 The Second Party undertakes to notify the First Party of any error it discovers in its supervision and to remedy it at its own expense within ............. (.............) days of discovering it."
+  },
+  {
+   "h": "Clause 12: Breach and Termination"
+  },
+  {
+   "p": "12.1 If either party breaches a fundamental obligation and does not remedy it within ............. (.............) days of being notified in writing, the other party may terminate the Contract by written notice, while keeping its right to compensation for the direct loss."
+  },
+  {
+   "p": "12.2 Either party may terminate the Contract before the end of its term without giving reasons by written notice at least ............. (.............) days in advance, while what has fallen due for work performed remains payable."
+  },
+  {
+   "p": "12.3 On termination the fees are settled proportionally, and the Second Party undertakes to hand over the technical file, its reports and its minutes to the First Party or to whom it appoints."
+  },
+  {
+   "h": "Clause 13: Effect of Termination"
+  },
+  {
+   "p": "13.1 At the end of the Contract the Second Party undertakes to hand over the project documents, its reports and its correspondence to the First Party, and not to keep copies of them."
+  },
+  {
+   "p": "13.2 The obligations of confidentiality and of liability for professional errors continue after the end of the Contract as their nature requires."
+  },
+  {
+   "p": "13.3 The end of the Contract does not affect the rights and obligations that arose before it."
+  },
+  {
+   "h": "Clause 14: Confidentiality"
+  },
+  {
+   "p": "14.1 Each party undertakes to keep confidential every piece of information, statement, document or business data it learns of because of this Contract, not to disclose it to others and not to use it for anything other than performing its obligations, and this obligation continues during the term of the Contract and for ............. (.............) after its end, whatever the cause of the end."
+  },
+  {
+   "p": "14.2 The obligation does not cover information that was public before disclosure, became public without any breach by the receiving party, came to it from another source entitled to disclose it, or whose disclosure was required under an order of a competent authority, provided that the party required to disclose notifies the other party in writing before disclosure as far as possible."
+  },
+  {
+   "p": "14.3 Access to confidential information is limited to those of each party's staff, consultants and contractors who need it, and the party undertakes to bind them to the same obligation and remains liable for their breach of it."
+  },
+  {
+   "p": "14.4 The party whose Contract has ended undertakes to return to the other party the documents and data belonging to it that it holds, and to delete the electronic copies it holds, except what it must keep under a professional or regulatory obligation."
+  },
+  {
+   "h": "Clause 15: Force Majeure"
+  },
+  {
+   "p": "15.1 Force majeure is an external, unforeseen event that cannot be prevented and in which neither party had any part, and that prevents performance of the obligation in whole or in part."
+  },
+  {
+   "p": "15.2 The affected party is not liable for a delay or breach caused by force majeure to the extent that it prevented it, and it undertakes to notify the other party in writing within ............. (.............) days of learning of it, to provide evidence of it, and to do what it can to reduce its effect."
+  },
+  {
+   "p": "15.3 The affected obligations are suspended for as long as the force majeure continues, and the agreed timings are extended by the period of suspension without that being a breach."
+  },
+  {
+   "p": "15.4 If the force majeure continues for more than ............. (.............) days, either party may terminate the Contract by written notice without compensation, while what fell due before that remains payable, and with the work performed up to the termination date settled."
+  },
+  {
+   "h": "Clause 16: Liability and Indemnity"
+  },
+  {
+   "p": "16.1 Neither party is liable for a breach caused by force majeure or by an order issued by a competent authority, and the time is extended by the period for which the cause continued."
+  },
+  {
+   "p": "16.2 The affected party notifies the other in writing within 7 days of learning of the cause, provides evidence that it exists, and does what it can to reduce its effect."
+  },
+  {
+   "p": "16.3 Except as otherwise provided, neither party's liability for the total claims arising from this Contract exceeds ............. (.............) of the value of the consideration agreed in it."
+  },
+  {
+   "p": "16.4 Neither party is liable for a breach caused by an order of a competent authority or by force majeure under the force majeure clause."
+  },
+  {
+   "p": "16.5 The party causing the breach undertakes to indemnify the other party against claims brought by third parties as a result of its breach, and the costs of defending them, after notifying it in writing and enabling it to conduct the defence."
+  },
+  {
+   "h": "Clause 17: Notices and Correspondence"
+  },
+  {
+   "p": "17.1 Notices are addressed to the address, email and phone number recorded in this Contract, and a notice is deemed to take effect from the date it is delivered or from the date delivery is refused."
+  },
+  {
+   "p": "17.2 Ordinary correspondence by email or by WhatsApp application to the details recorded in this Contract is valid, and is an approved means of notice, approvals, consents and change requests, unless another clause requires a signed instrument."
+  },
+  {
+   "p": "17.3 Notices concerning termination, rescission, claims or amendment of the Contract must be in a written instrument by a means that can prove receipt, and may be exchanged by email with proof of sending and receipt."
+  },
+  {
+   "p": "17.4 A notice is deemed delivered on the date it is sent if sent on a business day, and otherwise on the next business day, and a WhatsApp notice is deemed delivered when the delivery mark appears."
+  },
+  {
+   "p": "17.5 Each party undertakes to notify the other in writing of any change in its details within ............. (.............) days of the date of the change, and a notice sent to the previous details remains valid until the change arrives."
+  },
+  {
+   "h": "Clause 18: Amendment of the Contract"
+  },
+  {
+   "p": "18.1 This Contract may not be amended except by an annex or change order signed by both parties, and no oral or informal amendment is given effect."
+  },
+  {
+   "p": "18.2 Any amendment to the scope of works, the specifications, the timings or the consideration is drawn up in a signed change order or annex stating the scope of the amendment and its effect on the consideration and the timings, and it is not binding before signature."
+  },
+  {
+   "p": "18.3 This Contract may not be amended on the basis of the conduct of the parties or a previous course of dealing between them or a custom that has arisen between them."
+  },
+  {
+   "h": "Clause 19: Partial Invalidity"
+  },
+  {
+   "p": "19.1 If a clause of this Contract is void or cannot be performed, the rest of it remains valid and effective, and the void clause is replaced by a provision closest to what the two parties intended."
+  },
+  {
+   "p": "19.2 The invalidity of an annex or of one of its documents does not affect the validity of the rest of the Contract."
+  },
+  {
+   "h": "Clause 20: No Waiver and Transfer of Rights"
+  },
+  {
+   "p": "20.1 A party's delay in exercising a right is not a waiver of it, and exercising it once does not cause it to be lost."
+  },
+  {
+   "p": "20.2 Neither party may assign this Contract or any of the rights arising from it to a third party without the other party's prior written consent."
+  },
+  {
+   "p": "20.3 The First Party may assign this Contract to its successor in ownership of the project by written notice, without prejudice to the Second Party's rights accrued before the assignment."
+  },
+  {
+   "h": "Clause 21: Language, Copies and Signature"
+  },
+  {
+   "p": "21.1 This Contract is drawn up in Arabic, and if it is translated into another language the Arabic text remains the authoritative one where interpretation differs."
+  },
+  {
+   "p": "21.2 This Contract is drawn up in copies, one for each party, all of which are one original, and the signature of the two parties on them is an acknowledgment of what is in them."
+  },
+  {
+   "p": "21.3 This Contract and its annexes may be signed by electronic signature, and a verifiable electronic signature is a substitute for a handwritten signature and has the same effects, and signed copies may be exchanged by email or by WhatsApp application."
+  },
+  {
+   "h": "Clause 22: Applicable Law and Settlement of Disputes"
+  },
+  {
+   "p": "22.1 This Contract and its interpretation are governed by the law applicable in the State of ............."
+  },
+  {
+   "p": "22.2 The two parties seek to settle any dispute arising from this Contract amicably within thirty days of one of them informing the other in writing, failing which the competent court has jurisdiction to hear it."
+  },
+  {
+   "h": "Annex (1): Construction Supervision Contract"
+  },
+  {
+   "table": [
+    [
+     "Project description and documents:",
+     ".............",
+     "Scope of supervision and works covered:",
+     "............."
+    ],
+    [
+     "Supervisor's powers and their limits:",
+     ".............",
+     "Frequency of reports and number of visits:",
+     "............."
+    ],
+    [
+     "Fees and payment schedule:",
+     ".............",
+     "Staff assigned to supervision:",
+     "............."
+    ],
+    [
+     "Term and date supervision begins:",
+     ".............",
+     "What falls outside the scope of supervision:",
+     "............."
+    ]
+   ]
+  },
+  {
+   "table": [
+    [
+     "First Party (Owner)",
+     "Second Party (Supervisor)"
+    ],
+    [
+     "Name: .............",
+     "Name: ............."
+    ],
+    [
+     "Signature and date: .............",
+     "Signature and date: ............."
+    ]
+   ]
+  }
+ ]
+}
