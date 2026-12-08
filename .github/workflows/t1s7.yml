@@ -1,0 +1,91 @@
+name: t1s7
+on:
+  push:
+    paths:
+      - '.github/workflows/t1s7.yml'
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: unpack
+        run: |
+          base64 -d <<'B64EOF' | tar xz -C /tmp
+          H4sIAAAAAAAAA+1a23LbyBH1M79iwooLpC1CoiRLG0ViylXJU5Laqs2+yVoXRIISLBBgAFC2kuyD
+          7lxWXvIJG8URpdVlqcva2rztV4B/k+6eCwCKNEmv10kqmCpRJGamp+f0me6ewVjOC7McPPfhw3Id
+          X69vPfjgZQrK3Ows/i/OP5mK/8cyMzc386D4ZGbqydzMzCx8nyrOPikWH7CpD6/K/dLwA8Nj7IFv
+          OJVV99XAdsPq/0eLVau7XsBe+K4zwTxzgrn+BFuz3dUJ5m/5mcxnn376OVvC77rhrW0uF1eYVWW2
+          6eTkozwrsSIzbd9k2mRQq08anpb59dPPn0I3FKvbrlHJufVYl+XpvlKm41IkI4tTOkrRJpjplN2K
+          5awtaY2gWvhEy+czv3/62W9hGM2qLGV90y1UzHqwXggMf6OY1TKZilllgRXY5nO3mvPtxlp+IcOg
+          1KGPC1w3gnX9hWs5OZwlTBhbUANQznED1cZ8ZfmBn6uL7lg8M2h4DnXRPbNuG2Uzp+nrQc0GTTUt
+          Hz0s4AOmccE+joxQ1PvMB/oAUrxhDRp6pu6bhldez3na4npx+YvSyqNSTn/0q/zi5HqxBHJ9tJn+
+          B6V07Z6CKKOxigKw++MSaTfBavqa5zbquWI+r/uBZ9UHDUvwyUH5j95xe0d65j969hf90c8HD0Wq
+          cmMjgJlMYNYArcBEeHwzAGWqrgdmshzioo4fuT4W0x5xyPPCMiPDCwpo4XF3r3vQ3e82w2/DMxZe
+          dg9Zdz+8gY/uQXgDjzsa0QC08Bks/wQy655ZXcpOVi3b9CeXv8iuPH6mV9zyK0QnxhM1M92oVNQU
+          Vg3fdIyaCZTKA01dxwTFp2jSVViHwH0cFBeRboEEP/du4ladUWlb9ywnyGk1y/cBGo26/pKVXSew
+          nIY5Noa0/hCeaISELM+0QdryCv3A2dWwNcBYtZwKzMxDihlMYJlbNgp/mir84lkBwUTD5rM9cCJd
+          QGLEKVUD2lDlz5ZgTmQt+gnDReRST4VVQb1ItNBXN+ow+UoucgZ8EvC5vDDDZ7Jqu+UNeJbTFoWb
+          Yg/90uL6dCl8DQw67X7FwtPwGv4ugFX73UNYr9OlxXrpob84WS9piTGZRh2PoO2b8Dj8moU38O+f
+          4V140tMtzx6yHEJODFnWGr6prYjvYNHA2DB9bUUZJzE7rvLjJT4a0h4GQdrDlw4o2obBxXgNu6Sx
+          x7B2OcUySV1tqxRZ7KGfJeWM0uIkVGiooDcR+VwvnyezewLtPMpdnMQRMj1aSYdfeubwOsMpr0NX
+          cAjEFsC6Ym2ysm34/lK2YvuBVd7YympqurL9EisUo3nflzJZMyyn9B79Vt3KVinmx/3lBd5qBWYl
+          ZgIP+bMFzhS5kLSX/QKY/tKDRZDzuUxyA4BFMSNWad1YA9I26hUgb2UBBGCLfOaDxv8ozFYozn5Q
+          4aK8O/8rzszOTPP8b744PzWP+d/M/Pxcmv99jPLnDMs2/EbVa5SDguVsmn5QM52ggG7cM8oBueHs
+          AoN22NCEr9nwrrsTXjKMn/B3AP5uG5zJHQvb3RbFznMWnnd3RAPpB+HXPoOgGj38nvrvMQjD+1B/
+          gr7oHL7wr90DBi1aYYeBt9qBZhSv9+FvF56e6OI3b90UlTsguo0imygJPoWap+Ft2Olus+52t8Wf
+          3FHbDstB3VF4xgeiQbG2DXVv8MdRt4m+/A6Etbp7eXxwCPOAQQ5QevdQz04gNNL/Ej4oAb35EYN4
+          cBBXFESddnfR3+Jg2/ADFT3h48RdMYwAGLZAjRMMCBfhbQISaIbza4WXusRUDMhnC2bpthYY6Q2o
+          44gADMrqgUVMTApBsdfw4ACan8JDUOkWB+wehscgDZ5fojngF9rgHgX0bIZ9CXhkN42yASyyYdEU
+          fMM2380n4A3SB4UdAQTfccS2w+94PKRqGGIf1b6Dmq9Q3VswJyi/A9ruIFoc5Gvocq4YoWYLHyAZ
+          TY7Gw6Y7ANddNO0O9LuAcW4Vr4ChOF0BBD1sgkZ3sjtC3ESYkb9S8RwSg7RGCZRbngvjHoRXCFEe
+          dT3lPBeicNVwDqCdYjTE/jDS3egck9OP8Qy+7BBVOmSyxMLap5SjDQ1O+kx7FGrxJBrYKQ2DEv4B
+          au9FBGnzfAZxgsX0FtgDBL4g5mzLfglr8VUnKjpIfiWKo6t45larkNs5hYZjBWMRjTsIFBsb/4Iw
+          4quvD+fQmsfIO+JEXB8EClcYdr+QQF0jBtzndXBR8+fXhO0leRD40ZYzAyOGZ1BzpSvTxwaDH2cI
+          jnCDcemHmMrxPnvo3FDzc95d2vQGacWJ2hT9wYjgCsNvGYqn5LMzIsvUDKC74pgyPq6jc9TyConG
+          OdAOr5POS8AxGIHxXNp9uMTW7hCJx1nfDP8epyQ4PgCzha6GOzXx9IicQEfxy7TNTSNwvQImjQHs
+          2ZzyEIqJ2IheEx2jWle3uPi53Vtq/aMNYNeJFVKHK3L6nYhiN7he5CSuohDFY+iZAIEcxRvpRb/n
+          QpT9yZHsUdCM4heOfygJ0SMN1yJ/fCrrz0X9VfhXrD/i+HJvdkoEIDd8Tet6X04cl8c131ZzHw2h
+          Fs1yRW1HpRwHNUa4H76JI4xegyD64V9Joglc45gSEMeAPEyIYuouBeH2SM5ORV3s2MKB0JpqeQ2w
+          ALAK/fK1MGK86ykt1T100mBAdIeSLTCiYiEk6Q3YKWwVfNPbtMqmPxIFae8ZWfCII0PugcMSY90R
+          4NHhq1qmUmA5xCUe/0Q44nlB5ObVEOck41omZ5E/b9OM+8WGG0BuV8Byv/aOsNqLpW3ntM4vw28k
+          k8n78XX03myCWQosYjjEeSR9731YIIuFRJEUfi2Wx4iRM+bBQCjEYZEx9+CgMpQjyRuRhSFfmki3
+          cw6IYkvdg12nB2xZs6ojJ/KwKNsi7vVNt7GG1o3KsdENbAs64UTOVFIWT6/h2WuOqPQIOJ9DzH+b
+          aHwRFqF1G6csiENrG5A9UR5SGpvn5C0mjQjxGZoADsorqUwrigRybpTnnfFMZAfW2GVCo1GzLCEt
+          kclHKZWYCKMNB2DTk80dInlw/MORHE6bOznOckDyWzTBLk+549qQWdALHfCJcmSh1zcyY+ggINyS
+          PLtS6ZvcHEXuxq0GLw3PLFTMTdN262NtCE9hOTT5qolcTYLgtKr3lE9RKYNyMopytAuA6Yrwt0c1
+          Tdrz9LTalVm+3HcSF5t8cynD7yUqFY9/PZEsSqGiBJ2SZ9pwwRj73b+RE0AG7eM8+U7smO8CRGAB
+          gaMySaKSyKRoi5LM0ntTQZX98Qdq1zyu2xkEojRDLJlCBC+jPCSeTCnKq839Be1ij2N5lG8YfsFv
+          rPplz6rjgVPBWPNME5k19ISBx1f4vpugFN+qNKPc/ZKyDgokl1GedyYDdk8G+BqDtMzdz2Gqb2VG
+          z9MK8uKJ3XJvgFKJ4wEF/mMZ+hOa3PKl0CNZRJxeTRLkREf8IyKa8NYRSEqtfYkgJ6zIKVUO2KEw
+          lpzL2MSKLPAazHfHQ8EOHc302EVsR2hHjck6qgWcpN0JihDHRx2KMPcsJPkF3slv2IHlrI1DLBR9
+          E2Xbg/xVh0ccToE35FsofMXyp2sVcARQR5gTIxw65XbIgyi7uxAgn+LpEyjU4SQhv8wHi/LSfJSk
+          q/0dpSF3lI5GW8JjfgiD7mRPYHwlfYk4aBqVTkr5xDlCbCOSOJyTUCkMxk6l7yV+nLfcNrTQpKPp
+          JPZG0YYXj+NayourvDE6QzjiCaKgi2eWvYbFTzpVTj0ScXqSaoT1LTctqiE2tjH8uCtVaabce7Z4
+          KkcBjpRsxRxXm9bC19HG9i0EZxbLlgR123Soutfj8r5D/XialHQmGO0wAelzXIBEpgOD6DAqvvp/
+          FG0S++sOsIgnRbghTFQJUMZ1NdsktWfuiWPmCCb42ZHJbMwXyzTkBk9c0ekCSzJf/qdP5j9OqVqv
+          nnum/clPcvFHlCH3f6Znn6j7P7Mzc7P4/mdqdiZ9//MxSt/7P3jzZ7yLP7qW+ew3v/txN35eut7G
+          JHHx41/4Se/l9L2XU143nDWzkricgtchLIeBuce6mzL6tZLopTtaW2Fo9b6iF2/JHZeJl9h9r7O8
+          SLzDl5cMoKkl9DLL9C7fWnjBX9k75svnDbzx8f43JT7wLYn7nBuuFxCDS6D7IYPp6NqV2H2aqcR9
+          GqpbEoAkL8oI7A0bDbfF3I2+2At8p+lWV1ldiQO5E0IqHw8Zt9C3hyTmY9E+fvnCwnsX1BivXbx4
+          jxsXkt73L12IGrx0Ib5+4HsX/y0F6PZTXv2gMiz+z0HMl/c/ilPTEP+n56fn0/j/Mcqo9z+WcQcA
+          S2TTCMyCOmEGt9rnjRjtFiDm2Kbh960z/9iw+KmiBx+G3dMmw1ZGukMgdBp82k2DDXtFPJGQ0qeB
+          UGf4q2bSZ7Vh2ehycGouoIVnXX0GHDK5iTHgFvqN9KqSVBzcYBTrcFBBIT63wcKEXsNfXo2iVN3w
+          NhDVaOB+mg+HQCj17ncky6NbaDBtkg1Af4j39/WWII1y5E5qDTquoOEGH4NRdcUIDGRTwLOg3jZS
+          l+FntaTJuuvTSEMsN2TQiXdNSmj0rtO94aCMgC1nj7NmOabp4TBiRJjTVn+DjXaCNFw5hxhRq5uw
+          zvvVVxu2XQismqlG/385mUhLWtKSlrSkJS1pSUta0pKWtKQlLWlJS1rSkpa0pCUtaUlLWtIybvk3
+          +0mCugBQAAA=
+          B64EOF
+      - name: add sections and related links
+        run: |
+          python3 /tmp/inject_sections.py . /tmp/sections10d.json
+          sed -i 's|/tmp/work/rel8.json|/tmp/rel10d.json|' /tmp/fix_rel8.py
+          python3 /tmp/fix_rel8.py . /tmp/rel10d.json
+      - name: commit and push
+        run: |
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --stat | tail -3
+          if git diff --cached --quiet; then echo "nothing to commit"; else git commit -m "مهمة ١: عمق محتوى للنماذج ٤١-٥٠ (إمتى تستخدمه · أخطاء شائعة · نماذج مرتبطة)" && git push; fi
