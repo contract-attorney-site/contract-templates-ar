@@ -161,7 +161,8 @@ def check_docx(root, slug, out):
                 v(out, slug, 'ع', 'بند مكرر حرفيًا: %s = %s' % (seen[t], num))
             else:
                 seen[t] = num
-    if not is_contract and re.search(r'الطرف الثاني', body_txt):
+    defined = re.search(r'الطرف الأول\s*[:：]', body_txt) and re.search(r'الطرف الثاني\s*[:：]', body_txt)
+    if not is_contract and not defined and re.search(r'الطرف الثاني', body_txt):
         v(out, slug, 'ع', 'نموذج فيه إشارة لـ«الطرف الثاني»')
 
 
