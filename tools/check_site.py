@@ -40,6 +40,9 @@ WORDS = {'واحد':1,'واحدة':1,'اثنان':2,'اثنين':2,'بندين':
          'تسعة عشر':19,'عشرون':20,'واحد وعشرون':21,'اثنان وعشرون':22,'ثلاثة وعشرون':23,'أربعة وعشرون':24,
          'خمسة وعشرون':25,'ستة وعشرون':26,'سبعة وعشرون':27,'ثمانية وعشرون':28,'تسعة وعشرون':29,'ثلاثون':30}
 
+# بنود قياسية صادرة عن جهة تنظيمية: «المحاكم/الاختصاص القضائي» جزء من طبيعتها
+REGULATORY_STANDARD = {'standard-contractual-clauses-data-transfer'}
+
 LIC = ['يُمنع بيعه أو نسخه', 'نموذج عام قابل للتعديل', 'دليل تعبئة الحقول']
 FILLER = ['يلتزم الطرفان بالمحافظة على سرية بيانات الجهات',
           'تُرسل الإخطارات والمراسلات المتعلقة بهذا الطلب',
@@ -143,7 +146,7 @@ def check_docx(root, slug, out):
 
     # ن + س + ع (على نص الملف)
     is_contract = page_kind(root, slug) == 'contract'
-    for pat in COURT:
+    for pat in ([] if slug in REGULATORY_STANDARD else COURT):
         if re.search(pat, body_txt):
             v(out, slug, 'ن', 'بند محاكم/تفسير في %s: %r' % ('عقد' if is_contract else 'نموذج', pat))
     if 'القانون المصري' in body_txt:
@@ -330,7 +333,7 @@ def check_page(root, slug, path, out):
     if 'noindex' in h.lower():
         return
     kind = page_kind(root, slug)
-    for pat in COURT:
+    for pat in ([] if slug in REGULATORY_STANDARD else COURT):
         if re.search(pat, h):
             v(out, slug, 'ن', 'الصفحة فيها %r (%s)' % (pat, kind))
     if 'القانون المصري' in h:

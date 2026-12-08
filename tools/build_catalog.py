@@ -43,14 +43,18 @@ def one_line(slug, s):
     return 'نموذج جاهز للتعديل — Word.'
 
 
-def category(slug):
+def category(slug, html=''):
+    # التصنيف من شارة الصفحة نفسها (k-contract / k-agreement / k-form)
+    m = re.search(r'class="kind\s+(k-[a-z]+)"', html)
+    if m:
+        return {'k-contract': 'عقود', 'k-agreement': 'اتفاقيات', 'k-form': 'نماذج'}.get(m.group(1), 'نماذج')
     if slug in CONTRACTS:
         return 'عقود'
     if slug in AGREEMENTS:
         return 'اتفاقيات'
     if slug in FORMS:
         return 'نماذج'
-    return 'موارد بشرية'
+    return 'نماذج'
 
 
 def inventory():
@@ -60,7 +64,7 @@ def inventory():
         if slug in ('catalog', 'index'):
             continue
         s = open(p, encoding='utf-8').read()
-        docx = re.findall(r'href="(/files/[^"]+\.docx)"', s)
+        docx = re.findall(r'href="(/files/[^"]+?\.docx)(?:\?[^"]*)?"', s)
         if not docx:
             continue
         t = re.search(r'<title>(.*?)</title>', s)
@@ -71,7 +75,7 @@ def inventory():
         out.append(dict(slug=slug, name=name, docx=docx[0], name_file=name,
                         preview=('assets/preview/%s.png' % slug) if os.path.exists(pv) else '',
                         cover=os.path.relpath(cover[0], ROOT).replace(os.sep, '/') if cover else '',
-                        desc=one_line(slug, s), cat=category(slug)))
+                        desc=one_line(slug, s), cat=category(slug, s)))
     return out
 
 
