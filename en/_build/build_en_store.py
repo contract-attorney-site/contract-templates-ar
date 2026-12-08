@@ -213,7 +213,9 @@ def product_page(d):
     desc = d.get('meta_description') or card_desc(d)
     en_url = '%s/en/%s.html' % (BASE, slug)
     ar_url = '%s/%s.html' % (BASE, slug)
-    lede = d.get('lede') or ('%s. The full text is on this page for reading and reference. It is not legal advice.' % title)
+    # Arabic parity: the Arabic page carries one intro line under the title that ends
+    # with "not legal advice", so the English page carries the same single line.
+    lede = '%s: the full text is on this page for reading and reference, and it is not legal advice.' % title
     toc = toc_of(d)
     def toc_label(h):
         # the badge already shows the clause number
@@ -267,8 +269,7 @@ def product_page(d):
     b.append('<p class="lede">%s</p>' % esc(lede))
     b.append('<p class="b7-free">Free, with no account and no email. The full text is on this page and editable with your own details.</p>')
     b.append('<p class="license">This template is for personal use only. Selling it, copying it or republishing it in any form is not allowed. All rights reserved. arabiccontracts.com</p>')
-    b.append('<p class="trust-line">Drafted to clear English drafting standards, and editable before use.</p>')
-    b.append('<p class="assure">The full text of the contract is published on this page. Templates are for guidance and are not legal advice.</p>')
+
     b.append('</div><div class="doc-body">')
     b.append('<p class="copy-note">Full text on the page, ready to copy and edit with your own details.</p>')
     b.append('<section id="review-proof"><h2 style="margin:0 0 8px">Editorial review</h2><p style="margin:0">This agreement was reviewed for language and drafting before publication, its clauses were corrected, and the text published here is the approved version.</p></section>')
