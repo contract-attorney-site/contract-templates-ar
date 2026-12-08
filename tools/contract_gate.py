@@ -133,7 +133,7 @@ def check_page(slug, meta, all_titles, live=False, ai_opts=None):
     # العناوين القصيرة العامة («فاتورة»، «إيصال») مش دليل على عقد آخر: نشترط عنوانًا من كلمتين على الأقل
     foreign = [t for s, t in all_titles.items()
                if s != slug and t in body_text and t not in own and own not in t
-               and len(t.split()) >= 2 and len(t) >= 10]
+               and len(t.split()) >= 2]
     if foreign:
         fails.append("عنوان عقد آخر داخل الجسم: %s" % "، ".join(foreign[:3]))
 
