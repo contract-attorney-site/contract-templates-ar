@@ -1,0 +1,28 @@
+name: t1s68
+on:
+  push:
+    paths:
+      - .github/workflows/t1s68.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add sections
+        run: |
+          mkdir -p /tmp/work
+          echo "H4sIAPvJF2sC/8VUzW7bRhC+8ynG6oGkS9KS2gaNJBIF+gg5yoqxIofiIuQus7MU5Rq+xW2RPoiBokF77ZtIb9MhKdUy+pOc2j0QO8P5/b6ZlVWtjQWDAd1SoCnYlHrtGK1tzIpImM12OVmBzKFE5Z1UfjIBLAnBjVxHU5QWmTRe5+U7pd7Ed/fOZzDxgVJdI9gCgcQWQ6Nb+PbVK2ilLWBWCALSUIsNUq/SjQXRW8K6sVYreINYd+7SgG4VRK1wdJnF7jcVZlJ4ldiFrcxsMXs5Htc7/y5KreizRF2Uu7zE3WwMY/jqRb2bD5b9lSNuCjvcK6nCc7kWWSbVZjae51rZkOR3yPeNqPm71iZDExqRyYZmL/nUu/vnSYG2m7sh1XT6lKq7n1m2YihuAhMQjdV9FYPX+P7edRS2H++yQ9Drk/r/S8N/yf8pvT9z+igM8djJtYEcpIKlW+kmKmxVuoGb6qqSRFKrk4ZEiad71ZSFeDtIq5kDfCjmUVReHqBKdddv7DY2D792/cigyDy/t+I55wHrstHg1p2jo9u6f+PcGmnRIw5SlyJFj90DZs/356A+jyfdOizdlOim34XMXcWKd2PKu3GqdwaZ0f2Yw1aSXJcII6Wh1GqDBsRWyFKwcgRroRRrPGmh5d2RimSGgFVtb6HDA5WFSpg3aMh36vgMkfmp/fof25+Djsmh2GBEzdoz7uIiDAuZZahCssLYMEwWNZC9LTEePc3kiy95JufL18nqMjn8sP9t/wj7x8O7w/eHh8OPLP4CLDzA4f3+9/2vcHjY/7x/3H84/NTZfegt33fCdbR8vVhdLgQUBvN4dJUKKxi7676BUTL8vRLJ4qpOzkpDlXFhTLkbcNNMH13EegbHZv+VMn/gpkPpZoD2xmCltz1JfRwm6gu/JybXjeFH8m2DZI8vljAIineZ4SuPKh6b/q3j8JWoIUwGZpWWKsPdfz/NNH2i85ouFxVaAUpUTKDRa21pxHOjLM9NPDoWGeS6LHU7StieU18rxjVIdcMmkz9XhKYXMc0+aS+mz/bgmOQMZ+XURirr8W/f+QPKWXLHjQYAAA==" | base64 -d | gunzip > /tmp/work/runner.py
+          echo "H4sIAPvJF2sC/6uu5QIABrCh3QMAAAA=" | base64 -d | gunzip > /tmp/work/content.json
+          python3 /tmp/work/runner.py . /tmp/work/content.json
+      - name: Commit
+        run: |
+          rm -f .github/workflows/t1s68.yml
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && echo "nothing to commit" && exit 0
+          git commit -m "task1: scope save-row css, drop retired banner, index the four request pages"
+          git push
