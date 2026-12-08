@@ -60,7 +60,8 @@
 (function(){try{
 document.querySelectorAll('main table').forEach(function(tb){
   var rows=tb.rows; if(!rows.length) return;
-  var hd=tb.tHead?tb.tHead.rows[0]:rows[0]; var head=[];
+  if(!tb.tHead){ var th=document.createElement('thead'); th.appendChild(rows[0]); tb.insertBefore(th,tb.firstChild); rows=tb.rows; }
+  var hd=tb.tHead.rows[0]; var head=[];
   for(var i=0;i<hd.cells.length;i++){
     var hc=hd.cells[i]; var txt=hc.textContent.trim(); var sp=hc.colSpan||1;
     for(var s=0;s<sp;s++) head.push(txt);
@@ -70,11 +71,9 @@ document.querySelectorAll('main table').forEach(function(tb){
   tb.setAttribute('data-stack','1');
   for(var r=0;r<rows.length;r++){ var row=rows[r];
     if(row.parentNode&&row.parentNode.tagName==='THEAD') continue;
-    if(!tb.tHead&&r===0) continue;
-    for(var c=0;c<row.cells.length;c++){ var lab=head[c]||'';
-      var cell=row.cells[c];
+    for(var c=0;c<row.cells.length;c++){ var cell=row.cells[c]; var lab=head[c]||'';
       if(!cell.textContent.replace(/\u00a0/g,'').trim()){ cell.setAttribute('data-empty','1'); continue; }
-      if(lab) cell.setAttribute('data-label',lab);
+      cell.setAttribute('data-label',lab);
     }
   }
 });
