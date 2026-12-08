@@ -113,7 +113,8 @@ def main():
         return 1
 
     def block(slug):
-        items = "".join('<li><a href="%s.html">%s</a></li>' % (t, man[t]["title"]) for t in links[slug])
+        items = "".join('<li><a href="%s.html" style="color:#12263A!important;background:#fff!important">%s</a></li>'
+                        % (t, man[t]["title"]) for t in links[slug])
         return (
             '%s<style id="related-css">'
             '#related-contracts,#related-contracts *{color:#12263A!important}'
