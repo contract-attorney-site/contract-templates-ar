@@ -1,38 +1,28 @@
 [
  [
-  "agency-stock-report",
-  "ع",
-  "حشو في الملف: 'يُحفظ في ملف'"
- ],
- [
-  "annual-leave-request",
-  "ع",
-  "حشو في الملف: 'يُحفظ في ملف'"
- ],
- [
   "c62-01-finishing-contract",
-  "ع",
-  "نموذج فيه إشارة لـ«الطرف الثاني»"
+  "ن",
+  "عقد فيه «القانون المعمول به» مش الصيغة المحايدة"
  ],
  [
   "c62-02-engineering-supervision",
-  "ع",
-  "نموذج فيه إشارة لـ«الطرف الثاني»"
+  "ن",
+  "عقد فيه «القانون المعمول به» مش الصيغة المحايدة"
  ],
  [
   "c62-07-land-share-partnership",
-  "ع",
-  "نموذج فيه إشارة لـ«الطرف الثاني»"
+  "ن",
+  "عقد فيه «القانون المعمول به» مش الصيغة المحايدة"
  ],
  [
   "c62-08-real-estate-development",
-  "ع",
-  "نموذج فيه إشارة لـ«الطرف الثاني»"
+  "ن",
+  "عقد فيه «القانون المعمول به» مش الصيغة المحايدة"
  ],
  [
   "c62-09-sublease",
-  "ع",
-  "نموذج فيه إشارة لـ«الطرف الثاني»"
+  "ن",
+  "عقد فيه «القانون المعمول به» مش الصيغة المحايدة"
  ],
  [
   "cleaning-services-contract",
@@ -45,11 +35,6 @@
   "الفهرس 13 عنصر والأقسام 13 (+1 عناوين فرعية)"
  ],
  [
-  "cloud-services-contract",
-  "د",
-  "عدد صور الغلاف الكاملة = 0"
- ],
- [
   "commercial-arbitration-agreement",
   "ن",
   "الصفحة فيها 'المحاكم' (contract)"
@@ -60,69 +45,14 @@
   "الصفحة فيها 'محاكم' (contract)"
  ],
  [
-  "company-conversion-contract",
-  "د",
-  "عدد صور الغلاف الكاملة = 0"
- ],
- [
-  "company-liquidation-contract",
-  "د",
-  "عدد صور الغلاف الكاملة = 0"
- ],
- [
-  "company-merger-agreement",
-  "د",
-  "عدد صور الغلاف الكاملة = 0"
- ],
- [
   "data-processing-agreement",
   "ط",
   "JSON-LD ناقص Product"
  ],
  [
-  "data-processing-agreement",
-  "م",
-  "?v=8bcfa1426983 والهاش 8bcfa142"
- ],
- [
-  "disciplinary-penalty-decision",
-  "ع",
-  "حشو في الملف: 'يُحفظ في ملف'"
- ],
- [
   "events-management-contract",
   "ز",
   "الفهرس 14 عنصر والأقسام 14 (+1 عناوين فرعية)"
- ],
- [
-  "exclusive-distribution-contract",
-  "د",
-  "عدد صور الغلاف الكاملة = 0"
- ],
- [
-  "f72-w34-lateness-warning",
-  "ع",
-  "حشو في الملف: 'يُحفظ في ملف'"
- ],
- [
-  "f72-w44-thank-letter",
-  "ع",
-  "حشو في الملف: 'يُحفظ في ملف'"
- ],
- [
-  "final-warning-letter",
-  "ع",
-  "حشو في الملف: 'يُحفظ في ملف'"
- ],
- [
-  "financial-lease-contract",
-  "د",
-  "عدد صور الغلاف الكاملة = 0"
- ],
- [
-  "flexible-work-agreement",
-  "د",
-  "عدد صور الغلاف الكاملة = 0"
  ],
  [
   "free-work",
@@ -140,21 +70,6 @@
   "مفيش canonical"
  ],
  [
-  "hiring-approval",
-  "ع",
-  "حشو في الملف: 'يُحفظ في ملف'"
- ],
- [
-  "influencer-advertising-contract",
-  "د",
-  "عدد صور الغلاف الكاملة = 0"
- ],
- [
-  "laboratory-testing-services-contract",
-  "د",
-  "عدد صور الغلاف الكاملة = 0"
- ],
- [
   "laundry-services-contract",
   "ز",
   "الفهرس 13 عنصر والأقسام 13 (+1 عناوين فرعية)"
@@ -170,44 +85,9 @@
   "الفهرس 14 عنصر والأقسام 14 (+1 عناوين فرعية)"
  ],
  [
-  "murabaha-financing-contract",
-  "د",
-  "عدد صور الغلاف الكاملة = 0"
- ],
- [
-  "non-compete-declaration",
-  "ع",
-  "حشو في الملف: 'يُحفظ في ملف'"
- ],
- [
-  "nonprofit-fundraising-services-contract",
-  "د",
-  "عدد صور الغلاف الكاملة = 0"
- ],
- [
   "pharmacy-management-contract",
   "ز",
   "الفهرس 14 عنصر والأقسام 14 (+1 عناوين فرعية)"
- ],
- [
-  "private-nursery-operation-contract",
-  "د",
-  "عدد صور الغلاف الكاملة = 0"
- ],
- [
-  "promotion-decision",
-  "ع",
-  "حشو في الملف: 'يُحفظ في ملف'"
- ],
- [
-  "service-charge-notice",
-  "ع",
-  "حشو في الملف: 'يُحفظ في ملف'"
- ],
- [
-  "solar-energy-supply-install-contract",
-  "د",
-  "عدد صور الغلاف الكاملة = 0"
  ],
  [
   "training-services-contract",
@@ -215,28 +95,8 @@
   "الفهرس 14 عنصر والأقسام 14 (+1 عناوين فرعية)"
  ],
  [
-  "unit-maintenance-request",
-  "ع",
-  "حشو في الملف: 'يُحفظ في ملف'"
- ],
- [
-  "waqf-investment-contract",
-  "د",
-  "عدد صور الغلاف الكاملة = 0"
- ],
- [
   "warehouse-storage-contract",
   "ز",
   "الفهرس 15 عنصر والأقسام 15 (+1 عناوين فرعية)"
- ],
- [
-  "work-abandonment-notice",
-  "ع",
-  "حشو في الملف: 'يُحفظ في ملف'"
- ],
- [
-  "written-warning",
-  "ع",
-  "حشو في الملف: 'يُحفظ في ملف'"
  ]
 ]
