@@ -522,5 +522,25 @@
   "title": "عقد إدارة حضانة أطفال",
   "min_end_marks": 12,
   "is_agency": false
+ },
+ "bpo-services": {
+  "title": "عقد خدمات تعهيد عمليات (BPO)",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "medical-lab-management": {
+  "title": "عقد إدارة مختبر طبي",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "farm-management": {
+  "title": "عقد إدارة مزرعة",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "data-migration-services": {
+  "title": "عقد خدمات ترحيل بيانات",
+  "min_end_marks": 12,
+  "is_agency": false
  }
 }
