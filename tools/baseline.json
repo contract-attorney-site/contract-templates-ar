@@ -1,10 +1,5 @@
 [
  [
-  "agency-contract",
-  "م",
-  "?v=78e10d5d والهاش f6c61790"
- ],
- [
   "agency-stock-report",
   "ع",
   "حشو في الملف: 'يُحفظ في ملف'"
@@ -13,11 +8,6 @@
   "annual-leave-request",
   "ع",
   "حشو في الملف: 'يُحفظ في ملف'"
- ],
- [
-  "building-materials-supply-contract",
-  "م",
-  "?v=d5c682e9 والهاش f265c40a"
  ],
  [
   "c62-01-finishing-contract",
@@ -45,99 +35,19 @@
   "نموذج فيه إشارة لـ«الطرف الثاني»"
  ],
  [
-  "car-rental-contract",
-  "ز",
-  "العدّاد 'اثنا عشر'=12 والأقسام 18"
- ],
- [
-  "car-rental-contract",
-  "ز",
-  "الفهرس 18 عنصر والأقسام 18 (+1 عناوين فرعية)"
- ],
- [
-  "car-rental-contract",
-  "م",
-  "?v=cdf7af35 والهاش 0755334b"
- ],
- [
-  "cf-advance-payment-guarantee",
-  "م",
-  "?v=7298e8d5 والهاش a99c5c1c"
- ],
- [
-  "cf-daily-site-report",
-  "م",
-  "?v=25a01a98 والهاش 563a248f"
- ],
- [
-  "cf-delay-violation-deduction",
-  "م",
-  "?v=6e2acbb2 والهاش 047278b2"
- ],
- [
-  "cf-final-handover",
-  "م",
-  "?v=5fe0b8ab والهاش b0b3663f"
- ],
- [
-  "cf-interim-payment-certificate",
-  "م",
-  "?v=93bb71de والهاش 529a1eba"
- ],
- [
-  "cf-material-issue",
-  "م",
-  "?v=8bed7735 والهاش b676c7b7"
- ],
- [
-  "cf-material-receipt-site",
-  "م",
-  "?v=acb90b14 والهاش 2823dbd9"
- ],
- [
-  "cf-occupational-safety-report",
-  "م",
-  "?v=bee2da32 والهاش a9445621"
- ],
- [
-  "cf-partial-handover",
-  "م",
-  "?v=3e3a6276 والهاش 77aba71b"
- ],
- [
-  "cf-performance-bond",
-  "م",
-  "?v=9058971e والهاش b5a6610c"
- ],
- [
-  "cf-quantity-survey",
-  "م",
-  "?v=34b72271 والهاش d89ebc8c"
- ],
- [
-  "cf-tender-pricing",
-  "م",
-  "?v=e4c14c61 والهاش c78703e5"
- ],
- [
-  "cf-work-permit",
-  "م",
-  "?v=8c4f177c والهاش a11bc0a4"
- ],
- [
-  "cf-work-progress-report",
-  "م",
-  "?v=1622f6aa والهاش 8a322bc8"
- ],
- [
   "cleaning-services-contract",
   "ز",
   "الفهرس 0 عنصر والأقسام 18 (+1 عناوين فرعية)"
  ],
  [
   "clinic-management-contract",
-  "ت",
-  "قسم التوقيعات مرقّم: '١٤. التوقيعات'"
+  "ز",
+  "الفهرس 13 عنصر والأقسام 13 (+1 عناوين فرعية)"
+ ],
+ [
+  "cloud-services-contract",
+  "د",
+  "عدد صور الغلاف الكاملة = 0"
  ],
  [
   "commercial-arbitration-agreement",
@@ -150,19 +60,9 @@
   "الصفحة فيها 'محاكم' (contract)"
  ],
  [
-  "commercial-lease",
-  "م",
-  "?v=4f3c8433 والهاش 01e2082d"
- ],
- [
   "company-conversion-contract",
   "د",
   "عدد صور الغلاف الكاملة = 0"
- ],
- [
-  "company-conversion-contract",
-  "هـ",
-  "آخر عنصر في الملف مش توقيعات: '١٠-٤ حُرر من نسختين أصليتين بيد كل طرف ن'"
  ],
  [
   "company-liquidation-contract",
@@ -170,19 +70,9 @@
   "عدد صور الغلاف الكاملة = 0"
  ],
  [
-  "company-liquidation-contract",
-  "هـ",
-  "آخر عنصر في الملف مش توقيعات: '١٠-٤ حُرر من نسختين أصليتين بيد كل طرف ن'"
- ],
- [
-  "construction-supervision-contract",
-  "م",
-  "?v=fc19db19 والهاش 998777f3"
- ],
- [
-  "contracting-contract",
-  "م",
-  "?v=28117c85 والهاش 792af76d"
+  "company-merger-agreement",
+  "د",
+  "عدد صور الغلاف الكاملة = 0"
  ],
  [
   "data-processing-agreement",
@@ -200,24 +90,14 @@
   "حشو في الملف: 'يُحفظ في ملف'"
  ],
  [
-  "elevator-maintenance-contract",
-  "م",
-  "?v=6fc4ef48 والهاش 3fc76701"
- ],
- [
-  "engineering-consultancy-contract",
-  "م",
-  "?v=90d8f1ae والهاش 59e7519f"
- ],
- [
   "events-management-contract",
-  "ت",
-  "قسم التوقيعات مرقّم: '١٥. التوقيعات'"
+  "ز",
+  "الفهرس 14 عنصر والأقسام 14 (+1 عناوين فرعية)"
  ],
  [
-  "f72-w25-vendor-evaluation",
-  "م",
-  "?v=a50cb147 والهاش c19c490f"
+  "exclusive-distribution-contract",
+  "د",
+  "عدد صور الغلاف الكاملة = 0"
  ],
  [
   "f72-w34-lateness-warning",
@@ -225,24 +105,9 @@
   "حشو في الملف: 'يُحفظ في ملف'"
  ],
  [
-  "f72-w40-vehicle-log",
-  "م",
-  "?v=f14e4afb والهاش cdee0dcc"
- ],
- [
-  "f72-w43-apology-letter",
-  "م",
-  "?v=1931f8a2 والهاش 69422017"
- ],
- [
   "f72-w44-thank-letter",
   "ع",
   "حشو في الملف: 'يُحفظ في ملف'"
- ],
- [
-  "f72-w44-thank-letter",
-  "م",
-  "?v=01b76f34 والهاش 2c3d9230"
  ],
  [
   "final-warning-letter",
@@ -250,9 +115,14 @@
   "حشو في الملف: 'يُحفظ في ملف'"
  ],
  [
-  "free-work",
-  "م",
-  "?v=016d691e والهاش 1f43de64"
+  "financial-lease-contract",
+  "د",
+  "عدد صور الغلاف الكاملة = 0"
+ ],
+ [
+  "flexible-work-agreement",
+  "د",
+  "عدد صور الغلاف الكاملة = 0"
  ],
  [
   "free-work",
@@ -260,19 +130,9 @@
   "عقد فيه «القانون المعمول به» مش الصيغة المحايدة"
  ],
  [
-  "full-time",
-  "م",
-  "?v=c8d16754 والهاش 97618465"
- ],
- [
-  "furnished-property-lease",
-  "م",
-  "?v=1233fefd والهاش 5cc4f039"
- ],
- [
   "furniture-supply-contract",
-  "ت",
-  "قسم التوقيعات مرقّم: '١٥. التوقيعات'"
+  "ز",
+  "الفهرس 14 عنصر والأقسام 14 (+1 عناوين فرعية)"
  ],
  [
   "googled47c16d407e5e39e",
@@ -285,39 +145,34 @@
   "حشو في الملف: 'يُحفظ في ملف'"
  ],
  [
-  "land-lease",
-  "م",
-  "?v=22ffc912 والهاش a8dccd96"
+  "influencer-advertising-contract",
+  "د",
+  "عدد صور الغلاف الكاملة = 0"
+ ],
+ [
+  "laboratory-testing-services-contract",
+  "د",
+  "عدد صور الغلاف الكاملة = 0"
  ],
  [
   "laundry-services-contract",
-  "ت",
-  "قسم التوقيعات مرقّم: '١٤. التوقيعات'"
+  "ز",
+  "الفهرس 13 عنصر والأقسام 13 (+1 عناوين فرعية)"
  ],
  [
   "logistics-services-contract",
-  "ت",
-  "قسم التوقيعات مرقّم: '١٥. التوقيعات'"
- ],
- [
-  "maintenance-contract",
-  "م",
-  "?v=0cb99d80 والهاش 11a71081"
- ],
- [
-  "marketing-services",
-  "م",
-  "?v=8ecfb053 والهاش 573c342c"
+  "ز",
+  "الفهرس 14 عنصر والأقسام 14 (+1 عناوين فرعية)"
  ],
  [
   "medical-supplies-supply-contract",
-  "ت",
-  "قسم التوقيعات مرقّم: '١٥. التوقيعات'"
+  "ز",
+  "الفهرس 14 عنصر والأقسام 14 (+1 عناوين فرعية)"
  ],
  [
-  "mep-supervision-contract",
-  "م",
-  "?v=6de0fd8f والهاش b407fda9"
+  "murabaha-financing-contract",
+  "د",
+  "عدد صور الغلاف الكاملة = 0"
  ],
  [
   "non-compete-declaration",
@@ -325,19 +180,19 @@
   "حشو في الملف: 'يُحفظ في ملف'"
  ],
  [
-  "operation-maintenance-contract",
-  "م",
-  "?v=c7083450 والهاش 9d9ad8c2"
- ],
- [
-  "partnership-contract",
-  "م",
-  "?v=8719991f والهاش 9fcf3d48"
+  "nonprofit-fundraising-services-contract",
+  "د",
+  "عدد صور الغلاف الكاملة = 0"
  ],
  [
   "pharmacy-management-contract",
-  "ت",
-  "قسم التوقيعات مرقّم: '١٥. التوقيعات'"
+  "ز",
+  "الفهرس 14 عنصر والأقسام 14 (+1 عناوين فرعية)"
+ ],
+ [
+  "private-nursery-operation-contract",
+  "د",
+  "عدد صور الغلاف الكاملة = 0"
  ],
  [
   "promotion-decision",
@@ -345,74 +200,19 @@
   "حشو في الملف: 'يُحفظ في ملف'"
  ],
  [
-  "property-gift-contract",
-  "م",
-  "?v=335a2f3d والهاش 1112b786"
- ],
- [
-  "property-management-contract",
-  "م",
-  "?v=1ddfe954 والهاش 0b226991"
- ],
- [
-  "property-partition-contract",
-  "م",
-  "?v=5ca96f92 والهاش d860eece"
- ],
- [
-  "property-sale-contract",
-  "م",
-  "?v=699447c8 والهاش c0f6e366"
- ],
- [
-  "real-estate-brokerage-contract",
-  "م",
-  "?v=07603011 والهاش ab38f1fd"
- ],
- [
-  "residential-compound-management-contract",
-  "م",
-  "?v=b426338a والهاش 8aa72df6"
- ],
- [
-  "residential-lease",
-  "م",
-  "?v=17269172 والهاش 942f050f"
- ],
- [
-  "security-services-contract",
-  "م",
-  "?v=7dd19192 والهاش cb180a6b"
- ],
- [
   "service-charge-notice",
   "ع",
   "حشو في الملف: 'يُحفظ في ملف'"
  ],
  [
-  "shop-partnership-contract",
-  "ز",
-  "العدّاد 'اثنا عشر'=12 والأقسام 18"
- ],
- [
-  "shop-partnership-contract",
-  "ز",
-  "الفهرس 18 عنصر والأقسام 18 (+1 عناوين فرعية)"
- ],
- [
-  "shop-partnership-contract",
-  "م",
-  "?v=d8903c98 والهاش 8c3239e9"
- ],
- [
-  "subcontracting-contract",
-  "م",
-  "?v=923da782 والهاش 4b239127"
+  "solar-energy-supply-install-contract",
+  "د",
+  "عدد صور الغلاف الكاملة = 0"
  ],
  [
   "training-services-contract",
-  "ت",
-  "قسم التوقيعات مرقّم: '١٥. التوقيعات'"
+  "ز",
+  "الفهرس 14 عنصر والأقسام 14 (+1 عناوين فرعية)"
  ],
  [
   "unit-maintenance-request",
@@ -420,24 +220,14 @@
   "حشو في الملف: 'يُحفظ في ملف'"
  ],
  [
-  "usufruct-investment-contract",
-  "م",
-  "?v=943862a7 والهاش 337846b6"
- ],
- [
-  "vacant-land-sale-contract",
-  "م",
-  "?v=2c988d8a والهاش 953d4e4c"
- ],
- [
-  "violation-notice",
-  "م",
-  "?v=153e232b والهاش 166ae33a"
+  "waqf-investment-contract",
+  "د",
+  "عدد صور الغلاف الكاملة = 0"
  ],
  [
   "warehouse-storage-contract",
-  "ت",
-  "قسم التوقيعات مرقّم: '١٦. التوقيعات'"
+  "ز",
+  "الفهرس 15 عنصر والأقسام 15 (+1 عناوين فرعية)"
  ],
  [
   "work-abandonment-notice",
