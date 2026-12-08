@@ -123,7 +123,28 @@ if(v==='n')a.reverse();a.forEach(function(c){g.appendChild(c)});apply();});
 apply();})();</script>"""
 
 
-def build_page(path, cards, full):
+
+import html as _html
+
+def cards_json(cards):
+    slim=[dict(s=c['slug'],n=c['name'],c=c['cat'],d=c['desc'],x=c['docx'],p=c.get('preview') or '') for c in cards]
+    return json.dumps(slim, ensure_ascii=False, separators=(',',':'))
+
+MORE_JS = """<script id="more-js">(function(){
+var el=document.getElementById('cards-json'),g=document.getElementById('grid'),btn=document.getElementById('more');
+if(!el||!g)return;var data=JSON.parse(el.textContent),shown=g.querySelectorAll('.card').length,STEP=50;
+function mk(c){var a=document.createElement('article');a.className='card';a.setAttribute('data-cat',c.c);a.setAttribute('data-s',c.n);a.setAttribute('data-syn',c.n);
+var th=c.p?('<a class="thumb" href="'+c.s+'.html"><img src="'+c.p+'" alt="معاينة '+c.n+'" width="390" height="844" loading="lazy" decoding="async"></a>')
+:('<a class="thumb tile" href="'+c.s+'.html" style="background:linear-gradient(160deg,#0a234c,#16233c)"><span class="tcat" style="color:#d8b877">'+c.c+'</span><b style="color:#fff">'+c.n+'</b><span class="tword" style="color:#b9c4d6">Word</span></a>');
+a.innerHTML=th+'<span class="tag">متاح الآن</span><h3></h3><p class="cd"><span></span></p><div class="row"><a class="cta" href="'+c.x+'" download="'+c.n+'.docx">تحميل Word</a><a class="dlink" href="'+c.s+'.html">استكشف التفاصيل ←</a><a class="btn lite" href="#custom">خصّص</a></div>';
+a.querySelector('h3').textContent=c.n;a.querySelector('.cd span').textContent=c.d;return a;}
+function more(){var frag=document.createDocumentFragment();for(var i=shown;i<Math.min(shown+STEP,data.length);i++)frag.appendChild(mk(data[i]));g.appendChild(frag);shown+=STEP;if(btn)btn.hidden=shown>=data.length;}
+if(btn){btn.hidden=shown>=data.length;btn.addEventListener('click',more);}
+window.addEventListener('scroll',function(){if(btn&&!btn.hidden&&window.innerHeight+window.scrollY>document.body.offsetHeight-600)more();},{passive:true});
+})();</script>"""
+
+
+def build_page(path, cards, full, limit=50):
     s = open(path, encoding='utf-8').read()
     counts = {c: sum(1 for x in cards if x['cat'] == c) for c in CATS}
     chips = ['<button class="chip on" data-c="الكل">الكل (%d)</button>' % len(cards)]
@@ -132,7 +153,10 @@ def build_page(path, cards, full):
     chips_html = '<div class="chips">' + ''.join(chips) + '</div>'
     s = re.sub(r'<div class="chips">[\s\S]*?</div>', chips_html, s, count=1)
     s = re.sub(r'<h2 id="catalog">.*?</h2>', '<h2 id="catalog">%s</h2>' % HEADING, s, count=1)
-    grid_html = '<div class="grid" id="grid">' + ''.join(card(c) for c in cards) + '</div>'
+    shown = cards if full is False else cards[:limit]
+    grid_html = ('<div class="grid" id="grid">' + ''.join(card(c) for c in shown) + '</div>'
+                 + '<script type="application/json" id="cards-json">' + cards_json(cards) + '</script>'
+                 + MORE_JS)
     s = re.sub(r'<div class="grid" id="grid">[\s\S]*?</div>\s*<button id="more"',
                grid_html + '<button id="more"', s, count=1)
     # remove old engines that fight the new one
@@ -161,8 +185,9 @@ def build_page(path, cards, full):
 def main():
     cards = inventory()
     cards.sort(key=lambda c: (CATS.index(c['cat']), c['name']))
-    counts = build_page(os.path.join(ROOT, 'catalog.html'), cards, True)
+    counts = build_page(os.path.join(ROOT, 'catalog.html'), cards, True, limit=50)
     # الرئيسية = نفس الشبكة، canonical مختلف
+    build_page(os.path.join(ROOT, 'index.html'), cards, True, limit=36)
     cat = open(os.path.join(ROOT, 'catalog.html'), encoding='utf-8').read()
     home = re.sub(r'<link rel="canonical" href="[^"]*">',
                   '<link rel="canonical" href="https://arabiccontracts.com/">', cat, count=1)
