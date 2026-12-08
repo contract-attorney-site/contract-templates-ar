@@ -1,0 +1,411 @@
+{
+ "title": "Supply Agreement",
+ "slug": "supply-agreement",
+ "lang": "en",
+ "meta_description": "Supply agreement between a buyer and a supplier: the supply scope, quantities and specifications, prices and payment, delivery dates, packaging and risk, inspection and acceptance, the warranty, adjusting quantities and prices, and termination.",
+ "note_line": "This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.",
+ "cat": "commercial",
+ "kind": "contract",
+ "when": "This contract is signed when a business buys items in repeated quantities from a supplier over a period, and it is kept with the annex and the purchase orders. It sets the quantities and specifications, the prices, the delivery dates, packaging, transport, inspection, acceptance and the warranty.",
+ "mistakes": "The mistake is writing the quantities and specifications inside the contract with no annex to update them, so supply carries on against an old version. The second mistake is not tying changes to quantities and prices to a procedure and a written notice, so they turn into an oral change with no document.",
+ "related": [
+  {
+   "slug": "distribution-agreement",
+   "title": "Distribution Agreement"
+  },
+  {
+   "slug": "franchise-agreement",
+   "title": "Franchise Agreement"
+  }
+ ],
+ "faq": [
+  [
+   "What does the template cover?",
+   "The template contains 18 clauses: preamble and its binding effect, contract documents and their interpretation, the subject of the contract, quantities and specifications, obligations of the first party, obligations of the second party, prices and payment, term and delivery dates, packaging, transport, delivery and risk, inspection, taking delivery and conformity, the warranty and after-delivery service, adjusting quantities and prices, marks and intellectual property, confidentiality and data protection, liability and compensation, breach and termination, force majeure, and notices and amendment of the contract."
+  ],
+  [
+   "Is the template ready to use?",
+   "The template is made to be a clear starting point: you fill in the parties' details and change what applies to your case, and it may need changes to fit the facts of the contract."
+  ],
+  [
+   "Can I edit the clauses when I use it?",
+   "Yes, the text of the contract is editable, and the edit is your responsibility."
+  ],
+  [
+   "Is this legal advice?",
+   "No. The templates are for guidance and are not legal advice, and they do not replace review by a specialist lawyer where needed."
+  ]
+ ],
+ "blocks": [
+  {
+   "h": "Supply Agreement"
+  },
+  {
+   "p": "This Contract is concluded between:"
+  },
+  {
+   "table": [
+    [
+     "Contract No.: .............",
+     "Form No.: .............",
+     "Date of execution: ....../....../......... ",
+     "Place of execution: ............."
+    ]
+   ]
+  },
+  {
+   "table": [
+    [
+     "First Party (Buyer)"
+    ],
+    [
+     "Name of party / company",
+     ".............",
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity / legal representative",
+     ".............",
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     ".............",
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "table": [
+    [
+     "Second Party (Supplier)"
+    ],
+    [
+     "Name of party / company",
+     ".............",
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity / legal representative",
+     ".............",
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     ".............",
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Preamble"
+  },
+  {
+   "p": "Whereas the First Party wishes to buy the products set out in the supply scope and have them supplied to it periodically or once;"
+  },
+  {
+   "p": "Whereas the Second Party carries on the business of supplying these products and has the means to meet the quantities, specifications and dates;"
+  },
+  {
+   "p": "The two parties have agreed as follows:"
+  },
+  {
+   "h": "Clause 1: Preamble and Its Binding Effect"
+  },
+  {
+   "p": "1.1 The preamble at the head of this Contract forms an integral part of it and completes its clauses, and is read together with them as one."
+  },
+  {
+   "p": "1.2 The two parties concluded this Contract with full capacity to contract, each person signing for a party is authorised to sign, and the details of each party recorded at the head of the Contract are correct and effective against it."
+  },
+  {
+   "p": "1.3 No prior or later promise, statement, offer or correspondence not included in this Contract or in an annex signed by the two parties is given effect."
+  },
+  {
+   "h": "Clause 2: Contract Documents and Their Interpretation"
+  },
+  {
+   "p": "2.1 This Contract consists of the body, the supply scope, the purchase orders signed by the two parties, and the signed change orders, all of which form an integral part of it."
+  },
+  {
+   "p": "2.2 If the body conflicts with any annex or purchase order, the body prevails and the annexes and purchase orders are read in its light, and the later in date prevails within what it expressly changed."
+  },
+  {
+   "p": "2.3 The clauses of the Contract are construed one by the other, the meaning that achieves the parties' common intention prevails, and the headings are for guidance only."
+  },
+  {
+   "h": "Clause 3: Subject of the Contract, Quantities and Specifications"
+  },
+  {
+   "p": "3.1 The First Party contracts the Second Party to supply the products set out in the supply scope in the quantities, specifications, packaging and unit prices agreed in it."
+  },
+  {
+   "p": "3.2 The supply scope sets out the product items, their technical specifications, sizes, packaging, country of origin, the quantities of each purchase order, the delivery dates and the criteria for accepting them."
+  },
+  {
+   "p": "3.3 The Second Party is not bound to supply a quantity or an item not stated in a signed purchase order, and the First Party is not bound to buy a quantity exceeding what is stated in the purchase orders."
+  },
+  {
+   "p": "3.4 If an additional item or quantity is requested, or a change in specifications, a change order or a new purchase order is drawn up stating the effect on the price and the dates."
+  },
+  {
+   "h": "Clause 4: Obligations of the First Party"
+  },
+  {
+   "p": "4.1 To issue purchase orders in writing ahead of the delivery date by the agreed period, stating the items, the quantities, the place of delivery and its date."
+  },
+  {
+   "p": "4.2 To give the Second Party the information, specifications and files needed to carry out the supply, and to reply to requests for information on their dates."
+  },
+  {
+   "p": "4.3 To take delivery of the products at the agreed time and place, to pay the price on its dates, and to bear the cost of any change it requests after the purchase order is approved."
+  },
+  {
+   "p": "4.4 To inspect the products and state its observations within the agreed period, and not to use the rejected products or deal with them as an owner deals with its own property."
+  },
+  {
+   "h": "Clause 5: Obligations of the Second Party"
+  },
+  {
+   "p": "5.1 To supply the products in the agreed quantities, specifications and packaging and on the dates set in the purchase orders."
+  },
+  {
+   "p": "5.2 That the products be new, sound and free of defects, matching the specifications and the approved samples, and that they be products it has the right to sell and supply."
+  },
+  {
+   "p": "5.3 To notify the First Party in writing immediately of any cause impeding the supply or delaying its date, and of any change in origin, specifications or shelf life."
+  },
+  {
+   "p": "5.4 To provide with each supply the shipping, origin, inspection, operating and warranty documents needed, and to keep the First Party's data confidential."
+  },
+  {
+   "h": "Clause 6: Prices and Payment"
+  },
+  {
+   "p": "6.1 The unit price of each item is the price agreed in the supply scope, and the total of each purchase order is calculated by multiplying the quantity by the unit price, plus any transport or insurance costs agreed."
+  },
+  {
+   "p": "6.2 The price includes the packaging, loading, transport and insurance agreed to be included, and the supply scope states what each party bears of those costs."
+  },
+  {
+   "p": "6.3 The Second Party issues an invoice for each complete supply, and the First Party pays it within ............. days of receiving the invoice and the documents, and no return or interest is due on any amount stated in this Contract whatever the reason for the delay."
+  },
+  {
+   "p": "6.4 Each party bears the taxes and fees imposed on it in connection with its activity and with what it receives under this Contract, and value added tax or its equivalent is added to the invoice where due."
+  },
+  {
+   "h": "Clause 7: Term and Delivery Dates"
+  },
+  {
+   "p": "7.1 The term of this Contract is ............. (.............) beginning on ....../....../......... and ending on ....../....../......... or on the completion and performance of the last purchase order, whichever is earlier."
+  },
+  {
+   "p": "7.2 The date set in the purchase order is a final date for delivery, and the dates are extended by the period in which the First Party is late in providing what is needed, or because of force majeure."
+  },
+  {
+   "p": "7.3 Partial supplies may be agreed in writing, and each partial supply is independent in its inspection, taking delivery and payment."
+  },
+  {
+   "h": "Clause 8: Packaging, Transport, Delivery and Risk"
+  },
+  {
+   "p": "8.1 The Second Party undertakes to pack the products so as to protect them from damage and suit transport and storage, and to state the item data, the quantity and the purchase order number on the package."
+  },
+  {
+   "p": "8.2 Delivery is at the place agreed in the purchase order, and the risk of damage or loss passes to the First Party when the products are received at that place, unless otherwise agreed in writing."
+  },
+  {
+   "p": "8.3 If the Second Party is late in supplying against its date, the First Party may deduct from the amount due ............. for each ............. of delay, without prejudice to its right to terminate or to compensation."
+  },
+  {
+   "p": "8.4 If the First Party rejects the supply for a cause attributable to the Second Party, the Second Party bears the costs of returning, storing and transporting it again."
+  },
+  {
+   "h": "Clause 9: Inspection, Taking Delivery and Conformity"
+  },
+  {
+   "p": "9.1 The First Party inspects the products within ............. days of receiving them to verify that they match the quantities and specifications, and what it has not stated observations on is deemed accepted."
+  },
+  {
+   "p": "9.2 If a shortfall in quantity or a failure to match the specifications appears, the First Party may reject the products or accept them with a reduction in price, provided it notifies the Second Party in writing within the inspection period."
+  },
+  {
+   "p": "9.3 The Second Party undertakes to replace the rejected products or complete the shortfall at its own expense within ............. days of the notice, and the inspection cycle is repeated on what is replaced."
+  },
+  {
+   "p": "9.4 Taking delivery does not affect the First Party's right to claim for defects that do not appear on ordinary inspection and appear during the warranty period."
+  },
+  {
+   "h": "Clause 10: Warranty and After-Delivery Service"
+  },
+  {
+   "p": "10.1 The Second Party warrants the soundness of the products and their conformity to the specifications for ............. from the date of receipt, and the warranty covers any defect appearing during it in manufacture, packaging or storage on its part."
+  },
+  {
+   "p": "10.2 The warranty does not cover what arises from misuse, unsuitable storage, or an alteration by the First Party or a third party."
+  },
+  {
+   "p": "10.3 The Second Party undertakes to provide spare parts, accessories and after-delivery service as agreed in the supply scope."
+  },
+  {
+   "p": "10.4 The defective product is replaced or its price refunded at the First Party's choice within ............. days of the defect being established."
+  },
+  {
+   "h": "Clause 11: Adjusting Quantities and Prices"
+  },
+  {
+   "p": "11.1 Quantities and prices may not be adjusted after the purchase order is signed except by written agreement or a change order signed by the two parties."
+  },
+  {
+   "p": "11.2 If the price of inputs or the cost of transport rises materially after the purchase order is signed, the Second Party may request a review of the price in writing before delivery, and the effect on the dates and the price is agreed."
+  },
+  {
+   "p": "11.3 No adjustment of price applies to purchase orders signed before the date of the adjustment unless otherwise agreed in writing."
+  },
+  {
+   "h": "Clause 12: Marks and Intellectual Property"
+  },
+  {
+   "p": "12.1 This Contract does not create for either party any right in the other's marks, trade name or works, and they may not be used without written consent."
+  },
+  {
+   "p": "12.2 If products bearing the First Party's mark are supplied, the Second Party undertakes to use them within the agreed quantity alone, and not to sell what bears them to anyone other than the First Party."
+  },
+  {
+   "p": "12.3 Each party warrants that the designs, specifications or files it provides do not infringe the intellectual property rights of others, and undertakes to compensate the other party for any claim arising from that."
+  },
+  {
+   "h": "Clause 13: Confidentiality and Data Protection"
+  },
+  {
+   "p": "13.1 Each party undertakes to preserve the confidentiality of any information it learns of from the other party in connection with this Contract and that was not publicly available, and not to use it except in performing it."
+  },
+  {
+   "p": "13.2 This obligation extends for the term of the Contract and ............. after its end, and remains for information that is still confidential."
+  },
+  {
+   "p": "13.3 Each party undertakes to protect the personal data it deals with in connection with the Contract, not to collect, use or disclose it except within the limits of performing it, and to notify the other party immediately of any leakage or unauthorised access."
+  },
+  {
+   "p": "13.4 Disclosure a party is required to make by a decision of a competent authority is not a breach, provided it notifies the other party in writing and limits itself to what is required."
+  },
+  {
+   "h": "Clause 14: Liability and Compensation"
+  },
+  {
+   "p": "14.1 Each party undertakes to compensate the other party for the direct damage it suffers as a result of its breach of its obligations under this Contract."
+  },
+  {
+   "p": "14.2 Neither party is liable for indirect damage or loss of profit, except in cases of fraud, gross error or breach of the confidentiality obligations."
+  },
+  {
+   "p": "14.3 The total compensation claimed may not exceed ............. of the value of the purchase orders in dispute, and that is not construed as an exemption from liability in cases of fraud or gross error."
+  },
+  {
+   "p": "14.4 If a claim arises from a consumer or a regulatory body because of a defect in the products supplied, the Second Party bears its effect where the defect is attributable to it."
+  },
+  {
+   "h": "Clause 15: Breach and Termination"
+  },
+  {
+   "p": "15.1 If a party breaches a material obligation, the other party may notify it in writing of the need to correct the breach within ............. days, and if it does not correct it the other may terminate the Contract by written notice."
+  },
+  {
+   "p": "15.2 If the Second Party is late in supplying a purchase order by more than ............. , the First Party may cancel the purchase order or terminate the Contract by written notice."
+  },
+  {
+   "p": "15.3 Either party may terminate the Contract by immediate written notice if the other ceases its activity or becomes unable to perform its obligations."
+  },
+  {
+   "p": "15.4 On the end of the Contract, the purchase orders signed before the date of termination are performed unless otherwise agreed in writing, the amounts due for the supplies accepted are settled, and the termination does not affect the rights arising before it."
+  },
+  {
+   "h": "Clause 16: Force Majeure"
+  },
+  {
+   "p": "16.1 Neither party is liable for a delay or inability to perform its obligations because of force majeure outside its control that could not have been foreseen at the time of contracting."
+  },
+  {
+   "p": "16.2 The affected party undertakes to notify the other party in writing within ............. days of the occurrence of the force majeure, stating its effect and the measures taken to reduce it."
+  },
+  {
+   "p": "16.3 If the force majeure continues for a period exceeding ............. , either party may terminate the Contract or cancel the purchase order by written notice, and the supplies performed up to the date of termination are settled."
+  },
+  {
+   "h": "Clause 17: Notices and Amendment of the Contract"
+  },
+  {
+   "p": "17.1 Notices between the two parties are in writing by email, text message or WhatsApp to the addresses and numbers recorded at the head of this Contract or notified by one party to the other in writing."
+  },
+  {
+   "p": "17.2 A notice is deemed delivered on the date it is sent if sent on a working day, and otherwise on the next working day, and an email notice is deemed delivered when sent unless a delivery error appears."
+  },
+  {
+   "p": "17.3 Daily correspondence by email or WhatsApp is a valid means of approval and notice within the limits of performing the Contract, and is not an amendment of it, and the Contract may not be amended or completed except in writing signed by the two parties."
+  },
+  {
+   "p": "17.4 A party's overlooking of a right is not a waiver of it, and the Contract or any right or obligation in it may not be transferred or assigned to a third party without prior written consent."
+  },
+  {
+   "p": "17.5 If a clause of this Contract is void or cannot be performed, the rest remains valid and effective, and the void clause is replaced by another that achieves the intention of the two parties."
+  },
+  {
+   "h": "Clause 18: Governing Law and Settlement of Disputes"
+  },
+  {
+   "p": "18.1 This Contract and its interpretation are governed by the law applicable in the State of ............."
+  },
+  {
+   "p": "18.2 The two parties seek to settle any dispute arising from this Contract amicably within thirty days of one of them informing the other in writing, failing which the competent court has jurisdiction."
+  },
+  {
+   "h": "Annex (1): Supply Scope"
+  },
+  {
+   "p": "The product items and their technical specifications:"
+  },
+  {
+   "p": "The packaging, its sizes and its data:"
+  },
+  {
+   "p": "The country of origin and the approved samples:"
+  },
+  {
+   "p": "The quantities and unit prices:"
+  },
+  {
+   "p": "The place and dates of delivery and the transport and insurance costs:"
+  },
+  {
+   "p": "The acceptance criteria, the inspection period and the warranty period:"
+  },
+  {
+   "h": "Acknowledgment of Review and Signature"
+  },
+  {
+   "p": "The two parties acknowledge that they have reviewed all the clauses of this Contract and its annexes, understood them and agreed them, and signed them of their own full will, and that this Contract is drawn up in Arabic, which is authoritative for its interpretation and performance, in copies one for each party all of which are one original; it may be signed and its copies exchanged electronically, and an electronic signature is a substitute for a handwritten signature and has the same effects."
+  },
+  {
+   "table": [
+    [
+     "First Party (Buyer)",
+     "Second Party (Supplier)"
+    ],
+    [
+     "Name: .............",
+     "Name: ............."
+    ],
+    [
+     "Signature and date: .............",
+     "Signature and date: ............."
+    ]
+   ]
+  }
+ ]
+}

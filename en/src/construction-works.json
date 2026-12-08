@@ -1,0 +1,482 @@
+{
+ "title": "Construction Works Contract",
+ "slug": "construction-works",
+ "lang": "en",
+ "meta_description": "Construction works contract between an employer and a contractor: the contract documents, the scope of works, the programme, the price and payment certificates, variations, handover and warranty, delay compensation, insurance and termination.",
+ "note_line": "This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.",
+ "cat": "construction",
+ "kind": "contract",
+ "faq": [
+  [
+   "What does the template cover?",
+   "The template contains 15 clauses: preamble and definitions, the binding effect of the preamble and the contract documents, the subject of the contract and the scope of works, the period of performance and the programme, the contract price and payment mechanism, the obligations of the contractor, the obligations of the employer, materials, equipment and the site, supervision, reports and quality, variations and additional works, handover, taking over, the warranty and delay compensation, insurance, safety and labour, confidentiality and data protection, termination of the contract, and liability, force majeure, correspondence and general provisions."
+  ],
+  [
+   "Is the template ready to use?",
+   "The template is made to be a clear starting point: you fill in the parties' details and change what applies to your case, and it may need changes to fit the facts of the contract."
+  ],
+  [
+   "Can I edit the clauses?",
+   "The full text is on the page, ready to copy and edit."
+  ],
+  [
+   "Is this legal advice?",
+   "No. The templates are for guidance and are not legal advice, and they do not replace review by a specialist lawyer where needed."
+  ]
+ ],
+ "blocks": [
+  {
+   "h": "Contract Data"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Statement"
+    ],
+    [
+     "Contract No.",
+     "............."
+    ],
+    [
+     "Date of execution",
+     "....../....../......... "
+    ],
+    [
+     "Project",
+     "............."
+    ],
+    [
+     "Site of the works",
+     "............."
+    ],
+    [
+     "Start date of performance",
+     "....../....../......... "
+    ],
+    [
+     "Period of performance",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "First Party (Employer)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Statement"
+    ],
+    [
+     "Name / establishment",
+     "............."
+    ],
+    [
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity / legal representative",
+     "............."
+    ],
+    [
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Second Party (Contractor)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Statement"
+    ],
+    [
+     "Name / establishment",
+     "............."
+    ],
+    [
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Licence / classification No.",
+     "............."
+    ],
+    [
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Clause 1: Preamble and Definitions"
+  },
+  {
+   "p": "1-1 This Contract is concluded between the two parties named in the data above, and they have agreed that the Contractor shall carry out the construction and civil works agreed at the project site, under the following clauses and terms."
+  },
+  {
+   "p": "1-2 The following words carry the meanings shown against them, unless the context of the text requires otherwise:"
+  },
+  {
+   "p": "The Contract: this Contract and its annexes."
+  },
+  {
+   "p": "The Employer: the First Party."
+  },
+  {
+   "p": "The Contractor: the Second Party."
+  },
+  {
+   "p": "The Works: the works to be carried out under Clause 3."
+  },
+  {
+   "p": "The Site: the place where the works are carried out."
+  },
+  {
+   "p": "The Drawings: the approved drawings and specifications."
+  },
+  {
+   "p": "The Engineer: the person the Employer approves to supervise the works."
+  },
+  {
+   "p": "The Contract Price: the consideration agreed in Clause 5."
+  },
+  {
+   "p": "Confidential information: everything defined in Clause 13."
+  },
+  {
+   "p": "1-3 The words in this Contract are construed according to their meaning customary in contracting work, and the clauses are read one with another in a way that preserves the purpose of the Contract."
+  },
+  {
+   "h": "Clause 2: The Binding Effect of the Preamble and the Contract Documents"
+  },
+  {
+   "p": "2-1 The preamble in Clause 1 forms an integral part of this Contract and has full binding force in interpreting the clauses and defining the scope of the obligations."
+  },
+  {
+   "p": "2-2 The contract documents consist of: this Contract, the bill of quantities, the drawings and specifications, the programme, and any annex or variation order signed by the two parties."
+  },
+  {
+   "p": "2-3 Where any annex conflicts with the text of this Contract, the provisions of this Contract prevail, unless the annex expressly states that it amends a particular clause."
+  },
+  {
+   "p": "2-4 No prior or later oral understanding or promise is given effect on signing the Contract, and this Contract together with all its annexes is the final expression of the will of the two parties."
+  },
+  {
+   "p": "2-5 The drawings and specifications are read together with the bill of quantities as one unit, and if work appears in one of them and is not mentioned in the other, that is not an omission of it so long as it is needed to complete the works."
+  },
+  {
+   "h": "Clause 3: Subject of the Contract and Scope of Works"
+  },
+  {
+   "p": "3-1 The Contractor undertakes to carry out the following works at the site:"
+  },
+  {
+   "p": "3-2 The works include: the civil and construction works and the finishing connected with them, the supply of the materials, labour and equipment needed, and completion of the works as shown in the drawings and specifications."
+  },
+  {
+   "p": "3-3 The Contract does not cover the works the Contract expressly states the Employer undertakes, or works carried out under a variation order not approved in writing."
+  },
+  {
+   "p": "3-4 The Contractor undertakes to carry out the works to technical standards and under the necessary licences, and may not begin any stage before satisfying what the competent authorities require."
+  },
+  {
+   "p": "3-5 The Contractor may not assign part of the works to a subcontractor without the Employer's prior written consent, and remains liable to it for the work of those it assigns to."
+  },
+  {
+   "p": "3-6 Any work outside the scope of Clause 3.1 is additional work, carried out only under a written variation order stating its scope, its value and its effect on the period."
+  },
+  {
+   "h": "Clause 4: Period of Performance and Programme"
+  },
+  {
+   "p": "4-1 The period of performance begins on the start date shown in the contract data or on the date the site is handed over, whichever is later, and continues ............. until ....../....../......... ."
+  },
+  {
+   "p": "4-2 The Contractor undertakes to submit a detailed programme for the stages of the works before performance begins, and to have it approved by the Employer or the engineer."
+  },
+  {
+   "p": "4-3 Delay in performance is a breach if it arises from a cause attributable to the Contractor, and the periods of compensation are calculated under Clause 11."
+  },
+  {
+   "p": "4-4 Periods of delay resulting from the Employer's instructions, approved variations or circumstances outside the Contractor's will are not counted against the period, and the period is extended by them under a written annex."
+  },
+  {
+   "p": "4-5 The Contractor undertakes to notify the Employer in writing of any event impeding performance within ............. days of its occurrence, otherwise it loses its right to seek an extension of the period for it."
+  },
+  {
+   "h": "Clause 5: Contract Price and Payment Mechanism"
+  },
+  {
+   "p": "5-1 The Employer undertakes to pay the Contractor a total price for the works of ............. as follows:"
+  },
+  {
+   "p": "Advance payment: ............. paid within ............. days of signing the Contract and after providing the agreed security."
+  },
+  {
+   "p": "Interim payments: ............. paid after each stage is completed and approved."
+  },
+  {
+   "p": "Final payment: ............. paid after the preliminary taking over."
+  },
+  {
+   "p": "5-2 The amounts due are paid by the agreed method: bank transfer to account No. ............. or any other means the two parties agree in writing."
+  },
+  {
+   "p": "5-3 Amounts due are issued under periodic payment certificates prepared by the Contractor and approved by the supervising body, and a certificate falls due within ............. days of its approval."
+  },
+  {
+   "p": "5-4 A proportion of ............. is retained from each certificate as security for proper performance, returned after the final taking over or at the end of the warranty period under Clause 11."
+  },
+  {
+   "p": "5-5 The Contractor may not claim any amount not stated in the approved certificates or in a written variation order."
+  },
+  {
+   "p": "5-6 The prices of materials and labour are fixed during the period of performance and are not adjusted except under a written annex signed by the two parties."
+  },
+  {
+   "h": "Clause 6: Obligations of the Contractor"
+  },
+  {
+   "p": "6-1 To carry out the works according to the drawings and specifications and to the technical standards recognised."
+  },
+  {
+   "p": "6-2 To provide the qualified labour, equipment and materials needed for performance."
+  },
+  {
+   "p": "6-3 To obtain the licences and permits needed to carry out the works, and to comply with the requirements of the competent authorities."
+  },
+  {
+   "p": "6-4 To appoint a site manager authorised on its behalf to deal with the Employer and the engineer."
+  },
+  {
+   "p": "6-5 To repair at its own expense and without consideration any defect appearing in the works because of its performance."
+  },
+  {
+   "p": "6-6 To remove the debris and leave the site clean on handover."
+  },
+  {
+   "p": "6-7 To preserve the Employer's money and property on the site, and not to use them for anything other than the works."
+  },
+  {
+   "p": "6-8 To preserve the confidentiality of the project drawings and data under Clause 13."
+  },
+  {
+   "h": "Clause 7: Obligations of the Employer"
+  },
+  {
+   "p": "7-1 To pay the amounts due on their agreed dates."
+  },
+  {
+   "p": "7-2 To hand the site over to the Contractor free of obstacles and with the documents and licences it undertook to provide."
+  },
+  {
+   "p": "7-3 To appoint the engineer or the supervising body and notify the Contractor of its details and the limits of its powers."
+  },
+  {
+   "p": "7-4 To reply to requests for approval and to queries within ............. days of their submission."
+  },
+  {
+   "p": "7-5 To provide a source of water and electricity to the site where agreed, and in that case to bear the cost of their consumption."
+  },
+  {
+   "p": "7-6 To preserve the confidentiality of the Contractor's methods and prices under Clause 13."
+  },
+  {
+   "h": "Clause 8: Materials, Equipment and the Site"
+  },
+  {
+   "p": "8-1 The materials and equipment the Contractor brings are its property until they are installed in the works, and ownership of what is installed passes to the Employer after payment for it."
+  },
+  {
+   "p": "8-2 The Contractor undertakes to supply materials matching the specifications and to produce proof of that on request."
+  },
+  {
+   "p": "8-3 If the Employer supplies materials, it bears the risk of their defects and their value is deducted from the contract price under a written annex, and the Contractor undertakes to examine them and notify it of any apparent defect."
+  },
+  {
+   "p": "8-4 The Contractor undertakes to insure the site, equipment and materials against the risk of theft and damage, and to provide the necessary guarding where needed."
+  },
+  {
+   "p": "8-5 The Contractor may not remove equipment or materials from the site before the works are complete except with the Employer's written consent."
+  },
+  {
+   "h": "Clause 9: Supervision, Reports and Quality"
+  },
+  {
+   "p": "9-1 The Contractor undertakes to cooperate with the engineer and enable it to inspect the works at any time."
+  },
+  {
+   "p": "9-2 The engineer may reject any work contrary to the specifications, and the Contractor undertakes to redo it at its own expense."
+  },
+  {
+   "p": "9-3 The Contractor undertakes to submit a monthly progress report showing what has been carried out, the percentage completed and the obstacles."
+  },
+  {
+   "p": "9-4 The Contractor undertakes to carry out the technical tests required and to record their results in signed minutes."
+  },
+  {
+   "p": "9-5 The engineer's supervision or approval of any stage is not a waiver of the Contractor's liability for the quality of the works."
+  },
+  {
+   "h": "Clause 10: Variations and Additional Works"
+  },
+  {
+   "p": "10-1 No increase or reduction in the works is carried out except under a written variation order approved by the Employer stating the scope, the value and the effect on the period."
+  },
+  {
+   "p": "10-2 Additional work is priced according to the prices in the bill of quantities, and if there is no equivalent price, at a price agreed by the two parties before performance."
+  },
+  {
+   "p": "10-3 If the price is not agreed, the Contractor may refrain from carrying out the additional work until it is agreed in writing."
+  },
+  {
+   "p": "10-4 Variations form part of the Contract and are subject to all its provisions."
+  },
+  {
+   "p": "10-5 The Contractor may not claim any consideration for works it carried out without a written variation order."
+  },
+  {
+   "h": "Clause 11: Handover, Taking Over, the Warranty and Delay Compensation"
+  },
+  {
+   "p": "11-1 The Contractor undertakes to notify the Employer that the works are ready for preliminary taking over ............. days in advance, and the taking over is carried out in the presence of the two parties and the engineer."
+  },
+  {
+   "p": "11-2 A preliminary taking-over minute is drawn up stating the works carried out and the observations, and the Contractor undertakes to clear the observations within ............. days."
+  },
+  {
+   "p": "11-3 Final taking over takes place after the end of the warranty period and the clearing of all the observations, and the retention is returned after it."
+  },
+  {
+   "p": "11-4 The Contractor warrants the soundness of the works for ............. from the preliminary taking over, and undertakes to repair without consideration any defect appearing during it because of performance."
+  },
+  {
+   "p": "11-5 The warranty does not cover defects resulting from use contrary to the Contractor's instructions or from an alteration carried out by others."
+  },
+  {
+   "p": "11-6 If the Contractor is late against the agreed period for a cause attributable to it, the Employer is entitled to delay compensation of ............. for each day of delay, not exceeding ............. of the contract price."
+  },
+  {
+   "p": "11-7 Delay compensation does not prevent the Employer from terminating the Contract if the delay reaches a period exceeding ............. days."
+  },
+  {
+   "h": "Clause 12: Insurance, Safety and Labour"
+  },
+  {
+   "p": "12-1 The Contractor undertakes to insure its liability towards third parties and for the workers on the site, covering the risks of performance."
+  },
+  {
+   "p": "12-2 It undertakes to apply the safety requirements on the site and to provide the means of protection for the workers."
+  },
+  {
+   "p": "12-3 The Contractor's workers and its subcontractors are its dependants, and it alone bears their obligations, wages and entitlements."
+  },
+  {
+   "p": "12-4 This Contract does not create any employment relationship between the Employer and the Contractor's workers."
+  },
+  {
+   "p": "12-5 The Contractor bears liability for any damage to third parties or property caused by carrying out the works, unless it is proved that the cause is the Employer's instructions or a defect in the materials it supplied."
+  },
+  {
+   "p": "12-6 The Contractor undertakes to cooperate in any investigation the competent authorities carry out into an accident on the site."
+  },
+  {
+   "h": "Clause 13: Confidentiality and Data Protection"
+  },
+  {
+   "p": "13-1 Confidential information is any information a party learns of by virtue of this Contract and that relates to the drawings, designs, prices, quantities or methods of performance, whether written, oral or electronic."
+  },
+  {
+   "p": "13-2 Each party undertakes to preserve the confidentiality of that information, and not to disclose or use it for purposes other than performing the Contract, during the term of the Contract and for five years after its end whatever the reason for the end."
+  },
+  {
+   "p": "13-3 The Contractor undertakes not to publish pictures or details of the project in any medium or platform without the Employer's written consent."
+  },
+  {
+   "p": "13-4 Each party undertakes to report immediately any incident of leakage or unauthorised access to data."
+  },
+  {
+   "p": "13-5 The provisions of this clause remain in force after the end of the Contract or its cancellation, and are an obligation independent of the other obligations of the Contract."
+  },
+  {
+   "h": "Clause 14: Termination of the Contract"
+  },
+  {
+   "p": "14-1 The Contract ends on the final taking over and payment of the amounts due."
+  },
+  {
+   "p": "14-2 Either party may terminate the Contract where the other party breaches a material obligation, and after notifying it in writing to correct the breach within ............. days of the date of the notice."
+  },
+  {
+   "p": "14-3 The Employer may terminate the Contract immediately where it is established that the Contractor stopped performance for a period exceeding ............. days without excuse, assigned the works to another contractor contrary to the Contract, or repeatedly breached the safety requirements."
+  },
+  {
+   "p": "14-4 The Contractor may terminate the Contract immediately where the Employer is late in paying two approved certificates for a period exceeding ............. days from their dates."
+  },
+  {
+   "p": "14-5 On termination of the Contract, the two parties undertake to inventory the works carried out and the materials on the site, to pay for them, and to hand the site over within ............. days."
+  },
+  {
+   "p": "14-6 Termination of the Contract does not affect the clauses whose nature requires them to survive it, in particular the warranty, confidentiality and the settlement of accounts."
+  },
+  {
+   "h": "Clause 15: Liability, Force Majeure, Correspondence and General Provisions"
+  },
+  {
+   "p": "15-1 Each party bears liability for the direct damage suffered by the other party as a result of its breach of its obligations under this Contract."
+  },
+  {
+   "p": "15-2 The Contractor undertakes to compensate the Employer for the direct damage resulting from its negligence, defects in performance, or breach of the confidentiality clause."
+  },
+  {
+   "p": "15-3 The Employer undertakes to compensate the Contractor for the direct damage resulting from its delay in payment or in handing over the site, or from instructions it gave that conflict with technical standards."
+  },
+  {
+   "p": "15-4 Neither party is liable for indirect or consequential damage or loss of profit, except in cases of deliberate breach or fraud."
+  },
+  {
+   "p": "15-5 Neither party is liable for a delay or breach of performance arising from force majeure outside its will, where it proves that it prevented performance, and the affected party undertakes to notify the other party in writing within ............. days of the occurrence of the event."
+  },
+  {
+   "p": "15-6 Correspondence and notices under this Contract are in writing and sent to the addresses shown in the contract data, and correspondence sent from the registered email or WhatsApp number is a valid notice producing its effects."
+  },
+  {
+   "p": "15-7 Each party undertakes to notify the other party in writing of any change in its address, email or WhatsApp number within ............. days of the change, otherwise correspondence to the previous address remains valid."
+  },
+  {
+   "p": "15-8 Partial invalidity: if any clause of this Contract is void or cannot be performed, the rest of the Contract is not void, and the void clause is replaced by another that achieves its intended purpose as closely as possible."
+  },
+  {
+   "p": "15-9 Amendment: this Contract may not be amended except under a written annex signed by the two parties, and an oral amendment has no effect."
+  },
+  {
+   "p": "15-10 Courts: this Contract and its interpretation are governed by the law the two parties designate in writing, and the courts of the State of ............. have jurisdiction over any dispute arising from its performance or interpretation, unless the two parties agree in writing on arbitration."
+  },
+  {
+   "p": "15-11 Acknowledgment of review and copies of the Contract: the two parties acknowledge that they have reviewed all the clauses of this Contract and understood their content, that they signed it after negotiation and consent, and that the Contract is drawn up in two originals, each party holding one to act on."
+  }
+ ]
+}

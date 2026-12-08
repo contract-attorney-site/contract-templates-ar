@@ -1,0 +1,439 @@
+{
+ "title": "Joint Venture Contract",
+ "slug": "joint-venture",
+ "lang": "en",
+ "meta_description": "Joint venture contract between two parties: the project and its scope, its duration, contributions and shares, management and decisions, profits and losses, accounts and audit, intellectual property, confidentiality, non-competition, withdrawal and liquidation.",
+ "note_line": "This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.",
+ "cat": "business",
+ "kind": "contract",
+ "faq": [
+  [
+   "What does the template cover?",
+   "The template contains 15 clauses: preamble and definitions, the binding effect of the preamble and the contract documents, the subject of the project and its scope, the duration of the project, contributions and shares, management of the project and decisions, profits and losses, accounts, books and audit, obligations of the two parties, labour and contractors, intellectual property, confidentiality and data protection, non-competition and non-solicitation, withdrawal, termination and liquidation, and liability, force majeure, correspondence and general provisions."
+  ],
+  [
+   "Is the template ready to use?",
+   "The template is made to be a clear starting point: you fill in the parties' details and change what applies to your case, and it may need changes to fit the facts of the contract."
+  ],
+  [
+   "Can I edit the clauses?",
+   "The full text is on the page, ready to copy and edit."
+  ],
+  [
+   "Is this legal advice?",
+   "No. The templates are for guidance and are not legal advice, and they do not replace review by a specialist lawyer where needed."
+  ]
+ ],
+ "blocks": [
+  {
+   "h": "Contract Data"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Statement"
+    ],
+    [
+     "Contract No.",
+     "............."
+    ],
+    [
+     "Date of execution",
+     "....../....../......... "
+    ],
+    [
+     "Subject of the joint project",
+     "............."
+    ],
+    [
+     "Start date of performance",
+     "....../....../......... "
+    ],
+    [
+     "Duration of the project",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "First Party"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Statement"
+    ],
+    [
+     "Name / establishment",
+     "............."
+    ],
+    [
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity / legal representative",
+     "............."
+    ],
+    [
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Second Party"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Statement"
+    ],
+    [
+     "Name / establishment",
+     "............."
+    ],
+    [
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity / legal representative",
+     "............."
+    ],
+    [
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Clause 1: Preamble and Definitions"
+  },
+  {
+   "p": "1-1 This Contract is concluded between the two parties named in the data above, and they have agreed to cooperate in carrying out a joint project between them as set out in this Contract, without that creating a company or a separate legal personality, unless the Contract expressly provides otherwise."
+  },
+  {
+   "p": "1-2 The following words carry the meanings shown against them, unless the context of the text requires otherwise:"
+  },
+  {
+   "p": "The Contract: this Contract and its annexes."
+  },
+  {
+   "p": "The Project: the activity that is the subject of the cooperation under Clause 3."
+  },
+  {
+   "p": "The two parties: the parties to this Contract, each of them being referred to as a party."
+  },
+  {
+   "p": "Contribution: what each party provides by way of money, work or assets."
+  },
+  {
+   "p": "Share: each party's proportion of the results of the Project."
+  },
+  {
+   "p": "Manager: the person who manages the Project under Clause 6."
+  },
+  {
+   "p": "Profits: the net amount realised from the Project after deducting the costs."
+  },
+  {
+   "p": "Confidential information: everything defined in Clause 12."
+  },
+  {
+   "p": "1-3 The words in this Contract are construed according to their meaning customary in joint work, and the clauses are read one with another in a way that preserves the purpose of the Contract."
+  },
+  {
+   "h": "Clause 2: The Binding Effect of the Preamble and the Contract Documents"
+  },
+  {
+   "p": "2-1 The preamble in Clause 1 forms an integral part of this Contract and has full binding force in interpreting the clauses and defining the scope of the obligations."
+  },
+  {
+   "p": "2-2 The contract documents consist of: this Contract, the project scope and implementation plan document, the schedule of contributions, and any annex signed by the two parties."
+  },
+  {
+   "p": "2-3 Where any annex conflicts with the text of this Contract, the provisions of this Contract prevail, unless the annex expressly states that it amends a particular clause."
+  },
+  {
+   "p": "2-4 No prior or later oral understanding or promise is given effect on signing the Contract, and this Contract together with all its annexes is the final expression of the will of the two parties."
+  },
+  {
+   "h": "Clause 3: Subject of the Project and Its Scope"
+  },
+  {
+   "p": "3-1 The two parties cooperate in carrying out the following project:"
+  },
+  {
+   "p": "3-2 The scope of the project, its outputs and its stages are set out in an attached scope document, and any expansion of it is a decision taken under Clause 6."
+  },
+  {
+   "p": "3-3 No party may carry out work outside the scope of the project in its own name or in the name of the two parties without the written consent of the other party."
+  },
+  {
+   "p": "3-4 This Contract does not create a general agency for either party to act in the other's name outside the limits of the project."
+  },
+  {
+   "p": "3-5 No party may charge the project with obligations exceeding the agreed budget except with the written consent of the other party."
+  },
+  {
+   "h": "Clause 4: Duration of the Project"
+  },
+  {
+   "p": "4-1 The duration of the project begins on the start date of performance shown in the contract data, and continues for ............. ending on ....../....../......... ."
+  },
+  {
+   "p": "4-2 The duration may be extended by a written annex signed by the two parties at least ............. days before its end."
+  },
+  {
+   "p": "4-3 The project ends before its term in the cases of termination set out in Clause 14, or on the achievement of its purpose or the impossibility of carrying it out."
+  },
+  {
+   "h": "Clause 5: Contributions and Shares"
+  },
+  {
+   "p": "5-1 Each party contributes to the project as follows:"
+  },
+  {
+   "p": "5-2 Each party undertakes to provide its contribution on the agreed date, and if it is late the other party is entitled to require performance or compensation."
+  },
+  {
+   "p": "5-3 Contributions in kind are recorded at a value agreed in writing by the two parties before they are provided, and form part of the project's assets."
+  },
+  {
+   "p": "5-4 The assets a party provides remain its property unless it is agreed in writing that ownership passes to the project."
+  },
+  {
+   "p": "5-5 No party may dispose of its share, pledge it or assign it to a third party without the written consent of the other party."
+  },
+  {
+   "p": "5-6 No party is entitled to consideration for its contribution in kind except from the project's profits under Clause 7."
+  },
+  {
+   "h": "Clause 6: Management of the Project and Decisions"
+  },
+  {
+   "p": "6-1 The day-to-day management of the project is carried out by a manager appointed by the two parties in writing, and the scope of its powers is set in the appointment decision."
+  },
+  {
+   "p": "6-2 Substantive decisions are taken by written agreement of the two parties, in particular: amending the scope of the project, obligations exceeding the budget, contracting whose value exceeds ............. , appointing the key staff, and distributing profits."
+  },
+  {
+   "p": "6-3 Ordinary operational decisions are taken by the manager within the agreed budget and powers."
+  },
+  {
+   "p": "6-4 The manager undertakes to submit a monthly report on the progress of the project, the expenses and the revenue."
+  },
+  {
+   "p": "6-5 The manager may not contract in the name of one party alone, or charge it with an obligation outside the project."
+  },
+  {
+   "p": "6-6 If the two parties cannot agree on a substantive decision for a period exceeding ............. days, the dispute is put forward under Clause 15."
+  },
+  {
+   "h": "Clause 7: Profits and Losses"
+  },
+  {
+   "p": "7-1 The project's profits are distributed between the two parties as follows: ............. to the First Party and ............. to the Second Party."
+  },
+  {
+   "p": "7-2 Profits are distributed after covering the costs and an operating reserve agreed by the two parties, and on the agreed periodic dates."
+  },
+  {
+   "p": "7-3 Losses are borne by the two parties in the same proportion agreed for the distribution of profits, unless otherwise agreed in writing."
+  },
+  {
+   "p": "7-4 No profits may be distributed before the project's obligations due to third parties are paid."
+  },
+  {
+   "p": "7-5 If the project requires additional funds, the two parties undertake to cover them in the same proportion; if one party refuses, the other may cover them, and they are then treated as a debt owed by the refusing party or the shares are adjusted by written agreement."
+  },
+  {
+   "p": "7-6 No party may withdraw money from the project outside the agreed distributions."
+  },
+  {
+   "h": "Clause 8: Accounts, Books and Audit"
+  },
+  {
+   "p": "8-1 The project's accounts are kept in separate books, a bank account is opened in the project's name or in the agreed arrangement, and all its movements are supported by documents."
+  },
+  {
+   "p": "8-2 Each party may inspect the project's books and documents at any time during working hours."
+  },
+  {
+   "p": "8-3 An annual closing of the accounts is carried out, and it is approved by the two parties in writing within ............. days of being presented."
+  },
+  {
+   "p": "8-4 If neither party objects to the accounts within that period, they are deemed approved."
+  },
+  {
+   "p": "8-5 Either party may request an audit of the accounts at its own expense once a year, and the other party undertakes to cooperate with the auditor."
+  },
+  {
+   "h": "Clause 9: Obligations of the Two Parties"
+  },
+  {
+   "p": "9-1 Each party undertakes to provide its contribution and on the agreed dates."
+  },
+  {
+   "p": "9-2 Each party undertakes to work towards the interest of the Project, and not to exploit its position to obtain a personal benefit."
+  },
+  {
+   "p": "9-3 Each party undertakes to refer to the Project any business opportunity falling within its scope, and not to take it for itself."
+  },
+  {
+   "p": "9-4 Each party undertakes to notify the other party of any impediment to performing its obligations."
+  },
+  {
+   "p": "9-5 Each party undertakes to preserve the Project's assets and property, and not to use them for purposes other than its own."
+  },
+  {
+   "p": "9-6 Each party undertakes to preserve the confidentiality of the Project's data and of the other party's data under Clause 12."
+  },
+  {
+   "h": "Clause 10: Labour and Contractors"
+  },
+  {
+   "p": "10-1 The two parties determine who appoints the staff for the Project and who is responsible for their wages and entitlements, as follows: ............."
+  },
+  {
+   "p": "10-2 A party's participation in the Project does not create an employment relationship between it and the other party's staff."
+  },
+  {
+   "p": "10-3 The party that appoints the staff undertakes to pay their statutory entitlements and to complete their procedures."
+  },
+  {
+   "p": "10-4 No contract may be concluded with a contractor or supplier for an amount exceeding the limit agreed in Clause 6 without the consent of the two parties."
+  },
+  {
+   "p": "10-5 The obligations of the two parties towards their own contractors and suppliers remain each party's own within what it contracted for."
+  },
+  {
+   "h": "Clause 11: Intellectual Property"
+  },
+  {
+   "p": "11-1 The intellectual rights a party owns before the Project remain its property, and the other party is granted a limited licence to use them within the scope of the Project only."
+  },
+  {
+   "p": "11-2 The rights resulting from the work of the Project are the joint property of the two parties in proportion to their shares, unless otherwise agreed in writing."
+  },
+  {
+   "p": "11-3 No party may exploit the Project's rights outside its scope or license them to third parties without the written consent of the other party."
+  },
+  {
+   "p": "11-4 Each party acknowledges that the material it provides does not infringe the intellectual property rights of others, and undertakes to compensate the other party for any claim arising from that."
+  },
+  {
+   "p": "11-5 No party may use the other party's name or mark in any advertisement without written consent."
+  },
+  {
+   "p": "11-6 The provisions of this clause remain in force after the end of the Contract or its cancellation."
+  },
+  {
+   "h": "Clause 12: Confidentiality and Data Protection"
+  },
+  {
+   "p": "12-1 Confidential information is any information a party learns of by virtue of this Contract and that relates to the Project, its plans, customers or prices, or to the other party's data, whether written, oral or electronic."
+  },
+  {
+   "p": "12-2 Each party undertakes to preserve the confidentiality of that information, and not to disclose or use it for purposes other than performing the Contract, during the term of the Contract and for five years after its end whatever the reason for the end."
+  },
+  {
+   "p": "12-3 Each party undertakes to have its staff who learn of the Project's information sign confidentiality undertakings."
+  },
+  {
+   "p": "12-4 Each party undertakes to report immediately any incident of leakage or unauthorised access to data."
+  },
+  {
+   "p": "12-5 The provisions of this clause remain in force after the end of the Contract or its cancellation, and are an obligation independent of the other obligations of the Contract."
+  },
+  {
+   "h": "Clause 13: Non-Competition and Non-Solicitation"
+  },
+  {
+   "p": "13-1 Each party undertakes not to carry on an activity competing with the Project in the same market during the term of the Project and for ............. months after its end."
+  },
+  {
+   "p": "13-2 Each party undertakes not to solicit the Project's customers or the other party's staff during that period."
+  },
+  {
+   "p": "13-3 Each party undertakes not to use the Project's information to obtain a benefit for itself outside its scope."
+  },
+  {
+   "p": "13-4 If a party breaches this clause, the other party is entitled to agreed compensation of ............. without prejudice to its right to prove greater loss."
+  },
+  {
+   "h": "Clause 14: Withdrawal, Termination and Liquidation"
+  },
+  {
+   "p": "14-1 Either party may withdraw from the Project by written notice ............. days in advance, while performing its existing obligations up to the date of withdrawal."
+  },
+  {
+   "p": "14-2 Either party may terminate the Contract where the other party breaches a material obligation, and after notifying it in writing to correct the breach within ............. days of the date of the notice."
+  },
+  {
+   "p": "14-3 Where a party withdraws, the other party may continue the Project alone after paying the withdrawing party's portion of the Project's assets at their fair value."
+  },
+  {
+   "p": "14-4 On the end of the Project, the two parties undertake to liquidate its assets, pay its obligations and distribute what remains in proportion to their shares, within ............. days of the date of the end."
+  },
+  {
+   "p": "14-5 No party may dispose of the Project's assets after its end except as needed for the liquidation."
+  },
+  {
+   "p": "14-6 Termination of the Contract does not affect the clauses whose nature requires them to survive it, in particular confidentiality, intellectual property and non-competition."
+  },
+  {
+   "h": "Clause 15: Liability, Force Majeure, Correspondence and General Provisions"
+  },
+  {
+   "p": "15-1 Each party bears liability for the direct damage suffered by the other party as a result of its breach of its obligations under this Contract."
+  },
+  {
+   "p": "15-2 No party is liable towards third parties for obligations the other party contracted in its own name outside the scope of the Project."
+  },
+  {
+   "p": "15-3 Neither party is liable for indirect or consequential damage or loss of profit, except in cases of deliberate breach or fraud."
+  },
+  {
+   "p": "15-4 Neither party is liable for a delay or breach of performance arising from force majeure outside its will, where it proves that it prevented performance, and the affected party undertakes to notify the other party in writing within ............. days of the occurrence of the event."
+  },
+  {
+   "p": "15-5 Correspondence and notices under this Contract are in writing and sent to the addresses shown in the contract data, and correspondence sent from the registered email or WhatsApp number is a valid notice producing its effects."
+  },
+  {
+   "p": "15-6 Each party undertakes to notify the other party in writing of any change in its address, email or WhatsApp number within ............. days of the change, otherwise correspondence to the previous address remains valid."
+  },
+  {
+   "p": "15-7 Partial invalidity: if any clause of this Contract is void or cannot be performed, the rest of the Contract is not void, and the void clause is replaced by another that achieves its intended purpose as closely as possible."
+  },
+  {
+   "p": "15-8 Amendment: this Contract may not be amended except under a written annex signed by the two parties, and an oral amendment has no effect."
+  },
+  {
+   "p": "15-9 Courts: this Contract and its interpretation are governed by the law the two parties designate in writing, and the courts of the State of ............. have jurisdiction over any dispute arising from its performance or interpretation, unless the two parties agree in writing on arbitration."
+  },
+  {
+   "p": "15-10 Acknowledgment of review and copies of the Contract: the two parties acknowledge that they have reviewed all the clauses of this Contract and understood their content, that they signed it after negotiation and consent, and that the Contract is drawn up in two originals, each party holding one to act on."
+  }
+ ]
+}

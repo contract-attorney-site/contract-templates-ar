@@ -1,0 +1,393 @@
+{
+ "title": "Distribution Agreement",
+ "slug": "distribution-agreement",
+ "lang": "en",
+ "meta_description": "Distribution agreement between a supplier and a distributor: the geographical scope, the distributor's independent capacity, obligations of both sides, orders, prices and payment, supply and stock, marks, exclusivity, confidentiality and termination.",
+ "note_line": "This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.",
+ "cat": "commercial",
+ "kind": "contract",
+ "when": "This contract is signed when a supplier hands its products to a distributor in a defined area, and it is kept with the annex that describes the distribution scope. It sets the exclusivity of the area, the obligations of the two parties, the orders, prices, payment, supply and stock.",
+ "mistakes": "The mistake is writing exclusivity with no minimum order quantity or trial period, so the distributor holds the area and stops selling while the supplier is tied. The second mistake is not making the distributor's capacity and independence clear, so it is treated as an agent representing the supplier in its commitments.",
+ "related": [
+  {
+   "slug": "supply-agreement",
+   "title": "Supply Agreement"
+  },
+  {
+   "slug": "franchise-agreement",
+   "title": "Franchise Agreement"
+  }
+ ],
+ "faq": [
+  [
+   "What does the template cover?",
+   "The template contains 16 clauses: preamble and its binding effect, contract documents and their interpretation, the subject of the contract and the geographical scope, the distributor's capacity and independence, obligations of the first party, obligations of the second party, orders, prices and payment, supply, delivery and stock, marks and promotional material, competition and exclusive distribution, confidentiality and data protection, liability and compensation, breach and termination, force majeure, notices and amendment of the contract, and the governing law and settlement of disputes."
+  ],
+  [
+   "Is the template ready to use?",
+   "The template is made to be a clear starting point: you fill in the parties' details and change what applies to your case, and it may need changes to fit the facts of the contract."
+  ],
+  [
+   "Can I edit the clauses when I use it?",
+   "Yes, the text of the contract is editable, and the edit is your responsibility."
+  ],
+  [
+   "Is this legal advice?",
+   "No. The templates are for guidance and are not legal advice, and they do not replace review by a specialist lawyer where needed."
+  ]
+ ],
+ "blocks": [
+  {
+   "h": "Distribution Agreement"
+  },
+  {
+   "p": "This Contract is concluded between:"
+  },
+  {
+   "table": [
+    [
+     "Contract No.: .............",
+     "Form No.: .............",
+     "Date of execution: ....../....../......... ",
+     "Place of execution: ............."
+    ]
+   ]
+  },
+  {
+   "table": [
+    [
+     "First Party (Supplier)"
+    ],
+    [
+     "Name of party / company",
+     ".............",
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity / legal representative",
+     ".............",
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     ".............",
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "table": [
+    [
+     "Second Party (Distributor)"
+    ],
+    [
+     "Name of party / company",
+     ".............",
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity / legal representative",
+     ".............",
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     ".............",
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Preamble"
+  },
+  {
+   "p": "Whereas the First Party produces or imports the products set out in the distribution scope and wishes to distribute them through the Second Party in the agreed area;"
+  },
+  {
+   "p": "Whereas the Second Party carries on the business of distribution and has the network, warehouses and staff to market and distribute the products;"
+  },
+  {
+   "p": "The two parties have agreed as follows:"
+  },
+  {
+   "h": "Clause 1: Preamble and Its Binding Effect"
+  },
+  {
+   "p": "1.1 The preamble at the head of this Contract forms an integral part of it and completes its clauses, and is read together with them as one."
+  },
+  {
+   "p": "1.2 The two parties concluded this Contract with full capacity to contract, each person signing for a party is authorised to sign, and the details of each party recorded at the head of the Contract are correct and effective against it."
+  },
+  {
+   "p": "1.3 No prior or later promise, statement, offer or correspondence not included in this Contract or in an annex signed by the two parties is given effect."
+  },
+  {
+   "p": "1.4 In this Contract, \"Distributor\" means the Second Party."
+  },
+  {
+   "h": "Clause 2: Contract Documents and Their Interpretation"
+  },
+  {
+   "p": "2.1 This Contract consists of the body, the distribution scope, the orders signed by the two parties, and the signed change orders, all of which form an integral part of it."
+  },
+  {
+   "p": "2.2 If the body conflicts with any annex, the body prevails and the annexes are read in its light, and the later in date prevails within what it expressly changed."
+  },
+  {
+   "p": "2.3 The clauses of the Contract are construed one by the other, the meaning that achieves the parties' common intention prevails, and the headings are for guidance only."
+  },
+  {
+   "h": "Clause 3: Subject of the Contract and the Geographical Scope"
+  },
+  {
+   "p": "3.1 The First Party contracts the Second Party to distribute the products set out in the distribution scope, promote them and sell them to customers in the agreed area, under this Contract."
+  },
+  {
+   "p": "3.2 The distribution scope sets out the products covered, the geographical area, the permitted sales channels, the target share, the suggested selling prices, and the support the First Party provides."
+  },
+  {
+   "p": "3.3 The Distributor may not sell the products outside the agreed area or through channels not permitted except with prior written consent."
+  },
+  {
+   "p": "3.4 No product, area or channel not stated in the distribution scope falls within the scope, and any addition is agreed in writing."
+  },
+  {
+   "h": "Clause 4: The Distributor's Capacity and Independence"
+  },
+  {
+   "p": "4.1 The Second Party buys the products as an independent buyer to sell them on its own account, and does not act as agent for the First Party or bind it."
+  },
+  {
+   "p": "4.2 The Distributor sets its selling prices to customers within the suggested prices, and bears the results of its selling and its commercial risks."
+  },
+  {
+   "p": "4.3 This Contract does not create an employment, partnership or general agency relationship between the two parties, and the Distributor may not give an undertaking in the First Party's name without a written authorisation."
+  },
+  {
+   "p": "4.4 The Distributor bears its obligations towards the workers and representatives who work for it, including their wages and entitlements."
+  },
+  {
+   "h": "Clause 5: Obligations of the First Party"
+  },
+  {
+   "p": "5.1 To supply the products in the agreed quantities, specifications and dates, and to warrant that they match the specifications and are sound on delivery."
+  },
+  {
+   "p": "5.2 To provide the Distributor with the identification and promotional printed material, the technical data, and the technical support and training for the sales teams that are needed."
+  },
+  {
+   "p": "5.3 To notify the Distributor in writing of any change in the products, prices or packaging before it takes effect, by the agreed period."
+  },
+  {
+   "p": "5.4 To set the warranty and after-sales policy and give it to the Distributor, and to receive complaints of defects and replace defective products under the warranty."
+  },
+  {
+   "h": "Clause 6: Obligations of the Second Party"
+  },
+  {
+   "p": "6.1 To make its effort to promote and distribute the products and achieve the target share in the agreed area."
+  },
+  {
+   "p": "6.2 To provide the warehouses, means, transport and labour needed to keep and distribute the products in suitable conditions, and to preserve their quality."
+  },
+  {
+   "p": "6.3 To give the First Party a ............. report on sales movement, stock, selling prices and competition, and to show it the data it requests."
+  },
+  {
+   "p": "6.4 Not to sell the products at prices below the agreed minimum or in a way that harms the image of the mark, and not to give undertakings or warranties beyond what the First Party has set."
+  },
+  {
+   "h": "Clause 7: Orders, Prices and Payment"
+  },
+  {
+   "p": "7.1 The Distributor submits its orders in writing with the quantities, items and delivery dates, and an order binds when the First Party accepts it in writing."
+  },
+  {
+   "p": "7.2 The First Party's selling price to the Distributor is the price agreed in the distribution scope, and includes the packaging and transport costs agreed to be included."
+  },
+  {
+   "p": "7.3 The First Party issues an invoice for each supply, and the Distributor pays it within ............. days of receiving the invoice, and no return or interest is due on any amount stated in this Contract whatever the reason for the delay."
+  },
+  {
+   "p": "7.4 A credit limit for the Distributor may be agreed in writing, and if it is exceeded the First Party may suspend supply until the amount due is settled."
+  },
+  {
+   "h": "Clause 8: Supply, Delivery and Stock"
+  },
+  {
+   "p": "8.1 The First Party delivers the products at the agreed place and date, and the risk of damage or loss passes to the Distributor when it receives them."
+  },
+  {
+   "p": "8.2 The Distributor inspects the products on receiving them and notifies the First Party in writing of any shortfall or defect within ............. days, and what it has not stated observations on is deemed accepted."
+  },
+  {
+   "p": "8.3 The Distributor undertakes to keep stock of not less than ............. of its expected need, and not to store competing products in a way that harms the First Party's products."
+  },
+  {
+   "p": "8.4 The Distributor undertakes to return the unsold products at the end of the Contract as agreed, provided they are in sound and saleable condition."
+  },
+  {
+   "h": "Clause 9: Marks and Promotional Material"
+  },
+  {
+   "p": "9.1 The First Party's marks and trade names remain its alone, and the Distributor is granted a non-exclusive licence to use them within the limits of promoting and selling the products during the term of the Contract."
+  },
+  {
+   "p": "9.2 The Distributor undertakes to use the marks as they are without change, and not to register them or anything similar in its own name or in another's."
+  },
+  {
+   "p": "9.3 The promotional printed material the First Party provides remains its property, is used for the purpose it was provided for, and is returned at the end of the Contract."
+  },
+  {
+   "p": "9.4 The Distributor may not claim for itself the capacity of manufacturer or producer, or give incorrect data about the products to customers."
+  },
+  {
+   "h": "Clause 10: Competition and Exclusive Distribution"
+  },
+  {
+   "p": "10.1 The Distributor undertakes not to distribute products competing with the First Party's products during the term of the Contract except with written consent, and the distribution scope states what is treated as competing."
+  },
+  {
+   "p": "10.2 If the two parties agree on exclusive distribution, the First Party undertakes not to contract with another distributor in the agreed area, and the Distributor undertakes to achieve the target share."
+  },
+  {
+   "p": "10.3 If the Distributor does not achieve the target share within the agreed period, the First Party may convert the distribution to non-exclusive by written notice."
+  },
+  {
+   "p": "10.4 The two parties undertake not to solicit the other's staff or contract with them during the term of the Contract and ............. after its end except with written consent."
+  },
+  {
+   "h": "Clause 11: Confidentiality and Data Protection"
+  },
+  {
+   "p": "11.1 Each party undertakes to preserve the confidentiality of any information it learns of from the other party in connection with this Contract and that was not publicly available, and not to use it except in performing it."
+  },
+  {
+   "p": "11.2 This obligation extends for the term of the Contract and ............. after its end, and covers customer lists, prices and business plans."
+  },
+  {
+   "p": "11.3 Each party undertakes to protect the personal data it deals with in connection with the Contract, not to use it for a purpose other than that for which it was collected, and to notify the other party immediately of any leakage or unauthorised access."
+  },
+  {
+   "p": "11.4 Disclosure a party is required to make by a decision of a competent authority is not a breach, provided it notifies the other party in writing and limits itself to what is required."
+  },
+  {
+   "h": "Clause 12: Liability and Compensation"
+  },
+  {
+   "p": "12.1 Each party undertakes to compensate the other party for the direct damage it suffers as a result of its breach of its obligations under this Contract."
+  },
+  {
+   "p": "12.2 Neither party is liable for indirect damage or loss of profit, except in cases of fraud, gross error or breach of the confidentiality obligations."
+  },
+  {
+   "p": "12.3 The total compensation claimed may not exceed ............. of the value of the sales during the previous ............. , and that is not construed as an exemption from liability in cases of fraud or gross error."
+  },
+  {
+   "p": "12.4 The First Party is not liable for customers' claims arising from an act of the Distributor or from its undertakings outside this Contract."
+  },
+  {
+   "h": "Clause 13: Breach and Termination"
+  },
+  {
+   "p": "13.1 If a party breaches a material obligation, the other party may notify it in writing of the need to correct the breach within ............. days, and if it does not correct it the other may terminate the Contract by written notice."
+  },
+  {
+   "p": "13.2 Either party may terminate the Contract by immediate written notice if the other ceases its activity or becomes unable to perform its obligations."
+  },
+  {
+   "p": "13.3 Either party may terminate the Contract at any time by written notice of ............. days."
+  },
+  {
+   "p": "13.4 On the end of the Contract the Distributor stops using the marks and the promotional printed material, returns what it holds of them and of the products as agreed, and the amounts due are settled, and the termination does not affect the rights arising before it."
+  },
+  {
+   "h": "Clause 14: Force Majeure"
+  },
+  {
+   "p": "14.1 Neither party is liable for a delay or inability to perform its obligations because of force majeure outside its control that could not have been foreseen at the time of contracting."
+  },
+  {
+   "p": "14.2 The affected party undertakes to notify the other party in writing within ............. days of the occurrence of the force majeure, stating its effect and the measures taken to reduce it."
+  },
+  {
+   "p": "14.3 If the force majeure continues for a period exceeding ............. , either party may terminate the Contract by written notice, and the work and the products up to the date of termination are settled."
+  },
+  {
+   "h": "Clause 15: Notices and Amendment of the Contract"
+  },
+  {
+   "p": "15.1 Notices between the two parties are in writing by email, text message or WhatsApp to the addresses and numbers recorded at the head of this Contract or notified by one party to the other in writing."
+  },
+  {
+   "p": "15.2 A notice is deemed delivered on the date it is sent if sent on a working day, and otherwise on the next working day, and an email notice is deemed delivered when sent unless a delivery error appears."
+  },
+  {
+   "p": "15.3 Daily correspondence by email or WhatsApp is a valid means of approval and notice within the limits of performing the Contract, and is not an amendment of it, and the Contract may not be amended or completed except in writing signed by the two parties."
+  },
+  {
+   "p": "15.4 A party's overlooking of a right is not a waiver of it, and the Contract or any right or obligation in it may not be transferred or assigned to a third party without prior written consent."
+  },
+  {
+   "p": "15.5 If a clause of this Contract is void or cannot be performed, the rest remains valid and effective, and the void clause is replaced by another that achieves the intention of the two parties."
+  },
+  {
+   "h": "Clause 16: Governing Law and Settlement of Disputes"
+  },
+  {
+   "p": "16.1 This Contract and its interpretation are governed by the law applicable in the State of ............."
+  },
+  {
+   "p": "16.2 The two parties seek to settle any dispute arising from this Contract amicably within thirty days of one of them informing the other in writing, failing which the competent court has jurisdiction."
+  },
+  {
+   "h": "Annex (1): Distribution Scope"
+  },
+  {
+   "p": "The products covered:"
+  },
+  {
+   "p": "The geographical area and the permitted sales channels:"
+  },
+  {
+   "p": "The target share and the period:"
+  },
+  {
+   "p": "The selling prices to the Second Party and the suggested selling prices to customers:"
+  },
+  {
+   "p": "The support the First Party provides:"
+  },
+  {
+   "p": "What is treated as competing and what falls outside the scope:"
+  },
+  {
+   "h": "Acknowledgment of Review and Signature"
+  },
+  {
+   "p": "The two parties acknowledge that they have reviewed all the clauses of this Contract and its annexes, understood them and agreed them, and signed them of their own full will, and that this Contract is drawn up in Arabic, which is authoritative for its interpretation and performance, in copies one for each party all of which are one original; it may be signed and its copies exchanged electronically, and an electronic signature is a substitute for a handwritten signature and has the same effects."
+  },
+  {
+   "table": [
+    [
+     "First Party (Supplier)",
+     "Second Party (Distributor)"
+    ],
+    [
+     "Name: .............",
+     "Name: ............."
+    ],
+    [
+     "Signature and date: .............",
+     "Signature and date: ............."
+    ]
+   ]
+  }
+ ]
+}

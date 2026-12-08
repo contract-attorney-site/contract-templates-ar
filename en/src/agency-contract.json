@@ -1,0 +1,409 @@
+{
+ "title": "Special Agency Contract",
+ "slug": "agency-contract",
+ "lang": "en",
+ "meta_description": "Special agency contract between a principal and an agent: the scope of the agency and its financial limit, the agent's obligations, fees and expenses, the closing account, exceeding the limits of the agency, confidentiality, dismissal and resignation.",
+ "note_line": "This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.",
+ "cat": "business",
+ "kind": "contract",
+ "when": "A special agency contract appoints an agent to act in the principal's name within a defined scope, and it needs the subject, the term and the fees set before signing. A special agency is narrower than a general one, so any act outside the stated scope falls outside the authority.",
+ "mistakes": "The most common mistake is writing the agency's scope in a general phrase such as \"in everything relating to the business\", so it becomes a general agency by accident. The second mistake is not setting what happens to the agency when its term ends or the principal dies, which produces a dispute over the validity of earlier acts.",
+ "related": [
+  {
+   "slug": "agency-marketing-approval-request",
+   "title": "Request to Approve Marketing Material for the Agent"
+  },
+  {
+   "slug": "agency-customer-handover-form",
+   "title": "Handover of Customers at the End of the Agency"
+  },
+  {
+   "slug": "consulting-agreement",
+   "title": "Consultancy Agreement"
+  },
+  {
+   "slug": "commercial-agency-contract",
+   "title": "Commercial Agency Contract"
+  }
+ ],
+ "faq": [
+  [
+   "What does the template cover?",
+   "The template contains 10 clauses: preamble and definitions, the subject of the agency and its scope, the term of the agency, the obligations of the agent, the obligations of the principal, fees, expenses and payment, the account and handover at the end, exceeding the limits of the agency, confidentiality and data protection, and the end of the agency."
+  ],
+  [
+   "Is the template ready to use?",
+   "The template is made to be a clear starting point: you fill in the parties' details and change what applies to your case, and it may need changes to fit the facts of the contract."
+  ],
+  [
+   "Can I edit the clauses?",
+   "Yes, the full text is on the page and can be copied and edited, and the edit is your responsibility."
+  ],
+  [
+   "Is this legal advice?",
+   "No. The templates are for guidance and are not legal advice, and they do not replace review by a specialist lawyer where needed."
+  ]
+ ],
+ "blocks": [
+  {
+   "h": "Special Agency Contract"
+  },
+  {
+   "p": "This Contract is concluded between:"
+  },
+  {
+   "table": [
+    [
+     "Contract No.: .............",
+     "Date of execution: ....../....../.........",
+     "Place of execution: ............."
+    ]
+   ]
+  },
+  {
+   "table": [
+    [
+     "First Party (Principal)"
+    ],
+    [
+     "Name of first party / company",
+     ".............",
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity / legal representative",
+     ".............",
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     ".............",
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "table": [
+    [
+     "Second Party (Agent)"
+    ],
+    [
+     "Name of second party / agent",
+     ".............",
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity / legal representative",
+     ".............",
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     ".............",
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Preamble"
+  },
+  {
+   "p": "Whereas the First Party wishes to appoint the Second Party as agent in specific work set out in this Contract, and has the capacity to appoint an agent in it;"
+  },
+  {
+   "p": "Whereas the Second Party has accepted the agency within the limits set out in this Contract, and has acknowledged reviewing the work required and its limits;"
+  },
+  {
+   "p": "The will of the two parties has met on the following:"
+  },
+  {
+   "h": "Clause 1: Preamble and Definitions"
+  },
+  {
+   "p": "1.1 The preamble above forms an integral part of this Contract and completes its provisions."
+  },
+  {
+   "p": "1.2 The following expressions in this Contract carry the meanings shown against them: \"Contract\": this contract, its annexes and the scope of the agency; \"Principal\": the First Party; \"Agent\": the Second Party; \"Work\": the work set out in Clause 2 and in the scope of the agency; \"Scope of the agency\": Annex (1) signed by the two parties, which is the reference for defining the work, the bodies addressed and the financial limits; \"Financial limit\": the maximum amount the Agent may commit to in a single piece of work, including expenses and excluding the Agent's fees, and its total for all the work is ............. of the agreed currency; \"Official power of attorney\": the written appointment the Principal issues to the Agent, defining the scope of the agency and the financial limit; \"Working day\": every day other than the official holidays of the State of ............."
+  },
+  {
+   "p": "1.3 The expressions in this Contract are construed according to their meaning in the applicable law, and the headings in it are for guidance only."
+  },
+  {
+   "h": "Clause 2: Subject of the Agency and Its Scope"
+  },
+  {
+   "p": "2.1 The Principal appoints the Agent to: ............. , and to address the bodies and take the steps needed to carry it out."
+  },
+  {
+   "p": "2.2 The scope of the agency sets out the bodies the Agent addresses, the work it performs, the financial limit for each piece of work and the period of performance."
+  },
+  {
+   "p": "2.3 The agency is special, and is carried out only in the work set out in Clause 2.1 and in the scope of the agency, and anything not stated in them remains outside it even if it is of the same kind."
+  },
+  {
+   "p": "2.4 The agency does not cover selling, pledging or disposing of the Principal's assets, borrowing in its name, acknowledging or waiving a right, settling a claim, or any financial commitment exceeding the financial limit, except under a separate written power of attorney or written permission."
+  },
+  {
+   "p": "2.5 The Agent may not appoint another in the work entrusted to it except with the Principal's written permission, and remains liable to the Principal for the acts of those it appoints."
+  },
+  {
+   "h": "Clause 3: Term of the Agency"
+  },
+  {
+   "p": "3.1 The term of this Contract is ............. (.............) months, beginning on ....../....../......... and ending on ....../....../........., unless it is extended by written agreement or ends under Clause 10."
+  },
+  {
+   "p": "3.2 The agency also ends on the achievement of its purpose, on the Agent's dismissal, on its resignation, or on the death of the Principal or its loss of capacity; the Agent is notified of that in writing, the Principal or its heirs notify the bodies set out in the scope of the agency of the end of the agency, and the Agent undertakes to stop acting in its name from the date it learns of the end."
+  },
+  {
+   "p": "3.3 Work the Agent began before the end of the agency does not bind the Principal unless it is approved in writing or is part of the day-to-day work the interest requires; after the end of the agency the Agent undertakes to take the urgent steps needed to preserve the rights of the Principal or its heirs that cannot be delayed until the Principal or its heirs take over the matter, and their expenses are repaid to it."
+  },
+  {
+   "h": "Clause 4: Obligations of the Agent"
+  },
+  {
+   "p": "4.1 To perform the work personally and with the care it gives to its own affairs, and with not less than the care usual in its like."
+  },
+  {
+   "p": "4.2 To keep to the limits of the agency and the financial limit, not to exceed them or act outside them without prior written permission, and not to use the official power of attorney except within the limits of this Contract."
+  },
+  {
+   "p": "4.3 To inform the Principal in writing of any new matter affecting the work, and of any offer or step exceeding the financial limit before committing to it."
+  },
+  {
+   "p": "4.4 To submit a report on the progress of the work every ............. (.............) days, and a closing report at the end of the agency."
+  },
+  {
+   "p": "4.5 To keep the Principal's money it receives on its account in an account dedicated to that, and to remit it to it within five (5) working days of receiving it, and it may not use it or mix it with its own money."
+  },
+  {
+   "p": "4.6 To keep a register of what it receives and spends in the Principal's name, to show it to it on request, and to provide the documents for every expense."
+  },
+  {
+   "p": "4.7 Not to use the agency to obtain a benefit for itself or for a related person, and not to contract with itself or with a party in which it has an interest except with written permission."
+  },
+  {
+   "p": "4.8 The Agent discloses to the body or the third party, when dealing, its capacity as agent and the limits of its agency, and provides a copy of the scope of the agency or the official power of attorney whenever requested."
+  },
+  {
+   "h": "Clause 5: Obligations of the Principal"
+  },
+  {
+   "p": "5.1 To give the Agent the documents, authorities and signatures it needs to perform the work, and to ensure they are correct and lawful."
+  },
+  {
+   "p": "5.2 To reply to the decision or approval the Agent requests within five (5) working days, failing which the Agent may suspend the work until the reply."
+  },
+  {
+   "p": "5.3 To pay the agreed fees and expenses on their dates."
+  },
+  {
+   "p": "5.4 To notify the Agent in writing of any change in the work, the limits or the bodies addressed."
+  },
+  {
+   "p": "5.5 The Agent is not liable for the outcome of work that depends on a decision of another body, so long as it has given the agreed care."
+  },
+  {
+   "p": "5.6 The Principal issues the official power of attorney matching the scope of the agency without adding to it."
+  },
+  {
+   "h": "Clause 6: Fees, Expenses and Payment"
+  },
+  {
+   "p": "6.1 The Principal pays the Agent fees of ............. in the agreed currency (only ............. and no other), not including value added tax, which is added where the applicable law requires it."
+  },
+  {
+   "p": "6.2 The fees are paid .............% on signing the Contract, and the rest on the end of the work and acceptance of the closing report; if the Principal does not reply to the closing report within five (5) working days it is deemed accepted for the purposes of payment, unless otherwise agreed in writing."
+  },
+  {
+   "p": "6.3 The expenses agreed in writing and supported by documents are repaid to the Agent, and expenses not approved in writing in advance are not due."
+  },
+  {
+   "p": "6.4 The Agent issues a tax invoice meeting the conditions of the applicable law when each payment falls due, and the Principal pays the invoice within fifteen (15) days of the date it receives it."
+  },
+  {
+   "p": "6.5 No return or interest is due on any amount stated in this Contract, whatever the reason for the delay in paying it, and where payment is late the Agent's right is limited to claiming the actual loss proved."
+  },
+  {
+   "p": "6.6 Each party bears the taxes and fees the applicable law imposes on it in connection with its activity and with what it receives under this Contract."
+  },
+  {
+   "h": "Clause 7: Account and Handover at the End"
+  },
+  {
+   "p": "7.1 At the end of the agency the Agent submits a closing account of everything it received and spent in the Principal's name, supported by documents, within fifteen (15) days."
+  },
+  {
+   "p": "7.2 In the same period the Agent hands the Principal the documents, money and assets belonging to it that it holds, and the papers in its possession that establish its rights."
+  },
+  {
+   "p": "7.3 If the Agent owes the Principal an amount, it pays it in the same period; if it is owed an amount, that is settled in the closing account; and the Agent deducts nothing from the Principal's money before the Principal approves the closing account in writing."
+  },
+  {
+   "p": "7.4 The handover of what the Agent holds is not a discharge of it, and the Principal keeps its right to recourse against it for any shortfall or excess proved."
+  },
+  {
+   "h": "Clause 8: Exceeding the Limits of the Agency"
+  },
+  {
+   "p": "8.1 What the Agent commits to outside the limits of the agency or above the financial limit does not bind the Principal, and remains the Agent's alone towards third parties."
+  },
+  {
+   "p": "8.2 If the Principal approves the act in writing, its effects run against it, and silence without written approval is not approval."
+  },
+  {
+   "p": "8.3 The Agent guarantees the loss the Principal suffers because it exceeded the limits of the agency or was negligent, without prejudice to Clause 12.3."
+  },
+  {
+   "p": "8.4 If the work cannot be performed for a reason outside the Agent's will, it notifies the Principal in writing at once and does what it can to preserve its rights."
+  },
+  {
+   "h": "Clause 9: Confidentiality and Data Protection"
+  },
+  {
+   "p": "9.1 The Agent undertakes to preserve the confidentiality of the Principal's data, documents and work it learns of because of the agency, not to disclose them to others and not to use them other than to perform the work, during its term and for five (5) years after its end."
+  },
+  {
+   "p": "9.2 Information is not confidential where it was public before disclosure, became public without any breach by the Agent, came from another source entitled to disclose it, or the applicable law required its disclosure."
+  },
+  {
+   "p": "9.3 The two parties comply with the applicable law on the protection of personal data in relation to any personal data either of them learns of because of this Contract."
+  },
+  {
+   "p": "9.4 The Agent may not use the Principal's name or refer to the agency in any advertisement or marketing material without its written consent."
+  },
+  {
+   "h": "Clause 10: End of the Agency"
+  },
+  {
+   "p": "10.1 The Principal may dismiss the Agent at any time by written notice, and undertakes to pay the fees and expenses due to it up to the date of dismissal; the fees are calculated in proportion to what the Agent completed against the total fees, and if that is less than what was paid the Agent returns the difference within thirty (30) days, and if it is more the Principal pays the increase in the same period."
+  },
+  {
+   "p": "10.2 The Agent may resign by written notice at least fifteen (15) days in advance, and the resignation is not valid if the Principal suffers loss by it at a time when it cannot arrange an alternative, except for a lawful reason."
+  },
+  {
+   "p": "10.3 If a party breaches a material obligation and does not remedy it within fifteen (15) days of being notified in writing, the other party may terminate the Contract by written notice while keeping its right to compensation for the direct loss proved, and without prejudice to Clause 10.4 on settling what fell due up to the date of termination."
+  },
+  {
+   "p": "10.4 On the end of the Contract for any reason, the fees and expenses for the work performed up to the date of the end are settled in proportion to what the Agent completed against the total fees; if that is less than what was paid the Agent returns the difference within thirty (30) days, and if it is more the Principal pays the increase in the same period, and the closing account is submitted under Clause 7."
+  },
+  {
+   "p": "10.5 The end of the Contract does not affect the rights and obligations that arose before it, or the clauses whose nature requires them to continue, such as confidentiality and liability."
+  },
+  {
+   "h": "Clause 11: Force Majeure"
+  },
+  {
+   "p": "11.1 Force majeure is an external, unforeseen event that cannot be prevented and in which neither party had any part, and that prevents performance of the obligation in whole or in part."
+  },
+  {
+   "p": "11.2 The affected party is not liable for a breach caused by force majeure to the extent that it prevented it, and it undertakes to notify the other party in writing within five (5) days of learning of it, and to do what it can to reduce its effect."
+  },
+  {
+   "p": "11.3 The affected obligations are suspended for as long as the force majeure continues; if it continues for more than thirty (30) days, either party may terminate the Contract by written notice without compensation, with what fell due before that remaining due."
+  },
+  {
+   "h": "Clause 12: Liability and Compensation"
+  },
+  {
+   "p": "12.1 Compensation is limited to the actual direct loss whose occurrence, cause and amount are proved, and no compensation is due for indirect loss or loss of profit except to the extent it is proved to be a direct result of the breach."
+  },
+  {
+   "p": "12.2 If the two parties agree in writing on agreed compensation, it is due within what they agreed, and no agreed compensation is due for delay in paying a sum of money."
+  },
+  {
+   "p": "12.3 No clause of this Contract limits liability for fraud or gross error, or the Agent's liability for misappropriation or breach of trust in the Principal's money, or for disclosing confidential information, or for exceeding the limits of the agency or the financial limit."
+  },
+  {
+   "p": "12.4 Apart from the cases in Clause 12.3, the Agent's liability for any other breach of this Contract does not exceed the total fees of the Contract."
+  },
+  {
+   "p": "12.5 Neither party is liable for a breach arising from an order of a competent authority or from performing an obligation the applicable law imposes."
+  },
+  {
+   "h": "Clause 13: Notices"
+  },
+  {
+   "p": "13.1 Each party sets out at the head of this Contract its address, email and WhatsApp number, and those details are a chosen domicile for correspondence relating to the Contract."
+  },
+  {
+   "p": "13.2 Ordinary correspondence by email or WhatsApp is valid, but notices concerning dismissal, resignation, amendment or claims must be in writing by a means that can prove receipt."
+  },
+  {
+   "p": "13.3 A notice is deemed delivered on the date it is sent if sent on a working day, and otherwise on the next working day, while a notice by registered post is deemed delivered seven days after the date it was sent."
+  },
+  {
+   "p": "13.4 Each party undertakes to notify the other in writing of any change in its details within five days of the date of the change, otherwise a notice sent to the previous details remains valid."
+  },
+  {
+   "h": "Clause 14: General Provisions"
+  },
+  {
+   "p": "14.1 This Contract, including its annexes and schedules, is the entire agreement between the two parties on its subject and replaces all prior negotiations, correspondence or agreements on it. No statement, promise or undertaking not stated in this Contract or in an annex signed by the two parties is given effect. Where an annex conflicts with the body of the Contract, the body prevails as to what the annex does not expressly state that it amends. The scope of the agency is excepted: it prevails where the conflict concerns the definition of the work and its limits."
+  },
+  {
+   "p": "14.2 The clauses of this Contract are construed one by the other, and where they conflict the meaning that achieves the parties' common intention prevails, and clear words are not departed from on the pretext of interpretation. The headings in it are for guidance only and are not used in interpretation."
+  },
+  {
+   "p": "14.3 This Contract may not be amended or completed except in writing signed by the two parties, and no oral amendment or correspondence not issued in the form of a signed agreement is given effect."
+  },
+  {
+   "p": "14.4 A party's overlooking of a right or delay in exercising it is not a waiver of it, and the right is not lost except by a written waiver. Neither party may transfer this Contract or assign any of the rights or obligations arising from it to a third party without the other party's prior written consent."
+  },
+  {
+   "p": "14.5 Nothing in this Contract affects a party's right to invite the other to renegotiate where circumstances have changed materially in a way that threatens performance of the obligations; performance continues during the negotiation, and no clause of it is construed as waiving that right."
+  },
+  {
+   "p": "14.6 If a clause of this Contract is void or cannot be performed, the rest remains valid and effective, and the void clause is replaced by another that achieves the intention of the two parties within the limits the applicable law allows."
+  },
+  {
+   "p": "14.7 This Contract is drawn up in copies, one for each party, all of which are one original. The Contract and its annexes may be signed by electronic signature, and an electronic signature meeting the conditions of the applicable law on electronic transactions is a substitute for a handwritten signature and has the same effects. Signed copies may be exchanged electronically, and electronic records and correspondence are evidence."
+  },
+  {
+   "p": "14.8 This Contract and its interpretation are governed by the law applicable in the State of ............. and the applicable law applies to what this Contract does not provide for. The two parties seek to settle any dispute arising from it amicably within thirty days of one of them notifying the other in writing, failing which the competent court has jurisdiction under the rules of jurisdiction by place and subject matter established by law."
+  },
+  {
+   "p": "14.9 This Contract is drawn up in Arabic, which is the language authoritative for its interpretation and performance, and if it is translated into another language the translation is for reference only and is not relied on where they conflict."
+  },
+  {
+   "h": "Annex (1): Scope of the Agency"
+  },
+  {
+   "p": "The work entrusted:"
+  },
+  {
+   "p": "The bodies the Agent addresses:"
+  },
+  {
+   "p": "The financial limit for each piece of work:"
+  },
+  {
+   "p": "The period of performance of each piece of work:"
+  },
+  {
+   "p": "What the agency does not cover:"
+  },
+  {
+   "table": [
+    [
+     "First Party (Principal)",
+     "Second Party (Agent)"
+    ],
+    [
+     "Name: .............",
+     "Name: ............."
+    ],
+    [
+     "Signature and date: .............",
+     "Signature and date: ............."
+    ]
+   ]
+  }
+ ]
+}
