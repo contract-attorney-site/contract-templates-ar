@@ -110,8 +110,14 @@ def check_page(slug, meta, all_titles, live=False, ai_opts=None):
 
     clause_titles = [re.sub(r"<[^>]+>", "", c).strip() for c in re.findall(r"<h3[^>]*>(.*?)</h3>", body, re.S)]
     ends = len(clause_titles)
-    if ends < 12 or ends > 15:
-        fails.append("عدد البنود من العناوين = %d (المطلوب ١٢–١٥)" % ends)
+    if ends < 12 or ends > 18:
+        fails.append("عدد البنود من العناوين = %d (المطلوب ١٢–١٨)" % ends)
+    required = meta.get("required_clauses") or []
+    if required:
+        norm = [re.sub(r"\s+", " ", c).strip() for c in clause_titles]
+        missing = [r for r in required if not any(r in c for c in norm)]
+        if missing:
+            fails.append("بنود معيارية ناقصة (%d): %s" % (len(missing), "، ".join(missing)))
     if any((not c) or not re.search(r"◆|البند", c) for c in clause_titles):
         fails.append("بند من غير عنوان مرقّم")
     if "انتهى البند" in text_of(html):
