@@ -330,5 +330,55 @@
   "title": "عقد إدارة حملات رقمية",
   "min_end_marks": 12,
   "is_agency": false
+ },
+ "software-license": {
+  "title": "عقد ترخيص برمجيات",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "car-workshop": {
+  "title": "عقد خدمات ورشة سيارات",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "content-licence": {
+  "title": "عقد ترخيص محتوى",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "safe-agreement": {
+  "title": "اتفاقية استثمار مستقبلي (SAFE)",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "shelf-space-lease": {
+  "title": "عقد إيجار مساحة رفوف",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "building-management": {
+  "title": "عقد إدارة مبنى",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "settlement-release": {
+  "title": "مخالصة وتسوية نهائية",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "real-estate-development": {
+  "title": "عقد تطوير عقاري",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "food-truck-sale": {
+  "title": "عقد بيع عربة طعام",
+  "min_end_marks": 12,
+  "is_agency": false
+ },
+ "home-care": {
+  "title": "عقد رعاية منزلية",
+  "min_end_marks": 12,
+  "is_agency": false
  }
 }
