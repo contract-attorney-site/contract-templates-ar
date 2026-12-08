@@ -132,6 +132,25 @@ def check_page(slug, meta, all_titles, live=False):
             fails.append("رابط مشاركة مفكوك مش بيشاور على الصفحة: %s" % d[:80])
             break
 
+    # تباين إجابات الأسئلة المتكررة: قاعدة بلون غامق !important ونسبة >= 4.5:1 مع الأبيض
+    fm = re.search(r'#faq-contract[^{]*\{[^}]*color:\s*(#[0-9A-Fa-f]{3,6})([^}]*)', html)
+    if not fm:
+        fails.append("مفيش قاعدة تباين لقسم الأسئلة المتكررة")
+    else:
+        hx = fm.group(1).lstrip("#")
+        if len(hx) == 3:
+            hx = "".join(c * 2 for c in hx)
+        rr, gg, bb = (int(hx[i:i + 2], 16) for i in (0, 2, 4))
+        def _lin(v):
+            v = v / 255.0
+            return v / 12.92 if v <= 0.03928 else ((v + 0.055) / 1.055) ** 2.4
+        L = 0.2126 * _lin(rr) + 0.7152 * _lin(gg) + 0.0722 * _lin(bb)
+        ratio = 1.05 / (L + 0.05)
+        if "!important" not in fm.group(2):
+            fails.append("قاعدة تباين الأسئلة من غير !important")
+        if ratio < 4.5:
+            fails.append("تباين الأسئلة المتكررة %.2f:1 أقل من 4.5:1" % ratio)
+
     if re.search(r">\s*>(\s*>)*\s*<", html):
         fails.append("> شاردة بين الوسوم (نص غريب في أعلى الصفحة)")
     if re.search(r"<<<", html):

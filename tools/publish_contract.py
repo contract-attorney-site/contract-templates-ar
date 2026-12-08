@@ -110,7 +110,8 @@ def main():
     # أقسام خارج متن العقد (فهرس البنود والأسئلة) جوّه الهيرو الكحلي: عناوينها تبقى فاتحة ومقروءة
     _sel = ".hero section:not(#contract-fulltext):not(#review-proof)"
     _css = ",".join(_sel + x for x in (" h2", " h3", " li", " li a", "> h2"))
-    _style = '<style id="hero-section-contrast">%s{color:#F3E6C8!important}</style>' % _css
+    _style = '<style id="hero-section-contrast">' + _css + '{color:#F3E6C8!important}'
+    _style += '#faq-contract,#faq-contract *{color:#12203A!important}</style>'
     s = s.replace("</head>", _style + "\n</head>", 1)
 
     s = s.replace('data-fav="agency-contract"', 'data-fav="%s"' % a.slug)
@@ -134,8 +135,14 @@ def main():
     pat = r'<details>(?:(?!</details>).)*?(?:%s)(?:(?!</details>).)*?</details>' % "|".join(re.escape(x) for x in _agency + ["ما الذي يغطيه النموذج"])
     s = re.sub(pat, "", s, flags=re.S)
     _ends = body.count("انتهى البند")
-    cover = "يتضمن النموذج %d بندًا في %d أقسام: %s." % (_ends, len(heads), "، ".join(heads))
+    _cl = [re.sub(r'<[^>]+>', '', x).strip() for x in re.findall(r'<h3[^>]*>(.*?)</h3>', body, re.S)]
+    _cl = [re.sub(r'^البند\s+[^◆]+◆\s*', '', h).strip() for h in _cl if h.strip()]
+    if _cl:
+        cover = "يتضمن النموذج %d بندًا: %s." % (len(_cl), "، ".join(_cl))
+    else:
+        cover = "يتضمن النموذج %d بندًا في %d أقسام: %s." % (_ends, len(heads), "، ".join(heads))
     newd = '<details><summary>ما الذي يغطيه النموذج؟</summary><p>' + cover + '</p></details>'
+    s = re.sub(r'<section>(\s*<h2[^>]*>أسئلة متكررة</h2>)', r'<section id="faq-contract">\1', s, count=1)
     s2 = re.sub(r'(<h2[^>]*>أسئلة متكررة</h2>)', lambda m: m.group(1) + newd, s, count=1)
     if s2 == s:
         raise SystemExit("مش لاقي قسم «أسئلة متكررة» في الهيكل — وقفت")
