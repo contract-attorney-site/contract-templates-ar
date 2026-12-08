@@ -179,7 +179,12 @@ def main():
 
     # المانيفست
     man = json.load(open(MANIFEST, encoding="utf-8")) if os.path.exists(MANIFEST) else {}
-    man[a.slug] = {"title": a.title, "min_end_marks": 15, "is_agency": a.slug == "distribution-agency"}
+    _prev = man.get(a.slug, {})
+    man[a.slug] = {"title": a.title, "min_end_marks": _prev.get("min_end_marks", 12),
+                   "is_agency": a.slug == "distribution-agency"}
+    for _k in ("allow_agency_word",):
+        if _prev.get(_k):
+            man[a.slug][_k] = True
     json.dump(man, open(MANIFEST, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
     if not a.no_push:
