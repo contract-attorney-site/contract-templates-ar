@@ -1,0 +1,29 @@
+name: t1lic7
+on:
+  push:
+    paths:
+      - .github/workflows/t1lic7.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add sections
+        run: |
+          mkdir -p /tmp/work
+          echo "H4sIAKrfF2sC/6VVzW7cNhC+71OwiwKUIpn2GnDrriMXaWMDAYo6KHzqelFoJWqX6a4okNwfb1CgMezE8KWXvkFROCnSuEFStH4T6ton6Qy1f6ntUw1YEjkzH7+Z+YYrBoVUhkgd6mMdKh52+7ITTkWRiT4Pe7Hu9UWn9s3BwWEEDixW3VGr0a59fXD46Mu9yKPlC/uHvST2sjwtn5dn5TksXxNYnNpL+87+Zt/YKzCeOQ/7HpZ/lhekfFae2L8YKS/KnyDoub0m9mV5Ya/LF8T+Up4T2Hpn38xX9ld7DXBX9hUa3tu3aHgJpgsCcOf2rX3FCK2R2R+1rwH0AkHx0N/Lk/K8PCHlGXw+A/e/EecUyQKLa7ePFBHtGn3tFfnnx59JrOKOSBKZGxUnRrNEDqhf28dS/K+07wSvpTwjBVg8MzGhFlMe0can1G+6zBQ3Q5UTj94fN4tdfDxW+HqSkHFzFPejesJzw1V9HXd1ESci74KpwzOpeFTfqMMizsAjqjc2N9BtvQJZVs5VD6IdsKrw9XSOTwPkFNDqhET2pZqbth588sX2HFPdimnIZNB3vIBMobjmasTruzSAZAOKcaaKrnjtQq1TmfNoY4fo70URbdQgD5IWROREg2Z56qFWGT48qVkRmx57IkXuoVpDigLWNKT3WCqTCfX9WR11f9iN5v6dWPM8HnAvLfxWc22r7VyMOm6SaTSbAvatKPbhjT7OzCcJLwzZcy8h8ybBPop8yJ0ZOmh09DRvTpnicerlPkHmORKfMjytL7Tx/B+c95Qlfam5V0ED1cjFsy43Hh1Lla7D3nAArWVQPxp2KPVZyhOZco8OTba2TatQkRF6m6rwWIBouioGUWPnQ7Z4IvwD1aIPrXHy6sj0eBdKt/gMnCqroffDhr/Ms3ULx7YD5PlNjliHzBXClcAhzNoyS0FxNohN0vNUBZxJCYo9Su8dIfTHNMzylQCHWRWsleXtW+uyAn5nfbL/tHA1BtWYGVB05fiBvTo/Wyne3Dl0Fdt3SmxsUT9YMTX8GyCLFADstsKZQRGlRUAZfNAdMpVDc0OeYArpmIaL/UePv3u4t//Vg8O9hxXKVOR3ihpbI4zTqMiZyDNZqXSZMB7KxkoYro3yhAkr0sIwBERdt2fHoONM1TsObrGAuZvXCunC4TsEpxx0WWlqOZrLUcaJhdR7BrS10PrcjU+ApvaK7grTnI9H0ey3iw3SLU8WPIdMQ6o6MD1uKn2f9fgkFV2OWbaa2+1FeC9y/kU3dK2AazSaN2MWu3TdjECxetgBvXrr7spZpwFscZ3EBfeQuh8oeuQuoaPPR5HfitemG2uftQMawn73fgPGCwmHPX91EHqbH0W9JpkzwcbeZOO64fU2/VqhRA4XBtaShvgMKc47DfHp1/4FdnMUu+cHAAA=" | base64 -d | gunzip > /tmp/work/runner.py
+          echo "H4sIAKrfF2sC/6uuBQBDv6ajAgAAAA==" | base64 -d | gunzip > /tmp/work/content.json
+          python3 /tmp/work/runner.py . /tmp/work/content.json
+      - name: Commit
+        run: |
+          rm -f .github/workflows/t1lic7.yml .github/workflows/t1lic1.yml .github/workflows/t1p1.yml .github/workflows/t1p2.yml .github/workflows/t1p3.yml .github/workflows/t1r2.yml .github/workflows/t1r1.yml .github/workflows/t1stub.yml .github/workflows/t1cc.yml .github/workflows/t1cc2.yml .github/workflows/t1cc3.yml .github/workflows/t1lic3.yml .github/workflows/t1lic4.yml
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && echo "nothing to commit" && exit 0
+          git commit -m "task1: re-apply personal-use licence to docx replaced by HR batch (20 files)"
+          git pull --rebase --autostash origin main
+          git push
