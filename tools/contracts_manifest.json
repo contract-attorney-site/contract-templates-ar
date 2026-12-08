@@ -329,7 +329,9 @@
  "digital-campaign-management": {
   "title": "عقد إدارة حملات رقمية",
   "min_end_marks": 12,
-  "is_agency": false
+  "is_agency": false,
+  "allow_agency_word": true,
+  "allow_agency_markers": true
  },
  "software-license": {
   "title": "عقد ترخيص برمجيات",
