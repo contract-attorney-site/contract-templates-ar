@@ -237,3 +237,6 @@ body:not([data-catalog-page]) .ad-slot:not(:has(ins[data-ad-status])){
   height:0 !important;
   overflow:hidden !important;
 }
+/* header height follows its content so a wrapped nav stays on the navy background (readability fix 2026-12-10) */
+header.top{height:auto;min-height:80px}
+header.top .bar{height:auto;min-height:80px}
