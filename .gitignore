@@ -1,12 +1,2 @@
-build/
-.gate/
-__pycache__/
-.env
-*.key
-secrets/
-
-# أدوات داخلية — مش بتتنشر ومش بتتحفظ في الريبو
-tools/
-en/_build/
-_internal/
-guard_content.py
+content-gate.py
+CONTENT-RULES.md
