@@ -906,3 +906,59 @@ html body .ac-pager-pos b{margin-inline:5px!important;unicode-bidi:isolate!impor
     min-width:0 !important; word-break:break-word !important; overflow-wrap:anywhere !important;
   }
 }
+
+
+/* ===== تخطيط صفحات العقود — ٩ ديسمبر ===== */
+/* ==========================================================================
+   contract-layout.PATCH.css — 9 ديسمبر
+   (أ) ديسكتوب: الصفحة 1240 كحد أقصى، الشريط الجانبي 300px، الكارت بياخد الباقي.
+       مفيش أي قاعدة جديدة للتدرّج الغامق: هو خلفية الهيرو الأصلية زي ما هي،
+       واللي اتغيّر إن الكارت بقى بيغطي الباقي، فالغامق الظاهر بقى
+       = شريط الهيرو اللي فوق + عمود 300px + الـ32px فاصل. مفيش إعادة تلوين
+       لأي نص (الليد/النوت فضلوا على الغامق بنفس حبرهم)، والـh1 فضل بالجراديانت الذهبي.
+   (ب) موبايل: وهو شريط الكوكيز ظاهر، شريط التحميل يختفي وزر واتساب يتزحزح فوقه.
+   CSS بس. الهيدر والناف مش ملموسين.
+   ========================================================================== */
+
+/* ---------- (أ) الديسكتوب ---------- */
+@media (min-width: 980px){
+
+  /* الصفحة أعرض، بس مش أكتر من 1240 */
+  html body:has(#contract-fulltext) main.wrap:not(#z):not(#z){
+    max-width: 1240px !important;
+  }
+
+  /* الشريط الجانبي 300px ثابت، والكارت بياخد الباقي */
+  /* :not(#z):not(#z) عشان القاعدة تكسب contract-design.css اللي بيتحمّل بعد mfv3 */
+  html body:has(#contract-fulltext) .hero > div:not(#z):not(#z){
+    grid-template-columns: minmax(0, 1fr) 300px !important;
+    column-gap: 32px !important;
+  }
+
+}
+
+@media (min-width: 1280px){
+  html body:has(#contract-fulltext) main.wrap:not(#z):not(#z){
+    max-width: 1240px !important;
+  }
+}
+
+/* ---------- (ب) الموبايل ---------- */
+@media (max-width: 640px){
+  /* شريط الكوكيز ظاهر؟ يبقى شريط التحميل يختفي — مش الاتنين فوق بعض */
+  body:has(.ccbar) #ac-dlbar:not(#z):not(#z){
+    display: none !important;
+  }
+  /* وزر واتساب يقف فوق شريط الكوكيز مش تحته ولا مخفي */
+  body:has(.ccbar) .wafloat:not(#z):not(#z){
+    display: flex !important;
+    bottom: calc(58px + env(safe-area-inset-bottom)) !important;
+  }
+}
+
+/* الهيدر: نفس عرض الصفحة الجديد (بموافقة المالك) */
+@media (min-width: 980px){
+  html body:has(#contract-fulltext) header.top .wrap:not(#z):not(#z){
+    max-width: 1240px !important;
+  }
+}
