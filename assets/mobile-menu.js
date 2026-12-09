@@ -74,6 +74,7 @@ document.querySelectorAll('main table').forEach(function(tb){
     if(row.parentNode&&row.parentNode.tagName==='THEAD') continue;
     var ftext=row.cells[0]?row.cells[0].textContent.replace(/\u00a0/g,'').trim():'';
     for(var c=0;c<row.cells.length;c++){ var cell=row.cells[c];
+      if((cell.colSpan||1)>1){ continue; }
       if(!cell.textContent.replace(/\u00a0/g,'').trim()){ cell.setAttribute('data-empty','1'); continue; }
       if(twoCol){ cell.setAttribute('data-label',''); if(c===0){ cell.setAttribute('data-rowhead','1'); cell.style.fontWeight='700'; } continue; }
       cell.setAttribute('data-label', head[c]||'');
