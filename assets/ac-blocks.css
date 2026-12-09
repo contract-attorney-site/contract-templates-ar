@@ -67,3 +67,15 @@ body[data-catalog-page] .ad-slot:not(:has(ins[data-ad-status])){min-height:0!imp
 .ac-actions--v2 .ac-btn .ac-ic{width:20px;height:20px}
 .ac-actions--v2 .ac-txt{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important}
 }
+
+/* -- ac-builder-cta: زر «املأ العقد أونلاين» في صفحات العقود المصدر -- */
+.ac-builder-cta{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;margin:10px 0 0;padding:0 18px;border:1px solid #B08D57;border-radius:12px;background:#fff;color:#12263A;font:700 14.5px/1.2 "IBM Plex Sans Arabic",system-ui,sans-serif;text-decoration:none}
+.ac-builder-cta:hover,.ac-builder-cta:focus-visible{background:#F7F5F0}
+.ac-builder-cta svg{width:19px;height:19px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:560px){.ac-builder-cta{width:100%;min-height:44px}}
+/* -- ac-bbar: شريط مدخل المنشآت في الكتالوج + سطر المصدر في المنشئ -- */
+.ac-bbar{margin:14px 0 0;padding:10px 14px;border:1px solid #E4E0D6;border-radius:12px;background:#FBF9F4;font:600 14px/1.9 "IBM Plex Sans Arabic",system-ui,sans-serif;color:#12263A}
+.ac-bbar a{color:#8A6D2F;font-weight:800;text-decoration:none;white-space:nowrap}
+.ac-bbar a:hover{text-decoration:underline}
+.ac-bbar-src{margin:6px 0 0;font:600 13.5px/1.8 "IBM Plex Sans Arabic",system-ui,sans-serif;color:#5b6472}
+.ac-bbar-src a{color:#8A6D2F;font-weight:800;text-decoration:none}
