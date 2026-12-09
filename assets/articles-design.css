@@ -171,3 +171,100 @@ html body:has(.cl-layout) .exp-toc-b{min-height:44px!important}
 /* سلوتات الإعلانات على صفحات المقالات والبنود والشرح (9/12) */
 .ad-slot:has(ins[data-ad-status="unfilled"]){display:none!important}
 .ad-slot:not(:has(ins[data-ad-status])){min-height:0!important;height:0!important;overflow:hidden!important}
+
+/* ==========================================================================
+   ad-slots.PATCH.css — 9 ديسمبر
+   شكل سلوتات الإعلانات على صفحات الشرح والبنود والموسوعة.
+   السلوتين موجودين في الماركب بالفعل:
+     <div class="ad-slot" data-slot="mid-article">  (بعد أول h2، وحدة 2543973981 in-article fluid)
+     <div class="ad-slot" data-slot="page-bottom">  (آخر الصفحة، وحدة 5980656117 auto responsive)
+   ده CSS بس — مش بيلمس أي ماركب ولا نص.
+
+   الفكرة: الإعلان يبان جزء من الصفحة، مش ملزوق فيها.
+   فاصل خط رفيع + لابل صغير «إعلان» فوق الوحدة، والاتنين جوّه عمود القراءة (70ch) ومتمركزين زيه.
+   والقاعدة الأهم: لو الوحدة ما اتملتش أو لسه ما وصلتش، السلوت بيقع لصفر — مفيش لابل
+   ولا فاصل ولا مسافة معلّقة.
+   ========================================================================== */
+
+/* ---------- 1) السلوت الوسط ---------- */
+html body .ad-slot[data-slot="mid-article"]{
+  display: block;
+  max-width: 70ch;
+  margin-inline: auto;
+  margin-block: 0;
+  padding-top: 0;
+  border-top: 0;
+  text-align: center;
+  min-height: 0;
+  background: none;
+}
+
+/* الشكل بيظهر بس لما الوحدة تبقى مليانة فعلًا */
+html body .ad-slot[data-slot="mid-article"]:has(ins[data-ad-status="filled"]){
+  margin-block: 28px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(18, 38, 58, .12);
+}
+
+html body .ad-slot[data-slot="mid-article"]:has(ins[data-ad-status="filled"])::before{
+  content: "إعلان";
+  display: block;
+  font-size: 11px;
+  line-height: 1;
+  letter-spacing: .04em;
+  color: #7A8794;
+  margin-bottom: 8px;
+  text-align: start;
+}
+
+/* الوحدة نفسها متبقاش أوسع من العمود ولا تعمل سكرول أفقي عند ٣٩٠ */
+html body .ad-slot[data-slot="mid-article"] ins{
+  max-width: 100% !important;
+  margin-inline: auto !important;
+}
+
+/* الديسكتوب: السلوت الوسط بيفضل بعرض عمود النص بالحرف (70ch = 598px عند 1280)،
+   وآخر الصفحة بره العمود فبيتثبّت على 618px ومتمركز على الصفحة. */
+@media (min-width: 821px){
+  html body .ad-slot[data-slot="mid-article"]:has(ins[data-ad-status="filled"]){
+    margin-block: 36px;
+    padding-top: 12px;
+  }
+  html body .ad-slot[data-slot="page-bottom"]{
+    width: 618px;
+    max-width: none;
+    margin-inline: calc(50% - 309px);
+  }
+}
+
+/* ---------- 2) السلوت آخر الصفحة ---------- */
+html body .ad-slot[data-slot="page-bottom"]{
+  display: block;
+  max-width: 70ch;
+  margin: 0 auto;
+  text-align: center;
+  min-height: 0;
+}
+html body .ad-slot[data-slot="page-bottom"]:has(ins[data-ad-status="filled"]){
+  margin: 32px auto 8px;
+}
+
+html body .ad-slot[data-slot="page-bottom"]:has(ins[data-ad-status="filled"])::before{
+  content: "إعلان";
+  display: block;
+  font-size: 11px;
+  line-height: 1;
+  letter-spacing: .04em;
+  color: #7A8794;
+  margin-bottom: 8px;
+  text-align: start;
+}
+html body .ad-slot[data-slot="page-bottom"] ins{
+  max-width: 100% !important;
+  margin-inline: auto !important;
+}
+
+/* ---------- 3) ما اتملتش: صفر مساحة، صفر علامات ---------- */
+html body .ad-slot:has(ins[data-ad-status="unfilled"]){
+  display: none !important;
+}
