@@ -697,13 +697,13 @@ h2:after{width:116px;height:10px;bottom:-6px;border-radius:0;box-shadow:none;bac
 /*prod-hero-restore3*/
 @media(min-width:900px){
 .hero:not(:has(.cbn-s)){padding:76px 0 82px!important}
-.hero:not(:has(.cbn-s)) .wrap{display:block!important;padding-inline-end:250px!important}
+.hero:not(:has(.cbn-s)) .wrap{display:block!important;max-width:860px!important}
 .hero:not(:has(.cbn-s)) h1{font-size:2.7rem!important;margin:0 0 10px!important}
 .hero:not(:has(.cbn-s)) .wrap>p{display:block!important;font-size:1.18rem!important;margin:0 0 22px!important}
 }
 @media(min-width:641px) and (max-width:899px){
 .hero:not(:has(.cbn-s)){padding:52px 0 56px!important}
-.hero:not(:has(.cbn-s)) .wrap{display:block!important;padding-inline-end:230px!important}
+.hero:not(:has(.cbn-s)) .wrap{display:block!important;max-width:860px!important}
 .hero:not(:has(.cbn-s)) h1{font-size:2rem!important}
 .hero:not(:has(.cbn-s)) .wrap>p{display:block!important}
 }
