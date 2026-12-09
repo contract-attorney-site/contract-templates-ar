@@ -917,7 +917,8 @@ html body .ac-pager-pos b{margin-inline:5px!important;unicode-bidi:isolate!impor
        = شريط الهيرو اللي فوق + عمود 300px + الـ32px فاصل. مفيش إعادة تلوين
        لأي نص (الليد/النوت فضلوا على الغامق بنفس حبرهم)، والـh1 فضل بالجراديانت الذهبي.
    (ب) موبايل: وهو شريط الكوكيز ظاهر، شريط التحميل يختفي وزر واتساب يتزحزح فوقه.
-   CSS بس. الهيدر والناف مش ملموسين.
+   كل القواعد مقيّدة بـ html body:has(#contract-fulltext) — مفيش أي تسريب
+   لصفحات تانية (الرئيسية، المقالات، /en). الهيدر والناف مش ملموسين.
    ========================================================================== */
 
 /* ---------- (أ) الديسكتوب ---------- */
@@ -946,11 +947,11 @@ html body .ac-pager-pos b{margin-inline:5px!important;unicode-bidi:isolate!impor
 /* ---------- (ب) الموبايل ---------- */
 @media (max-width: 640px){
   /* شريط الكوكيز ظاهر؟ يبقى شريط التحميل يختفي — مش الاتنين فوق بعض */
-  body:has(.ccbar) #ac-dlbar:not(#z):not(#z){
+  html body:has(#contract-fulltext):has(.ccbar) #ac-dlbar:not(#z):not(#z){
     display: none !important;
   }
   /* وزر واتساب يقف فوق شريط الكوكيز مش تحته ولا مخفي */
-  body:has(.ccbar) .wafloat:not(#z):not(#z){
+  html body:has(#contract-fulltext):has(.ccbar) .wafloat:not(#z):not(#z){
     display: flex !important;
     bottom: calc(58px + env(safe-area-inset-bottom)) !important;
   }
