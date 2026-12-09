@@ -28,6 +28,8 @@
   /* ===== ١) شريط تحميل ثابت على الموبايل ===== */
   function bar() {
     if (window.innerWidth > 820) return;
+    if (document.body && document.body.hasAttribute('data-catalog-page')) return;   /* الكتالوج: مفيش شريط */
+    try { if (localStorage.getItem('ac_dlbar_closed') === '1') return; } catch (e) {}
     var links = [].slice.call(document.querySelectorAll('a[href*="/files/"]')).filter(function (a) {
       return /\.(docx|pdf|zip)(\?|$)/i.test(a.getAttribute('href') || '');
     });
@@ -42,8 +44,17 @@
       '<a class="ac-dl-main" href="' + docx.getAttribute('href') + '" download aria-label="تحميل العقد ملف Word">' + DL_SVG +
         '<span>تحميل Word<small>مجانًا · بدون تسجيل</small></span></a>' +
       (pdf ? '<a class="ac-dl-alt" href="' + pdf.getAttribute('href') + '" download aria-label="تحميل العقد PDF">PDF</a>' : '') +
-      '<a class="ac-dl-wa" href="' + WA + '" aria-label="تواصل واتساب" rel="noopener">' + WA_SVG + '</a>';
+      '<a class="ac-dl-wa" href="' + WA + '" aria-label="تواصل واتساب" rel="noopener">' + WA_SVG + '</a>' +
+      '<button class="ac-dl-x" type="button" aria-label="إغلاق شريط التحميل" title="إغلاق">' +
+        '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg></button>';
     document.body.appendChild(el);
+    var xb = el.querySelector('.ac-dl-x');
+    if (xb) xb.addEventListener('click', function (ev) {
+      ev.preventDefault(); ev.stopPropagation();
+      try { localStorage.setItem('ac_dlbar_closed', '1'); } catch (e) {}
+      el.classList.add('ac-dl-off');
+      setTimeout(function () { if (el.parentNode) el.parentNode.removeChild(el); }, 240);
+    });
 
 
     /* يفضل فوق شريط الكوكيز بدل ما يغطيه */

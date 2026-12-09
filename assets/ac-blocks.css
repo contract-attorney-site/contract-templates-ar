@@ -34,3 +34,10 @@ font:700 13.5px/1 "IBM Plex Sans Arabic",system-ui,sans-serif;cursor:pointer}
 .ac-chips-more:hover{background:#F7F5F0}
 .ac-chips-more svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;transition:transform .18s}
 .ac-chips-more[aria-expanded="true"] svg{transform:rotate(180deg)}
+
+/* زرار إغلاق شريط التحميل (#ac-dlbar) — على اليمين في RTL */
+#ac-dlbar .ac-dl-x{order:-1;flex:none;display:flex;align-items:center;justify-content:center;width:40px;height:44px;border:0;background:transparent;color:#12263A;opacity:.6;cursor:pointer;padding:0;border-radius:10px}
+#ac-dlbar .ac-dl-x svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
+#ac-dlbar .ac-dl-x:hover,#ac-dlbar .ac-dl-x:focus-visible{opacity:1;background:#F3EFE4}
+#ac-dlbar.ac-dl-off{transform:translateY(115%);opacity:0;pointer-events:none}
+#ac-herocta[hidden]{display:none!important}
