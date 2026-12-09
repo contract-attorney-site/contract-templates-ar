@@ -433,8 +433,10 @@ main > .sec.alt{border-bottom:0}
 .adzone.ad-off .ad-lab{display:none}
 .adzone.ad-off .ad-slot{min-height:0;height:0;overflow:hidden}
 /* while the request is in flight keep a small 90px band, and keep the word "إعلان" off an empty box */
-.adzone.ad-wait .ad-slot{min-height:90px;height:90px;overflow:hidden}
-.adzone.ad-wait .ad-lab{visibility:hidden}
+.adzone.ad-wait{padding-block:0;border-top:0;background:transparent}
+.adzone.ad-wait .wrap{height:0;overflow:hidden}
+.adzone.ad-wait .ad-slot{min-height:0;height:0;overflow:hidden}
+.adzone.ad-wait .ad-lab{display:none}
 /* filled: let the ad set its own height, no 90px cap, label back on */
 .adzone.ad-on .ad-slot{height:auto;min-height:0;overflow:hidden}
 .adzone.ad-on .ad-lab{visibility:visible}
@@ -1293,8 +1295,8 @@ section[id],span[id]{scroll-margin-top:84px}
         [].forEach.call(insList,function(x){mo.observe(x,{attributes:true,attributeFilter:['data-ad-status']});});
       }
       var t1=setInterval(function(){if(decide())clearInterval(t1);},300);
-      /* no answer within 15s means no ad: a blank box is worse than a small shift off-screen */
-      setTimeout(function(){clearInterval(t1);if(mo)mo.disconnect();if(!settled){settled=true;shut();}},15000);
+      /* no answer within 4s means no ad: the wait band is zero-height, so closing it shifts nothing */
+      setTimeout(function(){clearInterval(t1);if(mo)mo.disconnect();if(!settled){settled=true;shut();}},4000);
     }
   }
   var root=document.documentElement;
