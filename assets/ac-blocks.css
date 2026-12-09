@@ -44,8 +44,9 @@ font:700 13.5px/1 Tajawal,"IBM Plex Sans Arabic",system-ui,sans-serif;cursor:poi
 
 /* الكتالوج: سلوت الإعلان آخر الصفحة بيتقفل لما جوجل تقول إنه فاضي.
    القاعدة دي كانت في style.css بس، والكتالوج مش بيحمّله. */
-body[data-catalog-page] .ad-slot:has(ins[data-ad-status="unfilled"]){display:none!important}
-body[data-catalog-page] .ad-slot:not(:has(ins[data-ad-status])){min-height:0!important;height:0!important;overflow:hidden!important}
+/* سلوت إعلان فاضي مياخدش مساحة — قاعدة واحدة للموقع كله (الكتالوج وغيره) */
+.ad-slot:has(ins[data-ad-status="unfilled"]){display:none!important}
+.ad-slot:not(:has(ins.adsbygoogle)){min-height:0!important;height:0!important;overflow:hidden!important}
 
 /* زرار الهيرو: style.css فيها قاعدة وزنها آي‌ديّين
    html body :not(#z):not(#z):is(...){font-size:17px!important;line-height:1.8!important}
@@ -86,7 +87,6 @@ body[data-catalog-page] .ad-slot:not(:has(ins[data-ad-status])){min-height:0!imp
 /* kind-badge inside gradient-clipped h1: restore fill + size (h1 * is 32/40px !important in style.css) */
 html body :not(#z):not(#z):is(h1>.kind){font-size:13px!important;-webkit-text-fill-color:currentColor!important;background-clip:border-box!important;-webkit-background-clip:border-box!important}
 @media (min-width:821px){html body :not(#z):not(#z):is(h1>.kind){font-size:14px!important}}
-
 
 /* -- a11y+palette: :visited بلون ثابت + كلاس لينكات بدل الأنماط المضمّنة -- */
 .popular a:visited,#grid a:visited,.ac-link:visited{color:#826536}
@@ -149,6 +149,3 @@ html body:has(.ccbar) .wafloat.wafloat{--wab:66px}
   html body .wafloat.wafloat svg{width:34px!important;height:34px!important}
 }
 
-/* F7 — نفس قواعد الكتالوج على بقية الصفحات (سلوت إعلان فاضي مياخدش مساحة) */
-body:not([data-catalog-page]) .ad-slot:has(ins[data-ad-status="unfilled"]){display:none!important}
-body:not([data-catalog-page]) .ad-slot:not(:has(ins[data-ad-status])){min-height:0!important;height:0!important;overflow:hidden!important}
