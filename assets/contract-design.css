@@ -283,11 +283,38 @@ html body:has(#contract-fulltext) #contract-fulltext > ul{
   margin-inline:auto !important;
 }
 
-/* ==== أهداف اللمس للينكات الجوّه نص (9/12) ====
-   لينكات نصية inline بارتفاع 19px (خط 16px) كانت أقل من 24. البادينج الرأسي
-   بيكبّر مساحة اللمس لـ27px من غير أي إزاحة في التخطيط (السطر مش بيتحرك). */
-html body:has(#contract-fulltext) .crumbs a,
-html body:has(#contract-fulltext) .note p a,
+/* ==========================================================================
+   contract-design.PATCH-5.css  —  9 ديسمبر
+   باتش اللمس فقط (WCAG 2.5.8: أصغر هدف 24×24).
+   بيستبدل قسم «أهداف اللمس للينكات الجوّه نص» اللي في PATCH-4 — متحطّش الاتنين مع بعض.
+   مفيهوش أي حاجة تانية غير ده.
+
+   المقاس على اللايف قبل الباتش (commercial-lease):
+     - فهرس البنود في الهيرو: 30 رابط @390 و32 @1280 بارتفاع 20-21px (display:block)
+     - فتات التنقّل «المتجر»: 32×12 (رابط نصي inline)
+     - رابط الـCTA في .note: 176×13 (رابط نصي inline)
+     - لينكات قسم seo-depth-task1: 316×16 × 8
+   ملاحظة مهمة: #contract-fulltext مش بيحتوي أي من دول — دول في div.hero وdiv.crumbs
+   وdiv.note وsection#seo-depth-task1. عشان كده القاعدة على #contract-fulltext لوحدها مش بتلمسهم.
+   ========================================================================== */
+
+/* 1) فهرس البنود في الهيرو — 30-32 رابط، block، 21px -> 29px */
+html body:has(#contract-fulltext) ul.clauses a{
+  padding-block:4px !important;
+}
+
+/* 2) لينكات جوّه نص العقد نفسه (inline) — 19px -> 27px، السطر مش بيتحرك */
 html body:has(#contract-fulltext) #contract-fulltext p a{
   padding-block:4px !important;
+}
+
+/* 3) لينكات قسم seo-depth-task1 — 16px -> 24px */
+html body:has(#contract-fulltext) #seo-depth-task1 li a{
+  padding-block:4px !important;
+}
+
+/* 4) فتات التنقّل ورابط الـCTA — دول 12-13px، محتاجين 6px عشان يوصلوا 24 */
+html body:has(#contract-fulltext) .crumbs a,
+html body:has(#contract-fulltext) .note p a{
+  padding-block:6px !important;
 }
