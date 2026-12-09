@@ -216,7 +216,7 @@
   }
 
 
-  /* ===== ١.٦) الكتالوج: حيط التصنيفات — سطرين + «كل التصنيفات» ===== */
+  /* ===== ١.٦) الكتالوج: حيط التصنيفات — سطرين كاملين + «كل التصنيفات» ===== */
   function chips() {
     var box = document.querySelector('.chips');
     if (!box) return;
@@ -228,8 +228,6 @@
       var st = document.createElement('style');
       st.id = 'ac-chips-css';
       st.textContent = [
-        '.chips.ac-closed{max-height:96px;overflow:hidden;',
-        '-webkit-mask-image:linear-gradient(180deg,#000 55%,rgba(0,0,0,.15) 100%);mask-image:linear-gradient(180deg,#000 55%,rgba(0,0,0,.15) 100%)}',
         '.ac-chips-more{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 16px;margin:0 0 10px;',
         'border-radius:999px;border:1px solid #B08D57;background:#fff;color:#12263A;',
         'font:700 13.5px/1 "IBM Plex Sans Arabic",system-ui,sans-serif;cursor:pointer}',
@@ -239,22 +237,64 @@
       ].join('\n');
       document.head.appendChild(st);
     }
-    var n = box.querySelectorAll('.chip').length;
+    var all = [].slice.call(box.querySelectorAll('.chip'));
+    var n = all.length;
     var btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'ac-chips-more';
     btn.setAttribute('aria-expanded', 'false');
     btn.innerHTML = '<span>كل التصنيفات (' + n + ')</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
-    box.parentNode.insertBefore(btn, box);   /* الزرار فوق التصنيفات: مبيتحركش لما تتفتح */
-    box.classList.add('ac-closed');
-    /* لو التصنيفات أصلًا في سطرين أو أقل: مفيش زرار ولا قص */
-    if (box.scrollHeight <= 100) { btn.style.display = 'none'; box.classList.remove('ac-closed'); return; }
+    box.parentNode.insertBefore(btn, box);
+    var open = false;
+    /* سطرين كاملين بالظبط: بنخفي شيبس الصف التالت ورايح — مفيش قص ولا تلاشي ولا شيب مقطوع */
+    var layout = function () {
+      all.forEach(function (c) { c.style.removeProperty('display'); });
+      /* على الديسكتوب مفيش قص ولا زرار: كل التصنيفات ظاهرة (التوفير هناك ٠.٠٥ شاشة مش مستاهل إخفاء ٧ تصنيفات) */
+      if (window.innerWidth > 820) { btn.style.display = 'none'; return; }
+      if (open) { btn.style.display = ''; return; }
+      /* السطور بتتحسب بمجموعة (tolerance ١٠px) لأن الشيب اللي بيلف على سطرين بيرتفع/بينزل شوية */
+      var tops = all.map(function (c) { return Math.round(c.getBoundingClientRect().top); }).sort(function (a, b) { return a - b; });
+      var rows = [];
+      tops.forEach(function (t) { if (!rows.length || t - rows[rows.length - 1] > 10) rows.push(t); });
+      if (rows.length <= 2) { btn.style.display = 'none'; return; }   /* سطرين أو أقل: مفيش زرار */
+      btn.style.display = '';
+      var cutoff = rows[1] + 10;
+      all.forEach(function (c) {
+        if (Math.round(c.getBoundingClientRect().top) > cutoff) c.style.display = 'none';
+      });
+      return all.length - all.filter(function (c) { return c.style.display === 'none'; }).length;
+    };
     btn.addEventListener('click', function () {
-      var open = btn.getAttribute('aria-expanded') !== 'true';
-      box.classList.toggle('ac-closed', !open);
+      open = btn.getAttribute('aria-expanded') !== 'true';
       btn.setAttribute('aria-expanded', open ? 'true' : 'false');
       btn.querySelector('span').textContent = open ? 'أقل' : 'كل التصنيفات (' + n + ')';
+      layout();
     });
+    /* لو القياس طلع أقل من سطرين كاملين (٣ شيب أو أقل) بسبب إعادة تخطيط، نعيد المحاولة على الفريم اللي بعده */
+    var run = function (tries) {
+      var vis = layout();
+      if (tries > 0 && !open && window.innerWidth <= 820 && typeof vis === 'number' && vis < 4 && all.length > 8) {
+        requestAnimationFrame(function () { run(tries - 1); });
+      }
+    };
+    run(3);
+    /* إعادة الحساب بعد ما المتصفح يستقر على العرض الجديد (مش أثناء التحوّل) */
+    var rt = 0, lastW = box.clientWidth;
+    var settle = function () {
+      if (rt) clearTimeout(rt);
+      rt = setTimeout(function () {
+        requestAnimationFrame(function () { requestAnimationFrame(function () {
+          lastW = box.clientWidth; run(3);
+        }); });
+      }, 200);
+    };
+    window.addEventListener('resize', settle, { passive: true });
+    window.addEventListener('orientationchange', settle, { passive: true });
+    if (window.ResizeObserver) {
+      new ResizeObserver(function () {
+        if (Math.abs(box.clientWidth - lastW) > 1) settle();
+      }).observe(box);
+    }
   }
 
   /* ===== ٢) الكتالوج: «شوف المزيد» بيتحمّل لوحده عند التمرير ===== */
