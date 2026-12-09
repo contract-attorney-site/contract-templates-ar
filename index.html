@@ -1270,38 +1270,31 @@ section[id],span[id]{scroll-margin-top:84px}
     var insList=zone.querySelectorAll('ins.adsbygoogle');
     var open=function(){zone.classList.remove('ad-wait','ad-off');zone.classList.add('ad-on');};
     var shut=function(){zone.classList.remove('ad-wait','ad-on');zone.classList.add('ad-off');};
-    /* an ad is really there only when Google put a sized iframe inside an ins.
-       data-ad-status is not set on every fluid unit, so it can never be the only signal. */
-    var hasAd=function(){
-      return [].some.call(insList,function(x){var f=x.querySelector('iframe');
-        return !!(f&&f.getBoundingClientRect().height>50);});
-    };
-    var allZero=function(){
-      return [].every.call(insList,function(x){return x.getBoundingClientRect().height<=0;});
-    };
+    /* data-ad-status is the only truth. A sized iframe is NOT proof of an ad: Google injects
+       one at 280px on desktop and 50px on mobile even when the answer is unfilled, and an
+       iframe test would stop the counter before that answer arrives. */
     var status=function(){
       var v=null;[].forEach.call(insList,function(x){v=v||x.getAttribute('data-ad-status');});return v;
     };
-    /* measured: this unit gets a 280px iframe even when Google reports unfilled, so a sized
-       iframe alone is not proof of an ad - the screenshot showed an empty 280px box under the
-       word اعلان. A filled status is proof; an unfilled status is Google saying no. */
-    var check=function(){
+    var settled=false;
+    var decide=function(){
+      if(settled)return true;
       var st=status();
-      if(st==='filled'){open();return 'ad';}
-      if(st==='unfilled'){shut();return 'empty';}
-      if(hasAd()){open();return 'ad-nostatus';}
-      return null;
+      if(st==='filled'){settled=true;open();return true;}
+      if(st==='unfilled'){settled=true;shut();return true;}
+      return false;
     };
     zone.classList.add('ad-wait');
-    var t1=setInterval(function(){if(check())clearInterval(t1);},300);
-    setTimeout(function(){
-      clearInterval(t1);
-      if(check())return;
-      /* no answer yet: keep the 90px waiting band (never a 390px hole, never a hard close)
-         and keep listening for 60s so a late fill still opens the zone */
-      var t2=setInterval(function(){if(check())clearInterval(t2);},1000);
-      setTimeout(function(){clearInterval(t2);if(!hasAd()&&allZero())shut();},60000);
-    },12000);
+    if(!decide()){
+      var mo=null;
+      if(window.MutationObserver){
+        mo=new MutationObserver(function(){if(decide()&&mo)mo.disconnect();});
+        [].forEach.call(insList,function(x){mo.observe(x,{attributes:true,attributeFilter:['data-ad-status']});});
+      }
+      var t1=setInterval(function(){if(decide())clearInterval(t1);},300);
+      /* no answer within 15s means no ad: a blank box is worse than a small shift off-screen */
+      setTimeout(function(){clearInterval(t1);if(mo)mo.disconnect();if(!settled){settled=true;shut();}},15000);
+    }
   }
   var root=document.documentElement;
   function upd(){
