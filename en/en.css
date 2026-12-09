@@ -236,9 +236,6 @@ html[lang="en"] .hero-dark .doc-intro .license{color:#c9d3e6!important}
 html[lang="en"] .hero-dark .doc-intro .ac-btn--ghost{color:#fff!important;border-color:rgba(255,255,255,.55)!important;background:transparent!important}
 html[lang="en"] .hero-dark .doc-intro .ac-btn--ghost:hover{background:#fff!important;color:#12263A!important;border-color:#fff!important}
 html[lang="en"] .hero-dark .doc-intro .kind.k-contract{background:#B08D57!important;color:#12263A!important}
-/* owner note 9 Dec: the badge sat flush under "Back to the list" and its navy fill vanished
-   into the dark band, so it read as clipped. Air above it, one gold pill on every hero. */
-html[lang="en"] .doc-intro > .kind{margin:14px 0 0!important;background:#B08D57!important;color:#12263A!important;border:1px solid transparent!important}
 html[lang="en"] .hero-dark{overflow:visible!important}
 html[lang="en"] .hero-dark .doc-body p,html[lang="en"] .hero-dark .doc-body li,html[lang="en"] .hero-dark .doc-body td,html[lang="en"] .hero-dark .doc-body th,html[lang="en"] .hero-dark .doc-toc a,html[lang="en"] .hero-dark .doc-toc li{color:inherit}
 html[lang="en"] .hero-dark .copy-note{color:#5b6270!important}
@@ -282,11 +279,4 @@ html[lang="en"] .hero-dark{outline:0!important}
   html[lang="en"] #grid .card>*{text-align:left}
   html[lang="en"] #grid .card .tag{align-self:flex-start}
   html[lang="en"] #grid .card .row{width:100%}
-}
-
-/* owner note 9 Dec: on a phone the fixed cookie bar sat over the last lines of the intro text.
-   The bar is fixed by design, so give the page room at the end and air under the intro. */
-@media (max-width:700px){
-  html[lang="en"] body{padding-bottom:104px!important}
-  html[lang="en"] .doc-intro{padding-bottom:28px!important}
 }
