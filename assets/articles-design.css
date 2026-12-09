@@ -24,7 +24,7 @@ html body:has(main#main > article) .crumbs{
   font-size:13px !important;line-height:1.8 !important;
   margin:14px 0 8px !important;color:#7a6a4f !important;
 }
-html body:has(main#main > article) .crumbs a{color:#8a6d3b !important;text-decoration:none !important}
+html body:has(main#main > article) .crumbs a{color:#826536 !important;text-decoration:none !important}
 
 html body:has(main#main > article) article h1:not(#z):not(#z){
   font-size:clamp(25px,3.2vw,38px) !important;line-height:1.35 !important;
