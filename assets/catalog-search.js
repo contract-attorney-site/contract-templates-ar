@@ -36,7 +36,7 @@
 
   function fetchIndex(){
     if(idx||loading) return; loading=true;
-    fetch('/catalog-index.json?v=eddc96c7',{credentials:'same-origin'})
+    fetch('/catalog-index.json?v=d8b74dd5',{credentials:'same-origin'})
       .then(function(r){return r.json();})
       .then(function(d){
         idx=d.map(function(a){return {s:a[0],t:a[1],c:a[2],k:a[3],d:a[4],
@@ -220,6 +220,13 @@
     }
   }
 
+  function sameOrder(g,list){
+    var kids=g.children;
+    if(kids.length!==list.length) return false;
+    for(var i=0;i<list.length;i++){ if(kids[i]!==list[i]) return false; }
+    return true;
+  }
+
   function apply(){
     var raw=(q&&q.value||'').trim();
     var term=norm(raw);
@@ -228,8 +235,7 @@
     var list, relaxed=false, suggested='';
     if(!filtering){
       list=base.slice();
-      grid.innerHTML='';
-      list.forEach(function(c){grid.appendChild(c);});
+      if(!sameOrder(grid,list)){ grid.replaceChildren.apply(grid,list); }
       clearDym();
     } else if(!idx){
       if(shown) shown.textContent='\u0628\u0646\u062f\u0648\u0631\u2026';
@@ -251,8 +257,9 @@
           }
         }
       }
-      grid.innerHTML='';
-      list.slice(0,200).forEach(function(r){grid.appendChild(rec2card(r));});
+      var frag=document.createDocumentFragment();
+      list.slice(0,200).forEach(function(r){frag.appendChild(rec2card(r));});
+      grid.replaceChildren(frag);
       if(suggested){
         if(dym){
           dym.textContent='\u0645\u0641\u064a\u0634 \u0646\u062a\u0627\u0626\u062c \u0644\u0640\u00ab'+raw+'\u00bb. \u0642\u0635\u062f\u0643 \u00ab'+(V[suggested]||suggested)+'\u00bb\u061f';
