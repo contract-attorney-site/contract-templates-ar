@@ -7,7 +7,16 @@ var K='ca-'+(AR?'ar':'en');
 // back to top
 var b=document.createElement('button');b.type='button';b.className='totop';b.textContent=T.top;b.hidden=true;b.setAttribute('aria-label',T.top);
 b.onclick=function(){window.scrollTo({top:0,behavior:'smooth'})};document.body.appendChild(b);
-window.addEventListener('scroll',function(){b.hidden=window.scrollY<600},{passive:true});
+var _ly=window.scrollY,_it=0;
+function _show(){b.hidden=false;b.style.opacity='1';b.style.pointerEvents='auto'}
+function _hide(){b.hidden=true;b.style.opacity=''}
+window.addEventListener('scroll',function(){
+  var y=window.scrollY;
+  if(y<600){_hide();}
+  else if(y<_ly-2){_show();clearTimeout(_it);_it=setTimeout(_hide,2500);}
+  else if(y>_ly+2){_hide();}
+  _ly=y;
+},{passive:true});
 // product page: remember visit
 var path=location.pathname.split('/').pop();
 var grid=document.getElementById('grid');
