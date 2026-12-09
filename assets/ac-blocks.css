@@ -41,3 +41,7 @@ font:700 13.5px/1 "IBM Plex Sans Arabic",system-ui,sans-serif;cursor:pointer}
 #ac-dlbar .ac-dl-x:hover,#ac-dlbar .ac-dl-x:focus-visible{opacity:1;background:#F3EFE4}
 #ac-dlbar.ac-dl-off{transform:translateY(115%);opacity:0;pointer-events:none}
 #ac-herocta[hidden]{display:none!important}
+
+/* الكتالوج: سلوت الإعلان آخر الصفحة بيتقفل لما جوجل تقول إنه فاضي.
+   القاعدة دي كانت في style.css بس، والكتالوج مش بيحمّله. */
+body[data-catalog-page] .ad-slot:has(ins[data-ad-status="unfilled"]){display:none!important}
