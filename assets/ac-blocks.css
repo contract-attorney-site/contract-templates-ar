@@ -81,8 +81,8 @@ body[data-catalog-page] .ad-slot:not(:has(ins[data-ad-status])){min-height:0!imp
 .ac-bbar-src a{color:#8A6D2F;font-weight:800;text-decoration:none}
 
 /* -- kind-badge: شارة نوع المستند جنب العنوان -- */
-.hero h1 .kind{font-size:13px;line-height:1.5;vertical-align:middle;margin-inline-start:10px;padding:2px 9px;border-radius:999px;white-space:nowrap}
-@media (min-width:821px){.hero h1 .kind{font-size:14px}}
+.hero h1 .kind,h1>.kind{font-size:13px;line-height:1.5;vertical-align:middle;margin-inline-start:10px;padding:2px 9px;border-radius:999px;white-space:nowrap}
+@media (min-width:821px){.hero h1 .kind,h1>.kind{font-size:14px}}
 
 /* -- a11y+palette: :visited بلون ثابت + كلاس لينكات بدل الأنماط المضمّنة -- */
 .popular a:visited,#grid a:visited,.ac-link:visited{color:#826536}
@@ -95,3 +95,6 @@ body[data-catalog-page] .ad-slot:not(:has(ins[data-ad-status])){min-height:0!imp
 /* -- الفلتر: مسافة أقل بين عنوان الكتالوج وقائمة الأكثر طلبًا -- */
 #main>h2#catalog{margin-bottom:4px!important}
 nav.popular{margin-top:6px!important}
+
+/* -- hero: قسم المحتوى ياخد العرض الكامل على الديسكتوب (المستند: قياس 1280) -- */
+@media (min-width:1024px){.hero>section{grid-column:1/-1}}
