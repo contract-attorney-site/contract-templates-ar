@@ -300,7 +300,7 @@ footer a:hover{color:#fff}
 .soon-note{margin:12px 0 0;font-size:14px;color:var(--ac-muted)}
 
 /* ad slots: hidden until an ad unit is placed inside */
-.ad-slot{display:none;margin:1.6rem auto;max-width:728px;text-align:center}
+.ad-slot{display:block;margin:1.6rem auto;max-width:728px;text-align:center}
 .ad-slot.active{display:block}
 
 /* menu button injected by script: never render as an empty light box */

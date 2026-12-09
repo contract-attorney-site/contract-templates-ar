@@ -1074,7 +1074,7 @@ html body :not(#z):not(#z):not(#z):not(svg):not(svg *):is(h1,h1 *,h2,h2 *,h3,h3 
 html body header .logo .bn b,html body .logo b{font-family:"Noto Kufi Arabic","Tajawal","IBM Plex Sans Arabic",Tahoma,sans-serif!important}
 
 /* ad slots: hidden until an ad unit is placed inside */
-.ad-slot{display:none;margin:1.6rem auto;max-width:728px;text-align:center}
+.ad-slot{display:block;margin:1.6rem auto;max-width:728px;text-align:center}
 .ad-slot.active{display:block}
 
 /* ===== شبكة كروت العقود في صفوف: 2 على الجوال، 3 على التابلت، 4 على الديسكتوب ===== */
