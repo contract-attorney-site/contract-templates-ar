@@ -4,6 +4,7 @@
 window.CB_DATA = {
  "title": "عقد إدارة أملاك",
  "fileBase": "عقد إدارة أملاك",
+ "pageCache": 7,
  "labels": {
   "metaTitle": "بيانات العقد",
   "party1": "الطرف الأول (المالك)",
