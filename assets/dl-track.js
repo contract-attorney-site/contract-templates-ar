@@ -45,31 +45,6 @@
       '<a class="ac-dl-wa" href="' + WA + '" aria-label="تواصل واتساب" rel="noopener">' + WA_SVG + '</a>';
     document.body.appendChild(el);
 
-    var st = document.getElementById('ac-dlbar-css');
-    if (!st) {
-      st = document.createElement('style'); st.id = 'ac-dlbar-css';
-      st.textContent = [
-        '@media (max-width:820px){',
-        '.dlsticky{display:none!important}',
-        '.wafloat{display:none!important}',
-        '#ac-dlbar{position:fixed;right:0;left:0;bottom:0;z-index:9990;display:flex;gap:8px;align-items:center;direction:rtl;',
-        'padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:#fff;border-top:1px solid #E4E0D6;',
-        'box-shadow:0 -6px 18px rgba(0,0,0,.16);transition:transform .2s ease}',
-        '#ac-dlbar.ac-hide{transform:translateY(115%)}',
-        '#ac-dlbar .ac-dl-main{flex:1;display:flex;align-items:center;justify-content:center;gap:9px;min-height:52px;border-radius:10px;',
-        'background:linear-gradient(135deg,#D8B95C,#C9A94E);color:#12263A;font:800 15.5px/1.1 "IBM Plex Sans Arabic",system-ui,sans-serif;text-decoration:none}',
-        '#ac-dlbar .ac-dl-main svg{width:21px;height:21px;fill:none;stroke:#12263A;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex:none}',
-        '#ac-dlbar .ac-dl-main span{display:flex;flex-direction:column;align-items:center;line-height:1.15}',
-        '#ac-dlbar .ac-dl-main small{font:600 11px/1.2 "IBM Plex Sans Arabic",system-ui,sans-serif;opacity:.75;margin-top:2px}',
-        '#ac-dlbar .ac-dl-alt{flex:none;display:flex;align-items:center;justify-content:center;width:56px;min-height:52px;border-radius:10px;',
-        'border:1px solid #12263A;color:#12263A;font:800 13px/1 "IBM Plex Sans Arabic",system-ui,sans-serif;text-decoration:none;background:#fff}',
-        '#ac-dlbar .ac-dl-wa{flex:none;display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:#25D366}',
-        '#ac-dlbar .ac-dl-wa svg{width:30px;height:30px;fill:#fff}',
-        '}',
-        '@media (min-width:821px){#ac-dlbar{display:none}}'
-      ].join('');
-      document.head.appendChild(st);
-    }
 
     /* يفضل فوق شريط الكوكيز بدل ما يغطيه */
     var syncCC = function () {
@@ -202,34 +177,6 @@
       }
     }
 
-    if (!document.getElementById('ac-herocta-css')) {
-      var st = document.createElement('style');
-      st.id = 'ac-herocta-css';
-      st.textContent = [
-        '#ac-herocta{display:flex;align-items:center;justify-content:center;gap:9px;min-height:52px;margin:14px 0 0;padding:10px 18px;',
-        'border-radius:12px;background:linear-gradient(135deg,#D8B95C,#C9A94E);color:#12263A;text-decoration:none;',
-        'font:800 16px/1.15 "IBM Plex Sans Arabic",system-ui,sans-serif;box-shadow:0 10px 26px -16px rgba(0,0,0,.55)}',
-        '#ac-herocta svg{width:21px;height:21px;fill:none;stroke:#12263A;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex:none}',
-        '#ac-herocta span{display:flex;flex-direction:column;align-items:center;line-height:1.15}',
-        '#ac-herocta small{font-weight:600;font-size:11.5px;opacity:.75;margin-top:2px}',
-        '@media (min-width:821px){#ac-herocta{display:inline-flex;min-height:50px;padding:0 26px;margin:16px 0 0}}',
-        '.ac-actions .ac-btn svg{flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}',
-        '.ac-actions .fav-ic{display:none!important}',
-        '.ac-actions+.kind{margin-inline-start:10px!important;vertical-align:middle!important}',
-        '@media (max-width:820px){',
-        '.ac-actions{display:inline-flex!important;flex-wrap:nowrap!important;gap:8px!important;margin-top:14px!important;vertical-align:middle!important}',
-        '.ac-actions .ac-btn{flex:0 0 36px!important;width:36px!important;min-width:36px!important;max-width:36px!important;height:36px!important;min-height:36px!important;max-height:36px!important;padding:0!important;line-height:0!important;gap:0!important;border-radius:9px!important;justify-content:center!important;overflow:hidden!important}',
-        '.ac-actions .ac-btn svg{width:18px!important;height:18px!important}',
-        '.ac-actions .ac-btn--ghost{background:#fff!important;border:1px solid #d8dee8!important;color:#12263A!important;text-decoration:none!important}',
-        '.ac-actions .fav-txt{display:none!important}',
-        '}',
-        '@media (min-width:821px){',
-        '.ac-actions .ac-btn svg{width:17px!important;height:17px!important}',
-        '.ac-actions .ac-btn{padding-left:12px!important;padding-right:12px!important;gap:6px!important}',
-        '}'
-      ].join('\n');
-      document.head.appendChild(st);
-    }
   }
 
 
@@ -241,19 +188,6 @@
     if (!first || !/^الكل/.test((first.textContent || '').trim())) return;   /* صفحة الكتالوج بس */
     if (box.getAttribute('data-ac-chips')) return;
     box.setAttribute('data-ac-chips', '1');
-    if (!document.getElementById('ac-chips-css')) {
-      var st = document.createElement('style');
-      st.id = 'ac-chips-css';
-      st.textContent = [
-        '.ac-chips-more{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 16px;margin:0 0 10px;',
-        'border-radius:999px;border:1px solid #B08D57;background:#fff;color:#12263A;',
-        'font:700 13.5px/1 "IBM Plex Sans Arabic",system-ui,sans-serif;cursor:pointer}',
-        '.ac-chips-more:hover{background:#F7F5F0}',
-        '.ac-chips-more svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;transition:transform .18s}',
-        '.ac-chips-more[aria-expanded="true"] svg{transform:rotate(180deg)}'
-      ].join('\n');
-      document.head.appendChild(st);
-    }
     var all = [].slice.call(box.querySelectorAll('.chip'));
     var n = all.length;
     var btn = document.createElement('button');
