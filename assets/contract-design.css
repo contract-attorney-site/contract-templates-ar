@@ -318,3 +318,30 @@ html body:has(#contract-fulltext) .crumbs a,
 html body:has(#contract-fulltext) .note p a{
   padding-block:6px !important;
 }
+
+/* ==========================================================================
+   صف فهرس البنود: سهم ثابت + رقم على أول سطر (10 ديسمبر)
+   قبل: السهم كان ::after جوّه اللينك فبيتحرك مع النص وبيلف معاه، والرقم كان
+   top:50% فبيتوسّط الصف كله. بعد: الصف = نص (flex:1 بيلف جوّاه) + سهم ثابت
+   في عمود لوحده على الشمال + رقم مثبّت على أول سطر. الهامش 12px على الصف
+   نفسه (padding-left) فالسهم ما بيتزحلقش مع النص.
+   محاذاة أول سطر: النص عليه padding-block:4px من باتش اللمس، فالسهم بياخد
+   نفس الـ4px، والرقم top:10px = 7(حشو الصف)+4(حشو اللينك)+نص سطر/2 - 11.5.
+   ========================================================================== */
+html body:has(#contract-fulltext) ul.clauses li{
+  display:flex !important;align-items:flex-start !important;
+  padding:7px 32px 7px 12px !important;
+}
+html body:has(#contract-fulltext) ul.clauses li::before{
+  top:10px !important;transform:none !important;
+}
+html body:has(#contract-fulltext) ul.clauses a{
+  flex:1 1 auto !important;min-width:0 !important;text-align:start !important;
+}
+html body:has(#contract-fulltext) ul.clauses a::after{content:none !important}
+html body:has(#contract-fulltext) ul.clauses li::after{
+  content:"\2039" !important;order:1 !important;flex:0 0 auto !important;
+  color:#B08D57 !important;font-weight:800 !important;
+  line-height:1.45 !important;margin-block-start:4px !important;
+  margin-inline-start:6px !important;text-decoration:none !important;
+}
