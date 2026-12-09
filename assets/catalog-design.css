@@ -67,3 +67,58 @@ html body[data-catalog-page] .ac-pager{margin:12px auto!important}
   html body[data-catalog-page] .chips[aria-label="تصفية بالنوع"]::before{content:"النوع"}
   html body[data-catalog-page] .chips[aria-label="تصفية بالموضوع"]::before{content:"الموضوع"}
 }
+
+/* ===== 2026-12-09: منع CLS + أهداف لمس ٤٤px — كل القواعد scoped على body[data-catalog-page] =====
+   القياس المرجعي على catalog.html الحي (٣ شرائح «النوع» + ١٦ شريحة «الموضوع»):
+   أول رسم (بدون cc-buttons.css): .chip ٣٨px / 13.5px / 400 / padding 14 / radius 9999 → حاوية الموضوع ١٣٠px (٤ صفوف)
+   بعد cc-buttons.css:            .chip ٤٤px / 15px / 700 / padding 16 / radius 999  → ١٤٨px (٥ صفوف)
+   الإصلاح: نفس هندسة cc-buttons من أول رسم، فمفيش إعادة تخطيط أصلاً. */
+
+html body[data-catalog-page] .chips>.chip{
+  min-height:44px!important;
+  height:44px!important;
+  font-size:15px!important;
+  font-weight:700!important;
+  line-height:1.2!important;
+  padding:0 16px!important;
+  border-radius:999px!important;
+  display:inline-flex!important;
+  align-items:center!important;
+}
+
+/* --- أهداف اللمس: منطقة ٤٤px من غير تغيير الشكل البصري (نفس أسلوب cc-buttons: ::after) --- */
+html body[data-catalog-page] .ac-btn--sm,
+html body[data-catalog-page] .ac-pager-btn,
+html body[data-catalog-page] .fav-btn,
+html body[data-catalog-page] .dl-mini,
+html body[data-catalog-page] button.ccb,
+html body[data-catalog-page] a.logo,
+html body[data-catalog-page] a.fav-link,
+html body[data-catalog-page] footer a,
+html body[data-catalog-page] header a{position:relative!important}
+
+html body[data-catalog-page] .ac-btn--sm::after,
+html body[data-catalog-page] .ac-pager-btn::after,
+html body[data-catalog-page] .fav-btn::after,
+html body[data-catalog-page] .dl-mini::after,
+html body[data-catalog-page] button.ccb::after{
+  content:""!important;
+  position:absolute!important;
+  inset:-2px 0!important;      /* 40 → 44 */
+}
+
+html body[data-catalog-page] a.logo::after{content:""!important;position:absolute!important;inset:-2px 0!important}
+html body[data-catalog-page] a.fav-link::after{content:""!important;position:absolute!important;inset:-10px -6px!important}
+html body[data-catalog-page] footer a::after,
+html body[data-catalog-page] header a::after{content:""!important;position:absolute!important;inset:-11px 0!important}
+
+/* --- select الترتيب ٣٨ → ٤٤ (ولاب «المفضلة بس» ٤٠ → ٤٤) --- */
+html body[data-catalog-page] .sortbar select#sort,
+html body[data-catalog-page] select#sort{height:44px!important;min-height:44px!important}
+html body[data-catalog-page] .sortbar .favonly,
+html body[data-catalog-page] label.favonly{min-height:44px!important;height:44px!important}
+html body[data-catalog-page] .sortbar .favonly input[type=checkbox]{width:24px!important;height:24px!important}
+
+/* --- ثبات زر الترقيم: cc-buttons بيخليه ٤٠ + ::after ٤٤، فنثبته من أول رسم --- */
+html body[data-catalog-page] .ac-pager-btn{min-height:40px!important;height:auto!important}
+html body[data-catalog-page] .ac-pager-btn::after{inset:-2px 0!important}
