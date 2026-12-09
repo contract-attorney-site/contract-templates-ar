@@ -2513,4 +2513,16 @@
   <url><loc>https://arabiccontracts.com/clauses/final-release.html</loc></url>
   <url><loc>https://arabiccontracts.com/clauses/commission.html</loc></url>
   <url><loc>https://arabiccontracts.com/clauses/advance-payment.html</loc></url>
-<url><loc>https://arabiccontracts.com/gov-project-lease.html</loc></url><url><loc>https://arabiccontracts.com/gov-project-sale.html</loc></url></urlset>
+<url><loc>https://arabiccontracts.com/gov-project-lease.html</loc></url><url><loc>https://arabiccontracts.com/gov-project-sale.html</loc></url>  <url>
+    <loc>https://arabiccontracts.com/government-contracts.html</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://arabiccontracts.com/gov-exploitation-project.html</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://arabiccontracts.com/gov-usufruct-project.html</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+</urlset>
