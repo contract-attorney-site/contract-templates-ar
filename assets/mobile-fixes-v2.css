@@ -837,3 +837,9 @@ html body:has(.ccbar){scroll-padding-bottom:170px!important}
 /* legal line under the catalog */
 .cat-legal{margin:18px 0 6px;padding:12px 14px;border:1px solid #E6E1D6;border-radius:10px;background:#FBF8F1;color:#5A5A5A;font-size:12.5px;line-height:1.7;text-align:center}
 .eb-clear{margin:0 0 10px}
+
+/* readable link colour for the clauses index (the inline contrast-pass rule painted them gold on cream) */
+html body ul.clauses a{color:#12263A!important;text-decoration:underline!important;text-decoration-color:#8A6D3B!important}
+html body ul.clauses a::after{color:#8A6D3B!important}
+/* clause-count chip in the h1 must not be copied with the title */
+h1 .ac-count{user-select:none!important;-webkit-user-select:none!important}

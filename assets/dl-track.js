@@ -129,6 +129,8 @@
   function syncIcon(el) {
     var want = wantIco(el);
     if (!want) return;
+    /* الماركب فيه أيقونة أصلية — منحقنش واحدة تانية فوقها */
+    if (!el.querySelector('svg[data-ico]') && el.querySelector('svg')) return;
     var cur = el.querySelector('svg[data-ico]');
     if (!cur) el.insertAdjacentHTML('afterbegin', want.h);
     else if (cur.getAttribute('data-ico') !== want.k) cur.outerHTML = want.h;
@@ -279,3 +281,12 @@
   function boot() { try { contractHero(); } catch (e) {} try { bar(); } catch (e) {} try { catalog(); } catch (e) {} try { chips(); } catch (e) {} }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
 })();
+
+/* ac-clauses-color-sweep: نسخة قديمة من سكربت ct-nav-js كانت بتحقن لون ذهبي inline على لينكات فهرس البنود
+   (تباين 1.4:1). بنشيل الحقن ده لو موجود، واللون بيجي من الـCSS. */
+(function(){try{
+  var strip=function(){var a=document.querySelectorAll('ul.clauses a');for(var i=0;i<a.length;i++){var s=a[i].style;
+    if(s.getPropertyValue('color')){s.removeProperty('color');s.removeProperty('text-decoration-line');s.removeProperty('text-decoration-color');s.removeProperty('text-decoration-thickness');s.removeProperty('text-underline-offset');}}};
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',strip);else strip();
+  setTimeout(strip,400);
+}catch(e){}})();
