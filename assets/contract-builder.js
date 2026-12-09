@@ -201,8 +201,10 @@
       out.push('<h3 class="cb-doc-h3">' + esc(c.h) + '</h3>');
       c.p.forEach(function (p) { out.push('<p class="cb-doc-p">' + esc(p) + '</p>'); });
     });
-    out.push('<h3 class="cb-doc-h3">' + LB('annexTitle','الملحق رقم (١): بيانات الوظيفة والأجر') + '</h3>');
-    out.push(table([['الحقل', 'البيان']].concat(m.annex)));
+    if (m.annex && m.annex.length) {
+      out.push('<h3 class="cb-doc-h3">' + LB('annexTitle','الملحق رقم (١): بيانات الوظيفة والأجر') + '</h3>');
+      out.push(table([['الحقل', 'البيان']].concat(m.annex)));
+    }
     out.push('<p class="cb-doc-note">' + esc(m.disclaimer) + '</p>');
     return out.join('');
   }
@@ -408,8 +410,10 @@
       body.push(docxPara(c.h, { bold: true, sz: 28, before: 240, after: 100, keepNext: true }));
       c.p.forEach(function (p) { body.push(docxPara(p, { sz: 25, after: 90 })); });
     });
-    body.push(docxPara(LB('annexTitle','الملحق رقم (١): بيانات الوظيفة والأجر'), { bold: true, sz: 28, before: 240, after: 100, keepNext: true }));
-    body.push(docxTable([['الحقل', 'البيان']].concat(m.annex), { head: true, keep: true }));
+    if (m.annex && m.annex.length) {
+      body.push(docxPara(LB('annexTitle','الملحق رقم (١): بيانات الوظيفة والأجر'), { bold: true, sz: 28, before: 240, after: 100, keepNext: true }));
+      body.push(docxTable([['الحقل', 'البيان']].concat(m.annex), { head: true, keep: true }));
+    }
 
     var sect = '<w:sectPr><w:footerReference w:type="default" r:id="rId2"/><w:pgNumType w:start="1" w:fmt="hindiNumbers"/>' +
       '<w:pgSz w:w="11906" w:h="16838"/>' +
@@ -829,8 +833,10 @@
       c.p.forEach(function (p) { cv.text(p, { size: 11, after: 4 }); });
     });
     cv.y += 8;
-    cv.text(LB('annexTitle','الملحق رقم (١): بيانات الوظيفة والأجر'), { size: 12, bold: true, after: 4, lh: 1.4 });
-    cv.table([['الحقل', 'البيان']].concat(model.annex));
+    if (model.annex && model.annex.length) {
+      cv.text(LB('annexTitle','الملحق رقم (١): بيانات الوظيفة والأجر'), { size: 12, bold: true, after: 4, lh: 1.4 });
+      cv.table([['الحقل', 'البيان']].concat(model.annex));
+    }
 
     /* ---- ترقيم الصفحات: الغلاف مستثنى ---- */
     var count = cv.pages.length;
