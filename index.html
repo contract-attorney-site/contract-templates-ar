@@ -1282,9 +1282,14 @@ section[id],span[id]{scroll-margin-top:84px}
     var status=function(){
       var v=null;[].forEach.call(insList,function(x){v=v||x.getAttribute('data-ad-status');});return v;
     };
+    /* measured: this unit gets a 280px iframe even when Google reports unfilled, so a sized
+       iframe alone is not proof of an ad - the screenshot showed an empty 280px box under the
+       word اعلان. A filled status is proof; an unfilled status is Google saying no. */
     var check=function(){
-      if(hasAd()){open();return 'ad';}
-      if(allZero()&&status()==='unfilled'){shut();return 'empty';}
+      var st=status();
+      if(st==='filled'){open();return 'ad';}
+      if(st==='unfilled'){shut();return 'empty';}
+      if(hasAd()){open();return 'ad-nostatus';}
       return null;
     };
     zone.classList.add('ad-wait');
