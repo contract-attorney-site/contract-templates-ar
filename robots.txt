@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /templates/
 Sitemap: https://arabiccontracts.com/sitemap.xml
 Sitemap: https://arabiccontracts.com/sitemap-en.xml
