@@ -1,0 +1,146 @@
+[
+ {
+  "name": "banner-services",
+  "files": [
+   "banner-services-1200.avif",
+   "banner-services-1200.webp",
+   "banner-services-1200.jpg",
+   "banner-services-600.avif",
+   "banner-services-600.webp",
+   "banner-services-600.jpg"
+  ],
+  "source_file": "s2_218.jpg",
+  "source_url": "https://unsplash.com/photos/white-printer-paper-beside-pens-Oz_J_FXKvIs",
+  "photographer": "Kelly Sikkema",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license",
+  "date_checked": "2026-12-04",
+  "edits": "cropped to 3.00 ratio, green #006C35 multiply 12%, 12% desaturation"
+ },
+ {
+  "name": "cover-contracts",
+  "files": [
+   "cover-contracts-800.avif",
+   "cover-contracts-800.webp",
+   "cover-contracts-800.jpg",
+   "cover-contracts-480.avif",
+   "cover-contracts-480.webp",
+   "cover-contracts-480.jpg"
+  ],
+  "source_file": "s3a_101.jpg",
+  "source_url": "https://unsplash.com/photos/black-pen-on-white-paper-XYogQSkSYZ8",
+  "photographer": "Isaac Smith",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license",
+  "date_checked": "2026-12-04",
+  "edits": "cropped to 1.78 ratio, green #006C35 multiply 12%, 12% desaturation"
+ },
+ {
+  "name": "cover-commercial",
+  "files": [
+   "cover-commercial-800.avif",
+   "cover-commercial-800.webp",
+   "cover-commercial-800.jpg",
+   "cover-commercial-480.avif",
+   "cover-commercial-480.webp",
+   "cover-commercial-480.jpg"
+  ],
+  "source_file": "s3b_77.jpg",
+  "source_url": "https://unsplash.com/photos/a-stack-of-thick-folders-on-a-white-surface-XN4T2PVUUgk",
+  "photographer": "Beatriz Pérez Moya",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license",
+  "date_checked": "2026-12-04",
+  "edits": "cropped to 1.78 ratio, green #006C35 multiply 12%, 12% desaturation"
+ },
+ {
+  "name": "cover-procedures",
+  "files": [
+   "cover-procedures-800.avif",
+   "cover-procedures-800.webp",
+   "cover-procedures-800.jpg",
+   "cover-procedures-480.avif",
+   "cover-procedures-480.webp",
+   "cover-procedures-480.jpg"
+  ],
+  "source_file": "s3c_169.jpg",
+  "source_url": "https://unsplash.com/photos/person-holding-white-printer-paper-LqKUW9dMV10",
+  "photographer": "Megan Watson",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license",
+  "date_checked": "2026-12-04",
+  "edits": "cropped to 1.78 ratio, brightness +8%, green #006C35 multiply 12%, 12% desaturation"
+ },
+ {
+  "name": "cover-general",
+  "files": [
+   "cover-general-800.avif",
+   "cover-general-800.webp",
+   "cover-general-800.jpg",
+   "cover-general-480.avif",
+   "cover-general-480.webp",
+   "cover-general-480.jpg"
+  ],
+  "source_file": "s3d_145.jpg",
+  "source_url": "https://unsplash.com/photos/leafy-shadows-on-stone-wall-HP42wrBzGcg",
+  "photographer": "Pawel Czerwinski",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license",
+  "date_checked": "2026-12-04",
+  "edits": "cropped to 1.78 ratio, brightness +8%, green #006C35 multiply 12%, 12% desaturation"
+ },
+ {
+  "name": "about-desk",
+  "files": [
+   "about-desk-900.avif",
+   "about-desk-900.webp",
+   "about-desk-900.jpg",
+   "about-desk-540.avif",
+   "about-desk-540.webp",
+   "about-desk-540.jpg"
+  ],
+  "source_file": "s4_113.jpg",
+  "source_url": "https://unsplash.com/photos/clear-drinking-glass-on-brown-wooden-table-sTo3IYhYC_c",
+  "photographer": "Dagny Reese",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license",
+  "date_checked": "2026-12-04",
+  "edits": "cropped to 1.50 ratio, left 10% removed, green #006C35 multiply 12%, 12% desaturation"
+ },
+ {
+  "name": "cover-keys",
+  "files": [
+   "cover-keys-800.avif",
+   "cover-keys-800.webp",
+   "cover-keys-800.jpg",
+   "cover-keys-480.avif",
+   "cover-keys-480.webp",
+   "cover-keys-480.jpg"
+  ],
+  "source_file": "pexels-7579209.webp",
+  "source_url": "https://www.pexels.com/photo/7579209/",
+  "photographer": null,
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license",
+  "date_checked": "2026-12-05",
+  "edits": "cropped from 1600x900 to 1.78, resized to 800x450 and 480x270, jpg q80 progressive, webp, avif"
+ },
+ {
+  "name": "cover-books",
+  "files": [
+   "cover-books-800.avif",
+   "cover-books-800.webp",
+   "cover-books-800.jpg",
+   "cover-books-480.avif",
+   "cover-books-480.webp",
+   "cover-books-480.jpg"
+  ],
+  "source_file": "pexels-14351842.webp",
+  "source_url": "https://www.pexels.com/photo/14351842/",
+  "photographer": null,
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license",
+  "date_checked": "2026-12-05",
+  "edits": "cropped from 1600x900 to 1.78, resized to 800x450 and 480x270, jpg q80 progressive, webp, avif"
+ }
+]
