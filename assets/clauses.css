@@ -36,8 +36,10 @@
 .cl-crumbs{font-size:13.5px;color:var(--cl-muted);margin:18px 0 0}
 .cl-crumbs a{color:#826536;text-decoration:none}
 .cl-crumbs a:hover{text-decoration:underline}
-.cl-layout{display:grid;grid-template-columns:minmax(0,1fr) 268px;gap:34px;align-items:start;margin:0 0 50px}
-@media(max-width:980px){.cl-layout{grid-template-columns:minmax(0,1fr)}}
+.cl-layout{display:grid;grid-template-columns:minmax(0,1fr) 200px;gap:34px;align-items:start;margin:0 0 50px}
+@media(max-width:980px){.cl-layout{grid-template-columns:minmax(0,1fr)}
+ /* على الموبايل الفهرس الجانبي يصير بلوك تنقّل بياخد مساحة فوق المحتوى، فيُخفى */
+ .cl-aside{display:none}}
 .cl-body h2{font-family:"Noto Kufi Arabic",system-ui,sans-serif;font-size:clamp(20px,2.6vw,24px);color:var(--cl-navy);margin:38px 0 0;line-height:1.5}
 .cl-body h2::after{content:"";display:block;width:64px;height:3px;background:var(--cl-gold);border-radius:2px;margin:9px 0 0}
 .cl-body h2:first-child{margin-top:0}
@@ -90,7 +92,8 @@
 .cl-box--tip h3{color:var(--cl-navy)}
 
 /* فهرس جانبي */
-.cl-aside{position:sticky;top:18px;background:#fff;border:1px solid var(--cl-line);border-radius:14px;padding:16px 16px 14px;font-size:14px}
+/* top = ارتفاع الهيدر الثابت ٧٣px + ١٦px فراغ، وإلا دخل أول ٥٥px من الفهرس تحت الهيدر */
+.cl-aside{position:sticky;top:89px;background:#fff;border:1px solid var(--cl-line);border-radius:14px;padding:16px 16px 14px;font-size:14px}
 .cl-aside h3{font-family:"Noto Kufi Arabic",sans-serif;font-size:14px;color:var(--cl-navy);margin:0 0 10px}
 .cl-aside ol{list-style:none;padding:0;margin:0;counter-reset:aside}
 .cl-aside li{counter-increment:aside;padding:7px 0;border-top:1px solid #f4f1ea}
