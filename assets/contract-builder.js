@@ -474,8 +474,6 @@
       '<w:p><w:pPr><w:bidi/><w:jc w:val="center"/></w:pPr>' +
       '<w:r>' + rprF + '<w:t xml:space="preserve">صفحة </w:t></w:r>' +
       '<w:fldSimple w:instr=" PAGE "><w:r>' + rprF + '<w:t>1</w:t></w:r></w:fldSimple>' +
-      '<w:r>' + rprF + '<w:t xml:space="preserve"> من </w:t></w:r>' +
-      '<w:fldSimple w:instr=" SECTIONPAGES "><w:r>' + rprF + '<w:t>' + (D.pageCache || 9) + '</w:t></w:r></w:fldSimple>' +
       '</w:p></w:ftr>';
     var footerEmpty = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
       '<w:ftr xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:p><w:pPr><w:bidi/></w:pPr></w:p></w:ftr>';
