@@ -99,6 +99,122 @@
     }
   }
 
+  /* ===== ١.٥) صفحة العقد: زرار تحميل ذهبي في الهيرو + صف أيقونات ===== */
+  var ICO = {
+    copy: { k: 'copy', h: '<svg data-ico="copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>' },
+    wa: { k: 'wa', h: '<svg data-ico="wa" viewBox="0 0 32 32" aria-hidden="true" style="fill:currentColor;stroke:none"><path d="M16 2.7C8.7 2.7 2.8 8.6 2.8 15.9c0 2.6.8 5 2.1 7L3 29.3l6.6-1.9c1.9 1.2 4.1 1.8 6.4 1.8 7.3 0 13.2-5.9 13.2-13.2S23.3 2.7 16 2.7zm6.1 16.1c-.3.7-1.6 1.4-2.3 1.6-.6.1-1.4.2-2.2-.1-.5-.1-1.2-.3-2-.7-3.5-1.5-5.7-5-5.9-5.2-.2-.2-1.4-1.9-1.4-3.6s.9-2.6 1.2-2.9c.3-.4.7-.5 1-.5h.7c.2 0 .5-.1.8.6.3.7 1 2.4 1.1 2.6.1.2.2.4 0 .6-.1.2-.1.3-.3.6l-.5.6c-.1.2-.3.4-.1.7.2.3.9 1.4 1.9 2.3 1.3 1.2 2.4 1.5 2.7 1.7.3.1.5.1.7-.1.2-.2.9-1 1.1-1.3.3-.4.5-.3.8-.2.3.1 2 .9 2.3 1.1.3.2.5.2.6.3.1.1.1.8-.2 1.5z"/></svg>' },
+    print: { k: 'print', h: '<svg data-ico="print" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V4h10v5"/><rect x="4" y="9" width="16" height="7" rx="2"/><path d="M7 14h10v6H7z"/></svg>' },
+    back: { k: 'back', h: '<svg data-ico="back" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/><path d="M4 4v16"/></svg>' },
+    fav: { k: 'fav', h: '<svg data-ico="fav" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-9.3A4 4 0 0 1 12 7a4 4 0 0 1 7 3.7C19 15.6 12 20 12 20z"/></svg>' },
+    check: { k: 'check', h: '<svg data-ico="check" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.6l4.6 4.6L19 7.6"/></svg>' }
+  };
+  function pickIco(t) {
+    t = (t || '').trim();
+    if (/انسخ|نسخ/.test(t)) return ICO.copy;
+    if (/واتساب/.test(t)) return ICO.wa;
+    if (/اطبع|طباعة/.test(t)) return ICO.print;
+    if (/رجوع|القائمة/.test(t)) return ICO.back;
+    if (/المفضلة|مفضل/.test(t)) return ICO.fav;
+    return null;
+  }
+  /* النص بيفضل في الـDOM زي ما هو — الأيقونة بس بتتضاف قبله، والإخفاء بيحصل بـCSS على الموبايل */
+  function wantIco(el) {
+    var lbl = (el.textContent || '').replace(/\u2661/g, '').replace(/\s+/g, ' ').trim();
+    if (/تم النسخ/.test(lbl)) return ICO.check;
+    return pickIco(lbl) || pickIco(el.getAttribute('aria-label') || '');
+  }
+  function syncIcon(el) {
+    var want = wantIco(el);
+    if (!want) return;
+    var cur = el.querySelector('svg[data-ico]');
+    if (!cur) el.insertAdjacentHTML('afterbegin', want.h);
+    else if (cur.getAttribute('data-ico') !== want.k) cur.outerHTML = want.h;
+  }
+  function contractHero() {
+    var actions = document.querySelector('.ac-actions');
+    var links = [].slice.call(document.querySelectorAll('a[href*="/files/"]')).filter(function (a) {
+      return /\.(docx|pdf|zip)(\?|$)/i.test(a.getAttribute('href') || '');
+    });
+    var docx = links.filter(function (a) { return /\.docx/i.test(a.getAttribute('href')); })[0] || links[0];
+    var host = document.querySelector('.hero') || document.querySelector('main');
+    if (!host) return;
+
+    if (docx && !document.getElementById('ac-herocta')) {
+      var cta = document.createElement('a');
+      cta.id = 'ac-herocta';
+      cta.href = docx.getAttribute('href');
+      cta.setAttribute('download', '');
+      cta.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11.2m0 0l-4.2-4.2M12 14.7l4.2-4.2M4.5 19.5h15"/></svg>'
+        + '<span>تحميل Word<small>مجانًا · بدون تسجيل</small></span>';
+      var h1 = host.querySelector('h1');
+      var after = h1 || actions;
+      if (after && after.parentNode) after.parentNode.insertBefore(cta, after.nextSibling);
+      else host.insertBefore(cta, host.firstChild);
+    }
+
+    if (actions && !actions.getAttribute('data-ac-icons')) {
+      actions.setAttribute('data-ac-icons', '1');
+      [].slice.call(actions.children).forEach(function (el) {
+        var lbl = (el.textContent || '').replace(/\u2661/g, '').replace(/\s+/g, ' ').trim();
+        if (lbl && !el.getAttribute('aria-label')) el.setAttribute('aria-label', lbl);
+        if (lbl && !el.getAttribute('title')) el.setAttribute('title', lbl);
+        syncIcon(el);
+      });
+      /* «تم النسخ ✓» بيستبدل نص الزرار — نبدّل الأيقونة لعلامة صح ونرجّعها بعده */
+      /* النص بيفضل في الـDOM — بنخفي الحروف على الموبايل بـfont-size:0 inline لأن style.css
+         فيها قفل تايبوغرافي بـ!important على عناصر الأزرار، وأي قاعدة عادية بتخسر معاه */
+      var mq820 = window.matchMedia('(max-width:820px)');
+      var applyFs = function () {
+        [].slice.call(actions.children).forEach(function (el) {
+          if (mq820.matches) el.style.setProperty('font-size', '0', 'important');
+          else el.style.removeProperty('font-size');
+        });
+      };
+      applyFs();
+      if (mq820.addEventListener) mq820.addEventListener('change', applyFs);
+      else if (mq820.addListener) mq820.addListener(applyFs);
+      if ('MutationObserver' in window) {
+        var pend = null;
+        new MutationObserver(function () {
+          if (pend) return;
+          pend = setTimeout(function () {
+            pend = null;
+            [].slice.call(actions.children).forEach(syncIcon);
+          }, 0);
+        }).observe(actions, { childList: true, subtree: true, characterData: true });
+      }
+    }
+
+    if (!document.getElementById('ac-herocta-css')) {
+      var st = document.createElement('style');
+      st.id = 'ac-herocta-css';
+      st.textContent = [
+        '#ac-herocta{display:flex;align-items:center;justify-content:center;gap:9px;min-height:52px;margin:14px 0 0;padding:10px 18px;',
+        'border-radius:12px;background:linear-gradient(135deg,#D8B95C,#C9A94E);color:#12263A;text-decoration:none;',
+        'font:800 16px/1.15 "IBM Plex Sans Arabic",system-ui,sans-serif;box-shadow:0 10px 26px -16px rgba(0,0,0,.55)}',
+        '#ac-herocta svg{width:21px;height:21px;fill:none;stroke:#12263A;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex:none}',
+        '#ac-herocta span{display:flex;flex-direction:column;align-items:center;line-height:1.15}',
+        '#ac-herocta small{font-weight:600;font-size:11.5px;opacity:.75;margin-top:2px}',
+        '@media (min-width:821px){#ac-herocta{display:inline-flex;min-height:50px;padding:0 26px;margin:16px 0 0}}',
+        '.ac-actions .ac-btn svg{flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}',
+        '.ac-actions .fav-ic{display:none!important}',
+        '.ac-actions+.kind{margin-inline-start:10px!important;vertical-align:middle!important}',
+        '@media (max-width:820px){',
+        '.ac-actions{display:inline-flex!important;flex-wrap:nowrap!important;gap:8px!important;margin-top:14px!important;vertical-align:middle!important}',
+        '.ac-actions .ac-btn{flex:0 0 36px!important;width:36px!important;min-width:36px!important;max-width:36px!important;height:36px!important;min-height:36px!important;max-height:36px!important;padding:0!important;line-height:0!important;gap:0!important;border-radius:9px!important;justify-content:center!important;overflow:hidden!important}',
+        '.ac-actions .ac-btn svg{width:18px!important;height:18px!important}',
+        '.ac-actions .ac-btn--ghost{background:#fff!important;border:1px solid #d8dee8!important;color:#12263A!important;text-decoration:none!important}',
+        '.ac-actions .fav-txt{display:none!important}',
+        '}',
+        '@media (min-width:821px){',
+        '.ac-actions .ac-btn svg{width:17px!important;height:17px!important}',
+        '.ac-actions .ac-btn{padding-left:12px!important;padding-right:12px!important;gap:6px!important}',
+        '}'
+      ].join('\n');
+      document.head.appendChild(st);
+    }
+  }
+
   /* ===== ٢) الكتالوج: «شوف المزيد» بيتحمّل لوحده عند التمرير ===== */
   function catalog() {
     var more = document.getElementById('more');
@@ -116,6 +232,6 @@
     io.observe(more);
   }
 
-  function boot() { try { bar(); } catch (e) {} try { catalog(); } catch (e) {} }
+  function boot() { try { contractHero(); } catch (e) {} try { bar(); } catch (e) {} try { catalog(); } catch (e) {} }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
 })();
