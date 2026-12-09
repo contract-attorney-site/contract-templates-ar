@@ -82,3 +82,86 @@ document.querySelectorAll('main table').forEach(function(tb){
   }
 });
 })();
+/* ============================================================================
+   حزمة المكتبة القانونية — تُلصق في نهاية assets/mobile-menu.js
+   (١) لينك /legal/ في الفوتر على كل الصفحات
+   (٢) إصلاح فواصل الفوتر على الموبايل: كانت النقطة (·) بتقع في سطر لوحدها
+   لا تلمس أي markup ثابت · idempotent · آمنة لو مفيش <footer>
+   ============================================================================ */
+(function () {
+  var MOBILE_MAX = 640;
+
+  function addLegalLink(f) {
+    if (f.querySelector('[data-lh-legal]')) return;
+    var p = document.createElement('p');
+    p.setAttribute('data-lh-legal', '');
+    p.style.cssText = 'margin:10px 0 0;font-size:14px;font-weight:600';
+    var a = document.createElement('a');
+    a.href = '/legal/';
+    a.textContent = 'المكتبة القانونية: أحكام ودفوع ومرافعات وصيغ دعاوى';
+    p.appendChild(a);
+    (f.querySelector('.wrap') || f).appendChild(p);
+  }
+
+  /* يفك باراجراف اللينكات: يحوّل كل text node لـspan (أو يشيله لو مجرد فاصل)
+     ويحوّل الباراجراف لـflex-wrap عشان مفيش فاصل يقع لوحده */
+  function normalizeLinkRow(f) {
+    var ps = f.querySelectorAll('p');
+    for (var i = 0; i < ps.length; i++) {
+      var p = ps[i];
+      if (p.classList.contains('lh-links')) continue;
+      if (p.querySelector('a[data-lh-legal]')) continue;
+      var links = p.querySelectorAll('a');
+      if (links.length < 5) continue;
+      var nodes = Array.prototype.slice.call(p.childNodes);
+      var seenSep = false;
+      for (var j = 0; j < nodes.length; j++) {
+        var n = nodes[j];
+        if (n.nodeType === 3) {
+          if (n.nodeValue.indexOf('\u00b7') > -1) seenSep = true;
+          var t = n.nodeValue.replace(/\u00b7/g, '').replace(/\s+/g, ' ').trim();
+          if (!t) {
+            p.removeChild(n);
+          } else {
+            var s = document.createElement('span');
+            s.textContent = t;
+            p.replaceChild(s, n);
+          }
+        }
+      }
+      if (!seenSep) continue;
+      p.classList.add('lh-links');
+    }
+  }
+
+  function injectCss() {
+    if (document.getElementById('lh-footer-css')) return;
+    var st = document.createElement('style');
+    st.id = 'lh-footer-css';
+    st.textContent =
+      'footer p.lh-links{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 4px}' +
+      'footer p.lh-links>*{flex:0 0 auto!important;width:auto!important;display:inline-block!important}' +
+      'footer p.lh-links>*+*::before{content:"\u00b7";margin:0 7px;opacity:.55}' +
+      '@media (max-width:640px){' +
+        'footer p.lh-links{gap:0 2px;line-height:1.95}' +
+        'footer p.lh-links>*+*::before{content:none!important;margin:0}' +
+      '}';
+    (document.head || document.documentElement).appendChild(st);
+  }
+
+  function run() {
+    try {
+      var f = document.querySelector('footer');
+      if (!f) return;
+      normalizeLinkRow(f);
+      injectCss();
+      addLegalLink(f);
+    } catch (e) {}
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', run);
+  } else {
+    run();
+  }
+})();
