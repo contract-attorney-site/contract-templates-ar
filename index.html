@@ -492,6 +492,29 @@ ul{margin:0;padding:0;list-style:none}
 </script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7169278292124775" crossorigin="anonymous"></script>
 <script data-goatcounter="https://mashroo1.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<style id="home-funnel">
+/* زرار الكتالوج الأساسي في الهيرو */
+.hero-cta{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:52px;margin:12px 0 0;padding:10px 16px;border-radius:12px;background:linear-gradient(135deg,#D8B95C,#C9A94E);color:#12263A;font-weight:800;font-size:16px;line-height:1.2;text-decoration:none;box-shadow:0 10px 26px -14px rgba(0,0,0,.6)}
+.hero-cta:hover{filter:brightness(1.04)}
+.hero-cta small{font-weight:600;font-size:12px;opacity:.78}
+/* الشيبس لـ٤٤ بكسل */
+.chips a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid rgba(212,180,131,.35);border-radius:10px;text-decoration:none}
+/* كروت العقود */
+#featured .fgrid{display:grid;gap:10px;margin-top:18px}
+@media(min-width:821px){#featured .fgrid{grid-template-columns:repeat(3,1fr);gap:16px}}
+#featured .fcard{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;text-decoration:none;box-shadow:0 1px 2px rgba(0,0,0,.04);transition:box-shadow .16s ease,transform .16s ease}
+#featured .fcard:hover{box-shadow:0 10px 26px -18px rgba(0,0,0,.45);transform:translateY(-1px)}
+#featured .fk{display:inline-block;font-size:11.5px;font-weight:700;color:var(--gold-t);margin-bottom:7px}
+#featured .fb{display:block;font-size:17px;font-weight:700;color:var(--navy);line-height:1.5}
+#featured .fd{display:block;margin-top:5px;font-size:13px;color:var(--mut);line-height:1.75}
+#featured .fm{display:inline-block;margin-top:12px;font-size:13.5px;font-weight:700;color:var(--gold-t)}
+/* نتيجة البحث بتدفّ اللي تحتها لتحت، مش بتغطيه */
+.search .results{position:static;top:auto;margin-top:8px;max-height:min(60vh,360px);box-shadow:0 10px 26px -18px rgba(0,0,0,.5)}
+/* نتيجة البحث: عنوان ووصف على سطرين منفصلين */
+.results .rt{display:block}
+.results .rn{display:block}
+.results .rd{display:block;margin-top:3px}
+</style>
 </head>
 
 <body>
@@ -562,7 +585,7 @@ ul{margin:0;padding:0;list-style:none}
       <p class="lead"><span class="l-full">مواد القوانين بنصّها، والمصطلح بمعناه، والعقد ببنوده، وكل مدخل بمصدره وتاريخ نسخته.</span><span class="l-mob">مواد ومصطلحات وعقود، كل مدخل بمصدره وتاريخ نسخته.</span></p>
 
       <div class="search">
-        <form role="search" onsubmit="return false">
+        <form role="search" id="hsearch">
           <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4.3-4.3"/></svg></span>
           <label class="sr" for="q">ابحث في الموسوعة</label>
           <input id="q" type="search" autocomplete="off" placeholder="ابحث عن مادة، مصطلح، عقد، أو جهة…">
@@ -571,13 +594,15 @@ ul{margin:0;padding:0;list-style:none}
         <div class="results" id="results" role="region" aria-live="polite" aria-label="نتائج البحث"></div>
       </div>
 
+      <a class="hero-cta" href="/catalog.html">تصفّح النماذج<small>مجانًا · Word و PDF</small></a>
+
       <div class="chips"><b>الأكثر بحثًا:</b>
         <a href="/egyptian-laws.html">القوانين</a>
         <a href="/catalog.html">النماذج</a>
         <a href="/all-templates.html">الفهرس الأبجدي</a>
       </div>
 
-      <p class="rel"><span><b>الموسوعة</b> مرجع مجاني.</span><span class="sep"></span><span>و<a href="/catalog.html"><b>المتجر</b></a> ملفات Word وPDF جاهزة للتعديل.</span></p>
+      <p class="rel"><span><b>الموسوعة</b> مرجع مجاني.</span><span class="sep"></span><span>و<b>المتجر</b> ملفات Word وPDF جاهزة للتعديل.</span></p>
     </div>
 
     <aside class="ecard" aria-label="مثال على مدخل">
@@ -590,6 +615,39 @@ ul{margin:0;padding:0;list-style:none}
         <span>مصطلحات في المادة</span>
       </div>
     </aside>
+  </div>
+</section>
+
+<section class="sec" id="featured">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="tt">
+        <div>
+          <h2>عقود جاهزة للتحميل</h2>
+          <p>ملفات Word و PDF جاهزة للتعديل، تُعدَّل بحسب حالتك قبل الاستخدام. مجانًا، بدون حساب ولا بريد.</p>
+        </div>
+      </div>
+    </div>
+    <div class="fgrid">
+      <a class="fcard" href="/office-lease.html">
+        <span class="fk">عقد · إيجارات</span>
+        <span class="fb">عقد إيجار مكتب</span>
+        <span class="fd">العين والمدة والأجرة والالتزامات.</span>
+        <span class="fm">افتح النموذج ←</span>
+      </a>
+      <a class="fcard" href="/fixed-term-employment.html">
+        <span class="fk">عقد · عمل</span>
+        <span class="fb">عقد عمل محدد المدة</span>
+        <span class="fd">المدة والأجر والإنهاء.</span>
+        <span class="fm">افتح النموذج ←</span>
+      </a>
+      <a class="fcard" href="/construction-works.html">
+        <span class="fk">عقد · مقاولات</span>
+        <span class="fb">عقد أعمال إنشاءات</span>
+        <span class="fd">نطاق الأعمال والمدة والدفعات والتسليم.</span>
+        <span class="fm">افتح النموذج ←</span>
+      </a>
+    </div>
   </div>
 </section>
 
@@ -1030,5 +1088,20 @@ ul{margin:0;padding:0;list-style:none}
 <script src="/assets/ac-ui.js?v=130ecc95" defer></script>
 <script src="/assets/wa-float.js?v=cb581848" defer></script>
 <script src="/extras.js?v=11d1bdef" defer></script>
+<script>
+/* Enter و«ابحث» يودّوا لنتيجة: أول اقتراح ظاهر، وإلا نتيجة البحث في الكتالوج */
+(function(){
+  var f=document.getElementById('hsearch'); if(!f) return;
+  var q=document.getElementById('q'), box=document.getElementById('results');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=(q&&q.value||'').trim();
+    if(!v){ if(q) q.focus(); return; }
+    var first=box?box.querySelector('a[href]'):null;
+    if(first){ location.href=first.getAttribute('href'); }
+    else { location.href='/catalog.html?q='+encodeURIComponent(v); }
+  });
+})();
+</script>
 </body>
 </html>
