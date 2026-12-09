@@ -148,3 +148,7 @@ html body:has(.ccbar) .wafloat.wafloat{--wab:66px}
   html body .wafloat.wafloat{width:64px!important;height:64px!important;min-width:64px!important;min-height:64px!important}
   html body .wafloat.wafloat svg{width:34px!important;height:34px!important}
 }
+
+/* F7 — نفس قواعد الكتالوج على بقية الصفحات (سلوت إعلان فاضي مياخدش مساحة) */
+body:not([data-catalog-page]) .ad-slot:has(ins[data-ad-status="unfilled"]){display:none!important}
+body:not([data-catalog-page]) .ad-slot:not(:has(ins[data-ad-status])){min-height:0!important;height:0!important;overflow:hidden!important}
