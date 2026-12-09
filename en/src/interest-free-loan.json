@@ -1,0 +1,451 @@
+{
+ "title": "Interest-Free Loan Contract",
+ "slug": "interest-free-loan",
+ "lang": "en",
+ "meta_description": "Interest-free loan contract between a lender and a borrower: the loan amount and its disbursement, repayment and its schedule, the obligations of the borrower and of the lender, acceleration of the term, confidentiality and data protection, liability, term and termination, early repayment, security for repayment, release and proof of payment, force majeure, notices and general provisions. Full text, ready to copy and edit, not legal advice.",
+ "note_line": "This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.",
+ "cat": "companies",
+ "kind": "contract",
+ "when": "An interest-free loan contract is used where money is lent between individuals or establishments with no increase or return: a loan to a relative or a colleague, or a bridging amount between two establishments. The parts that prevent most disputes are the receipt of the amount actually paid out, the repayment schedule, and the statement that nothing is due on top of the principal.",
+ "mistakes": "The first mistake is paying the amount with no signed receipt, so the loan is denied afterwards. The second is leaving the effect of delay vague and adding a penalty or an increase, which turns the loan away from its interest-free nature and voids the condition.",
+ "blocks": [
+  {
+   "h": "Contract particulars"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Contract No.",
+     "............."
+    ],
+    [
+     "Date of execution",
+     "............./............./............. "
+    ],
+    [
+     "Loan amount",
+     "............."
+    ],
+    [
+     "Date of disbursement",
+     "............./............./............. "
+    ],
+    [
+     "Date of final repayment",
+     "............./............./............. "
+    ]
+   ]
+  },
+  {
+   "h": "First Party (Creditor)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Name",
+     "............."
+    ],
+    [
+     "ID / residence No.",
+     "............."
+    ],
+    [
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Second Party (Debtor)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Name",
+     "............."
+    ],
+    [
+     "ID / residence No.",
+     "............."
+    ],
+    [
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Clause 1: Preamble and Definitions"
+  },
+  {
+   "p": "1.1 This Contract is concluded between the two parties named in the particulars above, who have agreed that the First Party shall lend the Second Party a sum of money as an interest-free loan, in accordance with the following clauses and conditions."
+  },
+  {
+   "p": "1.2 The following words bear the meanings shown against them, unless the context of the text requires otherwise: \"Contract\": this Contract and its annexes. \"Creditor\": the First Party. \"Debtor\": the Second Party. \"Loan Amount\": the amount stated in the Contract particulars. \"Repayment\": the return of the Loan Amount in accordance with the agreed schedule. \"Confidential Information\": everything defined in Clause 9."
+  },
+  {
+   "p": "1.3 The words in this Contract are construed according to their known sense, and the clauses are read together so as to preserve the purpose of the Contract. Each term is read with its sense known in this activity, not with its general sense outside the context of the Contract."
+  },
+  {
+   "p": "1.4 Terms in this Contract are read in the singular and the plural, the masculine includes the feminine where the context so requires, and no term is understood in a sense that conflicts with the definition in this Clause."
+  },
+  {
+   "p": "1.5 Each term not defined in this Clause is construed according to its sense known in the activity of ........ (........), and in a way that does not conflict with the nature and purpose of the Contract."
+  },
+  {
+   "p": "1.6 Where a term appears in two languages, the Arabic wording is adopted, and the translation is relied on only to show the meaning where it is ambiguous."
+  },
+  {
+   "h": "Clause 2: Binding Effect of the Preamble and the Contract Documents"
+  },
+  {
+   "p": "2.1 The preamble in Clause 1 forms an integral part of this Contract and has full binding force in construing the clauses and determining the scope of the obligations."
+  },
+  {
+   "p": "2.2 The Contract documents consist of: this Contract, the receipt of the Loan Amount, and any annex signed by the two parties."
+  },
+  {
+   "p": "2.3 Where an annex conflicts with the text of this Contract, the provisions of this Contract prevail, unless the annex expressly states that it amends a particular clause."
+  },
+  {
+   "p": "2.4 No oral understanding or promise made before or after signature of the Contract is relied on, and this Contract together with all its annexes is the final expression of the will of the two parties."
+  },
+  {
+   "p": "2.5 The assignment of any title to a clause of the Contract does not change its scope or its effect, and the text, not the title, is relied on in construction."
+  },
+  {
+   "h": "Clause 3: Subject of the Contract and Loan Amount"
+  },
+  {
+   "p": "3.1 The Creditor undertakes to make available to the Debtor a loan amount of ........ (........), as an interest-free loan. Everything stated in the annex is part of the scope, and no work outside it is carried out before it is approved in writing."
+  },
+  {
+   "p": "3.2 This loan carries no increase, interest or consideration, and the Debtor undertakes to return the stated amount alone with nothing added."
+  },
+  {
+   "p": "3.3 The Loan Amount is repaid in the same currency in which it was paid out, unless the two parties agree otherwise in writing."
+  },
+  {
+   "p": "3.4 The Creditor may not stipulate any benefit, gift or service in return for the loan, and any such condition produces no effect."
+  },
+  {
+   "p": "3.5 No increase on the Loan Amount and no consideration for it may be stipulated, and every condition that adds to the principal of the debt is void and is not counted, and does not change the nature of the Contract as an interest-free loan."
+  },
+  {
+   "p": "3.6 If the First Party requests work outside the agreed scope, a written request and an estimate of its effect on the consideration and the period shall be submitted, and it is not carried out before it is approved in writing by the two parties."
+  },
+  {
+   "p": "3.7 The Second Party shall deliver a written statement of what it will perform and the order of its stages before performance begins, and the approval of the First Party of it is a condition for counting the periods."
+  },
+  {
+   "p": "3.8 Any additional work is agreed in writing with a separate value and period, and is not counted within the agreed consideration except by express provision."
+  },
+  {
+   "h": "Clause 4: Disbursement of the Loan Amount"
+  },
+  {
+   "p": "4.1 The Loan Amount is paid to the Debtor on the disbursement date stated in the Contract particulars, by the agreed method: bank transfer to account No. ........ (........) or in cash against a signed receipt."
+  },
+  {
+   "p": "4.2 The Debtor undertakes to sign a receipt for the Loan Amount, and the receipt is a document completing this Contract. Leniency in applying any provision is not a waiver of it, and it remains effective for every later breach."
+  },
+  {
+   "p": "4.3 The Contract is not effective against the Debtor before it has actually received the Loan Amount."
+  },
+  {
+   "p": "4.4 If the amount is not paid out on the agreed date, the Debtor may notify the Creditor in writing, and if the disbursement is delayed for a period exceeding ........ (........) days it may withdraw from the Contract."
+  },
+  {
+   "p": "4.5 The Contract may not be assigned, and no part of it may be subcontracted, without prior written consent, and the party remains liable for the acts of the party it contracts with as if it had performed them itself."
+  },
+  {
+   "h": "Clause 5: Repayment and the Annex"
+  },
+  {
+   "p": "5.1 The Debtor undertakes to repay the Loan Amount as follows: first instalment: ........ (........) to be paid on ........ (........). Second instalment: ........ (........) to be paid on ........ (........). Final instalment: ........ (........) to be paid on ........ (........)."
+  },
+  {
+   "p": "5.2 The instalments are paid by the agreed method: bank transfer to account No. ........ (........) or any other means agreed in writing by the two parties. It falls due on the completion of what corresponds to it, not on signature, and there is deducted from it what corresponds to a breach that has not been remedied."
+  },
+  {
+   "p": "5.3 The Debtor may repay all or part of the amount at any time without any consideration or penalty."
+  },
+  {
+   "p": "5.4 The Creditor undertakes to issue a receipt or instrument proving the receipt of each instalment, and the agreed statement of account is the basis for determining what remains."
+  },
+  {
+   "p": "5.5 Repayment may not be deferred and the schedule may not be amended except by a written annex signed by the two parties."
+  },
+  {
+   "p": "5.6 If the Debtor is unable to repay within the agreed term, it is granted a period of ........ (........) days without consideration, and if its insolvency is established repayment may be deferred to a time of ease, and the inability is proved by the documents it provides."
+  },
+  {
+   "h": "Clause 6: Obligations of the Debtor"
+  },
+  {
+   "p": "6.1 To repay the Loan Amount on the agreed dates. Breach of this is a material breach permitting rescission after written notice of ........ (........) days."
+  },
+  {
+   "p": "6.2 To notify the Creditor in writing of any circumstance preventing it from repaying on time, not less than ........ (........) days before the due date."
+  },
+  {
+   "p": "6.3 To refrain from using the Loan Amount for any purpose contrary to the regulations. (........) day(s)."
+  },
+  {
+   "p": "6.4 To notify the Creditor in writing of any change in its address or its contact particulars within ........ (........) days of the change. (........) day(s)."
+  },
+  {
+   "p": "6.5 To preserve the confidentiality of the data of the Creditor in accordance with Clause 9. (........) day(s)."
+  },
+  {
+   "p": "6.6 The Second Party submits a periodic report every ........ (........) on the progress of performance and on what it encounters, and failure to provide it is a breach capable of being remedied after written notice."
+  },
+  {
+   "p": "6.7 The First Party shall be notified of any matter it discovers that would disrupt performance or increase its cost before it is begun, and its written instructions shall be awaited. (........) day(s)."
+  },
+  {
+   "h": "Clause 7: Obligations of the Creditor"
+  },
+  {
+   "p": "7.1 To pay out the Loan Amount in full on the agreed date. (........) day(s)."
+  },
+  {
+   "p": "7.2 To refrain from claiming from the Debtor any increase or consideration on the Loan Amount. (........) day(s)."
+  },
+  {
+   "p": "7.3 To issue an instrument proving the receipt of each instalment on repayment. (........) day(s)."
+  },
+  {
+   "p": "7.4 To release the Debtor in writing on repayment of the amount in full. (........) day(s)."
+  },
+  {
+   "p": "7.5 To preserve the confidentiality of the data of the Debtor and not to disclose it to others. (........) day(s)."
+  },
+  {
+   "p": "7.6 The Second Party undertakes to work according to the specifications the First Party requests that do not conflict with the Contract, and to re-perform what conflicts with the specifications at its own expense."
+  },
+  {
+   "h": "Clause 8: Acceleration of the Term"
+  },
+  {
+   "p": "8.1 All instalments become due immediately if the Debtor fails to pay two consecutive instalments or three separate instalments, after being notified in writing of ........ (........) days."
+  },
+  {
+   "p": "8.2 The Creditor may claim the whole of the remainder if the Debtor becomes bankrupt or disposes of its property in a way that harms the rights of the Creditor."
+  },
+  {
+   "p": "8.3 A slight delay in repayment does not accelerate the term, unless it exceeds ........ (........) days after the written notice."
+  },
+  {
+   "p": "8.4 Acceleration of the term entails no increase on the Loan Amount, and the obligation remains limited to the remaining amount."
+  },
+  {
+   "p": "8.5 Acceptance by either party of the other's delay in claiming a right is not a waiver of it, and the right remains until it is satisfied or lapses under the law."
+  },
+  {
+   "h": "Clause 9: Confidentiality and Data Protection"
+  },
+  {
+   "p": "9.1 Confidential Information is every piece of information that either party comes to know by virtue of this Contract and that relates to the amount, the financial position of the other party or its data, whether written, oral or electronic."
+  },
+  {
+   "p": "9.2 Each party undertakes to preserve the confidentiality of this information, not to disclose it and not to use it for purposes other than the performance of the Contract, during the term of the Contract and for five years following its end whatever the cause of the end."
+  },
+  {
+   "p": "9.3 Each party undertakes to report immediately any incident of leakage or unauthorised access to the data. This obligation remains in force after the end of the Contract for ........ (........) years, and covers the data of the personnel."
+  },
+  {
+   "p": "9.4 The provisions of this Clause remain in force after the end of the Contract or its cancellation, and are an obligation independent of the other obligations of the Contract."
+  },
+  {
+   "p": "9.5 The Second Party undertakes to restrict access to Confidential Information to those whose duties require it, to bind them in writing to preserve it, and to return or destroy it with written confirmation on the end of the Contract."
+  },
+  {
+   "p": "9.6 Information is not treated as confidential where it was known to the Second Party before contracting, or became known from a source unconnected with the Contract, or a competent authority ordered its disclosure."
+  },
+  {
+   "p": "9.7 The Second Party undertakes to limit access to the systems of the First Party to the permissions needed to perform the work alone, and to cancel them on its completion."
+  },
+  {
+   "h": "Clause 10: Liability and Indemnity"
+  },
+  {
+   "p": "10.1 Each party bears liability for the direct damage suffered by the other party as a result of its breach of its obligations under this Contract."
+  },
+  {
+   "p": "10.2 The Debtor undertakes to indemnify the Creditor for the direct damage resulting from its procrastination in repayment after the term falls due and after it is notified in writing."
+  },
+  {
+   "p": "10.3 Delay in repayment entails no agreed compensation and no increase on the amount, and the right of the Creditor is limited to claiming the remaining amount and such direct damage as is proved."
+  },
+  {
+   "p": "10.4 Neither party is charged with liability for indirect or consequential damage, except in cases of wilful breach."
+  },
+  {
+   "p": "10.5 The clauses of the Contract are read and construed so as to achieve its lawful purpose, and no text is given a meaning that voids it where it has a valid meaning."
+  },
+  {
+   "h": "Clause 11: Term of the Contract and its End"
+  },
+  {
+   "p": "11.1 The Contract begins on the date of its signature and ends on repayment of the Loan Amount in full and the written release of the Debtor. This period is calculated in calendar days from the date of written notice, not from the date of knowledge."
+  },
+  {
+   "p": "11.2 The Contract ends before that by written agreement of the two parties or by the acceleration of the term in accordance with Clause 8."
+  },
+  {
+   "p": "11.3 Either party may terminate the Contract where the other breaches a material obligation, after giving it written notice to correct the breach within ........ (........) days, with the outstanding repayment obligations remaining."
+  },
+  {
+   "p": "11.4 The termination of the Contract does not prejudice the clauses that by their nature shall remain after the end, in particular confidentiality and the settlement of accounts."
+  },
+  {
+   "p": "11.5 If performance of the Contract continues after the end of its term by written agreement, the new period is calculated from the date of the previous expiry, and the same terms apply to the later work without the need for a new contract."
+  },
+  {
+   "p": "11.6 Periods are calculated in calendar days, and if the last day falls on an official holiday it extends to the next working day."
+  },
+  {
+   "p": "11.7 Continuation of dealing after the end of the term does not create an implied renewal, and a signed written instrument is required for that."
+  },
+  {
+   "h": "Clause 12: Early Repayment"
+  },
+  {
+   "p": "12.1 The Debtor may repay the amount in full or in part before the agreed term, without any consideration or additional penalty."
+  },
+  {
+   "p": "12.2 What is paid is counted first against the principal of the amount, and a written acknowledgement of the remainder is drawn up after each partial repayment."
+  },
+  {
+   "p": "12.3 The Creditor may not refuse early repayment or defer it, and undertakes to issue proof of the receipt of the amount on its date."
+  },
+  {
+   "p": "12.4 Invoices are paid within ........ (........) days of receiving them and their attachments, and delay in payment is a breach permitting suspension of performance after notice, without prejudice to the right to compensation."
+  },
+  {
+   "p": "12.5 Invoices are issued showing the work they correspond to, and no amount is due for which no corresponding work is shown."
+  },
+  {
+   "h": "Clause 13: Security for Repayment"
+  },
+  {
+   "p": "13.1 The Creditor may request before disbursement a guarantor or appropriate security, and this is stated in an annex signed by the two parties."
+  },
+  {
+   "p": "13.2 The Creditor may not retain original documents of the Debtor after repayment is complete, and undertakes to return them within ........ (........) days."
+  },
+  {
+   "p": "13.3 If repayment at its term becomes impossible and there is security, recourse may be had to the guarantor within the limits of what it guaranteed only, and the Debtor retains the right to prove repayment or release."
+  },
+  {
+   "p": "13.4 No increase on the original amount may be stipulated in return for delay or for security, and any such condition is void."
+  },
+  {
+   "p": "13.5 If the invoice is not paid on its date, the entitlements may be reconciled and non-urgent work stopped after written notice."
+  },
+  {
+   "h": "Clause 14: Release and Proof of Payment"
+  },
+  {
+   "p": "14.1 The Creditor undertakes to release the Debtor and to issue a written discharge within ........ (........) days of the completion of repayment."
+  },
+  {
+   "p": "14.2 The release operates only to the extent of what has been paid, and the remainder remains due until it is paid."
+  },
+  {
+   "p": "14.3 The receipt signed by the Creditor or the attested transfer is evidence of payment, and what it establishes may not be denied."
+  },
+  {
+   "p": "14.4 If the Creditor refuses to issue the discharge after repayment, the Debtor may prove payment by any written instrument and the release is treated as having taken place."
+  },
+  {
+   "h": "Clause 15: Force Majeure, Correspondence and General Provisions"
+  },
+  {
+   "p": "15.1 Neither party is liable for delay in or breach of performance arising from force majeure beyond its control, provided it proves that the event prevented performance, and the affected party undertakes to notify the other party in writing within ........ (........) days of the occurrence of the event."
+  },
+  {
+   "p": "15.2 Correspondence and notices under this Contract shall be in writing and sent to the addresses stated in the Contract particulars, and correspondence issued from the registered email or WhatsApp number is a valid notice producing its effects."
+  },
+  {
+   "p": "15.3 Each party undertakes to notify the other in writing of any change in its address, its email or its WhatsApp number within ........ (........) days of the change, failing which correspondence to the previous address remains valid."
+  },
+  {
+   "p": "15.4 Partial invalidity: if any clause of this Contract is void or its performance is impossible, the rest of the Contract is not void, and the void clause is replaced by another clause that achieves its intended purpose as nearly as possible."
+  },
+  {
+   "p": "15.5 Amendment: this Contract may not be amended except by a written annex signed by the two parties, and an oral amendment produces no effect."
+  },
+  {
+   "p": "15.6 Courts: this Contract and its construction are governed by the provisions of Egyptian law, and the courts of the Arab Republic of Egypt have jurisdiction over any dispute arising from its performance or construction, unless the two parties agree in writing to arbitration."
+  },
+  {
+   "p": "15.7 Acknowledgement and copies: the two parties acknowledge that they have read all the clauses of this Contract and understood their content, that signature came after negotiation and consent, and that the Contract was drawn up in two originals, each party holding one to work by."
+  }
+ ],
+ "faq": [
+  [
+   "What does the template cover?",
+   "The template contains fifteen clauses: the preamble and definitions, the binding effect of the preamble and the contract documents, the subject and the loan amount, the disbursement of the amount, repayment and its schedule, the obligations of the borrower, the obligations of the lender, the acceleration of the term, confidentiality and data protection, liability and indemnity, the term and its end, early repayment, security for repayment, release and proof of payment, and force majeure, correspondence and general provisions."
+  ],
+  [
+   "Is the template ready to use?",
+   "The template is made to be a clear starting point: you fill in the amount and the schedule, and edit what concerns your case, and it may need adjustment according to the facts of the loan."
+  ],
+  [
+   "Can I edit the clauses?",
+   "The full text is on the page, ready to copy and edit."
+  ],
+  [
+   "Is this legal advice?",
+   "No. The templates are for guidance and are not legal advice, and they do not replace reviewing a qualified lawyer where needed."
+  ],
+  [
+   "Which contract do I need?",
+   "Try the selection guide: the templates are for guidance and are not legal advice."
+  ]
+ ],
+ "related": [
+  {
+   "slug": "personal-guarantee",
+   "title": "Personal Guarantee (Suretyship) Contract"
+  },
+  {
+   "slug": "investment-contract",
+   "title": "Investment Contract"
+  },
+  {
+   "slug": "services-agreement",
+   "title": "Services Agreement"
+  }
+ ]
+}

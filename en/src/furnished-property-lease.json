@@ -1,0 +1,532 @@
+{
+ "title": "Furnished Property Lease",
+ "slug": "furnished-property-lease",
+ "lang": "en",
+ "meta_description": "Furnished property lease: the unit, the furniture, the rent, the deposit, the term and the governing law, in full text you can edit, print and sign. Editable.",
+ "note_line": "This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.",
+ "cat": "real-estate-leases",
+ "kind": "contract",
+ "when": "Use it when a furnished flat or house is let with an inventory, a deposit and a fixed rent, and both sides want the condition of the furniture, the return of the deposit and the inspection dates recorded in writing.",
+ "mistakes": "The commonest mistake is signing without an inventory signed by both sides, then arguing at the end of the lease over what was in the flat and in what condition.",
+ "blocks": [
+  {
+   "h": "Contract particulars"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Contract No.",
+     "............."
+    ],
+    [
+     "Date of execution",
+     "............./............./............. "
+    ],
+    [
+     "Place of execution",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "First Party (Landlord)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Party name / full name or company",
+     "............."
+    ],
+    [
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity / legal representative",
+     "............."
+    ],
+    [
+     "National address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Second Party (Tenant)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Party name / full name or company",
+     "............."
+    ],
+    [
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity / legal representative",
+     "............."
+    ],
+    [
+     "National address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Property and terms"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Description of the furnished property, its location, area and number of rooms",
+     "............."
+    ],
+    [
+     "Inventory of furnishing, furniture, appliances and supplies and the number of each item",
+     "............."
+    ],
+    [
+     "Agreed purpose of use and number of users",
+     "............."
+    ],
+    [
+     "Rent and its payment dates and method",
+     "............."
+    ],
+    [
+     "Security deposit and the conditions of its return",
+     "............."
+    ],
+    [
+     "Utilities and services included in the rent and those charged to the tenant",
+     "............."
+    ],
+    [
+     "Date of delivery and date of vacation",
+     "............."
+    ],
+    [
+     "Dates of periodic inspection and delivery notes",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Signatures"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "First Party (Landlord)",
+     "Name: ............. Signature and date: ............."
+    ],
+    [
+     "Second Party (Tenant)",
+     "Name: ............. Signature and date: ............."
+    ]
+   ]
+  },
+  {
+   "h": "Clause 1: Preamble and Its Binding Effect"
+  },
+  {
+   "p": "1.1 The preamble at the head of this Contract is an integral part of it and completes its provisions, and no clause of it may be interpreted in a manner contrary to what is stated in the preamble."
+  },
+  {
+   "p": "1.2 The clauses of this Contract are read together as one unit, and each clause is interpreted in the light of the subject of the Contract and the common intention of the parties as it appears from the whole of its texts."
+  },
+  {
+   "p": "1.3 The headings in this Contract are for indication and guidance only, and do not restrict the content of the clauses or widen their scope."
+  },
+  {
+   "p": "1.4 Any particulars, descriptions, amounts or periods stated in this Contract without specification are completed in writing at signature or in Annex No. (1), and what is written in the blank is read as part of the Contract."
+  },
+  {
+   "h": "Clause 2: Contract Documents and the Supremacy of Their Texts"
+  },
+  {
+   "p": "2.1 This Contract consists of: (a) the body of this Contract; (b) Annex No. (1) signed by the parties; (c) the change orders and additional annexes signed by the parties; (d) the documents agreed in writing to be considered part of the Contract."
+  },
+  {
+   "p": "2.2 The Contract documents are one unit, each is read in the light of the others, and no clause of them is interpreted in isolation from the rest of the documents."
+  },
+  {
+   "p": "2.3 Where the texts of this body and the annexes conflict in determining the scope of use, the description of the leased property or the dates, the texts of this body prevail unless the parties agree otherwise in writing."
+  },
+  {
+   "p": "2.4 This Contract is the entire agreement between the parties on its subject, and replaces all prior negotiations, offers, correspondence or oral or written agreements concerning it."
+  },
+  {
+   "h": "Clause 3: Subject of the Lease and Its Scope"
+  },
+  {
+   "p": "3.1 The First Party leases to the Second Party the furnished property stated in Annex No. (1) together with the furnishing, furniture, appliances and supplies contained in it as recorded in the inventory, for use for the agreed purpose alone."
+  },
+  {
+   "p": "3.2 The attached inventory is an integral part of this Contract, and the parties acknowledge its accuracy and that it reflects the condition of the furnishing and appliances at the time of delivery."
+  },
+  {
+   "p": "3.3 The agreed purpose may not be changed, nor may the property be used for anything other than what it is allocated to, except with the written consent of the First Party."
+  },
+  {
+   "p": "3.4 The Second Party may not sublet the property, assign the lease to another, or share the use of it with another for a financial consideration, except with written consent."
+  },
+  {
+   "h": "Clause 4: Term of the Lease and Renewal"
+  },
+  {
+   "p": "4.1 The term of the lease is ........ (........) and begins on the date of delivery established in the delivery record and ends on the date specified in Annex No. (1)."
+  },
+  {
+   "p": "4.2 The lease is renewed by written agreement between the parties not less than ........ (........) days before the end of the term, and the renewal and its effect on the rent are established in a signed annex."
+  },
+  {
+   "p": "4.3 If the term ends without renewal, the Second Party undertakes to vacate the property and deliver it on the specified date without need for notice, unless otherwise agreed in writing."
+  },
+  {
+   "p": "4.4 If the Second Party remains in the property after the end of the term without written agreement, the First Party is entitled to a consideration for use for the period of remaining, calculated on the basis of the last rent, while preserving his right to eviction and compensation."
+  },
+  {
+   "h": "Clause 5: Rent and the Manner of Its Payment"
+  },
+  {
+   "p": "5.1 The agreed rent is ........ (........) and is paid as stated in Annex No. (1), and it falls due at its agreed dates without need for demand."
+  },
+  {
+   "p": "5.2 The rent is paid by the method agreed in Annex No. (1), and payment is effected on the date the amount reaches the First Party or on his receipt of it against a receipt."
+  },
+  {
+   "p": "5.3 If the Second Party delays payment of the rent for more than ........ (........) days from its due date, the First Party may notify him in writing, and if he does not pay within ........ (........) days of the notice the First Party may terminate the Contract as stated in the clause on breach and termination."
+  },
+  {
+   "p": "5.4 No increase or interest of any kind is due on late rent, whatever the period of delay, and the First Party's right is limited to compensation for direct damage or to termination."
+  },
+  {
+   "p": "5.5 The First Party may not raise the rent during the agreed term of the lease except by written agreement with the Second Party."
+  },
+  {
+   "h": "Clause 6: Security Deposit and Its Return"
+  },
+  {
+   "p": "6.1 The Second Party pays on signature a security deposit of ........ (........) retained to secure the performance of his obligations, and it is not part of the rent."
+  },
+  {
+   "p": "6.2 The deposit is returned to the Second Party at the end of the lease and on delivery of the property and the inventory in their agreed condition, after deducting what is established to be due of rent, damage, loss or repair expenses."
+  },
+  {
+   "p": "6.3 The balance of the deposit is returned within ........ (........) of the date of delivery, and the Second Party is given a statement of what was deducted from it and the reasons."
+  },
+  {
+   "p": "6.4 The Second Party may not set the deposit off against rent due or use it for any purpose other than that for which it is allocated."
+  },
+  {
+   "h": "Clause 7: Inventory of Furniture and Attachments"
+  },
+  {
+   "p": "7.1 On delivery the parties sign a detailed inventory of the furnishing, furniture, appliances and supplies showing the number and condition of each item, and the signed inventory is the basis for determining liability at the end of the lease."
+  },
+  {
+   "p": "7.2 The Second Party acknowledges receipt of everything stated in the inventory in sound condition fit for use, unless the contrary is recorded in the delivery record."
+  },
+  {
+   "p": "7.3 The Second Party undertakes to preserve the furnishing and appliances, to use them for the purpose for which they are intended, and not to move them outside the property or dispose of them."
+  },
+  {
+   "p": "7.4 The Second Party may not replace any item of the inventory or make any modification to it except with the written consent of the First Party."
+  },
+  {
+   "h": "Clause 8: Damage, Loss and Replacement"
+  },
+  {
+   "p": "8.1 The Second Party undertakes to compensate the First Party for any damage or loss affecting the furnishing, appliances or supplies due to unusual use, negligence, or an act attributable to the Second Party or to those entering the property on his account."
+  },
+  {
+   "p": "8.2 Compensation is assessed at the value of the equivalent replacement at the date the damage or loss is established, unless the parties agree on a specific amount in writing."
+  },
+  {
+   "p": "8.3 The Second Party is not liable for damage arising from ordinary use, from the age of the item or from a defect in it, provided that the Second Party notified the First Party of that within the agreed period."
+  },
+  {
+   "p": "8.4 The Second Party undertakes to notify the First Party in writing of any material damage or breakdown within ........ (........) days of becoming aware of it, and to enable him to inspect the item."
+  },
+  {
+   "p": "8.5 If the Second Party refuses to repair or compensate what he has damaged, the First Party may deduct its value from the deposit or claim it before the courts."
+  },
+  {
+   "h": "Clause 9: Utilities and Services"
+  },
+  {
+   "p": "9.1 Annex No. (1) states what the rent includes of utilities and services, and what is paid at the Second Party's expense of water, electricity, communications or other consumption."
+  },
+  {
+   "p": "9.2 The Second Party bears the consumption of the utilities allocated to the property from the date of delivery until the date of vacation, and that is established by the meter readings in the two records."
+  },
+  {
+   "p": "9.3 If the services are included in the rent, the First Party undertakes to continue them within the limits available, and their interruption for an external reason is not a breach if the usual effort is made to restore them."
+  },
+  {
+   "p": "9.4 If an essential service is interrupted by the act or negligence of the Second Party, he undertakes to restore it at his own expense and to bear the costs resulting from it."
+  },
+  {
+   "h": "Clause 10: Maintenance and Repairs"
+  },
+  {
+   "p": "10.1 The First Party undertakes to maintain what is necessary of the foundations, the fixed installations and the main appliances serving the property, and to repair any breakdown appearing in them in which the Second Party has no part."
+  },
+  {
+   "p": "10.2 The Second Party undertakes to carry out the ordinary day-to-day repairs, to keep the property and its attachments clean, and to inform the First Party of any breakdown requiring intervention."
+  },
+  {
+   "p": "10.3 The Second Party may not carry out any material repair or modification to the property or the appliances except with written permission, and the First Party is not bound by the costs of what is carried out without his permission."
+  },
+  {
+   "p": "10.4 If the Second Party fails to carry out a necessary repair after written notice, the First Party may carry it out at his own expense and deduct its cost from the deposit."
+  },
+  {
+   "h": "Clause 11: Inspection and Periodic Visits"
+  },
+  {
+   "p": "11.1 The First Party is entitled to visit and inspect the property after notifying the Second Party ........ (........) days before the visit, and at a suitable time that does not disrupt the Second Party's residence."
+  },
+  {
+   "p": "11.2 The dates of the periodic inspection are fixed in Annex No. (1) if the parties agree on its repetition, and the result of each inspection is recorded in a document signed by the parties."
+  },
+  {
+   "p": "11.3 The Second Party's failure to allow the repeated inspection after being notified is a material breach if it recurs without acceptable excuse."
+  },
+  {
+   "h": "Clause 12: Vacation and Delivery at the End of the Term"
+  },
+  {
+   "p": "12.1 At the end of the lease the Second Party undertakes to deliver the property free of anyone deriving a right from him, and in a condition similar to its condition at delivery, having regard to ordinary use."
+  },
+  {
+   "p": "12.2 The furnishing and appliances are returned in accordance with the inventory, and on delivery a record is drawn up signed by the parties showing the condition of the property and of each item of the inventory and any change to it."
+  },
+  {
+   "p": "12.3 The Second Party undertakes to remove what he has introduced of items or modifications and to restore the property to its original condition, unless it is agreed in writing that they remain."
+  },
+  {
+   "p": "12.4 If the Second Party refuses to vacate at the time, the First Party is entitled to a consideration for use for the period of remaining on the basis of the last rent, while preserving his right to eviction and compensation."
+  },
+  {
+   "h": "Clause 13: Breach and Termination"
+  },
+  {
+   "p": "13.1 If either party breaches a material obligation and does not remedy it within ........ (........) days of being notified in writing, the other party may terminate the Contract by written notice while preserving his right to compensation for direct damage."
+  },
+  {
+   "p": "13.2 The following are material breaches by the Second Party: non-payment of the rent at its dates, changing the purpose, subletting without consent, and serious damage to the property or the inventory."
+  },
+  {
+   "p": "13.3 On termination the Second Party undertakes to vacate and deliver the property and the inventory within the period specified in the notice of termination, and the balance of the deposit is returned after settlement of the amounts due."
+  },
+  {
+   "p": "13.4 The sale of the property or disposal of it is not a ground for ending the lease before its term, and the lease continues in force against those who succeed the First Party in ownership."
+  },
+  {
+   "p": "13.5 If a party delays beyond the agreed date of performance, the other party is entitled to liquidated damages on the basis of ........ (........) for each day, up to a maximum of ........ (........) of the value of the consideration, without prejudice to the right to terminate and to compensation."
+  },
+  {
+   "h": "Clause 14: Confidentiality"
+  },
+  {
+   "p": "14.1 Each party undertakes to preserve the confidentiality of every piece of information, statement, document or work data it becomes aware of by reason of this Contract, not to disclose it to others and not to use it for purposes other than performing the obligations arising from it, and this obligation continues during the term of the Contract and for ........ (........) after its end, whatever the reason for the end."
+  },
+  {
+   "p": "14.2 The obligation does not cover information that was public before disclosure, or became public without breach by the receiving party, or was received from another source entitled to disclose it, or whose disclosure was required under an order issued by a competent authority, provided that the party obliged to disclose notifies the other party in writing before disclosure as far as possible."
+  },
+  {
+   "p": "14.3 Access to confidential information is limited to those who need it among the employees, advisers and contractors of each party, and the party undertakes to bind them to the same obligation, and remains liable for their breach of it."
+  },
+  {
+   "p": "14.4 The party whose contract has ended undertakes to return to the other party the documents and data in its possession relating to it, and to delete the electronic copies in its possession, except what it shall retain under a professional or regulatory obligation."
+  },
+  {
+   "p": "14.5 The confidentiality obligation remains in force after the end of the Contract for five years, and covers the data of employees and counterparties and all information that was not public."
+  },
+  {
+   "h": "Clause 15: Force Majeure"
+  },
+  {
+   "p": "15.1 Force majeure is an external, unexpected event that cannot be repelled and in which neither party has a hand, and which prevents performance of the obligation in whole or in part."
+  },
+  {
+   "p": "15.2 The affected party is not liable for a delay or breach arising from force majeure to the extent that it prevented it, and undertakes to notify the other party in writing within ........ (........) days of becoming aware of it, to provide what establishes it, and to exert what is in its power to reduce its effect."
+  },
+  {
+   "p": "15.3 The affected obligations are suspended for the duration of the force majeure, and the agreed dates are extended by the period of suspension without that being a breach."
+  },
+  {
+   "p": "15.4 If the force majeure continues for more than ........ (........) days, each party may terminate the Contract by written notice without compensation, with what fell due before that remaining and being paid, and with settlement of the work accomplished up to the date of termination."
+  },
+  {
+   "h": "Clause 16: Liability and Indemnity"
+  },
+  {
+   "p": "16.1 Compensation is limited to the actual direct damage whose occurrence, cause and amount are established, and no compensation is due for indirect damage or loss of profit except to the extent that it is established to be a direct result of the breach."
+  },
+  {
+   "p": "16.2 No clause of this Contract limits liability for fraud, gross error or wilful harm, nor liability to compensate third-party claims arising from the disclosure of confidential information."
+  },
+  {
+   "p": "16.3 Apart from that, the liability of either party for the total claims arising from this Contract does not exceed ........ (........) of the value of the consideration agreed in it."
+  },
+  {
+   "p": "16.4 Neither party is liable for a breach arising from an order issued by a competent authority or from force majeure in accordance with the force majeure clause."
+  },
+  {
+   "p": "16.5 The party causing the harm shall indemnify the other party against the claims raised by third parties as a result of its breach, and for the costs of defending them, after notifying it in writing and enabling it to conduct the defence."
+  },
+  {
+   "h": "Clause 17: Notices and Correspondence"
+  },
+  {
+   "p": "17.1 Each party states at the head of this Contract its name, address, email and WhatsApp number, and these particulars are deemed a chosen domicile for the exchange of correspondence and notices relating to this Contract."
+  },
+  {
+   "p": "17.2 Correspondence conducted by email or by the WhatsApp application on the particulars established in this Contract is valid, and is an approved means of notice, approval, consents and change requests, unless another clause provides that a signed document is required."
+  },
+  {
+   "p": "17.3 Notices relating to termination, claims or amendment of the Contract are made in a written document by a means whose receipt can be established, and may be exchanged by email with proof of sending and receipt."
+  },
+  {
+   "p": "17.4 A notice is deemed communicated on the date of its sending if sent on a working day, and otherwise on the next working day, and a WhatsApp notice is deemed communicated when the delivery mark appears."
+  },
+  {
+   "p": "17.5 Each party undertakes to notify the other in writing of any change in its particulars within ........ (........) days of the date of the change, and a notice sent to the previous particulars remains valid until the change is received."
+  },
+  {
+   "h": "Clause 18: Amendment of the Contract"
+  },
+  {
+   "p": "18.1 This Contract may not be amended or supplemented except by a written document signed by the parties or their representatives, and no oral amendment or correspondence not issued in the form of a signed amendment is taken into account."
+  },
+  {
+   "p": "18.2 Any amendment to the scope of use, the description of the leased property, the dates or the consideration is drawn up in a signed annex stating the scope of the amendment and its effect on the consideration and the dates, and it is not binding before signature."
+  },
+  {
+   "p": "18.3 This Contract may not be amended on the basis of the conduct of the parties, a previous dealing between them, or a custom prevailing between them."
+  },
+  {
+   "h": "Clause 19: Partial Invalidity"
+  },
+  {
+   "p": "19.1 If a clause of this Contract is invalid or impossible to perform, the rest remains valid and in force, and the invalid clause is replaced by another that achieves the intention of the parties in it within the limits permitted by the applicable rules."
+  },
+  {
+   "p": "19.2 The invalidity of an annex or a document of its documents does not affect the validity of the rest of the Contract."
+  },
+  {
+   "h": "Clause 20: Non-Waiver and Transfer of Rights"
+  },
+  {
+   "p": "20.1 A party's forbearance of a right or its delay in exercising it is not a waiver of it, and the right is not extinguished except by a written waiver."
+  },
+  {
+   "p": "20.2 Neither party may transfer this Contract or assign any of its rights or obligations arising from it to another without the prior written consent of the other party."
+  },
+  {
+   "p": "20.3 This Contract does not create between the parties a partnership, a general agency or an employment relationship, and neither party may commit or act in the name of the other except under a written authorisation."
+  },
+  {
+   "p": "20.4 Neither party may assign the Contract or any right under it to another without the written consent of the other party, and the assignor remains liable for everything arising from the assignment."
+  },
+  {
+   "h": "Clause 21: Language, Copies and Signature"
+  },
+  {
+   "p": "21.1 This Contract is drawn up in Arabic, which is the language relied on in its interpretation and performance, and if it is translated into another language the translation is for information only and is not taken into account in case of conflict."
+  },
+  {
+   "p": "21.2 This Contract is drawn up in copies, each party holding a copy, all of which are one original, and the signature of the parties on them is an acknowledgement of what is stated in them."
+  },
+  {
+   "p": "21.3 This Contract and its annexes may be signed by electronic signature, and a verifiable electronic signature is a substitute for a handwritten signature and has the same effects, and signed copies may be exchanged by email or by the WhatsApp application. Annex No. (1): Furnished Property Lease."
+  },
+  {
+   "p": "21.4 A party's signature on this Contract is an acknowledgement that it has reviewed all its clauses and annexes and accepted them, and no reliance may be placed on ignorance of any clause after signature."
+  },
+  {
+   "h": "Clause 22: Governing Law and Settlement of Disputes"
+  },
+  {
+   "p": "22.1 This Contract and its interpretation are subject to the provisions of Egyptian law."
+  },
+  {
+   "p": "22.2 The parties shall seek to settle any dispute arising from this Contract amicably within thirty days of one of them informing the other in writing, and failing that the competent court has jurisdiction to hear it."
+  },
+  {
+   "p": "22.3 The courts of the Arab Republic of Egypt have jurisdiction to hear any dispute arising from this Contract, and each party retains its right to resort to arbitration if they agree in writing."
+  },
+  {
+   "p": "22.4 If a clause of this Contract is invalid or impossible to perform, the remaining clauses remain in force, and the invalid clause is replaced by what approximates its purpose and conforms to the provisions of the law."
+  }
+ ],
+ "faq": [
+  [
+   "What does the template cover?",
+   "The template contains 22 clauses and 90 sub-clauses: the preamble and its binding effect, the contract documents and the supremacy of their texts, the subject of the lease and its scope, the term and renewal, the rent and its payment, the security deposit and its return, the inventory of furniture and attachments, damage, loss and replacement, utilities and services, maintenance and repairs, inspection and periodic visits, vacation and delivery, breach and termination, confidentiality, force majeure, liability and compensation, notices and correspondence, amendment, partial invalidity, non-waiver and transfer of rights, language and copies and signature, and governing law and settlement of disputes."
+  ],
+  [
+   "Is this a substitute for legal advice?",
+   "No. It is a template for reading and reference, and it is not legal advice. Have it reviewed by a lawyer for your own case."
+  ],
+  [
+   "Can I edit the text?",
+   "Yes. The text is on the page and in the Word file, and you can fill in the blanks and the particulars with your own details."
+  ],
+  [
+   "Is the deposit part of the rent?",
+   "No. Clause 6.1 states that the deposit secures performance and is not part of the rent, and Clause 6.4 bars setting it off against rent due."
+  ]
+ ],
+ "related": [
+  {
+   "slug": "residential-lease",
+   "title": "Residential Lease"
+  },
+  {
+   "slug": "chalet-lease",
+   "title": "Chalet Lease"
+  }
+ ]
+}

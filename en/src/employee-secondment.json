@@ -1,0 +1,467 @@
+{
+ "title": "Employee Secondment Contract",
+ "slug": "employee-secondment",
+ "lang": "en",
+ "meta_description": "Secondment contract between a seconding entity and a host entity: the term, the duties, the pay, the insurance, the return and the governing law. Print ready.",
+ "note_line": "This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.",
+ "cat": "employment",
+ "kind": "contract",
+ "when": "Use it when one establishment seconds employees to another for a fixed period while their employment contracts stay with the seconding entity, with the duties, the consideration and the discipline route fixed in one contract.",
+ "mistakes": "The commonest mistake is letting the host entity treat the seconded employee as its own hire, which blurs who owes the salary and who may terminate.",
+ "blocks": [
+  {
+   "h": "Contract particulars"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Contract No.",
+     "............."
+    ],
+    [
+     "Date of execution",
+     "............."
+    ],
+    [
+     "Number of seconded employees",
+     "............."
+    ],
+    [
+     "Place of performance",
+     "............."
+    ],
+    [
+     "Start of secondment",
+     "....../....../........ "
+    ],
+    [
+     "Secondment term",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "First Party (Seconding Entity)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Name / establishment",
+     "............."
+    ],
+    [
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity / legal representative",
+     "............."
+    ],
+    [
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Second Party (Host Entity)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Name / establishment",
+     "............."
+    ],
+    [
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity / legal representative",
+     "............."
+    ],
+    [
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Clause 1: Preamble and Definitions"
+  },
+  {
+   "p": "1.1 This Contract is concluded between the two parties named in the particulars above, and they have agreed that the Seconding Entity shall second its agreed employees to the Host Entity to work for it temporarily, while the employment relationship remains with the Seconding Entity, in accordance with the following clauses and conditions."
+  },
+  {
+   "p": "1.2 The following words bear the meanings shown against them, unless the context of the text requires otherwise: \"Contract\": this Contract and its annexes. \"Seconding Entity\": the Seconding Entity, the First Party. \"Host Entity\": the Host Entity, the Second Party. \"Employees\": those seconded by the Seconding Entity in accordance with Clause 3. \"Secondment\": the Host Entity's use of the work of the Employees for the term of the Contract. \"Secondment consideration\": the amount agreed in Clause 5. \"Original employer\": the Seconding Entity as the party to the employment relationship. \"Confidential information\": everything defined in Clause 12."
+  },
+  {
+   "p": "1.3 The words in this Contract are construed according to their sense commonly recognised in secondment work between establishments, and the clauses are read together so as to preserve the purpose of the Contract."
+  },
+  {
+   "p": "1.4 Terms in this Contract are read in the singular and the plural, the masculine includes the feminine where the context so requires, and no term is understood in a sense that conflicts with the definition in this Clause."
+  },
+  {
+   "p": "1.5 Each term not defined in this Clause is construed according to its sense commonly recognised in the activity of ........ (........), and in a way that does not conflict with the nature and purpose of the Contract."
+  },
+  {
+   "p": "1.6 Where a term appears in two languages, the Arabic wording prevails, and the translation is resorted to only to clarify meaning where there is ambiguity. Each term is read in its sense commonly recognised in this activity, not in its general sense outside the context of the Contract."
+  },
+  {
+   "h": "Clause 2: Binding Effect of the Preamble and Contract Documents"
+  },
+  {
+   "p": "2.1 The preamble in Clause 1 is an integral part of this Contract and has full binding force in interpreting the clauses and determining the scope of the obligations."
+  },
+  {
+   "p": "2.2 The Contract documents consist of: this Contract, the table of seconded employees and their duties, and any annex signed by the parties."
+  },
+  {
+   "p": "2.3 Where any annex conflicts with the text of this Contract, the provisions of this Contract prevail, unless the annex expressly states that it amends a particular clause."
+  },
+  {
+   "p": "2.4 No prior or subsequent oral understanding or promise is taken into account on signature of the Contract, and this Contract together with all its annexes is the final expression of the will of the parties."
+  },
+  {
+   "p": "2.5 The assignment of any heading to any clause of the Contract does not change its scope or its effect, and the text, not the heading, is relied on in interpretation."
+  },
+  {
+   "h": "Clause 3: Subject of the Contract and Scope of the Secondment"
+  },
+  {
+   "p": "3.1 The Seconding Entity seconds the Host Entity the employees stated below to work on the agreed duties: ................................ duty ................................................ duty ................................................ duty ................. Everything stated in the annex is deemed part of the scope, and no work outside it is performed before it is approved in writing."
+  },
+  {
+   "p": "3.2 An attached table sets out the name of each employee, his occupation, his duties, the place of performance and the working hours."
+  },
+  {
+   "p": "3.3 The Host Entity may not assign the Employee duties that differ materially from those agreed, or duties that conflict with the labour regulations or public morals."
+  },
+  {
+   "p": "3.4 The Host Entity may not transfer the Employee to another branch or to another entity without the prior written consent of the Seconding Entity and the Employee."
+  },
+  {
+   "p": "3.5 The secondment does not include transferring the Employee's service to the Host Entity, and the employment relationship remains with the Seconding Entity alone."
+  },
+  {
+   "p": "3.6 The Host Entity may not replace the seconded Employee with another employee except with the written consent of the Seconding Entity."
+  },
+  {
+   "h": "Clause 4: Term of the Secondment"
+  },
+  {
+   "p": "4.1 The secondment begins on the start date stated in the Contract particulars and continues for a period of ................ ending on ....../....../........ . This period is calculated in Gregorian days from the date of the written notice, not from the date of knowledge."
+  },
+  {
+   "p": "4.2 The secondment may be extended by a written annex signed by the parties before its end by a period of not less than ................ days, and with the consent of the Employee."
+  },
+  {
+   "p": "4.3 The Employee's continuation in work with the Host Entity after the end of the period is not an implied secondment except under a written annex."
+  },
+  {
+   "p": "4.4 The secondment ends before its term in the cases of termination provided for in Clause 13."
+  },
+  {
+   "p": "4.5 If performance of the Contract continues after expiry of its term with written agreement, the new period is counted from the date of the previous expiry, and the same terms apply to the subsequent work without need for a new contract."
+  },
+  {
+   "p": "4.6 Periods are calculated in Gregorian days, and if the last day falls on an official holiday it extends to the next working day."
+  },
+  {
+   "h": "Clause 5: Secondment Consideration and Payment Mechanism"
+  },
+  {
+   "p": "5.1 The Host Entity undertakes to pay the Seconding Entity a monthly secondment consideration of ................ for each employee, or a total amount of ................ for all the employees."
+  },
+  {
+   "p": "5.2 The secondment consideration includes the elements established in the attached table, and any element not included is due from the Host Entity under a document."
+  },
+  {
+   "p": "5.3 The amounts due are paid monthly within ................ days of the end of the month after submission of a statement of the employees and the working hours. They fall due on completion of what corresponds to them, not on signature, and there is deducted from them what corresponds to an unremedied breach."
+  },
+  {
+   "p": "5.4 The amounts due are paid by the agreed method: bank transfer to account No. ................ or any other means agreed by the parties in writing."
+  },
+  {
+   "p": "5.5 The secondment consideration may not be amended except by a written annex signed by the parties."
+  },
+  {
+   "p": "5.6 The Seconding Entity bears payment of the salaries of the Employees and their statutory entitlements at their due times, and that is an obligation on him alone towards the Employee."
+  },
+  {
+   "h": "Clause 6: Obligations of the Seconding Entity"
+  },
+  {
+   "p": "6.1 The Seconding Entity undertakes to second the agreed employees and not to withdraw them before the end of the secondment except for a material reason and with written notice of ................ days in advance. Breach of that is a material breach permitting termination after written notice of ........ (........) days."
+  },
+  {
+   "p": "6.2 The Seconding Entity undertakes to pay the salaries of the Employees and their statutory entitlements at their due times. (........) days."
+  },
+  {
+   "p": "6.3 The Seconding Entity undertakes to conclude the employment contracts with the Employees and to complete their statutory procedures before lending them. (........) days."
+  },
+  {
+   "p": "6.4 The Seconding Entity undertakes to notify the Host Entity of any matter affecting the Employee's eligibility or his continuation in work. (........) days."
+  },
+  {
+   "p": "6.5 The Seconding Entity undertakes to cooperate with the Host Entity in any procedure relating to the Employee's discipline or performance. (........) days."
+  },
+  {
+   "p": "6.6 The Seconding Entity undertakes to preserve the confidentiality of the Host Entity's data in accordance with Clause 12. (........) days."
+  },
+  {
+   "h": "Clause 7: Obligations of the Host Entity"
+  },
+  {
+   "p": "7.1 The Host Entity undertakes to pay the secondment consideration at its agreed times. (........) days."
+  },
+  {
+   "p": "7.2 The Host Entity undertakes to provide the place of work and the tools and materials necessary to perform the duties. (........) days."
+  },
+  {
+   "p": "7.3 The Host Entity undertakes to treat the Employee as commonly recognised in the work environment, and not to subject him to any abuse or discrimination. (........) days."
+  },
+  {
+   "p": "7.4 The Host Entity undertakes to apply the safety requirements at the place of work and to provide the necessary means of protection. (........) days."
+  },
+  {
+   "p": "7.5 The Host Entity undertakes to notify the Seconding Entity immediately of any accident affecting the Employee or any breach on his part. (........) days."
+  },
+  {
+   "p": "7.6 The Host Entity undertakes not to collect any amounts from the Employee in return for the secondment, and not to deduct any amount from the Second Party's entitlements. (........) days."
+  },
+  {
+   "p": "7.7 The Host Entity undertakes to preserve the confidentiality of the data of the Seconding Entity and the Employees in accordance with Clause 12. (........) days."
+  },
+  {
+   "h": "Clause 8: The Employee's Contractual Relationship"
+  },
+  {
+   "p": "8.1 The Employee remains subordinate to the Seconding Entity in the employment relationship, and this Contract does not create any employment relationship between him and the Host Entity. Leniency in applying any provision is not a waiver of it, and it remains in force on every subsequent breach."
+  },
+  {
+   "p": "8.2 The Seconding Entity remains responsible for the obligations of the employment relationship, being salaries, end-of-service entitlements and social insurance."
+  },
+  {
+   "p": "8.3 The Host Entity may not terminate the Employee's employment relationship, and may only request the end of his secondment in accordance with Clause 13."
+  },
+  {
+   "p": "8.4 The Host Entity undertakes to provide the Seconding Entity with what establishes the working hours, absence and leave, for the calculation of the Employee's entitlements."
+  },
+  {
+   "p": "8.5 This Contract is not an undertaking by the Host Entity to employ the Employee after the end of the secondment, and any later employment takes place under a separate agreement between the Host Entity, the Employee and the Seconding Entity."
+  },
+  {
+   "p": "8.6 The Contract may not be assigned, nor may any part of it be subcontracted, without prior written consent, and the party remains responsible for the acts of the person he contracts with as if he had performed them himself."
+  },
+  {
+   "h": "Clause 9: Working Hours, Leave and Absence"
+  },
+  {
+   "p": "9.1 The Employee undertakes to attend at the times the Host Entity sets, in a way that does not conflict with the labour regulations."
+  },
+  {
+   "p": "9.2 The Employee's leave is determined in coordination between the Host Entity and the Seconding Entity, and the Host Entity may not refuse a request for leave due without a legitimate reason."
+  },
+  {
+   "p": "9.3 The Host Entity undertakes to notify the Seconding Entity of any unjustified absence of the Employee within ................ working days."
+  },
+  {
+   "p": "9.4 Overtime is calculated in accordance with the labour regulations, and the Host Entity bears the consideration for the overtime he requests."
+  },
+  {
+   "p": "9.5 The Host Entity undertakes to inform the Seconding Entity of any sick leave or long absence affecting the continuation of the secondment."
+  },
+  {
+   "p": "9.6 Acceptance by either party of the other's delay in claiming a right is not a waiver of it, and the right remains until it is satisfied or lapses by law."
+  },
+  {
+   "h": "Clause 10: Performance and Discipline"
+  },
+  {
+   "p": "10.1 The Employee undertakes to perform the agreed duties and to observe the Host Entity's internal regulations governing the work environment."
+  },
+  {
+   "p": "10.2 The Host Entity may give the Employee a written warning on breach, provided that the Seconding Entity is notified of a copy of it."
+  },
+  {
+   "p": "10.3 The Host Entity may not impose any penalty on the Employee, and the matter of the penalty is referred to the Seconding Entity alone in accordance with the employment contracts and the regulations."
+  },
+  {
+   "p": "10.4 If a material breach by the Employee is established, the Host Entity may request his replacement, and the Seconding Entity undertakes to provide a suitable replacement within ................ days."
+  },
+  {
+   "p": "10.5 The Host Entity undertakes to provide a periodic assessment of the Employee's performance to the Seconding Entity on request."
+  },
+  {
+   "h": "Clause 11: Safety and Preservation of Property"
+  },
+  {
+   "p": "11.1 The Host Entity undertakes to provide a safe work environment and to inform the Seconding Entity of any danger affecting the Employee."
+  },
+  {
+   "p": "11.2 The Employee undertakes to preserve the property and tools of the Host Entity, and to return what is in his charge at the end of the secondment."
+  },
+  {
+   "p": "11.3 The Host Entity bears liability for compensating damage to the Host Entity's own property caused by the Employee's negligence, without that affecting the Host Entity's right of recourse against the Employee."
+  },
+  {
+   "p": "11.4 The Host Entity undertakes to insure the Host Entity's liability for work injuries at the Host Entity's premises where agreed, while the liability of the Seconding Entity towards the Employee remains in accordance with the employment relationship."
+  },
+  {
+   "p": "11.5 The parties undertake to cooperate in any investigation conducted by the competent authorities into an accident at the place of work."
+  },
+  {
+   "h": "Clause 12: Confidentiality and Data Protection"
+  },
+  {
+   "p": "12.1 Confidential information means all information either party or the Employee becomes aware of by reason of this Contract and which relates to the business of the parties or their clients, the data of the employees or prices, whether written, oral or electronic."
+  },
+  {
+   "p": "12.2 Each party undertakes to maintain the confidentiality of this information and not to disclose it or use it for purposes other than performing the Contract, during the term of the Contract and for five years following its end, whatever the reason for the end."
+  },
+  {
+   "p": "12.3 The Seconding Entity undertakes to have each seconded employee sign a confidentiality undertaking before he begins work with the Host Entity."
+  },
+  {
+   "p": "12.4 The Host Entity undertakes not to use the data of the employees for purposes other than the secondment, and not to share it with others."
+  },
+  {
+   "p": "12.5 Each party undertakes to report immediately any incident of leakage or unauthorised access to the data."
+  },
+  {
+   "p": "12.6 The provisions of this Clause survive the end or cancellation of the Contract, and are an obligation independent of the other obligations of the Contract."
+  },
+  {
+   "h": "Clause 13: End of the Secondment"
+  },
+  {
+   "p": "13.1 The secondment ends on expiry of its term or by written agreement of the parties."
+  },
+  {
+   "p": "13.2 Either party may end the secondment where the other party breaches a material obligation, and after notifying him in writing to remedy the breach within ................ days of the date of the notice."
+  },
+  {
+   "p": "13.3 Either party may end the secondment of a particular employee by written notice ................ days in advance without giving a reason, with the secondment of the remaining employees continuing."
+  },
+  {
+   "p": "13.4 The Seconding Entity may withdraw the Employee immediately where it is established that he has been subjected to abuse or to a material breach of his safety by the Host Entity."
+  },
+  {
+   "p": "13.5 On the end of the secondment, the Host Entity undertakes to return the Employee to the Seconding Entity and to return what is in his charge, and the amounts due are settled within ................ days."
+  },
+  {
+   "p": "13.6 The end of the secondment does not affect the clauses whose nature requires them to survive the end, in particular confidentiality and the settlement of accounts."
+  },
+  {
+   "h": "Clause 14: Liability and Compensation"
+  },
+  {
+   "p": "14.1 Each party bears liability for the direct damage caused to the other party as a result of that party's breach of that party's obligations under this Contract."
+  },
+  {
+   "p": "14.2 The Host Entity undertakes to compensate the Seconding Entity for the direct damage resulting from the Host Entity's negligence, the Host Entity's breach of the Employee's safety or his breach of the confidentiality clause."
+  },
+  {
+   "p": "14.3 The Seconding Entity undertakes to compensate the Host Entity for the direct damage resulting from the unsuitability of the seconded Employee for what is established in the duties table or from his withdrawal in breach of the Contract."
+  },
+  {
+   "p": "14.4 Neither party is liable for indirect or consequential damage or loss of profit, except in cases of wilful breach or fraud."
+  },
+  {
+   "p": "14.5 No amount may be deducted from the entitlements of either party as compensation for damage except under a judgment or a written agreement between the parties."
+  },
+  {
+   "h": "Clause 15: Force Majeure, Correspondence and General Provisions"
+  },
+  {
+   "p": "15.1 Neither party is liable for any delay or failure in performance arising from force majeure beyond its control, where it establishes that it prevented performance, and the affected party undertakes to notify the other party in writing within ................ days of the occurrence of the event."
+  },
+  {
+   "p": "15.2 Correspondence and notices under this Contract are in writing and are sent to the addresses stated in the Contract particulars, and correspondence sent from the registered email or WhatsApp number is deemed valid notice producing its effects."
+  },
+  {
+   "p": "15.3 Each party undertakes to notify the other in writing of any change in its address, its email or its WhatsApp number within ................ days of the change, failing which correspondence to the previous address remains valid."
+  },
+  {
+   "p": "15.4 Partial invalidity: if any clause of this Contract is invalid or impossible to perform, the rest of the Contract is not invalidated, and the invalid clause is replaced by another that achieves the purpose intended by it as closely as possible."
+  },
+  {
+   "p": "15.5 Amendment: this Contract may not be amended except by a written annex signed by the parties, and an oral amendment produces no effect."
+  },
+  {
+   "p": "15.6 Courts: this Contract and its interpretation are subject to the provisions of Egyptian law, and the courts of the Arab Republic of Egypt have jurisdiction to hear any dispute arising from its performance or its interpretation, unless the parties agree in writing to arbitration."
+  },
+  {
+   "p": "15.7 Acknowledgement of review and copies of the Contract: the parties acknowledge that they have reviewed all the clauses of this Contract and understood their content, that signature came after negotiation and satisfaction, and that the Contract was drawn up in two originals, each party holding a copy to act upon."
+  },
+  {
+   "p": "15.8 The courts of the Arab Republic of Egypt have jurisdiction to hear any dispute arising from this Contract, and each party retains his right to resort to arbitration if they agree in writing."
+  },
+  {
+   "p": "15.9 The signature of a party on this Contract is an acknowledgement by him of having reviewed all its clauses and annexes and accepted them, and he may not rely on ignorance of any clause after signature."
+  },
+  {
+   "p": "15.10 This Contract may not be amended except by a written document signed by the parties or their representatives, and no oral amendment or amendment by correspondence alone is taken into account."
+  },
+  {
+   "p": "15.11 This Contract is drawn up in Arabic, its Arabic version is the one relied on in case of any conflict with a translation, and each party is given a signed copy of it."
+  }
+ ],
+ "faq": [
+  [
+   "What does the template cover?",
+   "The template contains 15 clauses and 92 sub-clauses: the preamble and definitions, the binding effect of the preamble and the contract documents, the subject of the contract and the scope of the secondment, its term, the consideration and payment, the obligations of the seconding entity, the obligations of the host entity, the employee's contractual relationship, working hours, leave and absence, performance and discipline, safety and preservation of property, confidentiality and data protection, the end of the secondment, liability and compensation, and force majeure, correspondence and general provisions."
+  ],
+  [
+   "Is this a substitute for legal advice?",
+   "No. It is a template for reading and reference, and it is not legal advice. Have it reviewed by a lawyer for your own case."
+  ],
+  [
+   "Can I edit the text?",
+   "Yes. The text is on the page and in the Word file, and you can fill in the blanks and the particulars with your own details."
+  ],
+  [
+   "Who pays the seconded employee?",
+   "the seconding entity: it pays the salaries and statutory entitlements, and the host entity pays the secondment consideration to the seconding entity."
+  ]
+ ],
+ "related": [
+  {
+   "slug": "manpower-supply",
+   "title": "Temporary Manpower Supply Contract"
+  },
+  {
+   "slug": "fixed-term-employment",
+   "title": "Fixed-Term Employment Contract"
+  }
+ ]
+}

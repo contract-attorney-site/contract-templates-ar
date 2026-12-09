@@ -1,496 +1,502 @@
 {
- "title": "Services Agreement",
- "slug": "services-agreement",
- "lang": "en",
- "meta_description": "Services agreement between a client and a service provider: scope of services, change orders, obligations of each party, consideration and payment, term and stages, delivery and acceptance, warranty, intellectual property, confidentiality, liability, breach and termination, force majeure and dispute settlement.",
- "note_line": "This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.",
- "cat": "services",
- "kind": "contract",
- "when": "A services agreement is used where one party performs work for another against a fee: consultancy, design, maintenance, marketing or any service that is not the sale of goods. The scope of services and the acceptance criteria are the two parts that prevent most disputes, so they are written into the annex before signature.",
- "mistakes": "The mistake is writing a general scope such as \"services as agreed\" and leaving the outputs and the acceptance criteria to be settled later. The second mistake is not agreeing what happens when the client asks for extra work: without a signed change order, the extra work has no price and no date.",
- "blocks": [
-  {
-   "h": "Contract Particulars"
-  },
-  {
-   "table": [
-    [
-     "Field",
-     "Particulars"
-    ],
-    [
-     "Contract No.",
-     "............."
-    ],
-    [
-     "Form No.",
-     "............."
-    ],
-    [
-     "Date of execution",
-     "....../....../......... AD"
-    ],
-    [
-     "Place of execution",
-     "............."
-    ]
-   ]
-  },
-  {
-   "h": "First Party (Client)"
-  },
-  {
-   "table": [
-    [
-     "Field",
-     "Particulars"
-    ],
-    [
-     "Name of party / company",
-     "............."
-    ],
-    [
-     "ID / commercial register No.",
-     "............."
-    ],
-    [
-     "Capacity / legal representative",
-     "............."
-    ],
-    [
-     "Address",
-     "............."
-    ],
-    [
-     "Email",
-     "............."
-    ],
-    [
-     "WhatsApp number",
-     "............."
-    ]
-   ]
-  },
-  {
-   "h": "Second Party (Service Provider)"
-  },
-  {
-   "table": [
-    [
-     "Field",
-     "Particulars"
-    ],
-    [
-     "Name of party / company",
-     "............."
-    ],
-    [
-     "ID / commercial register No.",
-     "............."
-    ],
-    [
-     "Capacity / legal representative",
-     "............."
-    ],
-    [
-     "Address",
-     "............."
-    ],
-    [
-     "Email",
-     "............."
-    ],
-    [
-     "WhatsApp number",
-     "............."
-    ]
-   ]
-  },
-  {
-   "h": "Acknowledgment of Review and Signature"
-  },
-  {
-   "table": [
-    [
-     "First Party (Client)",
-     "Second Party (Service Provider)"
-    ],
-    [
-     "Name: .............",
-     "Name: ............."
-    ],
-    [
-     "Signature and date: .............",
-     "Signature and date: ............."
-    ]
-   ]
-  },
-  {
-   "h": "Clause 1: Preamble and Its Binding Effect"
-  },
-  {
-   "p": "1.1 The preamble at the head of this Contract forms an integral part of it and completes its clauses, and is read with them as one."
-  },
-  {
-   "p": "1.2 The two parties concluded this Contract with the full capacity required to contract, each person signing for a party is authorised to sign, and the particulars of each party recorded at the head of the Contract are correct and binding on it."
-  },
-  {
-   "p": "1.3 No promise, statement, offer or correspondence, prior or subsequent, is given effect unless it is set out in this Contract or in an annex signed by the two parties."
-  },
-  {
-   "p": "1.4 Words in this Contract are read in the singular or the plural as the context requires, the masculine includes the feminine where the context so requires, and no term is understood in a sense that contradicts the definition in this Clause."
-  },
-  {
-   "p": "1.5 Any term not defined in this Clause is construed according to its ordinary meaning in the activity of ........ (........), in a way that does not conflict with the nature and purpose of the Contract."
-  },
-  {
-   "h": "Clause 2: Contract Documents and Construction"
-  },
-  {
-   "p": "2.1 This Contract consists of the body, the annex or annexes signed by the two parties, and signed change orders, all of which form an integral part of it."
-  },
-  {
-   "p": "2.2 Where the body conflicts with any annex, the body prevails and the annexes are read in its light; where a change order conflicts with the body, the later in date prevails to the extent of what it expressly changed."
-  },
-  {
-   "p": "2.3 The clauses of the Contract are construed one by the other, the meaning that achieves the common intention of the two parties prevails, the clear meaning of the words is not departed from on the pretext of construing them, and the headings are for guidance only."
-  },
-  {
-   "p": "2.4 The annexes and schedules signed by the two parties form an integral part of the Contract and are read with its clauses one with another, and the text prevails over the annex in case of conflict unless it expressly amends it."
-  },
-  {
-   "p": "2.5 The annexes to the Contract are numbered and dated, the number of each annex is referred to in the clause it implements, and no unnumbered annex is given effect."
-  },
-  {
-   "h": "Clause 3: Subject of the Contract and Scope of Services"
-  },
-  {
-   "p": "3.1 The First Party contracts with the Second Party for the performance of the services set out in the attached scope of services, and the Second Party undertakes to perform them itself or through those it engages in accordance with this Contract."
-  },
-  {
-   "p": "3.2 The scope of services sets out the work required, its outputs and specifications, the acceptance criteria and the delivery dates, and what the First Party provides by way of information, files and permissions."
-  },
-  {
-   "p": "3.3 No work or output is included in the scope of this Contract unless it appears in the scope of services or in a change order signed by the two parties, and the scope of services expressly states what is not included."
-  },
-  {
-   "p": "3.4 If additional work or a change in the scope is requested, a change order signed by the two parties is drawn up stating the work, its consideration and its effect on the dates, and the Second Party is not bound by it before signing."
-  },
-  {
-   "p": "3.5 If the First Party requests work outside the agreed scope, a written request and an estimate of its effect on the consideration and the term are submitted, and it is not performed before it is approved in writing by both parties."
-  },
-  {
-   "h": "Clause 4: Obligations of the First Party"
-  },
-  {
-   "p": "4.1 To provide the Second Party, at the agreed times, with all the information, files and permissions needed to perform the services, and for them to be correct, complete and within what it has the right to use."
-  },
-  {
-   "p": "4.2 To appoint one representative authorised to approve outputs and receive notices, and to reply to what is submitted for approval within the agreed period."
-  },
-  {
-   "p": "4.3 To pay the consideration on its agreed dates, and to bear the cost of any amendments it requests after an output has been approved."
-  },
-  {
-   "p": "4.4 To comply with the rules applicable to its activity, not to instruct the Second Party to do work that conflicts with them or with the rights of others, and not to use the outputs of the services for an unlawful purpose."
-  },
-  {
-   "p": "4.5 The Second Party submits a periodic report every ........ (........) on the progress of performance and any obstacles, and failure to submit it is a breach capable of remedy after written notice."
-  },
-  {
-   "h": "Clause 5: Obligations of the Second Party"
-  },
-  {
-   "p": "5.1 To perform the services with the care and competence usual in its profession, in accordance with the scope of services, the specifications and the agreed acceptance criteria."
-  },
-  {
-   "p": "5.2 To allocate the competence and means needed to perform the services on the agreed dates, and to keep the First Party informed of the progress of performance."
-  },
-  {
-   "p": "5.3 To notify the First Party in writing immediately of any reason that obstructs performance or delays delivery."
-  },
-  {
-   "p": "5.4 To correct at its own cost any output that does not match the specifications or the acceptance criteria within the agreed period from the notice, and to warrant its outputs against any right of others."
-  },
-  {
-   "p": "5.5 The Second Party undertakes to work to the specifications the First Party requires that do not conflict with the Contract, and to re-perform at its own cost anything that conflicts with the specifications."
-  },
-  {
-   "h": "Clause 6: Consideration and Payment"
-  },
-  {
-   "p": "6.1 The First Party pays the Second Party a consideration of ........ (........) (only ........ (........) and no other) in the currency ........ (........) for the performance of the services set out in the scope of services."
-  },
-  {
-   "p": "6.2 The consideration is paid as follows: an advance of ........ (........) % on signature of the Contract, ........ (........) % on approval of the outputs, and the balance within ........ (........) days of final receipt."
-  },
-  {
-   "p": "6.3 The Second Party issues an invoice for each amount due, and the First Party pays it within ........ (........) days of receiving it; no return or interest is due on any amount stated in this Contract, whatever the reason for the delay in paying it."
-  },
-  {
-   "p": "6.4 If the First Party is more than ........ (........) days late in paying an amount due from receipt of the invoice, the Second Party may suspend performance after a written notice of ........ (........) days, and that is not a breach of the Contract by it."
-  },
-  {
-   "p": "6.5 Each party bears the taxes and fees imposed on it relating to its activity and to what it receives under this Contract, and value added tax or its equivalent is added to the invoice where it is due."
-  },
-  {
-   "h": "Clause 7: Term and Stages"
-  },
-  {
-   "p": "7.1 The term of this Contract is ........ (........), beginning on ........ (........) and ending on ........ (........) or on the completion and acceptance of the services, whichever is earlier."
-  },
-  {
-   "p": "7.2 The Contract is performed in the stages and on the dates set out in the scope of services, and the agreed date for delivery of each output is an obligation on the Second Party."
-  },
-  {
-   "p": "7.3 The dates are extended by the period in which performance is delayed because of the First Party, because of force majeure, or because of a change in the scope requested by the First Party."
-  },
-  {
-   "p": "7.4 If performance of the Contract continues after its term ends by written agreement, the new period is counted from the date of the previous expiry, and the same terms apply to the subsequent work without any need for a new contract."
-  },
-  {
-   "p": "7.5 Periods are counted in Gregorian days, and if the last day falls on an official holiday it extends to the following working day."
-  },
-  {
-   "h": "Clause 8: Delivery, Receipt and Warranty"
-  },
-  {
-   "p": "8.1 The Second Party delivers each output on its agreed date, and an output is delivered when it is sent to the First Party by the method agreed in the scope of services."
-  },
-  {
-   "p": "8.2 The First Party examines the output and approves it or states its comments in writing within ........ (........) days of receiving it; if it does not, the output is deemed accepted."
-  },
-  {
-   "p": "8.3 If the First Party states comments relating to the acceptance criteria, the Second Party corrects them within ........ (........) days and delivers again, and the examination cycle is repeated on the corrected output."
-  },
-  {
-   "p": "8.4 The Second Party warrants its outputs for ........ (........) from receipt, and undertakes to repair at its own cost and without additional consideration any defect appearing during that period that does not arise from misuse or amendment by the First Party."
-  },
-  {
-   "p": "8.5 The Second Party provides evidence of insurance cover in force throughout the term of the Contract covering loss that may arise from its performance, and notifies the First Party of any amendment to it or its suspension."
-  },
-  {
-   "h": "Clause 9: Care and Results"
-  },
-  {
-   "p": "9.1 The Second Party performs the services to the degree of care and competence usual in its profession, and is liable for fault in performance and nothing else."
-  },
-  {
-   "p": "9.2 Nothing in this Contract is an undertaking of a particular commercial result, and the Second Party does not warrant results that depend on factors beyond its control, unless otherwise agreed in writing."
-  },
-  {
-   "p": "9.3 The Contract may not be assigned, and no part of it may be subcontracted, without prior written consent, and the party remains liable for the work of the person it contracts with as if it had performed it itself."
-  },
-  {
-   "p": "9.4 The clauses of the Contract are read and construed so as to achieve its lawful purpose, and no provision is given a meaning that nullifies it where it has a valid meaning."
-  },
-  {
-   "h": "Clause 10: Employees and Subcontractors"
-  },
-  {
-   "p": "10.1 The Second Party performs the services as an independent party, and this Contract does not create between the two parties an employment relationship, a partnership or a general agency."
-  },
-  {
-   "p": "10.2 The Second Party may not entrust any part of the services to others without the prior written consent of the First Party, and remains liable to it for the work of those it engages."
-  },
-  {
-   "p": "10.3 The Second Party alone bears its obligations towards the employees and contractors it engages, including their wages, entitlements and insurance."
-  },
-  {
-   "p": "10.4 The Second Party undertakes not to recruit the First Party's employees or to contract with them during the term of the Contract and for ........ (........) after it ends, except with the written consent of the First Party."
-  },
-  {
-   "h": "Clause 11: Intellectual Property"
-  },
-  {
-   "p": "11.1 Ownership of the outputs prepared specifically for the First Party under this Contract passes to the First Party, including the rights of use, reproduction, amendment and publication, after payment of the agreed consideration."
-  },
-  {
-   "p": "11.2 The Second Party retains ownership of its tools, methods, prior works, templates and software, and grants the First Party a non-exclusive licence to use them to the extent they are included in the outputs and for the purpose for which they were prepared."
-  },
-  {
-   "p": "11.3 Each party warrants that the files and content it provides do not infringe the intellectual property rights of others, and undertakes to indemnify the other party for any claim arising from that."
-  },
-  {
-   "p": "11.4 Ownership of the outputs passes to the First Party on payment of the full consideration, and the Second Party undertakes to deliver what is needed for independent use, and acknowledges that the outputs do not infringe the rights of others."
-  },
-  {
-   "p": "11.5 The Second Party acknowledges that it does not use in performing the Contract any programs or materials it has no right to use, and bears the consequences of any breach of that."
-  },
-  {
-   "h": "Clause 12: Confidentiality and Data Protection"
-  },
-  {
-   "p": "12.1 Each party undertakes to keep confidential every piece of information it learns of from the other party in connection with this Contract that is not publicly available, and not to use it except in performing the Contract."
-  },
-  {
-   "p": "12.2 This obligation extends for the term of the Contract and for ........ (........) after it ends for any reason, and remains in force after the Contract ends as to information that is still confidential."
-  },
-  {
-   "p": "12.3 Each party undertakes to protect the personal data it handles in connection with the Contract, not to collect, use or disclose it except within the limits of performing it, and to notify the other party immediately of any unauthorised access or leakage."
-  },
-  {
-   "p": "12.4 Disclosure that a party is required to make by a decision of a competent authority is not a breach of this Clause, provided it notifies the other party in writing and limits itself to what is required."
-  },
-  {
-   "p": "12.5 The Second Party undertakes to return or destroy, at the choice of the First Party, everything it received by way of data and files at the end of the Contract, and to provide evidence of that."
-  },
-  {
-   "p": "12.6 The obligation of confidentiality remains in force after the Contract ends for five years, and covers the data of employees and counterparties and any information that has not been made public."
-  },
-  {
-   "h": "Clause 13: Liability and Indemnity"
-  },
-  {
-   "p": "13.1 Each party undertakes to indemnify the other party for the direct loss it suffers as a result of its breach of its obligations under this Contract."
-  },
-  {
-   "p": "13.2 Neither party is liable for indirect or consequential loss or loss of profit, except in cases of fraud, gross fault, or breach of the obligations of confidentiality and data protection."
-  },
-  {
-   "p": "13.3 The total claimed by way of indemnity does not exceed ........ (........) of the value of the agreed consideration, except in cases of fraud, gross fault or breach of the obligations of confidentiality, and nothing in this Clause is construed as an exemption from liability in those cases."
-  },
-  {
-   "h": "Clause 14: Breach and Termination"
-  },
-  {
-   "p": "14.1 If either party breaches a material obligation in this Contract, the other party may notify it in writing to remedy the breach within ........ (........) days, and if it does not remedy it, the other party may terminate the Contract by written notice."
-  },
-  {
-   "p": "14.2 Either party may terminate the Contract by immediate written notice if the other party ceases its activity, is wound up, or becomes unable to perform its obligations."
-  },
-  {
-   "p": "14.3 The First Party may terminate the Contract at any time by written notice of ........ (........) days, paying for the work performed and accepted and for the obligations the Second Party has undertaken towards others because of this Contract."
-  },
-  {
-   "p": "14.4 At the end of the Contract for any reason the Second Party hands over all the outputs and the work performed and the files it received, provides a report on the state of the work, and the entitlements for the work accepted up to the date of termination are paid."
-  },
-  {
-   "p": "14.5 Termination of the Contract does not affect the rights and obligations that arose before it, or the clauses that by their nature remain in force after it, including confidentiality, intellectual property and indemnity."
-  },
-  {
-   "p": "14.6 If a party is late in performing on the agreed date, the other party is entitled to a delay penalty of ........ (........) for each day, up to a maximum of ........ (........) of the value of the consideration, without prejudice to the right to terminate and to indemnity."
-  },
-  {
-   "h": "Clause 15: Force Majeure"
-  },
-  {
-   "p": "15.1 Neither party is liable for delay or inability to perform its obligations where that is due to force majeure beyond its control that could not have been foreseen at the time of contracting."
-  },
-  {
-   "p": "15.2 The affected party undertakes to notify the other party in writing within ........ (........) days of the occurrence of the force majeure, stating its effect and the measures taken to mitigate it, and to do what it can to resume performance."
-  },
-  {
-   "p": "15.3 If the force majeure continues for more than ........ (........), either party may terminate the Contract by written notice, and the work performed up to the date of termination is settled."
-  },
-  {
-   "h": "Clause 16: Settlement of Disputes"
-  },
-  {
-   "p": "16.1 The two parties seek to settle any dispute arising from this Contract, its construction or its performance by direct negotiation within ........ (........) days of one of them notifying the other in writing that the dispute has arisen."
-  },
-  {
-   "p": "16.2 If the dispute is not settled amicably, it is referred to the body the two parties agree in writing to choose, and what that body issues is binding on them within the limits they agreed."
-  },
-  {
-   "p": "16.3 Performance of the Contract and of the obligations not in dispute continues while the dispute is being heard."
-  },
-  {
-   "p": "16.4 The courts of the Arab Republic of Egypt have jurisdiction to hear any dispute arising from this Contract, and each party retains its right to resort to arbitration if the two agree in writing."
-  },
-  {
-   "h": "Clause 17: Notices and Amendment of the Contract"
-  },
-  {
-   "p": "17.1 Notices between the two parties are in writing by email, text messages or WhatsApp to the addresses and numbers recorded at the head of this Contract or notified by one party to the other in writing."
-  },
-  {
-   "p": "17.2 A notice is deemed delivered on the date it is sent if sent on a working day, and otherwise on the following working day, and an email notice is deemed delivered when sent unless a delivery error appears."
-  },
-  {
-   "p": "17.3 Day-to-day correspondence by email or WhatsApp is a valid means of approval and notice within the limits of performing the Contract and is not an amendment of it, and the Contract is not amended or completed except by writing signed by the two parties or by a signed change order."
-  },
-  {
-   "p": "17.4 A party's overlooking of a right or delay in exercising it is not a waiver of it, the right is not lost except by a written waiver, and the Contract may not be transferred nor any right or obligation in it assigned to others without the prior written consent of the other party."
-  },
-  {
-   "p": "17.5 If a clause of this Contract is void or cannot be performed, the rest remains valid and effective, and the void clause is replaced by another that achieves the intention of the two parties."
-  },
-  {
-   "p": "17.6 This Contract is not amended except by a written document signed by the two parties or their representatives, and no oral amendment or correspondence alone is given effect."
-  },
-  {
-   "p": "17.7 A party's signature on this Contract is its acknowledgment that it has reviewed and accepted all its clauses and annexes, and it may not plead ignorance of any clause after signature."
-  },
-  {
-   "p": "17.8 Each party undertakes to notify the other party in writing of any change in its particulars or in its authorised representative within ........ (........) days, and notice to the previous particulars remains valid until the change is received."
-  },
-  {
-   "h": "Clause 18: Governing Law and Settlement of Disputes"
-  },
-  {
-   "p": "18.1 This Contract and its construction are governed by the provisions of Egyptian law."
-  },
-  {
-   "p": "18.2 The two parties seek to settle any dispute arising from this Contract amicably within thirty days of one of them informing the other in writing, failing which the competent court has jurisdiction to hear it."
-  },
-  {
-   "h": "Annex (1): Scope of Services"
-  },
-  {
-   "p": "The services required and their description: ............."
-  },
-  {
-   "p": "The outputs and their specifications: ............."
-  },
-  {
-   "p": "The acceptance criteria: ............."
-  },
-  {
-   "p": "The stages and delivery dates: ............."
-  },
-  {
-   "p": "The information, files and permissions the First Party provides: ............."
-  },
-  {
-   "p": "What is not included in the scope: ............."
-  },
-  {
-   "h": "Acknowledgment of Review and Signature"
-  },
-  {
-   "p": "The two parties acknowledge that they have reviewed all the clauses of this Contract and its annexes, understood them and agreed to them, and signed them of their own full will. This Contract was drawn up in Arabic, which is authoritative for its construction and performance, in copies for each party, all of which are one original. It may be signed and its copies exchanged electronically, and an electronic signature is a substitute for a handwritten signature and has the same effects."
-  },
-  {
-   "p": "18.3 Acceptance by either party of a delay by the other in claiming a right is not a waiver of it, and the right remains until it is satisfied or lapses by law."
-  }
- ],
- "faq": [
-  [
-   "What does the template cover?",
-   "The template contains eighteen clauses: the preamble, the contract documents and construction, the subject of the contract and the scope of services, the obligations of the client, the obligations of the service provider, the consideration and payment, the term and stages, delivery and acceptance and warranty, care and results, employees and subcontractors, intellectual property, confidentiality and data protection, liability and indemnity, breach and termination, force majeure, the settlement of disputes, notices and amendment, and the governing law."
+  "title": "Services Agreement",
+  "slug": "services-agreement",
+  "lang": "en",
+  "meta_description": "Services agreement between a client and a service provider: scope of services, change orders, obligations of each party, consideration and payment, term and stages, delivery and acceptance, warranty, intellectual property, confidentiality, liability, breach and termination, force majeure and dispute settlement.",
+  "note_line": "This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.",
+  "cat": "services",
+  "kind": "contract",
+  "when": "A services agreement is used where one party performs work for another against a fee: consultancy, design, maintenance, marketing or any service that is not the sale of goods. The scope of services and the acceptance criteria are the two parts that prevent most disputes, so they are written into the annex before signature.",
+  "mistakes": "The mistake is writing a general scope such as \"services as agreed\" and leaving the outputs and the acceptance criteria to be settled later. The second mistake is not agreeing what happens when the client asks for extra work: without a signed change order, the extra work has no price and no date.",
+  "blocks": [
+    {
+      "h": "Contract Particulars"
+    },
+    {
+      "table": [
+        [
+          "Field",
+          "Particulars"
+        ],
+        [
+          "Contract No.",
+          "............."
+        ],
+        [
+          "Form No.",
+          "............."
+        ],
+        [
+          "Date of execution",
+          "....../....../......... AD"
+        ],
+        [
+          "Place of execution",
+          "............."
+        ]
+      ]
+    },
+    {
+      "h": "First Party (Client)"
+    },
+    {
+      "table": [
+        [
+          "Field",
+          "Particulars"
+        ],
+        [
+          "Name of party / company",
+          "............."
+        ],
+        [
+          "ID / commercial register No.",
+          "............."
+        ],
+        [
+          "Capacity / legal representative",
+          "............."
+        ],
+        [
+          "Address",
+          "............."
+        ],
+        [
+          "Email",
+          "............."
+        ],
+        [
+          "WhatsApp number",
+          "............."
+        ]
+      ]
+    },
+    {
+      "h": "Second Party (Service Provider)"
+    },
+    {
+      "table": [
+        [
+          "Field",
+          "Particulars"
+        ],
+        [
+          "Name of party / company",
+          "............."
+        ],
+        [
+          "ID / commercial register No.",
+          "............."
+        ],
+        [
+          "Capacity / legal representative",
+          "............."
+        ],
+        [
+          "Address",
+          "............."
+        ],
+        [
+          "Email",
+          "............."
+        ],
+        [
+          "WhatsApp number",
+          "............."
+        ]
+      ]
+    },
+    {
+      "h": "Acknowledgment of Review and Signature"
+    },
+    {
+      "table": [
+        [
+          "First Party (Client)",
+          "Second Party (Service Provider)"
+        ],
+        [
+          "Name: .............",
+          "Name: ............."
+        ],
+        [
+          "Signature and date: .............",
+          "Signature and date: ............."
+        ]
+      ]
+    },
+    {
+      "h": "Clause 1: Preamble and Its Binding Effect"
+    },
+    {
+      "p": "1.1 The preamble at the head of this Contract forms an integral part of it and completes its clauses, and is read with them as one."
+    },
+    {
+      "p": "1.2 The two parties concluded this Contract with the full capacity required to contract, each person signing for a party is authorised to sign, and the particulars of each party recorded at the head of the Contract are correct and binding on it."
+    },
+    {
+      "p": "1.3 No promise, statement, offer or correspondence, prior or subsequent, is given effect unless it is set out in this Contract or in an annex signed by the two parties."
+    },
+    {
+      "p": "1.4 Words in this Contract are read in the singular or the plural as the context requires, the masculine includes the feminine where the context so requires, and no term is understood in a sense that contradicts the definition in this Clause."
+    },
+    {
+      "p": "1.5 Any term not defined in this Clause is construed according to its ordinary meaning in the activity of ........ (........), in a way that does not conflict with the nature and purpose of the Contract."
+    },
+    {
+      "h": "Clause 2: Contract Documents and Construction"
+    },
+    {
+      "p": "2.1 This Contract consists of the body, the annex or annexes signed by the two parties, and signed change orders, all of which form an integral part of it."
+    },
+    {
+      "p": "2.2 Where the body conflicts with any annex, the body prevails and the annexes are read in its light; where a change order conflicts with the body, the later in date prevails to the extent of what it expressly changed."
+    },
+    {
+      "p": "2.3 The clauses of the Contract are construed one by the other, the meaning that achieves the common intention of the two parties prevails, the clear meaning of the words is not departed from on the pretext of construing them, and the headings are for guidance only."
+    },
+    {
+      "p": "2.4 The annexes and schedules signed by the two parties form an integral part of the Contract and are read with its clauses one with another, and the text prevails over the annex in case of conflict unless it expressly amends it."
+    },
+    {
+      "p": "2.5 The annexes to the Contract are numbered and dated, the number of each annex is referred to in the clause it implements, and no unnumbered annex is given effect."
+    },
+    {
+      "h": "Clause 3: Subject of the Contract and Scope of Services"
+    },
+    {
+      "p": "3.1 The First Party contracts with the Second Party for the performance of the services set out in the attached scope of services, and the Second Party undertakes to perform them itself or through those it engages in accordance with this Contract."
+    },
+    {
+      "p": "3.2 The scope of services sets out the work required, its outputs and specifications, the acceptance criteria and the delivery dates, and what the First Party provides by way of information, files and permissions."
+    },
+    {
+      "p": "3.3 No work or output is included in the scope of this Contract unless it appears in the scope of services or in a change order signed by the two parties, and the scope of services expressly states what is not included."
+    },
+    {
+      "p": "3.4 If additional work or a change in the scope is requested, a change order signed by the two parties is drawn up stating the work, its consideration and its effect on the dates, and the Second Party is not bound by it before signing."
+    },
+    {
+      "p": "3.5 If the First Party requests work outside the agreed scope, a written request and an estimate of its effect on the consideration and the term are submitted, and it is not performed before it is approved in writing by both parties."
+    },
+    {
+      "h": "Clause 4: Obligations of the First Party"
+    },
+    {
+      "p": "4.1 To provide the Second Party, at the agreed times, with all the information, files and permissions needed to perform the services, and for them to be correct, complete and within what it has the right to use."
+    },
+    {
+      "p": "4.2 To appoint one representative authorised to approve outputs and receive notices, and to reply to what is submitted for approval within the agreed period."
+    },
+    {
+      "p": "4.3 To pay the consideration on its agreed dates, and to bear the cost of any amendments it requests after an output has been approved."
+    },
+    {
+      "p": "4.4 To comply with the rules applicable to its activity, not to instruct the Second Party to do work that conflicts with them or with the rights of others, and not to use the outputs of the services for an unlawful purpose."
+    },
+    {
+      "p": "4.5 The Second Party submits a periodic report every ........ (........) on the progress of performance and any obstacles, and failure to submit it is a breach capable of remedy after written notice."
+    },
+    {
+      "h": "Clause 5: Obligations of the Second Party"
+    },
+    {
+      "p": "5.1 To perform the services with the care and competence usual in its profession, in accordance with the scope of services, the specifications and the agreed acceptance criteria."
+    },
+    {
+      "p": "5.2 To allocate the competence and means needed to perform the services on the agreed dates, and to keep the First Party informed of the progress of performance."
+    },
+    {
+      "p": "5.3 To notify the First Party in writing immediately of any reason that obstructs performance or delays delivery."
+    },
+    {
+      "p": "5.4 To correct at its own cost any output that does not match the specifications or the acceptance criteria within the agreed period from the notice, and to warrant its outputs against any right of others."
+    },
+    {
+      "p": "5.5 The Second Party undertakes to work to the specifications the First Party requires that do not conflict with the Contract, and to re-perform at its own cost anything that conflicts with the specifications."
+    },
+    {
+      "h": "Clause 6: Consideration and Payment"
+    },
+    {
+      "p": "6.1 The First Party pays the Second Party a consideration of ........ (........) (only ........ (........) and no other) in the currency ........ (........) for the performance of the services set out in the scope of services."
+    },
+    {
+      "p": "6.2 The consideration is paid as follows: an advance of ........ (........) % on signature of the Contract, ........ (........) % on approval of the outputs, and the balance within ........ (........) days of final receipt."
+    },
+    {
+      "p": "6.3 The Second Party issues an invoice for each amount due, and the First Party pays it within ........ (........) days of receiving it; no return or interest is due on any amount stated in this Contract, whatever the reason for the delay in paying it."
+    },
+    {
+      "p": "6.4 If the First Party is more than ........ (........) days late in paying an amount due from receipt of the invoice, the Second Party may suspend performance after a written notice of ........ (........) days, and that is not a breach of the Contract by it."
+    },
+    {
+      "p": "6.5 Each party bears the taxes and fees imposed on it relating to its activity and to what it receives under this Contract, and value added tax or its equivalent is added to the invoice where it is due."
+    },
+    {
+      "h": "Clause 7: Term and Stages"
+    },
+    {
+      "p": "7.1 The term of this Contract is ........ (........), beginning on ........ (........) and ending on ........ (........) or on the completion and acceptance of the services, whichever is earlier."
+    },
+    {
+      "p": "7.2 The Contract is performed in the stages and on the dates set out in the scope of services, and the agreed date for delivery of each output is an obligation on the Second Party."
+    },
+    {
+      "p": "7.3 The dates are extended by the period in which performance is delayed because of the First Party, because of force majeure, or because of a change in the scope requested by the First Party."
+    },
+    {
+      "p": "7.4 If performance of the Contract continues after its term ends by written agreement, the new period is counted from the date of the previous expiry, and the same terms apply to the subsequent work without any need for a new contract."
+    },
+    {
+      "p": "7.5 Periods are counted in Gregorian days, and if the last day falls on an official holiday it extends to the following working day."
+    },
+    {
+      "h": "Clause 8: Delivery, Receipt and Warranty"
+    },
+    {
+      "p": "8.1 The Second Party delivers each output on its agreed date, and an output is delivered when it is sent to the First Party by the method agreed in the scope of services."
+    },
+    {
+      "p": "8.2 The First Party examines the output and approves it or states its comments in writing within ........ (........) days of receiving it; if it does not, the output is deemed accepted."
+    },
+    {
+      "p": "8.3 If the First Party states comments relating to the acceptance criteria, the Second Party corrects them within ........ (........) days and delivers again, and the examination cycle is repeated on the corrected output."
+    },
+    {
+      "p": "8.4 The Second Party warrants its outputs for ........ (........) from receipt, and undertakes to repair at its own cost and without additional consideration any defect appearing during that period that does not arise from misuse or amendment by the First Party."
+    },
+    {
+      "p": "8.5 The Second Party provides evidence of insurance cover in force throughout the term of the Contract covering loss that may arise from its performance, and notifies the First Party of any amendment to it or its suspension."
+    },
+    {
+      "h": "Clause 9: Care and Results"
+    },
+    {
+      "p": "9.1 The Second Party performs the services to the degree of care and competence usual in its profession, and is liable for fault in performance and nothing else."
+    },
+    {
+      "p": "9.2 Nothing in this Contract is an undertaking of a particular commercial result, and the Second Party does not warrant results that depend on factors beyond its control, unless otherwise agreed in writing."
+    },
+    {
+      "p": "9.3 The Contract may not be assigned, and no part of it may be subcontracted, without prior written consent, and the party remains liable for the work of the person it contracts with as if it had performed it itself."
+    },
+    {
+      "p": "9.4 The clauses of the Contract are read and construed so as to achieve its lawful purpose, and no provision is given a meaning that nullifies it where it has a valid meaning."
+    },
+    {
+      "h": "Clause 10: Employees and Subcontractors"
+    },
+    {
+      "p": "10.1 The Second Party performs the services as an independent party, and this Contract does not create between the two parties an employment relationship, a partnership or a general agency."
+    },
+    {
+      "p": "10.2 The Second Party may not entrust any part of the services to others without the prior written consent of the First Party, and remains liable to it for the work of those it engages."
+    },
+    {
+      "p": "10.3 The Second Party alone bears its obligations towards the employees and contractors it engages, including their wages, entitlements and insurance."
+    },
+    {
+      "p": "10.4 The Second Party undertakes not to recruit the First Party's employees or to contract with them during the term of the Contract and for ........ (........) after it ends, except with the written consent of the First Party."
+    },
+    {
+      "h": "Clause 11: Intellectual Property"
+    },
+    {
+      "p": "11.1 Ownership of the outputs prepared specifically for the First Party under this Contract passes to the First Party, including the rights of use, reproduction, amendment and publication, after payment of the agreed consideration."
+    },
+    {
+      "p": "11.2 The Second Party retains ownership of its tools, methods, prior works, templates and software, and grants the First Party a non-exclusive licence to use them to the extent they are included in the outputs and for the purpose for which they were prepared."
+    },
+    {
+      "p": "11.3 Each party warrants that the files and content it provides do not infringe the intellectual property rights of others, and undertakes to indemnify the other party for any claim arising from that."
+    },
+    {
+      "p": "11.4 Ownership of the outputs passes to the First Party on payment of the full consideration, and the Second Party undertakes to deliver what is needed for independent use, and acknowledges that the outputs do not infringe the rights of others."
+    },
+    {
+      "p": "11.5 The Second Party acknowledges that it does not use in performing the Contract any programs or materials it has no right to use, and bears the consequences of any breach of that."
+    },
+    {
+      "h": "Clause 12: Confidentiality and Data Protection"
+    },
+    {
+      "p": "12.1 Each party undertakes to keep confidential every piece of information it learns of from the other party in connection with this Contract that is not publicly available, and not to use it except in performing the Contract."
+    },
+    {
+      "p": "12.2 This obligation extends for the term of the Contract and for ........ (........) after it ends for any reason, and remains in force after the Contract ends as to information that is still confidential."
+    },
+    {
+      "p": "12.3 Each party undertakes to protect the personal data it handles in connection with the Contract, not to collect, use or disclose it except within the limits of performing it, and to notify the other party immediately of any unauthorised access or leakage."
+    },
+    {
+      "p": "12.4 Disclosure that a party is required to make by a decision of a competent authority is not a breach of this Clause, provided it notifies the other party in writing and limits itself to what is required."
+    },
+    {
+      "p": "12.5 The Second Party undertakes to return or destroy, at the choice of the First Party, everything it received by way of data and files at the end of the Contract, and to provide evidence of that."
+    },
+    {
+      "p": "12.6 The obligation of confidentiality remains in force after the Contract ends for five years, and covers the data of employees and counterparties and any information that has not been made public."
+    },
+    {
+      "h": "Clause 13: Liability and Indemnity"
+    },
+    {
+      "p": "13.1 Each party undertakes to indemnify the other party for the direct loss it suffers as a result of its breach of its obligations under this Contract."
+    },
+    {
+      "p": "13.2 Neither party is liable for indirect or consequential loss or loss of profit, except in cases of fraud, gross fault, or breach of the obligations of confidentiality and data protection."
+    },
+    {
+      "p": "13.3 The total claimed by way of indemnity does not exceed ........ (........) of the value of the agreed consideration, except in cases of fraud, gross fault or breach of the obligations of confidentiality, and nothing in this Clause is construed as an exemption from liability in those cases."
+    },
+    {
+      "h": "Clause 14: Breach and Termination"
+    },
+    {
+      "p": "14.1 If either party breaches a material obligation in this Contract, the other party may notify it in writing to remedy the breach within ........ (........) days, and if it does not remedy it, the other party may terminate the Contract by written notice."
+    },
+    {
+      "p": "14.2 Either party may terminate the Contract by immediate written notice if the other party ceases its activity, is wound up, or becomes unable to perform its obligations."
+    },
+    {
+      "p": "14.3 The First Party may terminate the Contract at any time by written notice of ........ (........) days, paying for the work performed and accepted and for the obligations the Second Party has undertaken towards others because of this Contract."
+    },
+    {
+      "p": "14.4 At the end of the Contract for any reason the Second Party hands over all the outputs and the work performed and the files it received, provides a report on the state of the work, and the entitlements for the work accepted up to the date of termination are paid."
+    },
+    {
+      "p": "14.5 Termination of the Contract does not affect the rights and obligations that arose before it, or the clauses that by their nature remain in force after it, including confidentiality, intellectual property and indemnity."
+    },
+    {
+      "p": "14.6 If a party is late in performing on the agreed date, the other party is entitled to a delay penalty of ........ (........) for each day, up to a maximum of ........ (........) of the value of the consideration, without prejudice to the right to terminate and to indemnity."
+    },
+    {
+      "h": "Clause 15: Force Majeure"
+    },
+    {
+      "p": "15.1 Neither party is liable for delay or inability to perform its obligations where that is due to force majeure beyond its control that could not have been foreseen at the time of contracting."
+    },
+    {
+      "p": "15.2 The affected party undertakes to notify the other party in writing within ........ (........) days of the occurrence of the force majeure, stating its effect and the measures taken to mitigate it, and to do what it can to resume performance."
+    },
+    {
+      "p": "15.3 If the force majeure continues for more than ........ (........), either party may terminate the Contract by written notice, and the work performed up to the date of termination is settled."
+    },
+    {
+      "h": "Clause 16: Settlement of Disputes"
+    },
+    {
+      "p": "16.1 The two parties seek to settle any dispute arising from this Contract, its construction or its performance by direct negotiation within ........ (........) days of one of them notifying the other in writing that the dispute has arisen."
+    },
+    {
+      "p": "16.2 If the dispute is not settled amicably, it is referred to the body the two parties agree in writing to choose, and what that body issues is binding on them within the limits they agreed."
+    },
+    {
+      "p": "16.3 Performance of the Contract and of the obligations not in dispute continues while the dispute is being heard."
+    },
+    {
+      "p": "16.4 The courts of the Arab Republic of Egypt have jurisdiction to hear any dispute arising from this Contract, and each party retains its right to resort to arbitration if the two agree in writing."
+    },
+    {
+      "h": "Clause 17: Notices and Amendment of the Contract"
+    },
+    {
+      "p": "17.1 Notices between the two parties are in writing by email, text messages or WhatsApp to the addresses and numbers recorded at the head of this Contract or notified by one party to the other in writing."
+    },
+    {
+      "p": "17.2 A notice is deemed delivered on the date it is sent if sent on a working day, and otherwise on the following working day, and an email notice is deemed delivered when sent unless a delivery error appears."
+    },
+    {
+      "p": "17.3 Day-to-day correspondence by email or WhatsApp is a valid means of approval and notice within the limits of performing the Contract and is not an amendment of it, and the Contract is not amended or completed except by writing signed by the two parties or by a signed change order."
+    },
+    {
+      "p": "17.4 A party's overlooking of a right or delay in exercising it is not a waiver of it, the right is not lost except by a written waiver, and the Contract may not be transferred nor any right or obligation in it assigned to others without the prior written consent of the other party."
+    },
+    {
+      "p": "17.5 If a clause of this Contract is void or cannot be performed, the rest remains valid and effective, and the void clause is replaced by another that achieves the intention of the two parties."
+    },
+    {
+      "p": "17.6 This Contract is not amended except by a written document signed by the two parties or their representatives, and no oral amendment or correspondence alone is given effect."
+    },
+    {
+      "p": "17.7 Signature block: First Party (Client) / Second Party (Service Provider) — name: ............. / name: ............. — signature and date: ............. / signature and date: ............."
+    },
+    {
+      "p": "17.8 Each party undertakes to notify the other party in writing of any change in its particulars or in its authorised representative within ........ (........) days, and notice to the previous particulars remains valid until the change is received."
+    },
+    {
+      "p": "17.9 If a clause of this Contract is void or its performance is impossible, the remaining clauses stay in force, and the void clause is replaced by what comes close to its purpose and agrees with the provisions of the law."
+    },
+    {
+      "p": "17.10 Each party undertakes to notify the other in writing of any change in its particulars or in its authorised representative within ........ (........) days, and a notice to the previous particulars remains valid until the change arrives."
+    },
+    {
+      "h": "Clause 18: Governing Law and Settlement of Disputes"
+    },
+    {
+      "p": "18.1 This Contract and its construction are governed by the provisions of Egyptian law."
+    },
+    {
+      "p": "18.2 The two parties seek to settle any dispute arising from this Contract amicably within thirty days of one of them informing the other in writing, failing which the competent court has jurisdiction to hear it."
+    },
+    {
+      "h": "Annex (1): Scope of Services"
+    },
+    {
+      "p": "The services required and their description: ............."
+    },
+    {
+      "p": "The outputs and their specifications: ............."
+    },
+    {
+      "p": "The acceptance criteria: ............."
+    },
+    {
+      "p": "The stages and delivery dates: ............."
+    },
+    {
+      "p": "The information, files and permissions the First Party provides: ............."
+    },
+    {
+      "p": "What is not included in the scope: ............."
+    },
+    {
+      "h": "Acknowledgment of Review and Signature"
+    },
+    {
+      "p": "The two parties acknowledge that they have reviewed all the clauses of this Contract and its annexes, understood them and agreed to them, and signed them of their own full will. This Contract was drawn up in Arabic, which is authoritative for its construction and performance, in copies for each party, all of which are one original. It may be signed and its copies exchanged electronically, and an electronic signature is a substitute for a handwritten signature and has the same effects."
+    },
+    {
+      "p": "18.3 Acceptance by either party of a delay by the other in claiming a right is not a waiver of it, and the right remains until it is satisfied or lapses by law."
+    }
   ],
-  [
-   "What goes in the annex?",
-   "The scope of services: the work required, the outputs and their specifications, the acceptance criteria, the stages and delivery dates, what the client provides, and what is not included in the scope."
+  "faq": [
+    [
+      "What does the template cover?",
+      "The template contains eighteen clauses: the preamble, the contract documents and construction, the subject of the contract and the scope of services, the obligations of the client, the obligations of the service provider, the consideration and payment, the term and stages, delivery and acceptance and warranty, care and results, employees and subcontractors, intellectual property, confidentiality and data protection, liability and indemnity, breach and termination, force majeure, the settlement of disputes, notices and amendment, and the governing law."
+    ],
+    [
+      "What goes in the annex?",
+      "The scope of services: the work required, the outputs and their specifications, the acceptance criteria, the stages and delivery dates, what the client provides, and what is not included in the scope."
+    ],
+    [
+      "Can I edit the clauses when I use it?",
+      "Yes, the text is editable, and the edit is your responsibility."
+    ],
+    [
+      "Is this legal advice?",
+      "No. The templates are for guidance and are not legal advice, and they do not replace review by a specialist lawyer where needed."
+    ]
   ],
-  [
-   "Can I edit the clauses when I use it?",
-   "Yes, the text is editable, and the edit is your responsibility."
-  ],
-  [
-   "Is this legal advice?",
-   "No. The templates are for guidance and are not legal advice, and they do not replace review by a specialist lawyer where needed."
+  "related": [
+    {
+      "slug": "accounting-services-contract",
+      "title": "Accounting Services Contract"
+    },
+    {
+      "slug": "cleaning-services",
+      "title": "Cleaning Services Contract"
+    }
   ]
- ],
- "related": [
-  {
-   "slug": "accounting-services-contract",
-   "title": "Accounting Services Contract"
-  },
-  {
-   "slug": "cleaning-services",
-   "title": "Cleaning Services Contract"
-  }
- ]
 }

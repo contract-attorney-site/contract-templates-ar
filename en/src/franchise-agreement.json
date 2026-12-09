@@ -1,0 +1,449 @@
+{
+ "title": "Franchise Agreement",
+ "slug": "franchise-agreement",
+ "lang": "en",
+ "meta_description": "Franchise agreement: the grant of the franchise, the territory and term, the obligations of the franchisor and of the franchisee, franchise fees and royalty, the operations manual, training and quality standards, the mark and intellectual property, confidentiality and data protection, liability, breach and termination, force majeure, notices and applicable law. Full text, ready to copy and edit, not legal advice.",
+ "note_line": "This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.",
+ "cat": "trade",
+ "kind": "agreement",
+ "when": "",
+ "mistakes": "",
+ "blocks": [
+  {
+   "h": "Contract particulars"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Contract No.",
+     "............."
+    ],
+    [
+     "Form No.",
+     "............."
+    ],
+    [
+     "Date of execution",
+     "............./............./............. "
+    ],
+    [
+     "Place of execution",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "First Party (Franchisor)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Party name / company",
+     "............."
+    ],
+    [
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity / legal representative",
+     "............."
+    ],
+    [
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Second Party (Franchisee)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Party name / company",
+     "............."
+    ],
+    [
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity / legal representative",
+     "............."
+    ],
+    [
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Acknowledgement and Signature"
+  },
+  {
+   "table": [
+    [
+     "First Party (Franchisor)",
+     "Second Party (Franchisee)"
+    ],
+    [
+     "Name: .............",
+     "Name: ............."
+    ],
+    [
+     "Signature and date: .............",
+     "Signature and date: ............."
+    ]
+   ]
+  },
+  {
+   "h": "Clause 1: Preamble and Its Binding Effect"
+  },
+  {
+   "p": "1.1 The preamble at the head of this Contract forms an integral part of it and completes its clauses, and is read with them as one reading. Each term is read in the sense known in this activity, not in its general sense outside the context of the Contract."
+  },
+  {
+   "p": "1.2 The two parties concluded this Contract with full capacity to contract, each person who signed for them was authorised to sign, and the details of each party stated at the head of the Contract are true and binding on it."
+  },
+  {
+   "p": "1.3 No prior or later promise, statement, offer or correspondence that is not included in this Contract or in an annex signed by the two parties is relied on."
+  },
+  {
+   "p": "1.4 In this Contract, \"Franchisor\" means the First Party, and \"Franchisee\" means the Second Party."
+  },
+  {
+   "p": "1.5 Terms in this Contract are read in the singular and the plural, the masculine includes the feminine where the context so requires, and no term is understood in a sense that conflicts with the definition in this Clause."
+  },
+  {
+   "p": "1.6 Each term not defined in this Clause is construed according to its sense known in the activity of ........ (........), and in a way that does not conflict with the nature and purpose of the Contract."
+  },
+  {
+   "p": "1.7 The giving of a heading to a clause of the Contract does not change its scope or its effect, and the text, not the heading, is adopted in construction."
+  },
+  {
+   "h": "Clause 2: Contract Documents and Its Construction"
+  },
+  {
+   "p": "2.1 This Contract consists of the body, the franchise scope, the operations manual, the signed annexes and the signed change orders, all of which form an integral part of it."
+  },
+  {
+   "p": "2.2 If the body conflicts with any annex or with the operations manual, the body prevails and the annexes and the manual are read in its light, and the more recent in date prevails within the limits of what it expressly changed."
+  },
+  {
+   "p": "2.3 The clauses of the Contract are construed together, the meaning that achieves the two parties' common intention prevails, and the headings are for guidance only. No document is relied on that the two parties did not sign or that was not attached to the Contract at the time of its signature."
+  },
+  {
+   "p": "2.4 The annexes and schedules signed by the two parties form an integral part of the Contract and are read together with its clauses, and the text prevails over the annex in case of conflict unless it expressly amended it."
+  },
+  {
+   "p": "2.5 The annexes of the Contract are numbered and dated, the number of each annex is referred to in the clause that implements it, and no unnumbered annex is acted on."
+  },
+  {
+   "p": "2.6 If two copies of one document conflict, the copy signed later prevails, and if they are equal, the more recent in date prevails."
+  },
+  {
+   "h": "Clause 3: Subject of the Contract and the Grant of the Franchise"
+  },
+  {
+   "p": "3.1 The First Party grants the Second Party the right to use its mark, its method of work and its experience in operating the activity of ........ (........) in the agreed territory, in accordance with this Contract and the operations manual."
+  },
+  {
+   "p": "3.2 The franchise scope defines the activity covered, the territory, the point or points of operation, the operations manual, the training and support provided, and the share or the target volume of business."
+  },
+  {
+   "p": "3.3 The Franchisee may not open an additional branch or point of operation, or grant a similar right to another, except by written agreement. Everything stated in the Annex is part of the scope, and no work outside it is carried out before it is approved in writing."
+  },
+  {
+   "p": "3.4 No activity, product or territory not stated in the franchise scope is part of the scope, and any addition is agreed in writing by a signed annex."
+  },
+  {
+   "p": "3.5 If the First Party requests work outside the agreed scope, a written request and an estimate of its effect on the consideration and the term are submitted, and it is not carried out before it is approved in writing by the two parties."
+  },
+  {
+   "p": "3.6 The Second Party delivers a written statement of what it will carry out and the order of its stages before performance begins, and the First Party's approval of it is a condition for counting the periods."
+  },
+  {
+   "p": "3.7 Any additional work is agreed in writing with a separate value and period, and is not counted within the agreed consideration except by express provision."
+  },
+  {
+   "h": "Clause 4: The Territory, Term and Renewal"
+  },
+  {
+   "p": "4.1 The term of this Contract is ........ (........); it begins on the date of ........ (........) and ends on ........ (........), and is not renewed except by written agreement."
+  },
+  {
+   "p": "4.2 Renewal of the franchise requires that the Franchisee has performed its obligations, that no breaches are outstanding, and that it requests renewal in writing before the end of the term by the agreed period."
+  },
+  {
+   "p": "4.3 This Contract creates for the Franchisee no right to renewal or to continuation after the end of its term, and no right to compensation for loss of opportunity where it is not renewed."
+  },
+  {
+   "p": "4.4 The First Party undertakes during the term of the Contract not to grant another franchise in the agreed territory except with the written consent of the Franchisee. This period is calculated in calendar days from the date of the written notice, not from the date of knowledge."
+  },
+  {
+   "p": "4.5 If performance continues after the end of the term by written agreement, the new period is counted from the date of the previous end, and the same terms apply to the later works without need of a new contract."
+  },
+  {
+   "p": "4.6 Periods are calculated in calendar days, and if the last day falls on an official holiday it extends to the next working day."
+  },
+  {
+   "p": "4.7 Continuation of dealing after the end of the term does not amount to implied renewal, and a signed written instrument is required for that."
+  },
+  {
+   "h": "Clause 5: Obligations of the Franchisor"
+  },
+  {
+   "p": "5.1 To enable the Franchisee to use the mark and the method of work, and to deliver to it the operations manual, the identity printed materials and the necessary technical data. Breach of this is a material breach permitting termination after a written notice of ........ (........) days."
+  },
+  {
+   "p": "5.2 To provide initial training for those working for the Franchisee in operations, quality and customer service, as the franchise scope sets out."
+  },
+  {
+   "p": "5.3 To provide technical and operational support and the updates it develops in the method of work, and to notify the Franchisee of any material change a sufficient period before it takes effect."
+  },
+  {
+   "p": "5.4 To supply the Franchisee with the products or requirements agreed to be supplied at published prices and terms, and not to discriminate between it and other franchisees without objective reason."
+  },
+  {
+   "p": "5.5 The Second Party submits a periodic report every ........ (........) on the progress of performance and what it encounters, and failure to submit it is a breach capable of correction after a written notice."
+  },
+  {
+   "p": "5.6 To notify the First Party of any matter it discovers that may disrupt performance or increase its cost before beginning it, and to await its written instructions."
+  },
+  {
+   "h": "Clause 6: Obligations of the Franchisee"
+  },
+  {
+   "p": "6.1 To operate the activity itself or through a management under its supervision, and to keep to the operations manual, the quality standards and the identity as they are, without change."
+  },
+  {
+   "p": "6.2 To submit to the First Party a report of ........ (........) on the business and sales, and to enable it to visit the point of operation and inspect its records to the extent needed for follow-up."
+  },
+  {
+   "p": "6.3 To preserve the reputation of the mark, not to give untrue statements about the products or services, and not to use the mark in an activity not covered by the franchise."
+  },
+  {
+   "p": "6.4 Not to sell competing products or services under the mark, and not to change the design of the point of operation or the identity printed materials without written approval."
+  },
+  {
+   "p": "6.5 The Second Party undertakes to work according to the specifications the First Party requires that do not conflict with the Contract, and to redo at its own expense whatever conflicts with the specifications."
+  },
+  {
+   "h": "Clause 7: Franchise Fees, Royalty and Payment"
+  },
+  {
+   "p": "7.1 The Franchisee pays the First Party an advance franchise fee of ........ (........) (only ........ (........) and no more) in the currency of ........ (........) on signature of the Contract."
+  },
+  {
+   "p": "7.2 The Franchisee pays a royalty of ........ (........) % of its total monthly sales, or a fixed monthly amount of ........ (........), as agreed in the franchise scope, calculated on the sales actually achieved."
+  },
+  {
+   "p": "7.3 The Franchisee issues a statement of sales on an agreed date, the First Party issues an invoice for the royalty due, and the Franchisee pays it within ........ (........) days of receiving it, and no return or interest is due on any amount stated in this Contract, whatever the cause of the delay."
+  },
+  {
+   "p": "7.4 The Franchisee bears the costs of fitting out, licensing and operating the point of operation and the labour and requirements it needs that are not supplied by the First Party. It falls due when what corresponds to it is completed, not on signature, and what corresponds to a breach not corrected is deducted from it."
+  },
+  {
+   "p": "7.5 Invoices are paid within ........ (........) days of receiving them and their attachments, and delay in payment is a breach permitting suspension of performance after a notice, without prejudice to the right to compensation."
+  },
+  {
+   "p": "7.6 Invoices are issued stating the works they correspond to, and no amount is due whose counterpart is not stated."
+  },
+  {
+   "p": "7.7 If an invoice is not paid on its date, the entitlements may be set off and non-urgent works stopped after a written notice."
+  },
+  {
+   "h": "Clause 8: Operations Manual, Training and Quality"
+  },
+  {
+   "p": "8.1 The First Party undertakes to deliver the operations manual and to update it, and the Franchisee undertakes to apply it and to report to the First Party any difficulty in applying it. Leniency in applying any provision is not a waiver of it, and it remains in force on every later breach."
+  },
+  {
+   "p": "8.2 The First Party may visit the point of operation during usual working hours after prior notice of ........ (........) to verify conformity with the standards, and may not disrupt the activity."
+  },
+  {
+   "p": "8.3 If a breach of the quality or identity standards appears, the First Party grants the Franchisee a period of ........ (........) to correct it, and if it does not correct it the First Party may terminate the Contract by written notice."
+  },
+  {
+   "p": "8.4 Training, visits and support do not create for the Franchisee a right to specific sales results, and are not a guarantee of any particular profit."
+  },
+  {
+   "h": "Clause 9: The Mark and Intellectual Property"
+  },
+  {
+   "p": "9.1 The mark, its trade names, the operations manual and everything the First Party provides remain its own property alone, and the Franchisee is granted a non-exclusive licence to use them within the limits of the franchise and the term of the Contract."
+  },
+  {
+   "p": "9.2 The Franchisee undertakes to use the mark as it is, not to register it or anything similar to it in its own name or in another's, and not to grant any right in it to another."
+  },
+  {
+   "p": "9.3 Any development the Franchisee introduces in the method of work is presented to the First Party, and its ownership and effect are agreed in writing before it is used."
+  },
+  {
+   "p": "9.4 At the end of the Contract the Franchisee stops using the mark and the identity printed materials, and removes the signs and printed materials bearing it within ........ (........) days."
+  },
+  {
+   "p": "9.5 Ownership of the outputs passes to the First Party on payment of the full consideration, the Second Party undertakes to deliver what is needed for independent use, and it acknowledges that the outputs do not infringe the rights of others."
+  },
+  {
+   "p": "9.6 The Second Party acknowledges that it does not use in performing the Contract any programs or materials it has no right to use, and it bears the consequence of any breach of that."
+  },
+  {
+   "h": "Clause 10: Confidentiality and Data Protection"
+  },
+  {
+   "p": "10.1 Each party undertakes to preserve the confidentiality of every piece of information it has access to from the other party by reason of this Contract and that was not publicly available, and not to use it except in performing it."
+  },
+  {
+   "p": "10.2 This obligation extends for the term of the Contract and ........ (........) after its end, and covers the operations manual, the customer lists, the prices and the financial data."
+  },
+  {
+   "p": "10.3 The Franchisee undertakes to protect its customers' data, not to use it for a purpose other than that for which it was collected, and to notify the First Party immediately of any leak or unauthorised access."
+  },
+  {
+   "p": "10.4 A disclosure required of a party by a decision of a competent authority is not a breach, provided that it notifies the other party in writing and is limited to what is required."
+  },
+  {
+   "p": "10.5 The Second Party undertakes to restrict access to confidential information to those whose duties require it, to bind them in writing to preserve it, and to return or destroy it with written confirmation at the end of the Contract."
+  },
+  {
+   "p": "10.6 Information known to the Second Party before contracting, or that became known from a source unconnected with the Contract, or whose disclosure a competent authority ordered, is not confidential information."
+  },
+  {
+   "h": "Clause 11: Liability and Indemnity"
+  },
+  {
+   "p": "11.1 Each party undertakes to indemnify the other party for the direct damage it suffers as a result of its breach of its obligations under this Contract."
+  },
+  {
+   "p": "11.2 The Franchisee alone bears liability for operating its activity towards its customers, its workers and third parties, and undertakes to indemnify the First Party for any claim made against it by reason of that."
+  },
+  {
+   "p": "11.3 Neither party is liable for indirect damage or loss of profit, except in cases of fraud, gross error or breach of the obligations of confidentiality and of the mark."
+  },
+  {
+   "p": "11.4 The total compensation claimed may not exceed ........ (........) of the total fees and royalties paid during the preceding ........ (........), and this is not to be construed as a release from liability in cases of fraud or gross error."
+  },
+  {
+   "h": "Clause 12: Breach, Termination and Its Effects"
+  },
+  {
+   "p": "12.1 If either party breaches a material obligation, the other party may give it written notice to correct the breach within ........ (........) days, and if it does not correct it the other party may terminate the Contract by written notice."
+  },
+  {
+   "p": "12.2 The First Party may terminate the Contract by immediate written notice if the Franchisee uses the mark in an activity not covered, or harms it in a way that damages its reputation."
+  },
+  {
+   "p": "12.3 Either party may terminate the Contract by immediate written notice if the other party stops its activity or becomes unable to perform its obligations."
+  },
+  {
+   "p": "12.4 At the end of the Contract the Franchisee stops using the mark, returns the operations manual and everything it received, and provides the First Party with a statement of its current customers to the extent needed to follow up their service, and the termination does not prejudice the rights arising before it."
+  },
+  {
+   "p": "12.5 On rescission the entitlements for what was actually performed are settled, each party reserves its right to compensation, and the rights arising before the rescission remain until they are satisfied."
+  },
+  {
+   "p": "12.6 Either party may terminate the Contract by written notice of ........ (........) days if the other does not correct a material breach within a similar period."
+  },
+  {
+   "h": "Clause 13: Force Majeure"
+  },
+  {
+   "p": "13.1 Neither party is liable for delay in or inability to perform its obligations due to force majeure beyond its control that could not have been foreseen at the time of contracting."
+  },
+  {
+   "p": "13.2 The affected party undertakes to notify the other party in writing within ........ (........) days of the occurrence of the force majeure, stating its effect and the measures taken to mitigate it."
+  },
+  {
+   "p": "13.3 If the force majeure continues for a period exceeding ........ (........), either party may terminate the Contract by written notice, and the entitlements are settled up to the date of termination."
+  },
+  {
+   "p": "13.4 A party's acceptance of the other's delay in claiming a right is not a waiver of it, and the right remains until it is satisfied or lost under the law."
+  },
+  {
+   "h": "Clause 14: Notices and Amendment of the Contract"
+  },
+  {
+   "p": "14.1 Notices between the two parties shall be in writing by email, text messages or the WhatsApp application at the addresses and numbers stated at the head of this Contract or notified by one party to the other in writing."
+  },
+  {
+   "p": "14.2 A notice is deemed delivered on the date it is sent if sent on a working day, and otherwise on the next working day, and an email notice is deemed delivered when sent unless a delivery error appears."
+  },
+  {
+   "p": "14.3 Daily correspondence by email or WhatsApp is a valid means of approval and notice within the limits of performing the Contract and is not an amendment of it, and the Contract is not amended or completed except in writing signed by the two parties."
+  },
+  {
+   "p": "14.4 A party's forbearance from a right is not a waiver of it, and the Contract may not be transferred, and no right or obligation in it assigned to another, without prior written consent."
+  },
+  {
+   "p": "14.5 If a clause of this Contract is void or its performance is impossible, the rest remains valid and in force, and the void clause is replaced by another that achieves the intention of the two parties."
+  },
+  {
+   "p": "14.6 First Party (Franchisor) Second Party (Franchisee) Name: ............. Name: ............. Signature and date: ............. Signature and date: ............."
+  },
+  {
+   "p": "14.7 Each party undertakes to notify the other in writing of any change in its details or in its authorised representative within ........ (........) days, and a notice sent to the previous details remains valid until the change arrives."
+  },
+  {
+   "p": "14.8 The addresses and email stated at the head of the Contract are treated as valid until their change is notified in writing, and whoever neglects to notify bears the consequence."
+  },
+  {
+   "p": "14.9 Correspondence relating to the Contract is kept and may be relied on in construing what was performed, and its clauses are not amended except by a signed instrument."
+  },
+  {
+   "h": "Clause 15: Governing Law and Settlement of Disputes"
+  },
+  {
+   "p": "15.1 This Contract and its construction are governed by the provisions of Egyptian law."
+  },
+  {
+   "p": "15.2 The two parties shall seek to settle any dispute arising from this Contract amicably within thirty days of one of them informing the other in writing, and failing that the competent court has jurisdiction to hear it. Annex No. (1): Franchise Scope - the activity covered, the territory and the points of operation: ...; the operations manual and the printed materials delivered by the First Party: ...; the training and technical support provided: ...; the franchise fee and the royalty and the method of calculating them: ...; the target volume of sales and its period: ...; what is not included in the franchise scope: ...; Acknowledgement and Signature - the two parties acknowledge that they have read all the clauses of this Contract and its annexes, understood them and agreed to them, and signed them of their own full will, and that this Contract is drawn up in the Arabic language, which is the language adopted in its construction and performance, in copies each party holding one, all of them forming one original; it may be signed and its copies exchanged electronically, and an electronic signature is a substitute for a handwritten signature and has the same effects."
+  },
+  {
+   "p": "15.3 The Contract may not be assigned, and no part of it may be subcontracted, without prior written consent, and the party remains liable for the acts of the one it contracts with as if it had carried them out itself."
+  },
+  {
+   "p": "15.4 The clauses of the Contract are read and construed in a way that achieves its lawful purpose, and no text is given a meaning that voids it where it has a valid meaning."
+  }
+ ],
+ "faq": [],
+ "related": [
+  {
+   "slug": "agency-contract",
+   "title": "Special Agency Contract"
+  },
+  {
+   "slug": "distribution-agreement",
+   "title": "Distribution Agreement"
+  }
+ ]
+}

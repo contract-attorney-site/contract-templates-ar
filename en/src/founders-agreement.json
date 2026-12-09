@@ -1,0 +1,448 @@
+{
+ "title": "Founders Agreement",
+ "slug": "founders-agreement",
+ "lang": "en",
+ "meta_description": "Founders agreement: shares and how they are allocated, contributions and obligations, management and decisions, profit and loss, full-time work, intellectual property, restrictions on disposing of shares, exit and acquisition, confidentiality, non-competition and termination.",
+ "note_line": "This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.",
+ "cat": "companies",
+ "kind": "agreement",
+ "lede": "A founders agreement - the full text is on this page for reading and reference. It is not legal advice.",
+ "when": "Use it when two founders are starting a venture together and want the shares, the contributions, the decisions that need both of them and the exit rules written down before the company is registered.",
+ "mistakes": "The commonest mistake is leaving the contributions annex and the reserved decisions blank, then discovering after the split that nobody agreed who owns what.",
+ "blocks": [
+  {
+   "h": "Contract particulars"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Contract No.",
+     "............."
+    ],
+    [
+     "Date of execution",
+     "............./............./............. "
+    ],
+    [
+     "Place of execution",
+     "............."
+    ],
+    [
+     "Name of the project or company",
+     "............."
+    ],
+    [
+     "Agreed capital",
+     "............."
+    ],
+    [
+     "Start date",
+     "............./............./............. "
+    ]
+   ]
+  },
+  {
+   "h": "First Party (Founder)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Name",
+     "............."
+    ],
+    [
+     "ID No.",
+     "............."
+    ],
+    [
+     "Share percentage",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Second Party (Founder)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Name",
+     "............."
+    ],
+    [
+     "ID No.",
+     "............."
+    ],
+    [
+     "Share percentage",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Clause 1: Preamble and Definitions"
+  },
+  {
+   "p": "1.1 The preamble in this Clause is treated as the basis for interpreting the Contract, and it sets out the project, the shares of the founders, the contribution of each of them and the method of managing the company."
+  },
+  {
+   "p": "1.2 The parties wish to establish a joint venture and to manage it together, and they have agreed to regulate their relationship, their rights and their obligations on the terms stated in this Contract."
+  },
+  {
+   "p": "1.3 \"Project\" means the activity stated in the Contract particulars, whether in the incorporation stage or in an existing company, and \"share\" means the ownership proportion of each founder."
+  },
+  {
+   "p": "1.4 \"Contribution\" means what a founder provides in cash, assets, work or intellectual property, and \"material decision\" means what is set out in Clause 6."
+  },
+  {
+   "p": "1.5 \"Founder\" means each person who signs this Contract, and \"party\" means either party to it. Each term is read in its sense commonly recognised in this activity, not in its general sense outside the context of the Contract."
+  },
+  {
+   "p": "1.6 Terms in this Contract are read in the singular and the plural, the masculine includes the feminine where the context so requires, and no term is understood in a sense that conflicts with the definition in this Clause."
+  },
+  {
+   "p": "1.7 The assignment of any heading to any clause of the Contract does not change its scope or its effect, and the text, not the heading, is relied on in interpretation."
+  },
+  {
+   "h": "Clause 2: Binding Effect of the Preamble and Contract Documents"
+  },
+  {
+   "p": "2.1 The preamble in Clause 1 is an integral part of this Contract and has full binding force in interpreting the clauses and determining the scope of the obligations."
+  },
+  {
+   "p": "2.2 The Contract documents consist of: this Contract, the annex of contributions, the statutory documents of the company after its incorporation, and any annex signed by the parties."
+  },
+  {
+   "p": "2.3 Where any annex conflicts with the text of this Contract, the provisions of this Contract prevail, unless the annex expressly states that it amends a particular clause."
+  },
+  {
+   "p": "2.4 No prior or subsequent oral understanding or promise is taken into account on signature of the Contract, and this Contract together with all its annexes is the final expression of the will of the parties."
+  },
+  {
+   "p": "2.5 The parties undertake to complete the procedures of incorporation of the company, or the amendment of its statutory documents, in line with the provisions of this Contract within ........ (........) days of its signature."
+  },
+  {
+   "p": "2.6 Each term not defined in this Clause is construed according to its sense commonly recognised in the activity of ........ (........), and in a way that does not conflict with the nature and purpose of the Contract."
+  },
+  {
+   "p": "2.7 Where a term appears in two languages, the Arabic wording prevails, and the translation is resorted to only to clarify meaning where there is ambiguity."
+  },
+  {
+   "h": "Clause 3: Subject of the Contract and Its Purpose"
+  },
+  {
+   "p": "3.1 The parties agree to establish the project and manage it together, and to distribute its shares, its profits and its decisions in accordance with the provisions of this Contract. Everything stated in the annex is deemed part of the scope, and no work outside it is performed before it is approved in writing."
+  },
+  {
+   "p": "3.2 This Contract fixes the relationship between the founders in the period preceding incorporation, and remains in force after incorporation in everything that does not conflict with the statutory documents."
+  },
+  {
+   "p": "3.3 If any clause of this Contract conflicts with a mandatory provision of the applicable law, the provision of the law prevails to the extent of the conflict, and the clause is amended so as to achieve its purpose."
+  },
+  {
+   "p": "3.4 The parties acknowledge that they carry on the activity on the basis of mutual trust, and that full disclosure of material information is a fundamental obligation between them."
+  },
+  {
+   "p": "3.5 No founder may use the name of the project, its assets or its data to achieve a private interest of his own outside what is agreed in writing."
+  },
+  {
+   "p": "3.6 If the First Party requests work outside the agreed scope, a written request and an estimate of its effect on the consideration and the term are submitted, and it is not performed before it is approved in writing by both parties."
+  },
+  {
+   "h": "Clause 4: The Shares and How They Are Allocated"
+  },
+  {
+   "p": "4.1 The shares of the project are distributed among the founders according to the proportions stated in the Contract particulars, and their total is deemed one hundred per cent. Leniency in applying any provision is not a waiver of it, and it remains in force on every subsequent breach."
+  },
+  {
+   "p": "4.2 A cash contribution is established by a payment receipt or a bank transfer, and a contribution in kind is established by a valuation report signed by the parties."
+  },
+  {
+   "p": "4.3 A contribution of work or intellectual property is established in an annex setting out the nature of the contribution, its value and the mechanism by which the share falls due against it."
+  },
+  {
+   "p": "4.4 If any founder does not provide his contribution in full at the agreed time, his share may be amended by written agreement to the equivalent of what he has actually provided."
+  },
+  {
+   "p": "4.5 The proportions of the shares may not be amended except by a written annex signed by all the founders, and whatever the law requires to document the amendment is completed."
+  },
+  {
+   "p": "4.6 The Contract may not be assigned, nor may any part of it be subcontracted, without prior written consent, and the party remains responsible for the acts of the person he contracts with as if he had performed them himself."
+  },
+  {
+   "h": "Clause 5: Contributions and Obligations"
+  },
+  {
+   "p": "5.1 Each founder undertakes to provide his contribution at the time and in the form agreed, and to notify the other party of any obstacle preventing him from performing. Breach of that is a material breach that permits termination after written notice of ........ (........) days."
+  },
+  {
+   "p": "5.2 Each founder undertakes to devote the time and effort necessary to run the project as set out in the annex of contributions. (........) days."
+  },
+  {
+   "p": "5.3 Each founder undertakes to work for the interest of the project, and not to carry on a competing activity or exploit opportunities belonging to the project for his own account. (........) days."
+  },
+  {
+   "p": "5.4 Each founder undertakes to preserve the assets of the project and not to use them for purposes other than its own, and to return what is in his custody at the end of his relationship with it. (........) days."
+  },
+  {
+   "p": "5.5 Each founder bears the expenses he incurs under this Contract, and is not entitled to any consideration for an expense the other party has not approved in writing."
+  },
+  {
+   "p": "5.6 The Second Party submits a periodic report every ........ (........) on the progress of performance and what obstructs it, and failure to submit it is deemed a breach capable of remedy after written notice."
+  },
+  {
+   "h": "Clause 6: Management of the Project and Decisions"
+  },
+  {
+   "p": "6.1 The project is managed by agreement of the founders, and the annex states who represents the project towards third parties and who signs in its name."
+  },
+  {
+   "p": "6.2 Ordinary decisions are taken by a majority of the shares, and material decisions are taken with the consent of all the founders."
+  },
+  {
+   "p": "6.3 Material decisions include: changing the activity, selling substantial assets, increasing or reducing the capital, admitting a new partner, borrowing exceeding ........ (........), distributing profits, and liquidating the project."
+  },
+  {
+   "p": "6.4 Each founder undertakes to attend the meetings or to state his view in writing before the decision is taken, and the decisions are documented in minutes signed by those present."
+  },
+  {
+   "p": "6.5 No founder may act in the name of the project in a matter exceeding the powers agreed for him, and his act is deemed his personal responsibility."
+  },
+  {
+   "p": "6.6 Acceptance by either party of the other's delay in claiming a right is not a waiver of it, and the right remains until it is satisfied or lapses by law."
+  },
+  {
+   "h": "Clause 7: Distribution of Profits and Losses"
+  },
+  {
+   "p": "7.1 The net profits, after deducting the expenses and the agreed reserves, are distributed among the founders according to the proportions of their shares."
+  },
+  {
+   "p": "7.2 A proportion of the profits to be retained in the project to cover expansion and working capital is agreed and fixed in the annex."
+  },
+  {
+   "p": "7.3 No profits may be distributed if the distribution affects the ability of the project to meet its obligations or its working capital."
+  },
+  {
+   "p": "7.4 The profits are calculated on the basis of the approved financial statements, and the mechanism of calculation is approved in the annex."
+  },
+  {
+   "p": "7.5 The losses are distributed according to the proportions of the shares, unless the two founders agree otherwise in writing, and no founder is bound to a loss exceeding his contribution except as the law provides."
+  },
+  {
+   "p": "7.6 The clauses of the Contract are read and construed so as to achieve its lawful purpose, and no text is given a meaning that nullifies it where it has a valid meaning."
+  },
+  {
+   "h": "Clause 8: The Work of the Founders and Full-Time Commitment"
+  },
+  {
+   "p": "8.1 A full-time founder undertakes to devote his full time to the project, and the annex states who is the full-time founder and who works part-time."
+  },
+  {
+   "p": "8.2 A founder who is not full-time may carry on other work provided that it does not conflict with the interest of the project and is not competing with it."
+  },
+  {
+   "p": "8.3 A monthly consideration for the full-time founder is agreed in the annex if the parties so agree, and this consideration is deemed an expense on the project and not a distribution of profits."
+  },
+  {
+   "p": "8.4 A founder may not be absent from his material tasks for more than ........ (........) consecutive days without the written consent of the other party."
+  },
+  {
+   "p": "8.5 If a founder stops performing his tasks for more than ........ (........) days without an acceptable excuse, the other party may request a review of his share or of the continuation of his partnership."
+  },
+  {
+   "h": "Clause 9: Intellectual Property"
+  },
+  {
+   "p": "9.1 The project owns everything produced or developed during its activity, being marks, works, software, content and studies, unless otherwise agreed in writing."
+  },
+  {
+   "p": "9.2 Each founder undertakes to transfer the intellectual property he owns that the project needs to the project under a separate instrument, and the annex states what is transferred and what remains his."
+  },
+  {
+   "p": "9.3 Each founder acknowledges that the intellectual property he provides is not the subject of a dispute with others, and that he bears responsibility for any claim arising from it."
+  },
+  {
+   "p": "9.4 No founder may use the intellectual property of the project in another activity or license it to others without the written consent of the other party."
+  },
+  {
+   "p": "9.5 These obligations remain in force after the end of the Contract or the exit of any founder, and are not extinguished by his exit. This includes the files and sources handed over, and the right remains after the end of the Contract."
+  },
+  {
+   "p": "9.6 Ownership of the deliverables passes to the First Party on payment of the full consideration, and the Second Party undertakes to hand over what is necessary for independent use, and acknowledges that the deliverables do not infringe the rights of others."
+  },
+  {
+   "h": "Clause 10: Restrictions on Disposing of Shares"
+  },
+  {
+   "p": "10.1 No founder may sell, mortgage or dispose of his share to others without the written consent of the other party."
+  },
+  {
+   "p": "10.2 If a founder wishes to sell his share, he shall first offer it to the other party on the same terms and with a period of ........ (........) days to reply."
+  },
+  {
+   "p": "10.3 If the other party does not exercise his right to buy within the period, the founder may sell the share to others on condition that the buyer is bound by the provisions of this Contract."
+  },
+  {
+   "p": "10.4 A share may not be transferred to others if the transfer conflicts with the law or results in a breach of the licences of the project."
+  },
+  {
+   "p": "10.5 Any transfer of shares is documented in the statutory documents, and no transfer that has not been completed in accordance with the law may be relied on."
+  },
+  {
+   "h": "Clause 11: Exit and Acquisition"
+  },
+  {
+   "p": "11.1 A founder may exit the project by written notice ........ (........) days in advance, with an undertaking to settle his entitlements and to account for what is in his custody."
+  },
+  {
+   "p": "11.2 The share of the exiting founder is valued by agreement between the founders, and if agreement is not possible an independent valuer acceptable to the parties is appointed and his result is binding."
+  },
+  {
+   "p": "11.3 The exiting founder undertakes not to compete with the project for ........ (........) months from the date of his exit, and not to solicit its clients or its employees."
+  },
+  {
+   "p": "11.4 If the project receives an offer for its acquisition, it is put to the founders, and may not be accepted except with the consent of all of them."
+  },
+  {
+   "p": "11.5 On liquidation, the obligations are paid first, then the contributions are returned, then the remainder is distributed according to the proportions of the shares."
+  },
+  {
+   "h": "Clause 12: Confidentiality and Data Protection"
+  },
+  {
+   "p": "12.1 Confidential information means all information any founder becomes aware of by reason of this Contract and which relates to the activity, the financial and technical data, the client list and the plans, whether written, oral or electronic."
+  },
+  {
+   "p": "12.2 Each founder undertakes to maintain the confidentiality of this information and not to disclose it or use it for purposes other than those of the project, during the term of the Contract and for five years following its end or his exit."
+  },
+  {
+   "p": "12.3 Nothing in Clause 12.2 affects the right of either party to disclose what shall be disclosed under a judgment, a judicial procedure or a regulatory requirement, and no more than the necessary extent."
+  },
+  {
+   "p": "12.4 Each founder undertakes to report immediately any incident of leakage or unauthorised access to that information."
+  },
+  {
+   "p": "12.5 The provisions of this Clause survive the end of the Contract or the exit of any founder, and are an obligation independent of the other obligations of the Contract."
+  },
+  {
+   "p": "12.6 The Second Party undertakes to restrict access to confidential information to those whose tasks require it, to bind them in writing to preserve it, and to return or destroy it with written confirmation at the end of the Contract."
+  },
+  {
+   "h": "Clause 13: Non-Competition and Non-Solicitation"
+  },
+  {
+   "p": "13.1 Each founder undertakes not to carry on an activity competing with the project during the term of the Contract, and not to own a share in a competing establishment without written consent."
+  },
+  {
+   "p": "13.2 A founder undertakes not to solicit the clients of the project or its employees for the benefit of another activity during the Contract and for ........ (........) months from its end or from his exit."
+  },
+  {
+   "p": "13.3 The limits of competition are fixed geographically and by activity as stated in the annex, and not beyond what is necessary to protect the legitimate interest of the project."
+  },
+  {
+   "p": "13.4 If a breach by a founder of this Clause is established, he undertakes to compensate for the documented actual damage and to cease the offending activity immediately."
+  },
+  {
+   "p": "13.5 If any restriction in this Clause is held to be void, the rest of the Contract is not void, and the restriction is applied to the extent the law provides."
+  },
+  {
+   "h": "Clause 14: Force Majeure and Termination of the Contract"
+  },
+  {
+   "p": "14.1 Neither party is liable for any delay or failure in performance arising from force majeure beyond its control, where it establishes that it prevented performance."
+  },
+  {
+   "p": "14.2 The affected party undertakes to notify the other party in writing within ........ (........) days of the occurrence of the event, and to make the effort necessary to reduce its effects."
+  },
+  {
+   "p": "14.3 If the force majeure continues for more than ........ (........) days and the continuation of the project becomes impossible with it, either party may terminate the Contract by written notice with settlement of the entitlements."
+  },
+  {
+   "p": "14.4 The Contract may be terminated by written agreement of the founders, or by a breach by a founder of a material obligation which he has not remedied within ........ (........) days of being notified."
+  },
+  {
+   "p": "14.5 On termination, the entitlements are settled, the custody is accounted for and the records of the project are kept, and the termination does not affect the clauses whose nature requires them to survive it, in particular confidentiality, non-competition and intellectual property."
+  },
+  {
+   "p": "14.6 On termination, the entitlements for what was actually performed are settled, each party retains his right to compensation, and the rights arising before termination remain until they are satisfied."
+  },
+  {
+   "h": "Clause 15: Correspondence and General Provisions"
+  },
+  {
+   "p": "15.1 Correspondence and notices under this Contract are in writing and are sent to the addresses stated in the Contract particulars, and correspondence sent from the registered email or WhatsApp number is deemed valid notice producing its effects."
+  },
+  {
+   "p": "15.2 Each party undertakes to notify the other in writing of any change in its address, its email or its WhatsApp number within ........ (........) days of the change, failing which correspondence to the previous address remains valid."
+  },
+  {
+   "p": "15.3 Partial invalidity: if any clause of this Contract is invalid or impossible to perform, the rest of the Contract is not invalidated, and the invalid clause is replaced by another that achieves the purpose intended by it as closely as possible."
+  },
+  {
+   "p": "15.4 Amendment: this Contract may not be amended except by a written annex signed by the parties, and an oral amendment produces no effect."
+  },
+  {
+   "p": "15.5 Courts: this Contract and its interpretation are subject to the provisions of Egyptian law, and the courts of the Arab Republic of Egypt have jurisdiction to hear any dispute arising from its performance or its interpretation, unless the parties agree in writing to arbitration."
+  },
+  {
+   "p": "15.6 Acknowledgment of review and copies of the Contract: the parties acknowledge that they have reviewed all the clauses of this Contract and understood their content, that signature came after negotiation and satisfaction, and that the Contract was drawn up in two originals, each party holding a copy to act upon."
+  }
+ ],
+ "faq": [
+  [
+   "What does the template cover?",
+   "The template contains 15 clauses: the preamble and definitions, the binding effect of the preamble and the contract documents, the subject of the contract and its purpose, the shares and how they are allocated, the contributions and obligations, the management of the project and decisions, the distribution of profits and losses, the work of the founders and full-time commitment, intellectual property, the restrictions on disposing of shares, exit and acquisition, confidentiality and data protection, non-competition and non-solicitation, force majeure and termination, and correspondence and general provisions."
+  ],
+  [
+   "Is this a substitute for legal advice?",
+   "No. It is a template for reading and reference, and it is not legal advice. Have it reviewed by a lawyer for your own case."
+  ],
+  [
+   "Can I edit the text?",
+   "Yes. The text is on the page and in the Word file, and you can fill in the blanks and the particulars with your own details."
+  ],
+  [
+   "Does it work before the company is registered?",
+   "Yes. The template fixes the relationship between the founders in the period before incorporation and stays in force afterwards in everything that does not conflict with the company's statutory documents."
+  ]
+ ],
+ "related": [
+  {
+   "slug": "shareholders-agreement",
+   "title": "Shareholders Agreement"
+  },
+  {
+   "slug": "company-incorporation",
+   "title": "Company Incorporation Contract (Limited Liability Company)"
+  }
+ ]
+}

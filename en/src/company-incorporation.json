@@ -1,0 +1,456 @@
+{
+ "title": "Company Incorporation Contract (Limited Liability Company)",
+ "slug": "company-incorporation",
+ "lang": "en",
+ "meta_description": "Company incorporation contract for a limited liability company: purpose, name, registered office and term, capital and shares, obligations of the partners, management and signature, profit and loss, transfer and exit, incorporation procedures and records, confidentiality, liability, dissolution and force majeure.",
+ "note_line": "This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.",
+ "cat": "companies",
+ "kind": "contract",
+ "lede": "A company incorporation contract for a limited liability company - the full text is on this page for reading and reference. It is not legal advice.",
+ "when": "Use it when two or more partners are setting up a limited liability company and want one document that carries the purpose, the capital and the shares, the management and the profit split.",
+ "mistakes": "The commonest mistake is leaving the share percentages and the manager's spending limit blank, then discovering at the first dispute that neither the ownership nor the authority is written down.",
+ "blocks": [
+  {
+   "h": "Contract particulars"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Contract No.",
+     "............."
+    ],
+    [
+     "Date of execution",
+     "............./............./............. "
+    ],
+    [
+     "Place of execution",
+     "............."
+    ],
+    [
+     "Company name",
+     "............."
+    ],
+    [
+     "Capital",
+     "............."
+    ],
+    [
+     "Company term",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "First Party (First Partner)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Name",
+     "............."
+    ],
+    [
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Share",
+     "............. % of the capital"
+    ],
+    [
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Second Party (Second Partner)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Name",
+     "............."
+    ],
+    [
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Share",
+     "............. % of the capital"
+    ],
+    [
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Clause 1: Preamble and Definitions"
+  },
+  {
+   "p": "1.1 The preamble in this Clause is treated as the basis for interpreting the Contract, and it sets out the wish of the partners to incorporate a limited liability company and to fix its purpose, its capital and its management."
+  },
+  {
+   "p": "1.2 The partners wish to incorporate a limited liability company to carry on the activity of ........ (........), and they agree that this Contract shall be their incorporation document and the articles of association of their company."
+  },
+  {
+   "p": "1.3 \"Company\" means the limited liability company incorporated under this Contract, and \"partner\" means each person who has signed this Contract and contributed to the capital of the company."
+  },
+  {
+   "p": "1.4 \"Share\" means the proportion of each partner's contribution to the capital as stated in the Contract particulars, and \"manager\" means the person the partners appoint to manage the company and sign for it."
+  },
+  {
+   "p": "1.5 \"Net profits\" means what remains of the revenues of the company after deducting the expenses, the obligations and the reserves, and \"party\" means any of the signing partners. Each term is read in its sense commonly recognised in this activity, not in its general sense outside the context of the Contract."
+  },
+  {
+   "p": "1.6 Terms in this Contract are read in the singular and the plural, the masculine includes the feminine where the context so requires, and no term is understood in a sense that conflicts with the definition in this Clause."
+  },
+  {
+   "p": "1.7 The assignment of any heading to any clause of the Contract does not change its scope or its effect, and the text, not the heading, is relied on in interpretation."
+  },
+  {
+   "h": "Clause 2: Binding Effect of the Preamble and Contract Documents"
+  },
+  {
+   "p": "2.1 The preamble in Clause 1 is an integral part of this Contract and has full binding force in interpreting the clauses and determining the scope of the obligations."
+  },
+  {
+   "p": "2.2 The Contract documents consist of: this Contract, the list of shares, any annex fixing the management mechanism or the distribution of profits, and any later document signed unanimously by the partners."
+  },
+  {
+   "p": "2.3 Where any annex conflicts with the text of this Contract, the provisions of this Contract prevail, unless the annex expressly states that it amends a particular clause with the consent of all the partners."
+  },
+  {
+   "p": "2.4 No prior or subsequent oral understanding or promise is taken into account on signature of the Contract, and this Contract together with all its annexes is the final expression of the will of the partners."
+  },
+  {
+   "p": "2.5 Each partner acknowledges that he has reviewed this Contract in full, that he has received a copy of it after signature, and that he knows the company is bound only by what is signed by the person acting on its behalf."
+  },
+  {
+   "p": "2.6 Each term not defined in this Clause is construed according to its sense commonly recognised in the activity of ........ (........), and in a way that does not conflict with the nature and purpose of the Contract."
+  },
+  {
+   "p": "2.7 Where a term appears in two languages, the Arabic wording prevails, and the translation is resorted to only to clarify meaning where there is ambiguity."
+  },
+  {
+   "h": "Clause 3: Subject of the Contract and the Purpose of Incorporation"
+  },
+  {
+   "p": "3.1 The partners agree to incorporate a limited liability company whose purpose is to carry on the following activities: ........ (........). Everything stated in the annex is deemed part of the scope, and no work outside it is performed before it is approved in writing."
+  },
+  {
+   "p": "3.2 The company may carry on any activity close to its purpose or complementary to it after obtaining the necessary licences, by decision of the partners."
+  },
+  {
+   "p": "3.3 The purpose of the company may not be amended except with the consent of ........ (........) % of the shares, and the amendment is documented in a written instrument added to the documents of the company."
+  },
+  {
+   "p": "3.4 The partners undertake to provide the licences and documents necessary to carry on the activity, and not to commence any activity requiring a licence before obtaining it."
+  },
+  {
+   "p": "3.5 The company may not be used in an activity contrary to the applicable law or for an unlawful purpose, and any agreement to that effect is void as between the partners."
+  },
+  {
+   "p": "3.6 If the First Party requests work outside the agreed scope, a written request and an estimate of its effect on the consideration and the term are submitted, and it is not performed before it is approved in writing by both parties."
+  },
+  {
+   "p": "3.7 The Second Party delivers a written statement of what he will perform and the order of its stages before performance begins, and the approval of the First Party of it is a condition for counting the periods."
+  },
+  {
+   "h": "Clause 4: Name of the Company, Its Registered Office and Its Term"
+  },
+  {
+   "p": "4.1 The name of the company is \"........ (........) \", and there is added to it what indicates that it is a limited liability company, and it may not be identical or similar to the name of an existing company."
+  },
+  {
+   "p": "4.2 The principal registered office of the company is at ........ (........), and the partners may move the office or open branches by written decision. This period is calculated in Gregorian days from the date of the written notice, not from the date of knowledge."
+  },
+  {
+   "p": "4.3 The term of the company begins on the date of its entry in the commercial register and continues for ........ (........) years, and is renewed automatically for similar periods unless the partners decide otherwise."
+  },
+  {
+   "p": "4.4 The company undertakes to place its name, its registered office and its registration particulars on its correspondence, its invoices and its official documents."
+  },
+  {
+   "p": "4.5 The company may not take its registered office as the address of a personal activity of a partner or of anyone else, and may not be used in private dealings outside its purpose."
+  },
+  {
+   "p": "4.6 If performance of the Contract continues after expiry of its term with written agreement, the new period is counted from the date of the previous expiry, and the same terms apply to the subsequent work without need for a new contract."
+  },
+  {
+   "h": "Clause 5: Capital and Shares"
+  },
+  {
+   "p": "5.1 The capital of the company is the sum of ........ (........) divided into ........ (........) shares, distributed among the partners according to the proportions stated in the Contract particulars."
+  },
+  {
+   "p": "5.2 Each partner undertakes to contribute his share in cash or in kind as agreed, and the consideration in kind is valued as the partners agree in writing before incorporation."
+  },
+  {
+   "p": "5.3 Each partner undertakes to pay the remainder of his share at the agreed times, and delay of more than ........ (........) days is deemed a material breach of the Contract."
+  },
+  {
+   "p": "5.4 If a partner does not pay his share at its time, the partners may grant him a period of ........ (........) days, and if he does not pay, his share may be reduced to the equivalent of what he has paid, or the measures the applicable law provides may be taken."
+  },
+  {
+   "p": "5.5 A partner may not withdraw his share or recover what he has contributed of the capital except within the limits the applicable law provides and on settlement of his rights on exit."
+  },
+  {
+   "p": "5.6 Acceptance by either party of the other's delay in claiming a right is not a waiver of it, and the right remains until it is satisfied or lapses by law."
+  },
+  {
+   "h": "Clause 6: Obligations of the Partners"
+  },
+  {
+   "p": "6.1 Each partner undertakes to pay his share at the agreed times, and not to dispose of it in a way that conflicts with this Contract or harms the company. Breach of that is a material breach that permits termination after written notice of ........ (........) days."
+  },
+  {
+   "p": "6.2 Each partner undertakes to work towards achieving the purpose of the company, and not to compete with it in the same activity for his own benefit or that of others without the written consent of the remaining partners."
+  },
+  {
+   "p": "6.3 Each partner undertakes not to use the funds or assets of the company for purposes other than their own, and not to take personal benefit from the opportunities of the company without the consent of the remaining partners."
+  },
+  {
+   "p": "6.4 Each partner undertakes to attend the meetings of the partners and to take part in the decisions, and his abstention from attending after valid notice is deemed a waiver of the vote in that session."
+  },
+  {
+   "p": "6.5 Each partner undertakes to preserve the confidentiality of the data of the company and not to disclose it to persons other than the partners or those whose work requires it. (........) days."
+  },
+  {
+   "p": "6.6 The Second Party submits a periodic report every ........ (........) on the progress of performance and what obstructs it, and failure to submit it is deemed a breach capable of remedy after written notice."
+  },
+  {
+   "h": "Clause 7: Management and Signature for the Company"
+  },
+  {
+   "p": "7.1 ........ (........) is appointed manager of the company for ........ (........) years, renewable, and he takes charge of the day-to-day management and the execution of the decisions of the partners. Signature is deemed an acknowledgment of having reviewed all the clauses and annexes and accepted them."
+  },
+  {
+   "p": "7.2 The manager is authorised to sign contracts, banking correspondence and commitments not exceeding the sum of ........ (........), and what exceeds that requires the written consent of the partners."
+  },
+  {
+   "p": "7.3 The manager may be removed by decision of the partners holding ........ (........) % of the shares, and the decision is documented in writing and notified to the manager and the relevant authorities."
+  },
+  {
+   "p": "7.4 The manager undertakes to submit a report on the business of the company and its financial position every ........ (........) months, and to enable the partners to review the records and documents."
+  },
+  {
+   "p": "7.5 The manager may not contract with himself for his own account or that of others, nor use his signature in a transaction that harms the company, and anything contrary to that is deemed his personal responsibility."
+  },
+  {
+   "p": "7.6 A copy signed electronically or exchanged by email is deemed an original for purposes of proof, and each party acknowledges that he has reviewed the texts of the Contract and its annexes before signature."
+  },
+  {
+   "h": "Clause 8: Distribution of Profits and Losses"
+  },
+  {
+   "p": "8.1 The net profits are distributed among the partners in proportion to their shares in the capital, unless all the partners agree in writing on another arrangement that does not conflict with the applicable law."
+  },
+  {
+   "p": "8.2 ........ (........) % of the net profits is set aside annually in an optional reserve, and the partners may amend this proportion or cancel it by written decision."
+  },
+  {
+   "p": "8.3 The profits are approved after the adoption of the financial statements, and are paid to the partners within ........ (........) days of the date of approval, by bank transfer to each partner."
+  },
+  {
+   "p": "8.4 The losses are distributed among the partners in proportion to their shares, and no partner is bound to bear losses exceeding his share except under an express provision in this Contract."
+  },
+  {
+   "p": "8.5 No fictitious profits, or profits not actually realised, may be distributed, and what is paid contrary to that is an obligation on the partner or the manager who decided it."
+  },
+  {
+   "p": "8.6 The clauses of the Contract are read and construed so as to achieve its lawful purpose, and no text is given a meaning that nullifies it where it has a valid meaning."
+  },
+  {
+   "h": "Clause 9: Disposal of Shares, Exit and Death"
+  },
+  {
+   "p": "9.1 No partner may sell, mortgage or dispose of his share to persons other than the partners except after the written consent of the partners holding ........ (........) % of the shares."
+  },
+  {
+   "p": "9.2 Where a partner wishes to sell, the remaining partners have a right of priority to buy in proportion to their shares and at the price the seller accepts or at the agreed valuation price."
+  },
+  {
+   "p": "9.3 A partner wishing to exit undertakes to notify the remaining partners in writing ........ (........) days in advance, and his rights are settled on the basis of the financial statements approved at the date of the notice."
+  },
+  {
+   "p": "9.4 On the death of a partner or the loss of his legal capacity, his share passes to his heirs, and the remaining partners have the right to buy that share under the agreed valuation within ........ (........) days."
+  },
+  {
+   "p": "9.5 Every disposal of shares is documented in a written instrument entered in the register of partners, and the disposal may not be relied on against the company before its entry in the register."
+  },
+  {
+   "h": "Clause 10: Incorporation Procedures, Licences and Records"
+  },
+  {
+   "p": "10.1 The partners undertake to complete the procedures of registration of the company and the issue of its commercial register and its licences within ........ (........) days of the signature of this Contract. Leniency in applying any provision is not a waiver of it, and it remains in force on every subsequent breach."
+  },
+  {
+   "p": "10.2 The manager undertakes to keep the register of partners, the register of decisions and the accounting records, and to retain them at the registered office of the company for at least ........ (........) years."
+  },
+  {
+   "p": "10.3 The partners undertake to appoint an accountant or an auditor if the capital or the revenues reach the threshold the applicable law requires, and to adopt the financial statements annually."
+  },
+  {
+   "p": "10.4 The company bears the expenses of incorporation, licences and registration, and the expenses any partner advances in that connection are deemed a debt owed to him by the company once documented by an instrument."
+  },
+  {
+   "p": "10.5 The partners undertake to cooperate in any corrective procedure the competent authority requests, and to notify one another in writing of any observation or violation issued concerning the company."
+  },
+  {
+   "h": "Clause 11: Confidentiality and Data Protection"
+  },
+  {
+   "p": "11.1 Confidential information means all information a partner or the manager becomes aware of by reason of his work in the company and which relates to its activity, its clients, its prices or its financial data, whether written, oral or electronic."
+  },
+  {
+   "p": "11.2 Each partner and each manager undertakes to maintain the confidentiality of this information and not to disclose it or use it for purposes other than those of the company, during the term of the company and for five years following the end of his membership in it."
+  },
+  {
+   "p": "11.3 Each partner undertakes not to copy or store the data of the company outside the systems approved by it, and not to retain a copy after the end of his membership except what the laws require."
+  },
+  {
+   "p": "11.4 Each partner undertakes to report immediately any incident of leakage or unauthorised access to that information. This obligation remains in force after the end of the Contract for ........ (........) years, and covers the data of employees."
+  },
+  {
+   "p": "11.5 The provisions of this Clause survive the end of the Contract or the dissolution of the company, and are an obligation independent of the other obligations of the Contract."
+  },
+  {
+   "p": "11.6 The Second Party undertakes to restrict access to confidential information to those whose tasks require it, to bind them in writing to preserve it, and to return or destroy it with written confirmation at the end of the Contract."
+  },
+  {
+   "h": "Clause 12: Liability and Compensation"
+  },
+  {
+   "p": "12.1 Each partner bears liability for the direct damage caused to the company or to the other partners as a result of his breach of his obligations under this Contract."
+  },
+  {
+   "p": "12.2 A partner is not liable for the obligations of the company except within the limits of his share, unless fraud or a legal violation committed by him personally is established."
+  },
+  {
+   "p": "12.3 Whoever breaches this Contract undertakes to compensate the company for the expenses and direct damage resulting from the breach, including the documented costs of litigation."
+  },
+  {
+   "p": "12.4 No partner is liable for indirect or consequential damage or loss of profit, except in cases of wilful breach or fraud."
+  },
+  {
+   "p": "12.5 No amount may be deducted from the entitlements of a partner in compensation for damage except under a judgment or a written agreement between the partners."
+  },
+  {
+   "h": "Clause 13: End of the Contract and Dissolution of the Company"
+  },
+  {
+   "p": "13.1 This Contract ends on the dissolution of the company, on the expiry of its term without renewal, or on its conversion into another legal form."
+  },
+  {
+   "p": "13.2 The company is dissolved by decision of the partners holding ........ (........) % of the shares, or by judicial ruling, or in the cases the applicable law provides."
+  },
+  {
+   "p": "13.3 On dissolution, a liquidator is appointed to liquidate the assets, settle the obligations and distribute what remains to the partners in proportion to their shares."
+  },
+  {
+   "p": "13.4 No partner may claim his share before the obligations of the company to third parties are paid, and his entitlement is deferred until the liquidation is completed."
+  },
+  {
+   "p": "13.5 The end of the Contract does not affect the clauses whose nature requires them to survive the end, in particular confidentiality, compensation and the settlement of accounts."
+  },
+  {
+   "h": "Clause 14: Force Majeure"
+  },
+  {
+   "p": "14.1 No partner is liable for the impossibility of performing his obligation arising from force majeure beyond his control, where he establishes that it prevented performance."
+  },
+  {
+   "p": "14.2 Force majeure includes every event beyond control that prevents performance, such as natural disasters, fires, epidemics or decisions that stop the activity of the company or prevent its registration."
+  },
+  {
+   "p": "14.3 The affected partner undertakes to notify the remaining partners in writing within ........ (........) days of the occurrence of the event, and to make the effort necessary to reduce its effects."
+  },
+  {
+   "p": "14.4 If the force majeure continues for more than ........ (........) days and the purpose of the company can no longer be achieved, the partners may agree in writing to dissolve the company or to amend its purpose."
+  },
+  {
+   "p": "14.5 The Contract may not be assigned, nor may any part of it be subcontracted, without prior written consent, and the party remains responsible for the acts of the person he contracts with as if he had performed them himself."
+  },
+  {
+   "h": "Clause 15: Correspondence and General Provisions"
+  },
+  {
+   "p": "15.1 Correspondence and notices under this Contract are in writing and are sent to the addresses stated in the Contract particulars, and correspondence sent from the registered email or WhatsApp number is deemed valid notice producing its effects."
+  },
+  {
+   "p": "15.2 Each partner undertakes to notify the remaining partners in writing of any change in his address, his email or his WhatsApp number within ........ (........) days of the change, failing which correspondence to the previous address remains valid."
+  },
+  {
+   "p": "15.3 Partial invalidity: if any clause of this Contract is invalid or impossible to perform, the rest of the Contract is not invalidated, and the invalid clause is replaced by another that achieves the purpose intended by it as closely as possible."
+  },
+  {
+   "p": "15.4 Amendment: this Contract may not be amended except by a written annex signed by all the partners, and an oral amendment produces no effect."
+  },
+  {
+   "p": "15.5 Courts: this Contract and its interpretation are subject to the provisions of the law the partners designate in writing, and the courts of the Arab Republic of Egypt have jurisdiction to hear any dispute arising from the incorporation of the company or the interpretation of this Contract, unless the partners agree in writing to arbitration."
+  },
+  {
+   "p": "15.6 Acknowledgment of review and copies of the Contract: the partners acknowledge that they have reviewed all the clauses of this Contract and understood their content, that signature came after negotiation and satisfaction, and that the Contract was drawn up in copies equal to the number of partners, each partner holding a copy to act upon."
+  }
+ ],
+ "faq": [
+  [
+   "What does the template cover?",
+   "The template contains 15 clauses: the preamble and definitions, the binding effect of the preamble and the contract documents, the subject of the contract and the purpose of incorporation, the name of the company, its registered office and its term, the capital and the shares, the obligations of the partners, management and signature for the company, the distribution of profits and losses, the disposal of shares, exit and death, the incorporation procedures, licences and records, confidentiality and data protection, liability and compensation, the end of the contract and the dissolution of the company, force majeure, and correspondence and general provisions."
+  ],
+  [
+   "Is this a substitute for legal advice?",
+   "No. It is a template for reading and reference, and it is not legal advice. Have it reviewed by a lawyer for your own case."
+  ],
+  [
+   "Can I edit the text?",
+   "Yes. The text is on the page and in the Word file, and you can fill in the blanks and the particulars with your own details."
+  ],
+  [
+   "Does the contract work for more than two partners?",
+   "The particulars carry a table for each of the first and second partner, and the clauses speak of the partners collectively. A partner table can be added for each further partner before signature."
+  ]
+ ],
+ "related": [
+  {
+   "slug": "share-sale",
+   "title": "Share Sale Contract"
+  },
+  {
+   "slug": "shareholders-agreement",
+   "title": "Shareholders Agreement"
+  }
+ ]
+}

@@ -1,0 +1,453 @@
+{
+ "title": "Temporary Manpower Supply Contract",
+ "slug": "manpower-supply",
+ "lang": "en",
+ "meta_description": "Temporary manpower supply contract between a client and a supplier of labour: the categories and numbers of workers, the term, the consideration and monthly payment, the obligations of each party, the employment relationship of the workers, working hours, overtime and leave, performance and replacement, safety and injuries, confidentiality, termination, liability and compensation, force majeure and notices. Full text, ready to copy and edit, not legal advice.",
+ "note_line": "This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.",
+ "cat": "employment",
+ "kind": "contract",
+ "when": "This contract is signed when a business needs workers supplied to it for a period while the employment relationship stays with the supplier: the categories, the qualifications, the numbers and the place of work. It fixes the monthly fee, who pays the wages and the end-of-service dues, and the limits on how the client may use the workers.",
+ "mistakes": "The mistake is leaving the categories and the numbers out of an attached schedule, so the client ends up directing workers to duties materially different from what was agreed. The second mistake is imposing penalties on the worker directly instead of referring the matter to the supplier, which turns the supply into an employment relationship with the client.",
+ "blocks": [
+  {
+   "h": "Contract particulars"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Contract No.",
+     "............."
+    ],
+    [
+     "Date of execution",
+     "............./............./............. "
+    ],
+    [
+     "Number of workers required",
+     "............."
+    ],
+    [
+     "Place of work",
+     "............."
+    ],
+    [
+     "Start date of performance",
+     "............./............./............. "
+    ],
+    [
+     "Contract term",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "First Party (Client)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Party name / company",
+     "............."
+    ],
+    [
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity / legal representative",
+     "............."
+    ],
+    [
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Second Party (Supplier of Labour)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Party name / company",
+     "............."
+    ],
+    [
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Licence No.",
+     "............."
+    ],
+    [
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Clause 1: Preamble and Definitions"
+  },
+  {
+   "p": "1.1 This Contract is concluded between the two parties named in the particulars above, and they have agreed that the Supplier shall provide the Client with the agreed workers to work under its supervision at the place of work, with the workers remaining subordinate to the Supplier in the employment relationship, in accordance with the following clauses and conditions."
+  },
+  {
+   "p": "1.2 The following words have the meanings shown beside them, unless the context of the text requires otherwise: \"the Contract\": this Contract and its annexes. \"the Client\": the First Party. \"the Supplier\": the Second Party. \"the Workers\": those the Supplier provides to work in accordance with Clause 3. \"the Place of Work\": the place where the Workers carry out their duties. \"the Consideration\": the value of supplying the labour agreed in Clause 5. \"the Categories\": the occupations and qualifications required for each worker. \"Confidential Information\": everything defined in Clause 12."
+  },
+  {
+   "p": "1.3 The words used in this Contract are interpreted according to their meaning customary in the work of supplying labour, and the clauses are read together in a way that preserves the purpose of the Contract."
+  },
+  {
+   "p": "1.4 Words in this Contract are read in the singular and the plural, the masculine includes the feminine where the context so requires, and no term is understood in a sense contrary to the definition set out in this Clause."
+  },
+  {
+   "p": "1.5 Any term not defined in this Clause is interpreted according to its meaning customary in the activity of ........ (........), and in a way that does not conflict with the nature and purpose of the Contract."
+  },
+  {
+   "h": "Clause 2: Binding Force of the Preamble and the Contract Documents"
+  },
+  {
+   "p": "2.1 The preamble set out in Clause 1 is an integral part of this Contract and has full binding force in interpreting the clauses and defining the scope of the obligations."
+  },
+  {
+   "p": "2.2 The contract documents consist of: this Contract, the schedule of the categories and numbers, and any annex signed by the two parties. Each term is read according to its meaning customary in this activity, not its general meaning outside the context of the Contract."
+  },
+  {
+   "p": "2.3 Where an annex conflicts with the text of this Contract, the provisions of this Contract prevail, unless the annex states expressly that it amends a particular clause."
+  },
+  {
+   "p": "2.4 No prior or later oral understanding or promise is taken into account on signing the Contract, and this Contract together with all its annexes is the final expression of the will of the two parties."
+  },
+  {
+   "p": "2.5 The giving of any heading to a clause of the Contract does not change its scope or its effect, and the text, not the heading, is relied on in interpretation."
+  },
+  {
+   "h": "Clause 3: Subject Matter and Scope of the Supply of Labour"
+  },
+  {
+   "p": "3.1 The Supplier undertakes to provide the following workers: ........ (........) number ........ (........) number ........ (........) number ........ (........). Everything stated in the Annex is deemed part of the scope, and no work outside it is performed before it is approved in writing."
+  },
+  {
+   "p": "3.2 An attached schedule fixes for each category: the occupation, the qualification or experience required, the duties, the number of workers, and the place of work. Everything stated in the Annex is deemed part of the scope, and no work outside it is performed before it is approved in writing."
+  },
+  {
+   "p": "3.3 The Client may not assign the workers duties materially different from those agreed, or duties contrary to the regulations or public morals."
+  },
+  {
+   "p": "3.4 The Client may not transfer a worker to another place of work or to another party without the written consent of the Supplier and the worker."
+  },
+  {
+   "p": "3.5 The Contract does not include the transfer of the employment of the workers to the Client, and the employment relationship remains with the Supplier alone."
+  },
+  {
+   "p": "3.6 Any additional number of workers is a new request under a written annex showing the category, the consideration and the period of supply."
+  },
+  {
+   "h": "Clause 4: Term of the Contract"
+  },
+  {
+   "p": "4.1 The term of the Contract begins on the start date of performance stated in the particulars of the Contract, and continues for ........ (........), ending on ........ (........)."
+  },
+  {
+   "p": "4.2 The Contract may be renewed by a written annex signed by the two parties not less than ........ (........) days before its expiry."
+  },
+  {
+   "p": "4.3 The continuation of the workers in the work after the term expires is not an implied renewal except under a written annex."
+  },
+  {
+   "p": "4.4 The Contract ends before its term in the cases of termination provided for in Clause 13."
+  },
+  {
+   "h": "Clause 5: Consideration and Mechanism of Payment"
+  },
+  {
+   "p": "5.1 The Client undertakes to pay the Supplier a monthly consideration for each worker of ........ (........), or a total amount of ........ (........) for all the workers."
+  },
+  {
+   "p": "5.2 The consideration includes the elements established in the attached schedule, and any element not included is due from the Client under a document establishing that it is due."
+  },
+  {
+   "p": "5.3 The amounts due are paid monthly within ........ (........) days of the end of the month after a statement of the workers and their attendance is submitted. The amount falls due on completion of what it corresponds to, not on signature, and what corresponds to a breach that has not been remedied is deducted from it."
+  },
+  {
+   "p": "5.4 The amounts due are paid in the agreed manner: bank transfer to account No. ........ (........) or any other means agreed by the two parties in writing."
+  },
+  {
+   "p": "5.5 The Supplier bears the payment of the wages of the workers and their statutory dues at their times, and that is an obligation on it alone towards the worker."
+  },
+  {
+   "p": "5.6 The consideration may not be amended except by a written annex signed by the two parties."
+  },
+  {
+   "p": "5.7 The Supplier has the right to suspend the supply of workers if the Client delays in paying the dues of two consecutive months after notifying it in writing of ........ (........) days."
+  },
+  {
+   "h": "Clause 6: Obligations of the Supplier"
+  },
+  {
+   "p": "6.1 It undertakes to provide the workers in the agreed numbers and with the agreed qualifications and at the fixed times. Breach of that is a material breach permitting termination after written notice of ........ (........) days."
+  },
+  {
+   "p": "6.2 It undertakes to complete the statutory procedures of the workers and to conclude employment contracts with them before they start work."
+  },
+  {
+   "p": "6.3 It undertakes to pay the wages of the workers and their statutory dues at their times."
+  },
+  {
+   "p": "6.4 It undertakes to provide a substitute for any worker who stops working or whose unsuitability is established, within ........ (........) days of being notified."
+  },
+  {
+   "p": "6.5 It undertakes to notify the Client of any matter affecting the suitability of a worker or his continuation in the work."
+  },
+  {
+   "p": "6.6 It undertakes to cooperate with the Client in the disciplinary and investigation procedures relating to the workers."
+  },
+  {
+   "p": "6.7 It undertakes to preserve the confidentiality of the Client's data in accordance with Clause 12."
+  },
+  {
+   "h": "Clause 7: Obligations of the Client"
+  },
+  {
+   "p": "7.1 It undertakes to pay the consideration at its agreed times."
+  },
+  {
+   "p": "7.2 It undertakes to provide the place of work and the tools and materials needed to carry out the duties."
+  },
+  {
+   "p": "7.3 It undertakes to treat the workers in the customary manner, and not to subject them to any abuse or discrimination."
+  },
+  {
+   "p": "7.4 It undertakes to apply the safety requirements at the place of work and to provide the necessary means of protection."
+  },
+  {
+   "p": "7.5 It undertakes to notify the Supplier immediately of any accident affecting any worker or any breach on his part."
+  },
+  {
+   "p": "7.6 It undertakes not to collect any amounts from the workers in return for their employment, and not to deduct any amount from their dues."
+  },
+  {
+   "p": "7.7 It undertakes not to employ the workers with others or in an activity other than the one agreed."
+  },
+  {
+   "p": "7.8 It undertakes to preserve the confidentiality of the data of the Supplier and the workers in accordance with Clause 12."
+  },
+  {
+   "h": "Clause 8: The Contractual Relationship of the Workers"
+  },
+  {
+   "p": "8.1 The workers remain subordinate to the Supplier in the employment relationship, and this Contract creates no employment relationship between them and the Client. Leniency in applying any provision is not a waiver of it, and it remains in force on every later breach."
+  },
+  {
+   "p": "8.2 The Supplier remains liable for the obligations of the employment relationship, including the wages, the end-of-service dues and the social insurance."
+  },
+  {
+   "p": "8.3 The Client may not terminate the employment relationship of any worker, and may only request his replacement in accordance with Clause 10."
+  },
+  {
+   "p": "8.4 The Client undertakes to provide the Supplier with proof of the attendance of the workers and their hours of work so that their dues can be calculated."
+  },
+  {
+   "p": "8.5 This Contract is not an undertaking by the Client to employ any worker after it ends, and any later employment takes place by independent agreement between the Client, the worker and the Supplier."
+  },
+  {
+   "p": "8.6 The Client undertakes not to contract directly with any of the workers during the term of the Contract and for ........ (........) months after its expiry without the written consent of the Supplier."
+  },
+  {
+   "h": "Clause 9: Working Hours, Overtime and Leave"
+  },
+  {
+   "p": "9.1 The workers undertake to attend at the times fixed by the Client in a way that does not conflict with the labour regulations."
+  },
+  {
+   "p": "9.2 The leave of the workers is fixed by coordination between the Client and the Supplier, and the Client may not refuse a request for leave due without a legitimate reason."
+  },
+  {
+   "p": "9.3 The Client undertakes to notify the Supplier of any unjustified absence within ........ (........) working days."
+  },
+  {
+   "p": "9.4 Overtime is calculated in accordance with the labour regulations, and the Client bears the consideration for the overtime it requests."
+  },
+  {
+   "p": "9.5 The Client undertakes to enable the worker to take the prescribed weekly rest, and not to employ him contrary to the prescribed hours of work."
+  },
+  {
+   "h": "Clause 10: Performance and Replacement"
+  },
+  {
+   "p": "10.1 The workers undertake to carry out the agreed duties and to observe the Client's internal rules regulating the work environment."
+  },
+  {
+   "p": "10.2 The Client has the right to give a written warning to a worker when he breaches, provided that the Supplier is informed of a copy of it."
+  },
+  {
+   "p": "10.3 The Client may not impose any penalty on the worker, and the matter of the penalty is referred to the Supplier alone in accordance with the employment contracts and the regulations."
+  },
+  {
+   "p": "10.4 If the unsuitability of a worker or his material breach is established, the Client may request his replacement, and the Supplier undertakes to provide a suitable substitute within ........ (........) days."
+  },
+  {
+   "p": "10.5 The Supplier undertakes to provide the Client with a periodic assessment of the performance of the workers on request."
+  },
+  {
+   "h": "Clause 11: Safety and Injuries"
+  },
+  {
+   "p": "11.1 The Client undertakes to provide a safe work environment and to inform the Supplier of any danger affecting the workers."
+  },
+  {
+   "p": "11.2 The workers undertake to use the means of protection and to preserve the property and tools of the Client."
+  },
+  {
+   "p": "11.3 The Client bears responsibility for compensating the damage to its property caused by the negligence of a worker, without that affecting its right of recourse against the worker."
+  },
+  {
+   "p": "11.4 The Supplier undertakes to insure its liability for the workers and for work injuries where agreed, and to provide proof of the cover on request."
+  },
+  {
+   "p": "11.5 The two parties undertake to cooperate in any investigation the Competent Authorities conduct into an accident that occurred at the place of work."
+  },
+  {
+   "h": "Clause 12: Confidentiality and Data Protection"
+  },
+  {
+   "p": "12.1 Confidential information is every piece of information that either party comes to know by virtue of this Contract and that relates to the work of the two parties or their clients or the data of the workers or the prices, whether it is written, oral or electronic."
+  },
+  {
+   "p": "12.2 Each party undertakes to keep this information confidential, and not to disclose it or use it for purposes other than performing the Contract, during the term of the Contract and for five years following its expiry, whatever the reason for expiry."
+  },
+  {
+   "p": "12.3 The Supplier undertakes to have every worker sign an undertaking of confidentiality before he starts work with the Client."
+  },
+  {
+   "p": "12.4 The Client undertakes not to use the data of the workers for purposes other than operation, and not to share it with others."
+  },
+  {
+   "p": "12.5 Each party undertakes to report immediately any incident of leakage or unauthorised access to the data."
+  },
+  {
+   "p": "12.6 The provisions of this Clause remain in force after the Contract expires or is cancelled, and are deemed an obligation independent of the other obligations of the Contract."
+  },
+  {
+   "h": "Clause 13: Termination of the Contract"
+  },
+  {
+   "p": "13.1 The Contract ends on the expiry of its term or by written agreement of the two parties."
+  },
+  {
+   "p": "13.2 Either party may terminate the Contract in the event of a breach by the other party of a material obligation, and after notifying it in writing to remedy the breach within ........ (........) days of the date of the notice."
+  },
+  {
+   "p": "13.3 Either party may terminate the Contract by written notice ........ (........) days in advance without giving a reason, with payment of the amounts due up to the date of termination."
+  },
+  {
+   "p": "13.4 The Client may terminate the Contract immediately if it is established that the workers were employed with others or in a contrary activity, or that they were subjected to abuse by its staff."
+  },
+  {
+   "p": "13.5 The Supplier may terminate the Contract immediately if the Client delays in paying the dues of two consecutive months after notifying it in writing."
+  },
+  {
+   "p": "13.6 On the expiry of the Contract, the Client undertakes to return the workers to the Supplier and to hand over what is in their custody, and the amounts due are settled within ........ (........) days."
+  },
+  {
+   "p": "13.7 Termination of the Contract does not affect the clauses whose nature requires them to survive after it, in particular confidentiality and the settlement of accounts."
+  },
+  {
+   "h": "Clause 14: Liability and Compensation"
+  },
+  {
+   "p": "14.1 Each party bears liability for the direct damage that befalls the other party as a result of its breach of its obligations under this Contract."
+  },
+  {
+   "p": "14.2 The Client undertakes to compensate the Supplier for the direct damage resulting from its negligence, its breach of the safety of the workers, or its employment of them outside the agreed scope."
+  },
+  {
+   "p": "14.3 The Supplier undertakes to compensate the Client for the direct damage resulting from the unsuitability of the workers, its delay in providing a substitute, or its breach of the confidentiality clause."
+  },
+  {
+   "p": "14.4 Neither party is held liable for indirect or consequential damage or for loss of profit, except in cases of deliberate breach or fraud."
+  },
+  {
+   "p": "14.5 No amount may be deducted from the dues of either party as compensation for damage except under a judgment or a written agreement between the two parties."
+  },
+  {
+   "h": "Clause 15: Force Majeure, Notices and General Provisions"
+  },
+  {
+   "p": "15.1 Neither party is liable for delay or breach in performance arising from force majeure outside its will, once it proves that it prevented performance, and the affected party undertakes to notify the other party in writing within ........ (........) days of the occurrence of the event."
+  },
+  {
+   "p": "15.2 The correspondence and notices under this Contract are made in writing, are sent to the addresses shown in the particulars of the Contract, and correspondence issued from the registered email or WhatsApp number is deemed valid notice producing its effects."
+  },
+  {
+   "p": "15.3 Each party undertakes to notify the other party in writing of any change in its address, its email or its WhatsApp number within ........ (........) days of the change, failing which correspondence sent to the previous address remains valid."
+  },
+  {
+   "p": "15.4 Partial invalidity: if any clause of this Contract is void or its performance is impossible, the rest of the Contract is not void, and the void clause is replaced by another clause that achieves the purpose intended by it as closely as possible."
+  },
+  {
+   "p": "15.5 Amendment: this Contract may not be amended except by a written annex signed by the two parties, and an oral amendment is deemed to produce no effect."
+  },
+  {
+   "p": "15.6 Courts: this Contract and its interpretation are subject to the provisions of Egyptian law, and the courts of the Arab Republic of Egypt have jurisdiction to hear any dispute arising from its performance or its interpretation, unless the two parties agree in writing on arbitration."
+  },
+  {
+   "p": "15.7 Acknowledgment of review and copies of the Contract: the two parties acknowledge that they have reviewed all the clauses of this Contract and understood their content, that they signed it after negotiation and with consent, and that the Contract is drawn up in two original copies, each party holding one to act upon."
+  },
+  {
+   "p": "15.8 The courts of the Arab Republic of Egypt have jurisdiction to hear any dispute arising from this Contract, and each party retains its right to resort to arbitration if the two agree in writing."
+  },
+  {
+   "p": "15.9 The signature by a party of this Contract is an acknowledgment by it that it has reviewed all its clauses and annexes and accepted them, and it is not accepted to plead ignorance of any clause after signature."
+  },
+  {
+   "p": "15.10 Neither party may assign the Contract or any right under it to another without the written consent of the other party, and the assignor remains liable for everything arising from the assignment."
+  },
+  {
+   "p": "15.11 This Contract may not be amended except by a written document signed by the two parties or their representatives, and no oral amendment or amendment through correspondence alone is taken into account."
+  },
+  {
+   "p": "15.12 This Contract is drawn up in Arabic, and its Arabic version is the authoritative one in the event of any conflict with a translation, and each party is handed a signed copy of it."
+  }
+ ],
+ "faq": [],
+ "related": [
+  {
+   "slug": "full-time",
+   "title": "Full-Time Employment Contract"
+  },
+  {
+   "slug": "services-agreement",
+   "title": "Services Agreement"
+  }
+ ]
+}

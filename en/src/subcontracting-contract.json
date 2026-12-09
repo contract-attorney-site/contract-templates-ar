@@ -1,0 +1,562 @@
+{
+ "title": "Subcontracting Contract",
+ "slug": "subcontracting-contract",
+ "lang": "en",
+ "meta_description": "Subcontracting contract: the scope, the link to the main contract, the retention, the change orders and the warranty, in full text you can edit and print.",
+ "note_line": "This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.",
+ "cat": "contracting-construction",
+ "kind": "contract",
+ "when": "Use it when a main contractor hands part of the works to a subcontractor and needs the scope, the payment by percentage of completion, the retention, the change orders and the warranty fixed in writing.",
+ "mistakes": "The commonest mistake is leaving the subcontract silent on the main contract, so the subcontractor escapes the specifications and the dates the main contractor is bound by upstream.",
+ "blocks": [
+  {
+   "h": "Contract particulars"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Contract No.",
+     "............."
+    ],
+    [
+     "Date of execution",
+     "............./............./............. "
+    ],
+    [
+     "Place of execution",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "First Party (Main Contractor)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Party name / company",
+     "............."
+    ],
+    [
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity / legal representative",
+     "............."
+    ],
+    [
+     "National address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Second Party (Subcontractor)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Party name / company",
+     "............."
+    ],
+    [
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity / legal representative",
+     "............."
+    ],
+    [
+     "National address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Works terms"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Scope of the works assigned, the specifications and the drawings attached",
+     "............."
+    ],
+    [
+     "The site and the particulars of the project and the limits of the works",
+     "............."
+    ],
+    [
+     "The period of performance, the date of taking over the site and the completion date",
+     "............."
+    ],
+    [
+     "The value of the works, its payments and the percentages of completion",
+     "............."
+    ],
+    [
+     "The advance payment and the performance bond",
+     "............."
+    ],
+    [
+     "The materials and equipment supplied by each party",
+     "............."
+    ],
+    [
+     "Insurance of the works, the equipment and the labour",
+     "............."
+    ],
+    [
+     "The warranty period after final acceptance",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Signatures"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "First Party (Main Contractor)",
+     "Name: ............. Signature and date: ............."
+    ],
+    [
+     "Second Party (Subcontractor)",
+     "Name: ............. Signature and date: ............."
+    ]
+   ]
+  },
+  {
+   "h": "Clause 1: Preamble and Its Binding Effect"
+  },
+  {
+   "p": "1.1 The preamble at the head of this Contract is an integral part of it and completes its provisions, and no clause of it may be interpreted in a manner contrary to what is stated in the preamble."
+  },
+  {
+   "p": "1.2 The clauses of this Contract are read together as one unit, and each clause is interpreted in the light of the subject of the Contract and the common intention of the parties as it appears from the whole of its texts."
+  },
+  {
+   "p": "1.3 The headings in this Contract are for indication and guidance only, and do not restrict the content of the clauses or widen their scope."
+  },
+  {
+   "p": "1.4 Any particulars, descriptions, amounts or periods stated in this Contract without specification are completed in writing at signature or in Annex No. (1), and what is written in the blank is read as part of the Contract."
+  },
+  {
+   "h": "Clause 2: Contract Documents and the Supremacy of Their Texts"
+  },
+  {
+   "p": "2.1 This Contract consists of: (a) the body of this Contract; (b) Annex No. (1) signed by the parties; (c) the change orders and additional annexes signed by the parties; (d) the documents agreed in writing to be considered part of the Contract."
+  },
+  {
+   "p": "2.2 The Contract documents are one unit, each is read in the light of the others, and no clause of them is interpreted in isolation from the rest of the documents."
+  },
+  {
+   "p": "2.3 Where the texts of this body and the annexes conflict in determining the scope of the works, the specifications or the dates, the texts of this body prevail unless the parties agree otherwise in writing."
+  },
+  {
+   "p": "2.4 This Contract is the entire agreement between the parties on its subject, and replaces all prior negotiations, offers, correspondence or oral or written agreements concerning it."
+  },
+  {
+   "h": "Clause 3: Subject of the Contract and Scope of the Works"
+  },
+  {
+   "p": "3.1 The First Party contracts with the Second Party for the performance of the works stated in Annex No. (1) in accordance with the specifications, drawings and schedules attached to it, and for the supply of the labour, equipment and materials required for them unless otherwise agreed in writing."
+  },
+  {
+   "p": "3.2 Annex No. (1) and the specifications and drawings attached to it are an integral part of this Contract, and each is read in the light of the other."
+  },
+  {
+   "p": "3.3 No works not mentioned in Annex No. (1) enter into the scope of the works, and no additional works may be carried out except by a change order signed by the parties."
+  },
+  {
+   "p": "3.4 The Second Party acknowledges that he has inspected the site and reviewed its conditions and the arrangements it requires, and no reliance may be placed on a claim of ignorance of the conditions of performance after signature of this Contract."
+  },
+  {
+   "h": "Clause 4: Link of the Contract to the Main Contract"
+  },
+  {
+   "p": "4.1 This Contract is a subcontract linked to the contract concluded between the First Party and the party that awarded it the works, and does not create any direct contractual relationship between the Second Party and the project owner."
+  },
+  {
+   "p": "4.2 The Second Party undertakes to perform his works in a manner consistent with the terms of the main contract within the limits relating to his works, in particular the specifications, the dates and the standards of quality and safety."
+  },
+  {
+   "p": "4.3 The Second Party may not address the project owner or claim from it any amount or right directly by reason of this Contract, and his claims remain against the First Party alone."
+  },
+  {
+   "p": "4.4 The First Party undertakes to provide the Second Party with the documents of the main contract relating to his works that are necessary, to the extent he needs them in performance."
+  },
+  {
+   "p": "4.5 If the main contract is terminated in whole or in part, the First Party undertakes to notify the Second Party in writing, and the termination in the affected part is deemed a termination of this Contract without compensation for the remaining period."
+  },
+  {
+   "h": "Clause 5: Period of Performance and Time Programme"
+  },
+  {
+   "p": "5.1 The period of performance of the works is ........ (........) and begins on the date the Second Party takes over the site as established in the handover record, and ends on the date specified in Annex No. (1)."
+  },
+  {
+   "p": "5.2 The Second Party undertakes to submit a detailed time programme for his works within ........ (........) of the date of signature of this Contract, and it is approved by the First Party after review."
+  },
+  {
+   "p": "5.3 The period is extended by the amount of any delay caused by the First Party or by other contractors on the site, or by any force majeure, provided that the First Party is notified in writing within the agreed period."
+  },
+  {
+   "p": "5.4 A delay in the arrival of materials or labour is not a ground for extending the period, unless it is due to a cause beyond the will of the Second Party and is established by written notice in its time."
+  },
+  {
+   "h": "Clause 6: Value of the Works and Method of Payment"
+  },
+  {
+   "p": "6.1 The agreed value of the works is ........ (........) and is paid as stated in Annex No. (1), on the basis of the approved percentages of completion or on the basis of the agreed instalments."
+  },
+  {
+   "p": "6.2 The Second Party becomes entitled to the instalment when the corresponding percentage of completion is approved by the First Party after verification of it, and what is due is paid within the period agreed in Annex No. (1)."
+  },
+  {
+   "p": "6.3 The First Party may not withhold any due instalment because of a dispute over other works outside the scope of this Contract, and withholding is limited to what is established to be due for defects or repairs in the works of the Second Party."
+  },
+  {
+   "p": "6.4 No increase or interest is due on late amounts, whatever the period of delay, and the Second Party's right is limited to claiming the principal due."
+  },
+  {
+   "p": "6.5 Signed change orders are the basis for amending the value, and it may not be amended or increased because of works carried out without a change order."
+  },
+  {
+   "h": "Clause 7: Advance Payment and Performance Bond"
+  },
+  {
+   "p": "7.1 The First Party may pay an advance of ........ (........) against a bond or a receipt of payment, and it is deducted from the instalments due as stated in Annex No. (1)."
+  },
+  {
+   "p": "7.2 The Second Party undertakes to provide a performance bond of ........ (........) withheld from his dues or provided in a form the parties agree, and it is returned after the end of the warranty period."
+  },
+  {
+   "p": "7.3 The Second Party may not dispose of the withheld bond or claim it before the end of the works and the determination of the observations."
+  },
+  {
+   "p": "7.4 The bonds are returned to the Second Party after the end of the warranty period and the settlement of whatever may be due to the First Party for defects or repair costs."
+  },
+  {
+   "h": "Clause 8: Materials, Equipment and Labour"
+  },
+  {
+   "p": "8.1 The Second Party undertakes to provide qualified technical labour and the equipment and materials necessary to perform his works, and to bear their costs unless it is agreed in writing that the First Party supplies them."
+  },
+  {
+   "p": "8.2 The materials supplied by the Second Party are subject to the agreed specifications and to inspection and approval by the First Party before installation, and the approval is not a discharge from liability for their defects."
+  },
+  {
+   "p": "8.3 The Second Party undertakes to use equipment fit for work and conforming to the safety requirements, and to remove his equipment and debris on the end of the works."
+  },
+  {
+   "p": "8.4 The Second Party undertakes that all his workers are under his sponsorship and to bear the obligations arising from his relationship with them, and the First Party is not their employer."
+  },
+  {
+   "h": "Clause 9: Specifications, Quality and Tests"
+  },
+  {
+   "p": "9.1 The Second Party performs the works in accordance with the agreed specifications and drawings and in accordance with the technical standards commonly recognised in such works."
+  },
+  {
+   "p": "9.2 The Second Party undertakes to carry out the tests and examinations necessary on his works and on the materials used, and to bear the costs of re-testing where the results do not conform."
+  },
+  {
+   "p": "9.3 If non-conformity appears in a work or a material, the Second Party undertakes to re-execute or replace it at his own expense within the period the First Party determines."
+  },
+  {
+   "p": "9.4 The supervision of the First Party, his visits to the site or his approval of a stage of the works are not a discharge of the Second Party from his liability for quality or for conformity with the specifications."
+  },
+  {
+   "h": "Clause 10: Coordination with the Main Contractor and the Other Contractors"
+  },
+  {
+   "p": "10.1 The Second Party undertakes to coordinate with the First Party and the other contractors on the site, and to observe their programmes and the sequence of works in a manner that does not disrupt performance."
+  },
+  {
+   "p": "10.2 The Second Party may not obstruct the works of others or encroach on works carried out by another contractor, and undertakes to compensate what he damages by his act."
+  },
+  {
+   "p": "10.3 The Second Party undertakes to inform the First Party immediately of any conflict appearing in the drawings or in the sequence of works before carrying it out."
+  },
+  {
+   "p": "10.4 The joint works required with another contractor are coordinated in writing with the First Party, and the Second Party is not liable for a delay resulting from the breach of another contractor once he establishes it by notice in its time."
+  },
+  {
+   "h": "Clause 11: Safety and Insurance"
+  },
+  {
+   "p": "11.1 The Second Party undertakes to apply the safety requirements on the site and to secure his locations, works and workers, and to bear the costs necessary for that."
+  },
+  {
+   "p": "11.2 The Second Party undertakes to compensate the First Party for any damage or claim arising from his breach of the safety requirements or from the act of his workers or equipment."
+  },
+  {
+   "p": "11.3 The Second Party undertakes to insure his works, equipment and workers, and this is established in Annex No. (1), and he remains liable for the extent not covered by the insurance."
+  },
+  {
+   "p": "11.4 The First Party is not liable for injuries to the workers of the Second Party or for damage to his equipment, unless arising from his own direct act."
+  },
+  {
+   "h": "Clause 12: Amendments and Change Orders"
+  },
+  {
+   "p": "12.1 No increase, reduction or amendment in the works is carried out except by a written change order signed by the parties stating the scope of the amendment and its effect on the value and the period."
+  },
+  {
+   "p": "12.2 If additional work is carried out by oral order, the Second Party undertakes to establish it in writing within ........ (........) days of carrying it out, and its consideration is not due until approved by the First Party in writing."
+  },
+  {
+   "p": "12.3 The Second Party may not refuse to carry out an ordered amendment because of a dispute over its value, provided that the dispute over the value is settled after performance."
+  },
+  {
+   "h": "Clause 13: Acceptance and Observations"
+  },
+  {
+   "p": "13.1 The Second Party prepares the works for acceptance after their completion, and the First Party inspects them and draws up a preliminary acceptance record stating what has been completed and the observations that shall be completed."
+  },
+  {
+   "p": "13.2 The Second Party undertakes to remove the observations recorded within the agreed period, and after their removal a final acceptance record is drawn up."
+  },
+  {
+   "p": "13.3 Preliminary acceptance is not a discharge from latent defects appearing later, and the warranty of the Second Party remains in force for ........ (........) from the date of final acceptance."
+  },
+  {
+   "p": "13.4 If the First Party refuses to inspect or to draw up the record after being notified twice at an interval of ........ (........) days, the Second Party may establish the completion of the works by any written means."
+  },
+  {
+   "h": "Clause 14: Liability of the Second Party Towards Third Parties"
+  },
+  {
+   "p": "14.1 The Second Party is liable towards the First Party and third parties for damage arising from his works or from his breach of the specifications or the safety requirements."
+  },
+  {
+   "p": "14.2 The Second Party shall indemnify the First Party against the claims raised by third parties because of his works, and for the costs of defending them, after notifying him in writing and enabling him to conduct the defence."
+  },
+  {
+   "p": "14.3 The Second Party may not rely on the limits of his liability towards third parties on the ground of his contractual relationship with the First Party alone."
+  },
+  {
+   "p": "14.4 The obligation of the Second Party to compensate for defects arising from his performance continues during the agreed warranty period."
+  },
+  {
+   "h": "Clause 15: Breach and Termination"
+  },
+  {
+   "p": "15.1 If either party breaches a material obligation and does not remedy it within ........ (........) days of being notified in writing, the other party may terminate the Contract by written notice while preserving his right to compensation for direct damage."
+  },
+  {
+   "p": "15.2 The following are material breaches by the Second Party: delay in performance without excuse, non-conformity of the works with the specifications, neglect of the safety requirements, and stopping work without cause."
+  },
+  {
+   "p": "15.3 The following are material breaches by the First Party: failure to enable the Second Party to take the site, failure to pay what is due at its dates after notice, and awarding the same works to another party."
+  },
+  {
+   "p": "15.4 On termination the works carried out are inventoried and valued, and what the Second Party is entitled to for them is paid after deducting the repair or re-execution costs established against him."
+  },
+  {
+   "p": "15.5 If a party delays beyond the agreed date of performance, the other party is entitled to a delay penalty of ........ (........) for each day, up to a maximum of ........ (........) of the value of the consideration, without prejudice to the right of termination and compensation."
+  },
+  {
+   "h": "Clause 16: Confidentiality"
+  },
+  {
+   "p": "16.1 Each party undertakes to preserve the confidentiality of every piece of information, statement, document or work data it becomes aware of by reason of this Contract, not to disclose it to others and not to use it for purposes other than performing the obligations arising from it, and this obligation continues during the term of the Contract and for ........ (........) after its end, whatever the reason for the end."
+  },
+  {
+   "p": "16.2 The obligation does not cover information that was public before disclosure, or became public without breach by the receiving party, or was received from another source entitled to disclose it, or whose disclosure was required under an order issued by a competent authority, provided that the party obliged to disclose notifies the other party in writing before disclosure as far as possible."
+  },
+  {
+   "p": "16.3 Access to confidential information is limited to those who need it among the employees, advisers and contractors of each party, and the party undertakes to bind them to the same obligation, and remains liable for their breach of it."
+  },
+  {
+   "p": "16.4 The party whose contract has ended undertakes to return to the other party the documents and data in its possession relating to it, and to delete the electronic copies in its possession, except what it shall retain under a professional or regulatory obligation."
+  },
+  {
+   "p": "16.5 The confidentiality obligation remains in force after the end of the Contract for five years, and covers the data of employees and counterparties and all information that was not public."
+  },
+  {
+   "h": "Clause 17: Force Majeure"
+  },
+  {
+   "p": "17.1 Force majeure is an external, unexpected event that cannot be repelled and in which neither party has a hand, and which prevents performance of the obligation in whole or in part."
+  },
+  {
+   "p": "17.2 The affected party is not liable for a delay or breach arising from force majeure to the extent that it prevented it, and undertakes to notify the other party in writing within ........ (........) days of becoming aware of it, to provide what establishes it, and to exert what is in its power to reduce its effect."
+  },
+  {
+   "p": "17.3 The affected obligations are suspended for the duration of the force majeure, and the agreed dates are extended by the period of suspension without that being a breach."
+  },
+  {
+   "p": "17.4 If the force majeure continues for more than ........ (........) days, each party may terminate the Contract by written notice without compensation, with what fell due before that remaining and being paid, and with settlement of the work accomplished up to the date of termination."
+  },
+  {
+   "h": "Clause 18: Liability and Indemnity"
+  },
+  {
+   "p": "18.1 Compensation is limited to the actual direct damage whose occurrence, cause and amount are established, and no compensation is due for indirect damage or loss of profit except to the extent that it is established to be a direct result of the breach."
+  },
+  {
+   "p": "18.2 No clause of this Contract limits liability for fraud, gross error or wilful harm, nor liability to compensate third-party claims arising from the disclosure of confidential information."
+  },
+  {
+   "p": "18.3 Apart from that, the liability of either party for the total claims arising from this Contract does not exceed ........ (........) of the value of the consideration agreed in it."
+  },
+  {
+   "p": "18.4 Neither party is liable for a breach arising from an order issued by a competent authority or from force majeure in accordance with the force majeure clause."
+  },
+  {
+   "p": "18.5 The party causing the harm shall indemnify the other party against the claims raised by third parties as a result of its breach, and for the costs of defending them, after notifying it in writing and enabling it to conduct the defence."
+  },
+  {
+   "h": "Clause 19: Notices and Correspondence"
+  },
+  {
+   "p": "19.1 Each party states at the head of this Contract its name, address, email and WhatsApp number, and these particulars are deemed a chosen domicile for the exchange of correspondence and notices relating to this Contract."
+  },
+  {
+   "p": "19.2 Correspondence conducted by email or by the WhatsApp application on the particulars established in this Contract is valid, and is an approved means of notice, approval, consents and change requests, unless another clause provides that a signed document is required."
+  },
+  {
+   "p": "19.3 Notices relating to termination, claims or amendment of the Contract are made in a written document by a means whose receipt can be established, and may be exchanged by email with proof of sending and receipt."
+  },
+  {
+   "p": "19.4 A notice is deemed communicated on the date of its sending if sent on a working day, and otherwise on the next working day, and a WhatsApp notice is deemed communicated when the delivery mark appears."
+  },
+  {
+   "p": "19.5 Each party undertakes to notify the other in writing of any change in its particulars within ........ (........) days of the date of the change, and a notice sent to the previous particulars remains valid until the change is received."
+  },
+  {
+   "h": "Clause 20: Amendment of the Contract"
+  },
+  {
+   "p": "20.1 This Contract may not be amended or supplemented except by a written document signed by the parties or their representatives, and no oral amendment or correspondence not issued in the form of a signed amendment is taken into account."
+  },
+  {
+   "p": "20.2 Any amendment to the scope of the works, the specifications, the dates or the consideration is drawn up in a signed change order or annex stating the scope of the amendment and its effect on the consideration and the dates, and it is not binding before signature."
+  },
+  {
+   "p": "20.3 This Contract may not be amended on the basis of the conduct of the parties, a previous dealing between them, or a custom prevailing between them."
+  },
+  {
+   "h": "Clause 21: Partial Invalidity"
+  },
+  {
+   "p": "21.1 If a clause of this Contract is invalid or impossible to perform, the rest remains valid and in force, and the invalid clause is replaced by another that achieves the intention of the parties in it within the limits permitted by the applicable rules."
+  },
+  {
+   "p": "21.2 The invalidity of an annex or a document of its documents does not affect the validity of the rest of the Contract."
+  },
+  {
+   "h": "Clause 22: Non-Waiver and Transfer of Rights"
+  },
+  {
+   "p": "22.1 A party's forbearance of a right or its delay in exercising it is not a waiver of it, and the right is not extinguished except by a written waiver."
+  },
+  {
+   "p": "22.2 Neither party may transfer this Contract or assign any of its rights or obligations arising from it to another without the prior written consent of the other party."
+  },
+  {
+   "p": "22.3 This Contract does not create between the parties a partnership, a general agency or an employment relationship, and neither party may commit or act in the name of the other except under a written authorisation."
+  },
+  {
+   "p": "22.4 Neither party may assign the Contract or any right under it to another without the written consent of the other party, and the assignor remains liable for everything arising from the assignment."
+  },
+  {
+   "h": "Clause 23: Language, Copies and Signature"
+  },
+  {
+   "p": "23.1 This Contract is drawn up in Arabic, which is the language relied on in its interpretation and performance, and if it is translated into another language the translation is for information only and is not taken into account in case of conflict."
+  },
+  {
+   "p": "23.2 This Contract is drawn up in copies, each party holding a copy, all of which are one original, and the signature of the parties on them is an acknowledgement of what is stated in them."
+  },
+  {
+   "p": "23.3 This Contract and its annexes may be signed by electronic signature, and a verifiable electronic signature is a substitute for a handwritten signature and has the same effects, and signed copies may be exchanged by email or by the WhatsApp application. Annex No. (1): Subcontracting Contract."
+  },
+  {
+   "p": "23.4 A party's signature on this Contract is an acknowledgement that it has reviewed all its clauses and annexes and accepted them, and no reliance may be placed on ignorance of any clause after signature."
+  },
+  {
+   "h": "Clause 24: Governing Law and Settlement of Disputes"
+  },
+  {
+   "p": "24.1 This Contract and its interpretation are subject to the provisions of Egyptian law."
+  },
+  {
+   "p": "24.2 The parties shall seek to settle any dispute arising from this Contract amicably within thirty days of one of them informing the other in writing, and failing that the competent court has jurisdiction to hear it."
+  },
+  {
+   "p": "24.3 The courts of the Arab Republic of Egypt have jurisdiction to hear any dispute arising from this Contract, and each party retains its right to resort to arbitration if they agree in writing."
+  },
+  {
+   "p": "24.4 If a clause of this Contract is invalid or impossible to perform, the remaining clauses remain in force, and the invalid clause is replaced by what approximates its purpose and conforms to the provisions of the law."
+  }
+ ],
+ "faq": [
+  [
+   "What does the template cover?",
+   "The template contains 24 clauses and 98 sub-clauses: the preamble and its binding effect, the contract documents and the supremacy of their texts, the subject of the contract and the scope of the works, the link to the main contract, the period of performance and the time programme, the value of the works and payment, the advance payment and performance bond, materials, equipment and labour, specifications, quality and tests, coordination with the main contractor and the other contractors, safety and insurance, amendments and change orders, acceptance and observations, liability towards third parties, breach and termination, confidentiality, force majeure, liability and compensation, notices and correspondence, amendment, partial invalidity, non-waiver and transfer of rights, language and copies and signature, and governing law and settlement of disputes."
+  ],
+  [
+   "Is this a substitute for legal advice?",
+   "No. It is a template for reading and reference, and it is not legal advice. Have it reviewed by a lawyer for your own case."
+  ],
+  [
+   "Can I edit the text?",
+   "Yes. The text is on the page and in the Word file, and you can fill in the blanks and the particulars with your own details."
+  ],
+  [
+   "Does it create a direct link between the subcontractor and the owner?",
+   "No. Clause 4 states that the subcontract creates no direct contractual relationship between the subcontractor and the project owner, and that his claims are against the main contractor alone."
+  ]
+ ],
+ "related": [
+  {
+   "slug": "construction-contract",
+   "title": "Construction Contract"
+  },
+  {
+   "slug": "works-assignment-contract",
+   "title": "Works Assignment Contract"
+  }
+ ]
+}

@@ -267,6 +267,9 @@
    "p": "12.3 On termination the fees are settled proportionally, and the Second Party undertakes to hand over the technical file, its reports and its minutes to the First Party or to whom it appoints."
   },
   {
+   "p": "12.4 If a party delays the agreed due date, the other party is entitled to a delay penalty of ........ (........) for each day, up to a maximum of ........ (........) of the value of the consideration, without prejudice to the right to terminate and to compensation."
+  },
+  {
    "h": "Clause 13: Effect of Termination"
   },
   {
@@ -291,7 +294,10 @@
    "p": "14.3 Access to confidential information is limited to those of each party's staff, consultants and contractors who need it, and the party undertakes to bind them to the same obligation and remains liable for their breach of it."
   },
   {
-   "p": "14.4 The party whose Contract has ended undertakes to return to the other party the documents and data belonging to it that it holds, and to delete the electronic copies it holds, except what it must keep under a professional or regulatory obligation."
+   "p": "14.4 The party whose Contract has ended undertakes to return to the other party the documents and data belonging to it that it holds, and to delete the electronic copies it holds, except what it shall keep under a professional or regulatory obligation."
+  },
+  {
+   "p": "14.5 The confidentiality obligation remains after the end of the Contract for five years, and covers the data of staff and counterparties and every piece of information that was not public."
   },
   {
    "h": "Clause 15: Force Majeure"
@@ -336,7 +342,7 @@
    "p": "17.2 Ordinary correspondence by email or by WhatsApp application to the details recorded in this Contract is valid, and is an approved means of notice, approvals, consents and change requests, unless another clause requires a signed instrument."
   },
   {
-   "p": "17.3 Notices concerning termination, rescission, claims or amendment of the Contract must be in a written instrument by a means that can prove receipt, and may be exchanged by email with proof of sending and receipt."
+   "p": "17.3 Notices concerning termination, rescission, claims or amendment of the Contract shall be in a written instrument by a means that can prove receipt, and may be exchanged by email with proof of sending and receipt."
   },
   {
    "p": "17.4 A notice is deemed delivered on the date it is sent if sent on a business day, and otherwise on the next business day, and a WhatsApp notice is deemed delivered when the delivery mark appears."
@@ -378,6 +384,9 @@
    "p": "20.3 The First Party may assign this Contract to its successor in ownership of the project by written notice, without prejudice to the Second Party's rights accrued before the assignment."
   },
   {
+   "p": "20.4 Neither party may assign the Contract or any right under it to another without the written consent of the other party, and the assignor remains liable for everything arising from the assignment."
+  },
+  {
    "h": "Clause 21: Language, Copies and Signature"
   },
   {
@@ -390,13 +399,22 @@
    "p": "21.3 This Contract and its annexes may be signed by electronic signature, and a verifiable electronic signature is a substitute for a handwritten signature and has the same effects, and signed copies may be exchanged by email or by WhatsApp application."
   },
   {
-   "h": "Clause 22: Applicable Law and Settlement of Disputes"
+   "p": "21.4 A party's signature of this Contract is an acknowledgement that it has read all its clauses and annexes and accepted them, and it is not accepted to rely on its ignorance of any clause after signature."
+  },
+  {
+   "h": "Clause 22: Governing Law and Settlement of Disputes"
   },
   {
    "p": "22.1 This Contract and its interpretation are governed by the law applicable in the State of ............."
   },
   {
    "p": "22.2 The two parties seek to settle any dispute arising from this Contract amicably within thirty days of one of them informing the other in writing, failing which the competent court has jurisdiction to hear it."
+  },
+  {
+   "p": "22.3 The courts of the Arab Republic of Egypt have jurisdiction to hear any dispute arising from this Contract, and each party keeps its right to resort to arbitration if the two agree in writing."
+  },
+  {
+   "p": "22.4 If a clause of this Contract is void or its performance is impossible, the remaining clauses stay in force, and the void clause is replaced by what comes close to its purpose and agrees with the provisions of the law."
   },
   {
    "h": "Annex (1): Construction Supervision Contract"

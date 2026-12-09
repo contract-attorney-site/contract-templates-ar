@@ -1,0 +1,358 @@
+{
+ "title": "Resignation Acceptance Letter",
+ "slug": "resignation-acceptance",
+ "lang": "en",
+ "meta_description": "Resignation acceptance letter: the preamble and definitions, the letter documents, acceptance of the resignation, the end date, settlement of entitlements, handover of company property and documents, clearance and release, confidentiality, non-disparagement, notices and general provisions.",
+ "note_line": "This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.",
+ "cat": "employment",
+ "kind": "letter",
+ "when": "Use it when an employee has resigned and the employer accepts the resignation in writing, with the last working day, the settlement of pay and leave, the handover of property and the mutual release fixed in one letter.",
+ "mistakes": "The commonest mistake is signing the release before the handover record is signed, which leaves the employer with no proof of what was returned and the employee with no proof of what was paid.",
+ "blocks": [
+  {
+   "h": "Letter particulars"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Letter No.",
+     "............."
+    ],
+    [
+     "Date of issue",
+     "............./............./............. "
+    ],
+    [
+     "Place of issue",
+     "............."
+    ],
+    [
+     "Reference",
+     "............."
+    ],
+    [
+     "Date resignation submitted",
+     "............./............./............. "
+    ]
+   ]
+  },
+  {
+   "h": "Employer particulars"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Establishment name",
+     "............."
+    ],
+    [
+     "Commercial register No.",
+     "............."
+    ],
+    [
+     "Signatory representative",
+     "............."
+    ],
+    [
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Employee particulars"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Name",
+     "............."
+    ],
+    [
+     "ID / residence No.",
+     "............."
+    ],
+    [
+     "Job title",
+     "............."
+    ],
+    [
+     "Date work began",
+     "............./............./............. "
+    ],
+    [
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Clause 1: Preamble and Definitions"
+  },
+  {
+   "p": "1.1 The preamble in this Clause is the basis for interpreting the letter, and it sets out the resignation submitted, the end date of the relationship and the method of settling the entitlements."
+  },
+  {
+   "p": "1.2 The Employee submitted a request to resign from his work with the Establishment, and the Establishment has accepted the resignation in accordance with the terms stated in this letter."
+  },
+  {
+   "p": "1.3 \"Resignation\" means the Employee ending the employment relationship of his own will, and \"end date\" means the date agreed for the last working day."
+  },
+  {
+   "p": "1.4 \"Entitlements\" means what is due to the Employee in wages, bonuses, leave balance and allowances up to the end date, and \"property\" means the assets, documents and work tools in his hands."
+  },
+  {
+   "p": "1.5 \"Clearance\" means recording the settlement between the parties of entitlements and property, and \"party\" means either party to this letter."
+  },
+  {
+   "h": "Clause 2: Letter Documents and Binding Effect of the Preamble"
+  },
+  {
+   "p": "2.1 The preamble in Clause 1 is an integral part of this letter and has full binding force in interpreting its clauses and determining the scope of the obligations."
+  },
+  {
+   "p": "2.2 The letter documents consist of: this letter, the resignation request submitted, the property handover record, and the statement settling the entitlements."
+  },
+  {
+   "p": "2.3 Where any of the letter documents conflicts with its text, the provisions of this letter prevail, unless the document expressly states that it amends a particular clause."
+  },
+  {
+   "p": "2.4 No prior or subsequent oral understanding or promise is taken into account on signature of the letter, and this letter together with all its documents is the final expression of the will of the parties as to the end of the relationship."
+  },
+  {
+   "p": "2.5 The Employee acknowledges that he has reviewed the clauses of this letter and understood their content, and that he signed it after reviewing his entitlements and his property."
+  },
+  {
+   "h": "Clause 3: Subject of the Letter and Acceptance of the Resignation"
+  },
+  {
+   "p": "3.1 The Establishment accepts the resignation of the Employee submitted on the date shown in the letter particulars, and the resignation takes effect from the date of its acceptance."
+  },
+  {
+   "p": "3.2 Acceptance of the resignation is not an acknowledgment by the Establishment of any claim of the Employee not included in the settlement statement."
+  },
+  {
+   "p": "3.3 Acceptance of the resignation is not a waiver by the Employee of his rights established by law, except to the extent stated in the clearance clause."
+  },
+  {
+   "p": "3.4 The Employee undertakes to continue performing his work until the end date and to comply with his job duties until the last working day."
+  },
+  {
+   "p": "3.5 The Establishment may relieve the Employee from attendance during the notice period while his wage for that period remains due, and that is recorded in writing."
+  },
+  {
+   "h": "Clause 4: End Date of the Relationship"
+  },
+  {
+   "p": "4.1 The employment relationship ends on the agreed end date, which is the last working day of the Employee with the Establishment."
+  },
+  {
+   "p": "4.2 The agreed notice period is counted from the date the resignation was submitted or from the date it was accepted, according to what the contract concluded between the parties provides."
+  },
+  {
+   "p": "4.3 If the parties agree to end the relationship before the notice period expires, that is recorded in writing in this letter or in an annex signed by the parties."
+  },
+  {
+   "p": "4.4 After the end date the Employee may not carry out any work in the name of the Establishment or use his former job title."
+  },
+  {
+   "p": "4.5 The Employee undertakes to hand over the property and to close out the ongoing tasks before the end date or on the date agreed in writing."
+  },
+  {
+   "h": "Clause 5: Settlement of Entitlements"
+  },
+  {
+   "p": "5.1 A settlement statement is drawn up showing the wage due up to the end date, the leave balance, the bonuses or compensation due by law, and any amounts due from the Employee."
+  },
+  {
+   "p": "5.2 The net entitlements shown in the statement are paid within ............. days of the end date, by bank transfer to the account the Employee designates."
+  },
+  {
+   "p": "5.3 The parties may agree to compute the unused leave balance in cash or to use it before the end date, and the agreement is recorded in the statement."
+  },
+  {
+   "p": "5.4 There is deducted from the entitlements what is established against the Employee of advances, property not handed over, or documented damage, under a document signed by the parties."
+  },
+  {
+   "p": "5.5 If, after the settlement, an entitlement appears that was not included because of an arithmetic error, it may be corrected by written agreement within ............. days of its discovery."
+  },
+  {
+   "h": "Clause 6: Property and Documents"
+  },
+  {
+   "p": "6.1 The Employee undertakes to hand over the devices, keys, documents and work materials in his charge, and that is recorded in a handover record signed by the parties."
+  },
+  {
+   "p": "6.2 The Employee undertakes to return the copies he holds of the files or data of the Establishment, and to delete those he holds on his personal devices."
+  },
+  {
+   "p": "6.3 The Employee may not keep any document or data belonging to the Establishment after the end date, and keeping them after it is a breach of this letter."
+  },
+  {
+   "p": "6.4 The liability of the Employee for any property he has not handed over, or has handed over damaged because of unusual use or negligence on his part, is determined."
+  },
+  {
+   "p": "6.5 If handing over some of the property on the end date is not possible, an alternative date is fixed in writing, not exceeding ............. days from the end date."
+  },
+  {
+   "h": "Clause 7: Clearance and Release"
+  },
+  {
+   "p": "7.1 Each party releases the other from the claims arising from the employment relationship up to the end date, after carrying out the settlements stated in this letter."
+  },
+  {
+   "p": "7.2 The release covers financial claims and claims for compensation arising from the performance of the contract or delay in it, within the limits of what has actually been settled."
+  },
+  {
+   "p": "7.3 The release takes effect only after payment of the net entitlements, handover of the property and signature of the handover record."
+  },
+  {
+   "p": "7.4 The release does not cover what is established to result from fraud or deliberate concealment, nor claims relating to disclosure of secrets or infringement of intellectual property."
+  },
+  {
+   "p": "7.5 The release does not affect the right of either party to recourse against a third party who was not a party to this letter."
+  },
+  {
+   "h": "Clause 8: Confidentiality and Data Protection"
+  },
+  {
+   "p": "8.1 Confidential information means all information the Employee learned by reason of his work and which relates to the activity, financial and technical data, clients and internal policies, whether written, oral or electronic."
+  },
+  {
+   "p": "8.2 The Employee undertakes to maintain the confidentiality of this information and not to disclose it or use it for purposes other than his work, during the period of employment and for five years following the end date."
+  },
+  {
+   "p": "8.3 Nothing in Clause 8.2 affects the right of either party to disclose what shall be disclosed under a judgment, judicial proceeding or regulatory requirement, and no more than the necessary extent."
+  },
+  {
+   "p": "8.4 The Employee undertakes to report immediately any incident of leakage or unauthorised access to that information before the end date."
+  },
+  {
+   "p": "8.5 The provisions of this Clause survive the end of the relationship, and are an obligation independent of the other obligations of the letter."
+  },
+  {
+   "h": "Clause 9: Non-Disparagement and Statements"
+  },
+  {
+   "p": "9.1 Each party undertakes not to disparage the other party, his reputation or his business after the end date."
+  },
+  {
+   "p": "9.2 Neither party may issue a public statement about the reasons for the resignation or the details of the employment relationship without the written consent of the other party."
+  },
+  {
+   "p": "9.3 The Establishment may give the Employee a certificate of experience showing the period of his work and his job title, and its text is agreed when it is requested."
+  },
+  {
+   "p": "9.4 Either party may disclose that the relationship ended by mutual consent if the law requires it or a competent authority requests it, and no more than the necessary extent."
+  },
+  {
+   "p": "9.5 This obligation remains in force for ............. months from the end date, and breach of it gives rise to compensation for actual damage."
+  },
+  {
+   "h": "Clause 10: Correspondence and Notices"
+  },
+  {
+   "p": "10.1 Correspondence and notices under this letter are in writing and are sent to the addresses stated in its particulars, and correspondence sent from the registered email or WhatsApp number is deemed valid notice producing its effects."
+  },
+  {
+   "p": "10.2 Each party undertakes to notify the other in writing of any change in its address, its email or its WhatsApp number within ............. days of the change."
+  },
+  {
+   "p": "10.3 Correspondence sent to the registered address or email is deemed valid and producing its effects, even if the addressee has not read it."
+  },
+  {
+   "p": "10.4 The Employee undertakes to inform the Establishment of his address after the end of the relationship if it needs it to settle entitlements or for a legal procedure."
+  },
+  {
+   "p": "10.5 A copy of this letter and its documents is kept in the employee file at the Establishment for ............. years."
+  },
+  {
+   "h": "Clause 11: General Provisions"
+  },
+  {
+   "p": "11.1 Partial invalidity: if any clause of this letter is invalid or impossible to perform, the rest of the letter is not invalidated, and the invalid clause is replaced by another that achieves the purpose intended by it as closely as possible."
+  },
+  {
+   "p": "11.2 Amendment: this letter may not be amended except by a written annex signed by the parties, and an oral amendment produces no effect."
+  },
+  {
+   "p": "11.3 Relation to the concluded contract: the provisions of this letter are read together with the employment contract concluded between the parties, and if their provisions conflict as to the entitlements, preference is given to what preserves for the Employee his rights established by law."
+  },
+  {
+   "p": "11.4 Courts: this contract and its interpretation are subject to the provisions of the law the parties designate in writing, and the courts of the state of ............. have jurisdiction to hear any dispute arising from its performance or its interpretation, unless the parties agree in writing to arbitration."
+  },
+  {
+   "p": "11.5 The end of the relationship does not affect the clauses whose nature requires them to survive it, in particular confidentiality, clearance and the return of property."
+  },
+  {
+   "h": "Clause 12: Acknowledgment of Review and Signature"
+  },
+  {
+   "p": "12.1 The parties acknowledge that they have reviewed all the clauses of this letter and understood their content, and that signature came after negotiation and satisfaction."
+  },
+  {
+   "p": "12.2 The Employee acknowledges receipt of a copy of this letter, the settlement statement and the property handover record."
+  },
+  {
+   "p": "12.3 The Employee acknowledges that no financial or employment claim remains for him against the Establishment beyond what is stated in the settlement statement, within the limits of the release in Clause 7."
+  },
+  {
+   "p": "12.4 This letter was drawn up in two originals, each party holding a copy to act upon."
+  },
+  {
+   "p": "12.5 Electronic signatures exchanged by registered email are deemed valid and producing their effects in proof of this letter."
+  }
+ ],
+ "faq": [
+  [
+   "What does the template cover?",
+   "The template contains 12 clauses: the preamble and definitions, the letter documents and the binding effect of the preamble, the subject of the letter and acceptance of the resignation, the end date of the relationship, settlement of entitlements, property and documents, clearance and release, confidentiality and data protection, non-disparagement and statements, correspondence and notices, general provisions, and acknowledgment of review and signature."
+  ],
+  [
+   "Is this a substitute for legal advice?",
+   "No. It is a template for reading and reference, and it is not legal advice. Have it reviewed by a lawyer for your own case."
+  ],
+  [
+   "Can I edit the text?",
+   "Yes. The text is on the page and in the Word file, and you can fill in the blanks and the particulars with your own details."
+  ],
+  [
+   "When does the release take effect?",
+   "Only after the net entitlements are paid, the property is handed over and the handover record is signed."
+  ]
+ ],
+ "related": [
+  {
+   "slug": "manpower-supply",
+   "title": "Temporary Manpower Supply Contract"
+  },
+  {
+   "slug": "fixed-term-employment",
+   "title": "Fixed-Term Employment Contract"
+  }
+ ]
+}

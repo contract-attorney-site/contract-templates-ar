@@ -1,0 +1,452 @@
+{
+ "title": "Goods Supply Contract",
+ "slug": "goods-supply",
+ "lang": "en",
+ "meta_description": "Goods supply contract: quantities, specifications, quality and samples, prices and payment, delivery schedule, delivery, inspection and acceptance, the obligations of the supplier and of the buyer, warranty and defects, confidentiality, liability, termination, force majeure and general provisions. Full text, ready to copy and edit, not legal advice.",
+ "note_line": "This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.",
+ "cat": "commercial",
+ "kind": "contract",
+ "when": "",
+ "mistakes": "",
+ "blocks": [
+  {
+   "h": "Contract particulars"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Contract No.",
+     "............."
+    ],
+    [
+     "Date of execution",
+     "............./............./............. "
+    ],
+    [
+     "Place of delivery",
+     "............."
+    ],
+    [
+     "Date of first supply",
+     "............./............./............. "
+    ],
+    [
+     "Term of the Contract",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "First Party (Buyer)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Name / establishment",
+     "............."
+    ],
+    [
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity / legal representative",
+     "............."
+    ],
+    [
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Second Party (Supplier)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Name / establishment",
+     "............."
+    ],
+    [
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity / legal representative",
+     "............."
+    ],
+    [
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Clause 1: Preamble and Definitions"
+  },
+  {
+   "p": "1.1 This Contract is concluded between the two parties named in the particulars above, who have agreed on the supply of the goods set out in Clause 3, on the clauses and conditions that follow."
+  },
+  {
+   "p": "1.2 The following words bear the meanings shown against them, unless the context of the text requires otherwise:"
+  },
+  {
+   "p": "1.3 The words in this Contract are construed according to their sense known in commercial dealings, and the clauses are read together in a way that preserves the purpose of the Contract."
+  },
+  {
+   "p": "1.4 Terms in this Contract are read in the singular and the plural, the masculine includes the feminine where the context so requires, and no term is understood in a sense that conflicts with the definition in this Clause."
+  },
+  {
+   "p": "1.5 Each term not defined in this Clause is construed according to its sense known in the activity of ........ (........), and in a way that does not conflict with the nature and purpose of the Contract."
+  },
+  {
+   "h": "Clause 2: Binding Effect of the Preamble and the Contract Documents"
+  },
+  {
+   "p": "2.1 The preamble set out in Clause 1 forms an integral part of this Contract and has full binding force in construing the clauses and defining the scope of obligations."
+  },
+  {
+   "p": "2.2 The Contract documents consist of: this Contract, the quantity and specification schedules, the approved purchase orders, and any annex signed by the two parties, and each word is given its technical meaning in this activity where it conflicts with its linguistic meaning."
+  },
+  {
+   "p": "2.3 Where an annex or schedule conflicts with the text of this Contract, the provisions of this Contract prevail, unless the annex expressly provides that it amends a particular clause."
+  },
+  {
+   "p": "2.4 No prior or later oral understanding or promise made before or after signature of the Contract is relied on, and this Contract with all its annexes is the final expression of the will of the two parties."
+  },
+  {
+   "p": "2.5 Terms in this Contract are read in the singular and the plural, the masculine includes the feminine where the context so requires, and no term is understood in a sense that conflicts with the definition in this Clause."
+  },
+  {
+   "p": "2.6 Each term not defined in this Clause is construed according to its sense known in the activity of ........ (........), and in a way that does not conflict with the nature and purpose of the Contract."
+  },
+  {
+   "h": "Clause 3: Subject of the Contract and Quantities"
+  },
+  {
+   "p": "3.1 The Supplier undertakes to supply the Buyer with the following goods according to the agreed quantities and specifications: ........ (........)."
+  },
+  {
+   "p": "3.2 The quantity and specification schedules attached to the Contract form part of it, any difference between the item supplied and the agreed specifications is a breach of the Contract, and the scope does not include any work not expressly stated, even if connected with the agreed performance."
+  },
+  {
+   "p": "3.3 The Buyer is not obliged to buy quantities exceeding those stated in Clause 3.1, and any additional request is a new purchase order whose terms are agreed in writing."
+  },
+  {
+   "p": "3.4 The Supplier undertakes to supply the goods from the agreed origin and not to change it without the written consent of the Buyer, and the scope does not include any work not expressly stated, even if connected with the agreed performance."
+  },
+  {
+   "p": "3.5 The Supplier acknowledges that it is licensed to carry on the supply activity, and that the goods conform to the specifications approved in the market, and no amendment of the Contract is relied on except by a written instrument signed by the two parties or their representatives."
+  },
+  {
+   "p": "3.6 If the First Party requests work outside the agreed scope, a written request and an estimate of its effect on the consideration and the term are submitted, and it is not carried out before it is approved in writing by the two parties."
+  },
+  {
+   "p": "3.7 If the First Party requests work outside the agreed scope, a written request and an estimate of its effect on the consideration and the term are submitted, and it is not carried out before it is approved in writing by the two parties."
+  },
+  {
+   "h": "Clause 4: Specifications, Quality and Samples"
+  },
+  {
+   "p": "4.1 The goods conform to the agreed specifications and to the quality standards known for this type of item, and leniency in applying any provision is not a waiver of it, and it remains in force on every later breach."
+  },
+  {
+   "p": "4.2 The Supplier undertakes to provide samples before supply if the Buyer so requests, approval of the sample is the basis for conformity of the supply, and leniency in applying any provision is not a waiver of it, and it remains in force on every later breach."
+  },
+  {
+   "p": "4.3 The Buyer may reject any item not conforming to the specifications or to the approved sample, and the Supplier undertakes to replace it at its own expense, and leniency in applying any provision is not a waiver of it, and it remains in force on every later breach."
+  },
+  {
+   "p": "4.4 The Supplier undertakes to provide the certificates of origin, inspection or safety relating to the goods if they are required, and leniency in applying any provision is not a waiver of it, and it remains in force on every later breach."
+  },
+  {
+   "p": "4.5 The Supplier undertakes to pack and mark the goods in a way that preserves them and shows their content and their date of production, if any, and leniency in applying any provision is not a waiver of it, and it remains in force on every later breach."
+  },
+  {
+   "p": "4.6 The Contract may not be assigned, and no part of it may be subcontracted, without prior written consent, and the party remains liable for the acts of the one it contracts with as if it had carried them out itself."
+  },
+  {
+   "p": "4.7 The Contract may not be assigned, and no part of it may be subcontracted, without prior written consent, and the party remains liable for the acts of the one it contracts with as if it had carried them out itself."
+  },
+  {
+   "h": "Clause 5: Prices and Payment"
+  },
+  {
+   "p": "5.1 The Buyer undertakes to pay the Supplier a total price of ........ (........) for the agreed goods, and delay in payment is a breach permitting suspension of performance after a written notice of ........ (........) days."
+  },
+  {
+   "p": "5.2 The prices are fixed for each item as follows: ........ (........); : ........ (........); : ........ (........); : ........ (........)."
+  },
+  {
+   "p": "5.3 The price is paid as follows: advance payment: ........ (........) days from signature of the Contract; payments on each supply: ........ (........); final payment: ........ (........) paid after final acceptance."
+  },
+  {
+   "p": "5.4 Payments are made by the agreed method: bank transfer to account No. ........ (........) or any other means agreed by the two parties in writing."
+  },
+  {
+   "p": "5.5 Prices are fixed during the term of the Contract and may not be amended except by a written annex signed by the two parties, and delay in payment is a breach permitting suspension of performance after a written notice of ........ (........) days."
+  },
+  {
+   "p": "5.6 If the Buyer delays payment of a due instalment for a period exceeding ........ (........) days after being notified in writing, the Supplier may stop the next supply after a written notice of ........ (........)."
+  },
+  {
+   "p": "5.7 Invoices are paid within ........ (........) days of receiving them and their attachments, and delay in payment is a breach permitting suspension of performance after a notice, without prejudice to the right to compensation."
+  },
+  {
+   "h": "Clause 6: Supply Period and Annex"
+  },
+  {
+   "p": "6.1 The Supplier undertakes to supply the first batch on the date stated in the Contract particulars, and the remaining batches according to the following schedule: first batch: quantity ........ (........); second batch: quantity ........ (........); third batch: quantity ........ (........)."
+  },
+  {
+   "p": "6.2 The agreed period is a material period in this Contract, and the Supplier undertakes to notify the Buyer in writing of any event delaying the supply within ........ (........) days of its occurrence."
+  },
+  {
+   "p": "6.3 If the Supplier delays the supply date without a lawful excuse, the Buyer may grant it an additional period, cancel the delayed batch, or terminate the Contract in accordance with Clause 13."
+  },
+  {
+   "p": "6.4 If the Buyer delays taking delivery of the goods beyond their date, the risk of storage passes to it from the due date, unless the delay is attributable to the Supplier."
+  },
+  {
+   "p": "6.5 If performance of the Contract continues after the end of its term by written agreement, the new period is counted from the date of the previous end, and the same terms apply to the later works without need of a new contract."
+  },
+  {
+   "h": "Clause 7: Delivery, Inspection and Acceptance"
+  },
+  {
+   "p": "7.1 The Supplier undertakes to deliver the goods at the place stated in the Contract particulars, and to notify the Buyer of the delivery date ........ (........) in advance."
+  },
+  {
+   "p": "7.2 Inspection is carried out on delivery as to the number of items, the soundness of the packing and conformity with the apparent specifications, and a record of that is drawn up and signed by the two parties, and leniency in applying any provision is not a waiver of it, and it remains in force on every later breach."
+  },
+  {
+   "p": "7.3 If a shortage or an apparent defect appears, the Buyer records it in the delivery record, and the Supplier undertakes to complete the shortage or replace the defective item within ........ (........)."
+  },
+  {
+   "p": "7.4 The Buyer is treated as having accepted the goods if it does not object in writing within ........ (........) days of the date of delivery, and leniency in applying any provision is not a waiver of it, and it remains in force on every later breach."
+  },
+  {
+   "p": "7.5 Acceptance is not a waiver of the Buyer's right to recourse against the Supplier for a latent defect appearing later, and leniency in applying any provision is not a waiver of it, and it remains in force on every later breach."
+  },
+  {
+   "p": "7.6 The risk in the goods passes to the Buyer from the date of delivery and acceptance, unless the delay is attributable to the Supplier, and leniency in applying any provision is not a waiver of it, and it remains in force on every later breach."
+  },
+  {
+   "p": "7.7 The Contract may not be assigned, and no part of it may be subcontracted, without prior written consent, and the party remains liable for the acts of the one it contracts with as if it had carried them out itself."
+  },
+  {
+   "h": "Clause 8: Obligations of the Supplier"
+  },
+  {
+   "p": "8.1 To supply goods conforming to the specifications on the agreed dates, and breach of this is a material breach permitting termination after a written notice of ........ (........) days."
+  },
+  {
+   "p": "8.2 To provide the goods from the agreed origin and to notify the Buyer in writing of any change in the origin or in the supply conditions, and the party is not released from this obligation except by force majeure notified as set out in this Contract."
+  },
+  {
+   "p": "8.3 To bear the costs of transport, insurance and packing up to the place of delivery, unless the Contract provides otherwise, and if any provision of it is void, the remaining provisions stay in force, and the void provision is replaced by what comes close to its lawful purpose."
+  },
+  {
+   "p": "8.4 To cooperate in any recall or withdrawal of the goods because of a defect in them, and to bear its costs, and this obligation remains throughout the term of the Contract and after its end to the extent its nature requires."
+  },
+  {
+   "p": "8.5 To preserve the confidentiality of the Buyer's data in accordance with Clause 11, and no amendment of the Contract is relied on except by a written instrument signed by the two parties or their representatives."
+  },
+  {
+   "p": "8.6 To provide the documents relating to the goods, including invoices, certificates and shipping documents, and it provides proof of fulfilment on request within ........ (........) days of its date."
+  },
+  {
+   "p": "8.7 The Second Party submits a periodic report every ........ (........) on the progress of performance and what it encounters, and failure to submit it is a breach capable of correction after a written notice."
+  },
+  {
+   "h": "Clause 9: Obligations of the Buyer"
+  },
+  {
+   "p": "9.1 To pay the prices on their agreed dates, and no amendment of the Contract is relied on except by a written instrument signed by the two parties or their representatives."
+  },
+  {
+   "p": "9.2 To take delivery of the goods on the agreed dates and to prepare the place of delivery so as to enable the Supplier to complete it, and it provides proof of fulfilment on request within ........ (........) days of its date."
+  },
+  {
+   "p": "9.3 To inspect the goods on delivery and record any observations in the delivery record, and leniency in applying any provision is not a waiver of it, and it remains in force on every later breach."
+  },
+  {
+   "p": "9.4 Not to resell the goods in the Supplier's name or under its trademark without written consent, and breach of this is a material breach permitting termination after a written notice of ........ (........) days."
+  },
+  {
+   "p": "9.5 To preserve the confidentiality of the Supplier's data and prices in accordance with Clause 11, and the party is not released from this obligation except by force majeure notified as set out in this Contract."
+  },
+  {
+   "p": "9.6 The Second Party submits a periodic report every ........ (........) on the progress of performance and what it encounters, and failure to submit it is a breach capable of correction after a written notice."
+  },
+  {
+   "h": "Clause 10: Warranty and Defects"
+  },
+  {
+   "p": "10.1 The Supplier warrants that the goods conform to the specifications and are fit for the purpose intended for them, and leniency in applying any provision is not a waiver of it, and it remains in force on every later breach."
+  },
+  {
+   "p": "10.2 If a latent defect appears in the goods within ........ (........) days of acceptance, the Buyer may notify the Supplier in writing, and the Supplier undertakes to replace the defective goods or refund their value."
+  },
+  {
+   "p": "10.3 The warranty does not cover defects resulting from misuse by the Buyer or its incorrect storage of the goods, and leniency in applying any provision is not a waiver of it, and it remains in force on every later breach."
+  },
+  {
+   "p": "10.4 The Supplier undertakes to repair or replace the defective goods within ........ (........) days of being notified, and to bear the transport costs needed for that, and it provides proof that the cover is in force throughout the period, and the First Party is notified of any amendment to it."
+  },
+  {
+   "p": "10.5 The provisions of this Clause remain after the end of the Contract or its cancellation, and leniency in applying any provision is not a waiver of it, and it remains in force on every later breach."
+  },
+  {
+   "p": "10.6 The Second Party provides proof that insurance cover is in force throughout the term of the Contract covering the damage that may arise from its performance, and notifies the First Party of any amendment to it or its suspension."
+  },
+  {
+   "h": "Clause 11: Confidentiality and Data Protection"
+  },
+  {
+   "p": "11.1 Confidential information is every piece of information that either party comes to know by virtue of this Contract and that relates to the goods, the prices, the customers, the commercial methods or the data of the other party, whether written, oral or electronic."
+  },
+  {
+   "p": "11.2 Each party undertakes to preserve the confidentiality of this information, not to disclose it and not to use it for purposes other than performing the Contract, during the term of the Contract and for five years after its end, whatever the cause of the end."
+  },
+  {
+   "p": "11.3 Each party undertakes not to copy or store the other party's data outside the systems approved by it, and not to keep a copy of it after the end of the Contract except what the regulations impose."
+  },
+  {
+   "p": "11.4 Each party undertakes to report immediately any incident of leakage or unauthorised access to the data, and if any provision of it is void, the remaining provisions stay in force, and the void provision is replaced by what comes close to its lawful purpose."
+  },
+  {
+   "p": "11.5 The provisions of this Clause remain after the end of the Contract or its cancellation, and are an obligation independent of the other obligations of the Contract, and the documents held by a party are returned or destroyed with written confirmation at the end of the Contract."
+  },
+  {
+   "p": "11.6 The Second Party undertakes to restrict access to confidential information to those whose duties require it, to bind them in writing to preserve it, and to return or destroy it with written confirmation at the end of the Contract."
+  },
+  {
+   "h": "Clause 12: Liability and Indemnity"
+  },
+  {
+   "p": "12.1 Each party bears liability for the direct damage suffered by the other party as a result of its breach of its obligations under this Contract, and no amendment of the Contract is relied on except by a written instrument signed by the two parties or their representatives."
+  },
+  {
+   "p": "12.2 The Supplier undertakes to indemnify the Buyer for the direct damage resulting from supplying goods contrary to the specifications, from its delay in supply, or from a defect in the goods."
+  },
+  {
+   "p": "12.3 The Buyer undertakes to indemnify the Supplier for the direct damage resulting from its delay in payment or in taking delivery, or from its breach of the confidentiality clause."
+  },
+  {
+   "p": "12.4 Neither party is charged with liability for indirect or consequential damage or loss of profit, except in cases of wilful breach or fraud."
+  },
+  {
+   "p": "12.5 No amount may be deducted from the entitlements of either party as compensation for damage except under a judgment or a written agreement between the two parties."
+  },
+  {
+   "p": "12.6 The Contract may not be assigned, and no part of it may be subcontracted, without prior written consent, and the party remains liable for the acts of the one it contracts with as if it had carried them out itself."
+  },
+  {
+   "h": "Clause 13: Termination of the Contract"
+  },
+  {
+   "p": "13.1 The Contract ends on the expiry of its term or on completion of the supply of the agreed quantities and payment of the entitlements, and before that a written notice of ........ (........) days and an opportunity to remedy are required, except in the case of gross breach."
+  },
+  {
+   "p": "13.2 Either party may terminate the Contract where the other breaches a material obligation, after notifying it in writing to correct the breach within ........ (........) days of the date of the notice."
+  },
+  {
+   "p": "13.3 The Buyer may terminate the Contract immediately if the supply of goods contrary to the specifications is repeated three times, or if the Supplier stops supplying for a period exceeding ........ (........) days without a lawful excuse."
+  },
+  {
+   "p": "13.4 The Supplier may terminate the Contract if the Buyer's delay in paying approved entitlements exceeds ........ (........) days after being notified in writing, and leniency in applying any provision is not a waiver of it, and it remains in force on every later breach."
+  },
+  {
+   "p": "13.5 On termination of the Contract for any reason, the entitlements for the goods supplied and accepted are settled and what was paid for goods not supplied is returned, and before that a written notice of ........ (........) is required."
+  },
+  {
+   "p": "13.6 The termination of the Contract does not prejudice the clauses that by their nature shall remain in force after the end, in particular confidentiality, warranty and the settlement of accounts, and leniency in applying any provision is not a waiver of it, and it remains in force on every later breach."
+  },
+  {
+   "p": "13.7 On rescission the entitlements for what was actually performed are settled, each party reserves its right to compensation, and the rights arising before the rescission remain until they are satisfied."
+  },
+  {
+   "h": "Clause 14: Force Majeure"
+  },
+  {
+   "p": "14.1 Neither party is liable for delay in or breach of performance arising from force majeure beyond his control, where he proves that it prevented performance."
+  },
+  {
+   "p": "14.2 Force majeure includes every event beyond control that prevents performance, such as natural disasters, fires, epidemics, or decisions that halt supply or transport."
+  },
+  {
+   "p": "14.3 The affected party undertakes to notify the other party in writing within ........ (........) days of the occurrence of the event, and to make the effort needed to reduce its effects, and if any provision of it is void, the remaining provisions stay in force, and the void provision is replaced by what comes close to its lawful purpose."
+  },
+  {
+   "p": "14.4 If the force majeure continues for a period exceeding ........ (........) days, either party may terminate the Contract by written notice without compensation, while settling what was supplied and accepted."
+  },
+  {
+   "p": "14.5 The Contract may not be assigned, and no part of it may be subcontracted, without prior written consent, and the party remains liable for the acts of the one it contracts with as if it had carried them out itself."
+  },
+  {
+   "h": "Clause 15: Correspondence and General Provisions"
+  },
+  {
+   "p": "15.1 Correspondence and notices under this Contract shall be in writing and sent to the addresses stated in the Contract particulars, and correspondence issued from the registered email or WhatsApp number is a valid notice producing its effects."
+  },
+  {
+   "p": "15.2 Each party undertakes to notify the other in writing of any change in his address, email or WhatsApp number within ........ (........) days of the change, otherwise correspondence to the previous address remains valid."
+  },
+  {
+   "p": "15.3 Partial invalidity: if any clause of this Contract is void or its performance is impossible, the rest of the Contract is not void, and the void clause is replaced by another that achieves the intended purpose as closely as possible."
+  },
+  {
+   "p": "15.4 Amendment: this Contract may not be amended except by a written annex signed by the two parties, an oral amendment produces no effect, and no amendment of the Contract is relied on except by a written instrument signed by the two parties or their representatives."
+  },
+  {
+   "p": "15.5 Courts: this Contract and its construction are governed by the provisions of Egyptian law, and the courts of the Arab Republic of Egypt have jurisdiction to hear any dispute arising from its performance or construction, unless the two parties agree in writing to arbitration."
+  },
+  {
+   "p": "15.6 Acknowledgement and copies: the two parties acknowledge that they have read all the clauses of this Contract and understood their content, that signature came after negotiation and consent, and that the Contract was drawn up in two originals, each party holding one to work by."
+  },
+  {
+   "p": "15.7 The Contract may not be assigned, and no part of it may be subcontracted, without prior written consent, and the party remains liable for the acts of the one it contracts with as if it had carried them out itself."
+  }
+ ],
+ "faq": [],
+ "related": [
+  {
+   "slug": "distribution-agreement",
+   "title": "Distribution Agreement"
+  },
+  {
+   "slug": "supply-agreement",
+   "title": "Supply Agreement"
+  }
+ ]
+}

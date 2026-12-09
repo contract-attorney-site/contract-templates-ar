@@ -131,6 +131,9 @@
    "p": "1.5 \"Utilities\" means the electricity, water, drainage, roads and services that reach or are installed on the land, and \"Party\" means either party to this Contract."
   },
   {
+   "p": "1.6 Terms in this Contract are read in the singular and the plural, the masculine includes the feminine where the context so requires, and no term is understood in a sense that conflicts with the definition in this Clause."
+  },
+  {
    "h": "Clause 2: Binding Effect of the Preamble and the Contract Documents"
   },
   {
@@ -147,6 +150,9 @@
   },
   {
    "p": "2.5 The Lessee acknowledges that it inspected the land and its boundaries before signature, and that it verified their suitability for the agreed purpose."
+  },
+  {
+   "p": "2.6 Each term not defined in this Clause is construed according to its sense known in the activity of ........ (........), and in a way that does not conflict with the nature and purpose of the Contract."
   },
   {
    "h": "Clause 3: Subject of the Lease and the Boundaries of the Land"
@@ -167,6 +173,9 @@
    "p": "3.5 The Lessor warrants the Lessee against disturbance for the term of the lease, and against being prevented from using the land or erecting the structures permitted."
   },
   {
+   "p": "3.6 If the First Party requests work outside the agreed scope, a written request and an estimate of its effect on the consideration and the term are submitted, and it is not carried out before it is approved in writing by the two parties."
+  },
+  {
    "h": "Clause 4: Purpose of Use"
   },
   {
@@ -183,6 +192,9 @@
   },
   {
    "p": "4.5 The Lessee undertakes to keep the land clean, not to throw waste outside the agreed boundaries, and to dispose of it lawfully at its own expense."
+  },
+  {
+   "p": "4.6 A party's acceptance of the other's delay in claiming a right is not a waiver of it, and the right remains until it is satisfied or lapses under the law."
   },
   {
    "h": "Clause 5: Lease Term and Renewal"
@@ -203,6 +215,9 @@
    "p": "5.5 The Lessor may not terminate the lease before the end of its term except for the reasons set out in this Contract or under the applicable law, and the structures the Lessee has erected with permission are among what is settled on termination under Clause 13."
   },
   {
+   "p": "5.6 If performance of the Contract continues after the end of its term by written agreement, the new period is counted from the date of the previous end, and the same terms apply to the later works without need of a new contract."
+  },
+  {
    "h": "Clause 6: Rent, Payment and Increase"
   },
   {
@@ -219,6 +234,9 @@
   },
   {
    "p": "6.5 Payment is by bank transfer to the account set out in the Contract particulars, and the transfer receipt is sufficient evidence of payment."
+  },
+  {
+   "p": "6.6 Invoices are paid within ........ (........) days of receiving them and their attachments, and delay in payment is a breach permitting suspension of performance after a notice, without prejudice to the right to compensation."
   },
   {
    "h": "Clause 7: Licences, Regulation and Building"
@@ -239,6 +257,9 @@
    "p": "7.5 The Lessee undertakes to give the Lessor a copy of the licences issued and of the certificates of completion of works when they are issued."
   },
   {
+   "p": "7.6 The clauses of the Contract are read and construed so as to achieve its lawful purpose, and no provision is given a meaning that voids it where it has a valid meaning."
+  },
+  {
    "h": "Clause 8: Lessor's Obligations"
   },
   {
@@ -255,6 +276,9 @@
   },
   {
    "p": "8.5 The Lessor undertakes to keep the Lessee's data and activity confidential, and not to enter the land or deal with its structures except in its presence or in a case of established danger, and after notifying it immediately."
+  },
+  {
+   "p": "8.6 The Second Party submits a periodic report every ........ (........) on the progress of performance and what it encounters, and failure to submit it is a breach capable of correction after a written notice."
   },
   {
    "h": "Clause 9: Lessee's Obligations"
@@ -275,6 +299,9 @@
    "p": "9.5 The Lessee undertakes to vacate the land at the end of the lease, remove its temporary structures and hand it over in a condition similar to that in which it received it, allowing for wear from ordinary use."
   },
   {
+   "p": "9.6 The Second Party undertakes to work according to the specifications the First Party requests that do not conflict with the Contract, and to re-perform at its own expense whatever conflicts with the specifications."
+  },
+  {
    "h": "Clause 10: Utilities, Services and Insurance"
   },
   {
@@ -293,6 +320,9 @@
    "p": "10.5 Each party undertakes to notify the other in writing within ............. days of any incident that may give rise to an insurance claim, and to enable it to take the steps of the claim."
   },
   {
+   "p": "10.6 The Second Party provides proof that insurance cover is in force throughout the term of the Contract covering the damage that may arise from its performance, and notifies the First Party of any amendment to it or its suspension."
+  },
+  {
    "h": "Clause 11: Confidentiality and Data Protection"
   },
   {
@@ -309,6 +339,9 @@
   },
   {
    "p": "11.5 The provisions of this clause continue after the end of the Contract or its rescission, and are an obligation independent of the rest of the Contract's obligations."
+  },
+  {
+   "p": "11.6 The Second Party undertakes to restrict access to confidential information to those whose duties require it, to bind them in writing to preserve it, and to return or destroy it with written confirmation at the end of the Contract."
   },
   {
    "h": "Clause 12: Liability and Compensation"
@@ -347,7 +380,7 @@
    "p": "13.5 On termination, the value of the fixed structures erected with the Lessor's consent is assessed and settled between the two parties as they agree in writing, and if they do not agree they remain with the Lessor without consideration unless the Contract provides otherwise."
   },
   {
-   "p": "13.6 The end of the Contract does not affect the clauses that by their nature must survive it, in particular confidentiality, compensation, and the settlement of the deposit and the amounts due."
+   "p": "13.6 The end of the Contract does not affect the clauses that by their nature shall survive it, in particular confidentiality, compensation, and the settlement of the deposit and the amounts due."
   },
   {
    "h": "Clause 14: Force Majeure"
@@ -363,6 +396,9 @@
   },
   {
    "p": "14.4 If the force majeure continues for more than ............. days and makes use of the land impossible, either party may terminate the Contract by written notice, and the rent is settled for the elapsed period only."
+  },
+  {
+   "p": "14.5 The Contract may not be assigned, and no part of it may be subcontracted, without prior written consent, and the party remains liable for the acts of the one it contracts with as if it had carried them out itself."
   },
   {
    "h": "Clause 15: Correspondence and General Provisions"

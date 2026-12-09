@@ -1,0 +1,434 @@
+{
+ "title": "Government Transactions Processing Contract",
+ "slug": "government-transactions",
+ "lang": "en",
+ "meta_description": "Contract for processing government transactions between a client and a facilitator: the scope of the transactions, the power of attorney and its limits, the obligations of each party, the fees and the duties and how they are paid, responsibility for the documents and the data, the time periods, the documents and originals, independence and conflict of interest, confidentiality, termination, liability and compensation, force majeure and notices. Full text, ready to copy and edit, not legal advice.",
+ "note_line": "This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.",
+ "cat": "services",
+ "kind": "contract",
+ "when": "This contract is signed when a business hands the follow-up of its government paperwork to a facilitator: preparing the applications, filing them, following them up and receiving the documents issued. It fixes the limit of the power of attorney, who bears the duties and the fines, and the fee for each transaction.",
+ "mistakes": "The mistake is promising a result, when the outcome rests with the authority and the facilitator only owes care and follow-up. The second mistake is handing over original documents without a custody receipt, so a lost original cannot be traced back to who held it.",
+ "blocks": [
+  {
+   "h": "Contract particulars"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Contract No.",
+     "............."
+    ],
+    [
+     "Date of execution",
+     "............./............./............. "
+    ],
+    [
+     "Type of transactions",
+     "............."
+    ],
+    [
+     "Start date of performance",
+     "............./............./............. "
+    ],
+    [
+     "Contract term",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "First Party (Client)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Party name / company",
+     "............."
+    ],
+    [
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity / legal representative",
+     "............."
+    ],
+    [
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Second Party (Facilitator)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Party name / company",
+     "............."
+    ],
+    [
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Licence No.",
+     "............."
+    ],
+    [
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Clause 1: Preamble and Definitions"
+  },
+  {
+   "p": "1.1 This Contract is concluded between the two parties named in the particulars above, and they have agreed that the Facilitator shall complete the agreed government transactions for the account of the Client, in accordance with the following clauses and conditions."
+  },
+  {
+   "p": "1.2 The following words have the meanings shown beside them, unless the context of the text requires otherwise: \"the Contract\": this Contract and its annexes. \"the Client\": the First Party. \"the Facilitator\": the Second Party. \"the Transactions\": the works agreed in Clause 3. \"the Competent Authorities\": the authorities before which the transactions are completed. \"the Duties\": the amounts due to the Competent Authorities. \"the Fees\": the consideration for the services of the Facilitator agreed in Clause 6. \"Confidential Information\": everything defined in Clause 12."
+  },
+  {
+   "p": "1.3 The words used in this Contract are interpreted according to their meaning customary in the work of follow-up and completion of transactions, and the clauses are read together in a way that preserves the purpose of the Contract."
+  },
+  {
+   "p": "1.4 Words in this Contract are read in the singular and the plural, the masculine includes the feminine where the context so requires, and no term is understood in a sense contrary to the definition set out in this Clause."
+  },
+  {
+   "p": "1.5 Any term not defined in this Clause is interpreted according to its meaning customary in the activity of ........ (........), and in a way that does not conflict with the nature and purpose of the Contract."
+  },
+  {
+   "p": "1.6 Where a term appears in two languages, the Arabic wording prevails, and the translation is not relied on except to show the meaning where it is ambiguous. Each term is read according to its meaning customary in this activity, not its general meaning outside the context of the Contract."
+  },
+  {
+   "h": "Clause 2: Binding Force of the Preamble and the Contract Documents"
+  },
+  {
+   "p": "2.1 The preamble set out in Clause 1 is an integral part of this Contract and has full binding force in interpreting the clauses and defining the scope of the obligations."
+  },
+  {
+   "p": "2.2 The contract documents consist of: this Contract, the schedule of the transactions requested, the power of attorney granted to the Facilitator, and any annex signed by the two parties."
+  },
+  {
+   "p": "2.3 Where an annex conflicts with the text of this Contract, the provisions of this Contract prevail, unless the annex states expressly that it amends a particular clause."
+  },
+  {
+   "p": "2.4 No prior or later oral understanding or promise is taken into account on signing the Contract, and this Contract together with all its annexes is the final expression of the will of the two parties."
+  },
+  {
+   "p": "2.5 The giving of any heading to a clause of the Contract does not change its scope or its effect, and the text, not the heading, is relied on in interpretation."
+  },
+  {
+   "h": "Clause 3: Subject Matter and Scope of the Transactions"
+  },
+  {
+   "p": "3.1 The Facilitator undertakes to complete the following transactions: ........ (........). Everything stated in the Annex is deemed part of the scope, and no work outside it is performed before it is approved in writing."
+  },
+  {
+   "p": "3.2 The services include: preparing the applications, submitting them to the Competent Authorities, following them up, and receiving the documents issued and delivering them to the Client. Everything stated in the Annex is deemed part of the scope, and no work outside it is performed before it is approved in writing."
+  },
+  {
+   "p": "3.3 The services do not include any work requiring a special licence that the Facilitator has not established that it holds, nor any procedure contrary to the regulations."
+  },
+  {
+   "p": "3.4 The Facilitator may not complete a transaction outside the agreed schedule except on a written request from the Client and at a consideration agreed upon."
+  },
+  {
+   "p": "3.5 The Facilitator may not assign the transactions to another without the prior written consent of the Client."
+  },
+  {
+   "p": "3.6 The Facilitator does not guarantee any particular outcome issued by the Competent Authorities, and undertakes only to exercise the necessary care and to follow up the procedure until the outcome is issued."
+  },
+  {
+   "p": "3.7 If the First Party requests work outside the agreed scope, a written request and an estimate of its effect on the consideration and the period are submitted, and it is not performed before its written approval by the two parties."
+  },
+  {
+   "h": "Clause 4: The Power of Attorney and Its Limits"
+  },
+  {
+   "p": "4.1 The Facilitator is granted a specific power of attorney to complete the agreed transactions, and it may not exceed its limits or appoint a substitute in it without written consent. Leniency in applying any provision is not a waiver of it, and it remains in force on every later breach."
+  },
+  {
+   "p": "4.2 The power of attorney does not include the right to dispose of the Client's money or to withdraw amounts from its accounts other than in payment of the agreed duties."
+  },
+  {
+   "p": "4.3 The Facilitator undertakes to use the power of attorney within the limits of performing the Contract, and to return the original documents established to it after the procedures end."
+  },
+  {
+   "p": "4.4 The Facilitator bears responsibility for exceeding the limits of the power of attorney, and undertakes to compensate the Client for the damage resulting from that."
+  },
+  {
+   "p": "4.5 The Contract may not be assigned and no part of it may be subcontracted except with prior written consent, and the party remains liable for the acts of the person it contracts with as if it had performed them itself."
+  },
+  {
+   "p": "4.6 The clauses of the Contract are read and interpreted so as to achieve its lawful purpose, and no text is carried on a meaning that voids it where it has a valid meaning."
+  },
+  {
+   "h": "Clause 5: Obligations of the Facilitator"
+  },
+  {
+   "p": "5.1 It undertakes to complete the transactions with the care of a specialised professional and within the agreed periods. Breach of that is a material breach permitting termination after written notice of ........ (........) days."
+  },
+  {
+   "p": "5.2 It undertakes to notify the Client of every document or datum the Competent Authorities require."
+  },
+  {
+   "p": "5.3 It undertakes to inform the Client of the status of each transaction when it changes, and to notify it immediately of any rejection or remark."
+  },
+  {
+   "p": "5.4 It undertakes to pay the duties due to the Competent Authorities at their times where it is instructed to do so, and to provide proof of payment."
+  },
+  {
+   "p": "5.5 It undertakes to deliver to the Client the originals of the documents issued and the proof of completion of the transaction."
+  },
+  {
+   "p": "5.6 It undertakes to preserve the confidentiality of the Client's data in accordance with Clause 12."
+  },
+  {
+   "p": "5.7 It undertakes to keep a copy of every application and its documents, and to provide the Client with a statement of the status of each transaction on request."
+  },
+  {
+   "h": "Clause 6: Fees, Duties and Mechanism of Payment"
+  },
+  {
+   "p": "6.1 The Client undertakes to pay the Facilitator fees as follows: fees for each transaction: ........ (........); consideration for additional follow-up: ........ (........); consideration for urgent transactions: ........ (........)."
+  },
+  {
+   "p": "6.2 The Client undertakes to pay the duties due to the Competent Authorities, either directly or by funding the Facilitator with them before payment. The amount falls due on completion of what it corresponds to, not on signature, and what corresponds to a breach that has not been remedied is deducted from it."
+  },
+  {
+   "p": "6.3 The fees are paid as follows: advance payment: ........ (........) paid within ........ (........) days of signing the Contract. Payment on completion of each transaction: ........ (........). Remaining payment: ........ (........) after the last transaction."
+  },
+  {
+   "p": "6.4 The amounts due are paid in the agreed manner: bank transfer to account No. ........ (........) or any other means agreed by the two parties in writing."
+  },
+  {
+   "p": "6.5 The Facilitator may not collect any additional amounts from the Client without a document establishing that they are due."
+  },
+  {
+   "p": "6.6 If a transaction cannot be completed for a reason not attributable to the Facilitator, its fees fall due for the work performed, and the amounts not matched by work are returned."
+  },
+  {
+   "p": "6.7 Invoices are paid within ........ (........) days of receiving them and their attachments, and delay in payment is a breach permitting suspension of performance after notice, without prejudice to the right to compensation."
+  },
+  {
+   "h": "Clause 7: Obligations of the Client"
+  },
+  {
+   "p": "7.1 It undertakes to pay the fees and the duties at their agreed times."
+  },
+  {
+   "p": "7.2 It undertakes to provide the correct and complete documents needed for the transactions, and to bear responsibility for their correctness."
+  },
+  {
+   "p": "7.3 It undertakes to sign the necessary powers of attorney and to issue them in the form the Competent Authorities require."
+  },
+  {
+   "p": "7.4 It undertakes to answer what the Facilitator requests of data within ........ (........) working days."
+  },
+  {
+   "p": "7.5 It undertakes not to instruct the Facilitator to carry out any act contrary to the regulations or to submit incorrect data."
+  },
+  {
+   "p": "7.6 It undertakes to preserve the confidentiality of the data and the fees of the Facilitator in accordance with Clause 12."
+  },
+  {
+   "h": "Clause 8: Responsibility for the Documents and the Data"
+  },
+  {
+   "p": "8.1 The Client bears responsibility for the correctness of the documents and data it provides, and undertakes to compensate the Facilitator for any fine or claim arising from their incorrectness."
+  },
+  {
+   "p": "8.2 The Facilitator bears responsibility for errors in the applications it prepared itself, and undertakes to correct them at its own expense and to bear the fines resulting from them."
+  },
+  {
+   "p": "8.3 The party in whose error the fault lies undertakes to notify the other party immediately, and to cooperate in correcting the position before the Competent Authorities."
+  },
+  {
+   "p": "8.4 The Facilitator does not bear responsibility for delay in the procedures resulting from the procedures of the Competent Authorities or from a shortage in the documents provided by the Client."
+  },
+  {
+   "p": "8.5 The Facilitator undertakes not to provide any data about the Client to anyone other than the Competent Authorities and for a purpose other than the one agreed."
+  },
+  {
+   "h": "Clause 9: Time Periods"
+  },
+  {
+   "p": "9.1 An expected period is fixed for each transaction in the attached schedule, counted from the date the required documents are completed."
+  },
+  {
+   "p": "9.2 The expected periods are deemed estimates where they depend on the procedures of the Competent Authorities, and the Facilitator undertakes to inform the Client of any delay and its reasons."
+  },
+  {
+   "p": "9.3 If the delay exceeds ........ (........) days because of the negligence of the Facilitator, the Client may deduct ........ (........) from the fees of the delayed transaction."
+  },
+  {
+   "p": "9.4 The Facilitator undertakes to inform the Client of any waiting period imposed by the Competent Authorities before it starts to run, where that is possible."
+  },
+  {
+   "p": "9.5 The acceptance by one party of the other's delay in claiming a right is not a waiver of it, and the right remains in force until it is satisfied or lapses under the law."
+  },
+  {
+   "h": "Clause 10: The Documents and the Originals"
+  },
+  {
+   "p": "10.1 The Client undertakes to deliver to the Facilitator the original documents it needs where the Competent Authorities request them."
+  },
+  {
+   "p": "10.2 The Facilitator undertakes to keep the original documents in a safe place, and to return them to the Client on the completion of the transaction or the expiry of the Contract."
+  },
+  {
+   "p": "10.3 The Facilitator undertakes not to use the Client's documents for anything other than completing the agreed transactions."
+  },
+  {
+   "p": "10.4 The Facilitator is deemed responsible for the loss of original documents left with it because of its negligence, and undertakes to compensate the Client for the direct damage resulting from that."
+  },
+  {
+   "p": "10.5 The Facilitator undertakes to issue a custody receipt for every original document it receives from the Client, and to return it in accordance with the receipt."
+  },
+  {
+   "h": "Clause 11: Independence and Absence of Conflict"
+  },
+  {
+   "p": "11.1 The Facilitator is deemed an independent contractor, and this Contract creates no employment relationship between him and the Client."
+  },
+  {
+   "p": "11.2 The Facilitator undertakes not to accept a transaction whose interest conflicts with the interest of the Client without written disclosure."
+  },
+  {
+   "p": "11.3 The Facilitator undertakes to disclose any connection he has with an employee or an entity related to the transaction, and not to give any unlawful advantage to any person."
+  },
+  {
+   "p": "11.4 Neither party may oblige the other to carry out any act contrary to the regulations or the rules of integrity."
+  },
+  {
+   "p": "11.5 The Facilitator undertakes to inform the Client of any offer that reaches him from another party to carry out the same transaction once he knows of it."
+  },
+  {
+   "h": "Clause 12: Confidentiality and Data Protection"
+  },
+  {
+   "p": "12.1 Confidential information is every piece of information that either party comes to know by virtue of this Contract and that relates to the data of the Client or its documents or its work or the prices, whether it is written, oral or electronic."
+  },
+  {
+   "p": "12.2 Each party undertakes to keep this information confidential, and not to disclose it or use it for purposes other than performing the Contract, during the term of the Contract and for five years following its expiry, whatever the reason for expiry."
+  },
+  {
+   "p": "12.3 The Facilitator undertakes not to keep copies of the Client's documents after the need for them ends, and to destroy what shall not be kept."
+  },
+  {
+   "p": "12.4 Each party undertakes to report immediately any incident of leakage or unauthorised access to the data."
+  },
+  {
+   "p": "12.5 The provisions of this Clause remain in force after the Contract expires or is cancelled, and are deemed an obligation independent of the other obligations of the Contract."
+  },
+  {
+   "p": "12.6 The Second Party undertakes to confine access to the confidential information to those whose duties require it, to bind them in writing to preserve it, and to return it or destroy it with written confirmation on the expiry of the Contract."
+  },
+  {
+   "h": "Clause 13: Termination of the Contract"
+  },
+  {
+   "p": "13.1 The Contract ends with the completion of the agreed transactions and the payment of the amounts due."
+  },
+  {
+   "p": "13.2 Either party may terminate the Contract in the event of a breach by the other party of a material obligation, and after notifying it in writing to remedy the breach within ........ (........) days of the date of the notice."
+  },
+  {
+   "p": "13.3 The Client may terminate the Contract immediately if it is established that the Facilitator exceeded the limits of the power of attorney, submitted incorrect data, or disclosed the Client's data."
+  },
+  {
+   "p": "13.4 Either party may terminate the Contract by written notice ........ (........) days in advance without giving a reason, with payment of the amounts due up to the date of termination."
+  },
+  {
+   "p": "13.5 On the expiry of the Contract, the Facilitator undertakes to deliver to the Client its original documents and what has been completed, and the amounts due are settled within ........ (........) days."
+  },
+  {
+   "p": "13.6 Termination of the Contract does not affect the clauses whose nature requires them to survive after it, in particular confidentiality and the settlement of accounts."
+  },
+  {
+   "h": "Clause 14: Liability and Compensation"
+  },
+  {
+   "p": "14.1 Each party bears liability for the direct damage that befalls the other party as a result of its breach of its obligations under this Contract."
+  },
+  {
+   "p": "14.2 The Facilitator undertakes to compensate the Client for the direct damage resulting from its negligence, its exceeding the power of attorney, or its breach of the confidentiality clause."
+  },
+  {
+   "p": "14.3 The Client undertakes to compensate the Facilitator for the direct damage resulting from incorrect documents it provided or its delay in payment."
+  },
+  {
+   "p": "14.4 Neither party is held liable for indirect or consequential damage or for loss of profit, except in cases of deliberate breach or fraud."
+  },
+  {
+   "p": "14.5 No amount may be deducted from the dues of either party as compensation for damage except under a judgment or a written agreement between the two parties."
+  },
+  {
+   "h": "Clause 15: Force Majeure, Notices and General Provisions"
+  },
+  {
+   "p": "15.1 Neither party is liable for delay or breach in performance arising from force majeure outside its will, once it proves that it prevented performance, and the affected party undertakes to notify the other party in writing within ........ (........) days of the occurrence of the event."
+  },
+  {
+   "p": "15.2 The correspondence and notices under this Contract are made in writing, are sent to the addresses shown in the particulars of the Contract, and correspondence issued from the registered email or WhatsApp number is deemed valid notice producing its effects."
+  },
+  {
+   "p": "15.3 Each party undertakes to notify the other party in writing of any change in its address, its email or its WhatsApp number within ........ (........) days of the change, failing which correspondence sent to the previous address remains valid."
+  },
+  {
+   "p": "15.4 Partial invalidity: if any clause of this Contract is void or its performance is impossible, the rest of the Contract is not void, and the void clause is replaced by another clause that achieves the purpose intended by it as closely as possible."
+  },
+  {
+   "p": "15.5 Amendment: this Contract may not be amended except by a written annex signed by the two parties, and an oral amendment is deemed to produce no effect."
+  },
+  {
+   "p": "15.6 Courts: this Contract and its interpretation are subject to the provisions of Egyptian law, and the courts of the Arab Republic of Egypt have jurisdiction to hear any dispute arising from its performance or its interpretation, unless the two parties agree in writing on arbitration."
+  },
+  {
+   "p": "15.7 Acknowledgment of review and copies of the Contract: the two parties acknowledge that they have reviewed all the clauses of this Contract and understood their content, that they signed it after negotiation and with consent, and that the Contract is drawn up in two original copies, each party holding one to act upon."
+  }
+ ],
+ "faq": [],
+ "related": [
+  {
+   "slug": "customs-clearance",
+   "title": "Customs Clearance Services Contract"
+  },
+  {
+   "slug": "services-agreement",
+   "title": "Services Agreement"
+  }
+ ]
+}

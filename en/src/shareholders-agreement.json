@@ -1,0 +1,448 @@
+{
+ "title": "Shareholders Agreement",
+ "slug": "shareholders-agreement",
+ "lang": "en",
+ "meta_description": "Shareholders agreement: capital and shares, governance and the board, reserved matters, distributions and dividend policy, funding, share transfers and pre-emption, shareholder obligations, disclosure and reports, exit and acquisition, confidentiality, breach and termination.",
+ "note_line": "This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.",
+ "cat": "companies",
+ "kind": "agreement",
+ "lede": "A shareholders agreement - the full text is on this page for reading and reference. It is not legal advice.",
+ "when": "Use it when two shareholders want to settle between themselves how the company is run, what needs both their consent, how profits are split and how a share can be sold or exited.",
+ "mistakes": "The commonest mistake is leaving the reserved matters and the approval percentages blank, so every large decision turns into a separate argument.",
+ "blocks": [
+  {
+   "h": "Agreement particulars"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Agreement No.",
+     "............."
+    ],
+    [
+     "Date of execution",
+     "............./............./............. "
+    ],
+    [
+     "Place of execution",
+     "............."
+    ],
+    [
+     "Company name",
+     "............."
+    ],
+    [
+     "Capital",
+     "............."
+    ],
+    [
+     "Effective date",
+     "............./............./............. "
+    ]
+   ]
+  },
+  {
+   "h": "First Party (First Shareholder)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Name / establishment",
+     "............."
+    ],
+    [
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Share percentage",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Second Party (Second Shareholder)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Name / establishment",
+     "............."
+    ],
+    [
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Share percentage",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Clause 1: Preamble and Definitions"
+  },
+  {
+   "p": "1.1 The preamble in this Clause is treated as the basis for interpreting the Agreement, and it sets out the company, the shares of the shareholders, the rules of governance and the trading of shares. Each term is read in its sense commonly recognised in this activity, not in its general sense outside the context of the Contract."
+  },
+  {
+   "p": "1.2 The two shareholders own shares in the company stated in the Agreement particulars, and they wish to regulate their relationship as shareholders, their rights and obligations and the rules of management of the company."
+  },
+  {
+   "p": "1.3 \"Company\" means the company stated in the Agreement particulars, and \"share\" means the ownership proportion of each shareholder in its capital."
+  },
+  {
+   "p": "1.4 \"Reserved matters\" means the decisions that require the consent of all the shareholders or of a specified proportion of them, and \"distributions\" means what is distributed to the shareholders of profits."
+  },
+  {
+   "p": "1.5 \"Shareholder\" means each person who signs this Agreement, and \"party\" means either party to it."
+  },
+  {
+   "p": "1.6 Terms in this Contract are read in the singular and the plural, the masculine includes the feminine where the context so requires, and no term is understood in a sense that conflicts with the definition in this Clause."
+  },
+  {
+   "p": "1.7 The assignment of any heading to any clause of the Contract does not change its scope or its effect, and the text, not the heading, is relied on in interpretation."
+  },
+  {
+   "h": "Clause 2: Binding Effect of the Preamble and Agreement Documents"
+  },
+  {
+   "p": "2.1 The preamble in Clause 1 is an integral part of this Agreement and has full binding force in interpreting the clauses and determining the scope of the obligations."
+  },
+  {
+   "p": "2.2 The Agreement documents consist of: this Agreement, the articles of association of the company, the commercial register, and any annex signed by the shareholders."
+  },
+  {
+   "p": "2.3 Where any annex conflicts with the text of this Agreement, the provisions of this Agreement prevail as between the shareholders, unless the annex expressly states that it amends a particular clause."
+  },
+  {
+   "p": "2.4 The shareholders undertake to take the decisions and procedures necessary to amend the articles of association of the company in line with this Agreement, and not to approve any amendment that conflicts with it."
+  },
+  {
+   "p": "2.5 No prior or subsequent oral understanding or promise is taken into account on signature of the Agreement, and this Agreement together with all its annexes is the final expression of the will of the shareholders."
+  },
+  {
+   "p": "2.6 Each term not defined in this Clause is construed according to its sense commonly recognised in the activity of ........ (........), and in a way that does not conflict with the nature and purpose of the Contract."
+  },
+  {
+   "p": "2.7 Where a term appears in two languages, the Arabic wording prevails, and the translation is resorted to only to clarify meaning where there is ambiguity."
+  },
+  {
+   "h": "Clause 3: Subject of the Agreement and Its Parties"
+  },
+  {
+   "p": "3.1 This Agreement regulates the relationship between the shareholders in the company, and fixes their rights in management, distributions, the trading of shares and exit. Everything stated in the annex is deemed part of the scope, and no work outside it is performed before it is approved in writing."
+  },
+  {
+   "p": "3.2 This Agreement applies to the signing shareholders and to any person to whom a share of theirs is transferred under its provisions."
+  },
+  {
+   "p": "3.3 The shareholders undertake to exercise their rights in the company in a manner that achieves its interest, and not to use their rights in a way that harms the interest of another shareholder."
+  },
+  {
+   "p": "3.4 This Agreement does not create an obligation on the company except after its approval by it in the manner its articles provide, and the shareholders remain responsible for performing it among themselves."
+  },
+  {
+   "p": "3.5 The shareholders acknowledge that this Agreement is not a contract of employment and does not create a relationship of subordination, and does not grant any shareholder the capacity of manager except by a separate decision."
+  },
+  {
+   "p": "3.6 If the First Party requests work outside the agreed scope, a written request and an estimate of its effect on the consideration and the term are submitted, and it is not performed before it is approved in writing by both parties."
+  },
+  {
+   "h": "Clause 4: Capital and Shares"
+  },
+  {
+   "p": "4.1 The capital of the company is the sum of ........ (........) distributed among the shareholders according to the proportions stated in the Agreement particulars, and their total is deemed one hundred per cent. Leniency in applying any provision is not a waiver of it, and it remains in force on every subsequent breach."
+  },
+  {
+   "p": "4.2 Each shareholder undertakes to pay the capital he has committed to at the agreed times, and payment is established by a receipt or a bank transfer."
+  },
+  {
+   "p": "4.3 The capital may not be increased or reduced except by decision of the shareholders in accordance with Clause 6, and after completing the statutory procedures."
+  },
+  {
+   "p": "4.4 If a shareholder does not pay what is due from him at the time, his share may be amended by written agreement to the equivalent of what he has actually paid, or he may be granted a specified additional period."
+  },
+  {
+   "p": "4.5 No new shares may be issued, and no financial rights may be granted to persons other than the shareholders, except with the written consent of all the shareholders."
+  },
+  {
+   "p": "4.6 The Contract may not be assigned, nor may any part of it be subcontracted, without prior written consent, and the party remains responsible for the acts of the person he contracts with as if he had performed them himself."
+  },
+  {
+   "h": "Clause 5: Governance and the Board"
+  },
+  {
+   "p": "5.1 The company is managed in accordance with its articles of association, and its representation towards third parties is as those articles provide."
+  },
+  {
+   "p": "5.2 The shareholders agree on forming a board or a management body of ........ (........) members, and each shareholder holding a proportion of not less than ........ (........) has the right to nominate a member."
+  },
+  {
+   "p": "5.3 Ordinary management decisions are taken by the majority fixed by law, and reserved matters are taken in the manner set out in Clause 6."
+  },
+  {
+   "p": "5.4 A member of the management undertakes to work for the interest of the company, to disclose any conflict of interest, and not to vote on a decision connected with his own interest."
+  },
+  {
+   "p": "5.5 The decisions of the shareholders and of the management are documented in minutes bearing their date, the names of those present and the result of the vote, and a register of them is kept at the registered office of the company."
+  },
+  {
+   "p": "5.6 Acceptance by either party of the other's delay in claiming a right is not a waiver of it, and the right remains until it is satisfied or lapses by law."
+  },
+  {
+   "h": "Clause 6: Reserved Matters"
+  },
+  {
+   "p": "6.1 The following matters require the written consent of all the shareholders: changing the activity of the company, selling substantial assets, increasing or reducing the capital, issuing new shares, and merger, conversion or liquidation."
+  },
+  {
+   "p": "6.2 The following matters require the consent of the shareholders representing ........ (........) per cent of the shares: borrowing exceeding ........ (........), granting guarantees for the obligations of others, distributing profits, and approving the annual budget."
+  },
+  {
+   "p": "6.3 A shareholder undertakes to reply to a request for consent in writing within ........ (........) days, and failure to reply after that is deemed a refusal of the request unless otherwise agreed."
+  },
+  {
+   "p": "6.4 No shareholder or member of the management may take a decision on the reserved matters without obtaining the required consent, and a decision contrary to that is not effective as between the shareholders."
+  },
+  {
+   "p": "6.5 The shareholders may amend the list of reserved matters or the proportions of consent for them by a written annex signed by all of them."
+  },
+  {
+   "p": "6.6 The clauses of the Contract are read and construed so as to achieve its lawful purpose, and no text is given a meaning that nullifies it where it has a valid meaning."
+  },
+  {
+   "h": "Clause 7: Distributions and Dividend Policy"
+  },
+  {
+   "p": "7.1 The net profits, after deducting the expenses and the agreed reserves, are distributed among the shareholders according to the proportions of their shares."
+  },
+  {
+   "p": "7.2 A proportion of ........ (........) of the annual profits is retained in the company to finance expansion and working capital, unless the shareholders agree otherwise."
+  },
+  {
+   "p": "7.3 No distribution may be approved if it affects the ability of the company to meet its obligations or its working capital."
+  },
+  {
+   "p": "7.4 The profits are calculated on the basis of the approved annual financial statements, and the distributions are paid within ........ (........) days of their approval."
+  },
+  {
+   "p": "7.5 No shareholder may be granted an undeclared financial advantage, or a concealed distribution outside the fixed distributions, and anything contrary to that is deemed an amount that shall be recovered."
+  },
+  {
+   "h": "Clause 8: Funding and Financial Obligations"
+  },
+  {
+   "p": "8.1 The shareholders undertake to provide the additional funding the company needs in proportion to their shares if they so decide in writing. Breach of that is a material breach that permits termination after written notice of ........ (........) days."
+  },
+  {
+   "p": "8.2 If a shareholder does not wish to take part in additional funding, the other shareholders may provide it in return for amending the shares to the equivalent of the additional funding."
+  },
+  {
+   "p": "8.3 A shareholder may lend to the company with the consent of the shareholders, and the loan is documented on clear terms covering the amount, the term and the method of payment. (........) days."
+  },
+  {
+   "p": "8.4 The company may not grant loans or guarantees to a shareholder or to parties connected with him except with the consent of all the shareholders and in accordance with the law. (........) days."
+  },
+  {
+   "p": "8.5 The shareholders undertake not to charge the company with personal expenses or obligations the company has not decided in the agreed manner. (........) days."
+  },
+  {
+   "p": "8.6 The Second Party submits a periodic report every ........ (........) on the progress of performance and what obstructs it, and failure to submit it is deemed a breach capable of remedy after written notice."
+  },
+  {
+   "h": "Clause 9: Trading of Shares, Right of Priority and Joint Sale"
+  },
+  {
+   "p": "9.1 No shareholder may sell, mortgage or dispose of his share to others without the written consent of the other shareholder."
+  },
+  {
+   "p": "9.2 If a shareholder wishes to sell his share, he shall first offer it to the other shareholder on the same terms and with a period of ........ (........) days to reply."
+  },
+  {
+   "p": "9.3 If the other shareholder does not exercise his right to buy within the period, the shareholder wishing to sell may sell the share to others on condition that the buyer is bound by the provisions of this Agreement."
+  },
+  {
+   "p": "9.4 If a shareholder offers his share to persons other than the shareholders, the other shareholder may sell his share on the same terms and in the same proportion, according to an order agreed in writing."
+  },
+  {
+   "p": "9.5 Any transfer of shares is documented in the articles of association of the company and in the commercial register, no transfer that has not been completed in accordance with the law may be relied on, and an undocumented transfer is deemed a breach of this Agreement."
+  },
+  {
+   "h": "Clause 10: Obligations of the Shareholders"
+  },
+  {
+   "p": "10.1 Each shareholder undertakes to work for the interest of the company, and not to carry on an activity competing with it during the term of the Agreement without the written consent of the other shareholder."
+  },
+  {
+   "p": "10.2 A full-time shareholder undertakes to devote his full time to the company, and the annex states who is full-time and who works part-time. (........) days."
+  },
+  {
+   "p": "10.3 Each shareholder undertakes not to solicit the clients of the company or its employees for the benefit of another activity during the Agreement and for ........ (........) months after its end."
+  },
+  {
+   "p": "10.4 Each shareholder undertakes to refer to the company any business opportunity connected with its activity, and not to exploit it for his own account. (........) days."
+  },
+  {
+   "p": "10.5 Each shareholder undertakes to disclose any interest he has in an establishment dealing with the company, and not to influence the decisions of the company in its favour. (........) days."
+  },
+  {
+   "p": "10.6 The Second Party undertakes to work according to the specifications the First Party requests that do not conflict with the Contract, and to re-perform at his own expense whatever conflicts with the specifications."
+  },
+  {
+   "h": "Clause 11: Disclosure and Reports"
+  },
+  {
+   "p": "11.1 The company undertakes to provide quarterly reports on financial and operational performance to all the shareholders on a date not later than ........ (........) days from the end of the quarter."
+  },
+  {
+   "p": "11.2 The company undertakes to prepare approved annual financial statements and to provide them to the shareholders within ........ (........) days from the end of the financial year."
+  },
+  {
+   "p": "11.3 Each shareholder has the right to review the books of the company, its documents and the minutes of its meetings during ordinary working hours."
+  },
+  {
+   "p": "11.4 The company undertakes to notify the shareholders immediately of any material matter, including the suspension of activity, a judicial dispute, financial difficulty or a change in management."
+  },
+  {
+   "p": "11.5 A shareholder undertakes to preserve the confidentiality of the information of the company he reviews, and not to use it other than for its interest."
+  },
+  {
+   "h": "Clause 12: Exit and Acquisition"
+  },
+  {
+   "p": "12.1 Any shareholder may exit the company by selling his share in accordance with Clause 9, or by written agreement with the other shareholder."
+  },
+  {
+   "p": "12.2 The share is valued on exit by agreement between the shareholders, and if agreement is not possible an independent valuer acceptable to the parties is appointed and his result is binding."
+  },
+  {
+   "p": "12.3 If the shareholders receive an offer to buy all the shares of the company, it is put to all of them, and may not be accepted except with the consent of all of them."
+  },
+  {
+   "p": "12.4 If a shareholder dies or loses his legal capacity, his share passes to his heirs or to his statutory representative, with their being bound by the provisions of this Agreement and the right of the other shareholder to buy on the agreed terms."
+  },
+  {
+   "p": "12.5 On liquidation, the obligations of the company are paid first, then the share capital is returned, then the remainder is distributed according to the proportions of the shares."
+  },
+  {
+   "h": "Clause 13: Confidentiality and Data Protection"
+  },
+  {
+   "p": "13.1 Confidential information means all information any shareholder becomes aware of by reason of this Agreement and which relates to the activity, the financial and technical data, the client list and the plans, whether written, oral or electronic."
+  },
+  {
+   "p": "13.2 Each shareholder undertakes to maintain the confidentiality of this information and not to disclose it or use it for purposes other than those of the company, during the term of the Agreement and for five years following its end."
+  },
+  {
+   "p": "13.3 Nothing in Clause 13.2 affects the right of any shareholder to disclose what shall be disclosed under a judgment, a judicial procedure, a regulatory requirement or to his professional advisers, and no more than the necessary extent."
+  },
+  {
+   "p": "13.4 Each shareholder undertakes to report immediately any incident of leakage or unauthorised access to that information."
+  },
+  {
+   "p": "13.5 The provisions of this Clause survive the end of the Agreement or the exit of any shareholder, and are an obligation independent of the other obligations of the Agreement."
+  },
+  {
+   "p": "13.6 The Second Party undertakes to restrict access to confidential information to those whose tasks require it, to bind them in writing to preserve it, and to return or destroy it with written confirmation at the end of the Contract."
+  },
+  {
+   "h": "Clause 14: Breach and Termination"
+  },
+  {
+   "p": "14.1 If any shareholder breaches a material obligation, the other shareholder may notify him in writing to remedy the breach within ........ (........) days of the date of the notice."
+  },
+  {
+   "p": "14.2 If the breach is not remedied within the period granted, the affected shareholder may claim performance or compensation, or the purchase of the share of the breaching shareholder at the price the independent valuer fixes."
+  },
+  {
+   "p": "14.3 This Agreement ends by the written agreement of all the shareholders, by the liquidation of the company, or by the exit of all the shareholders from it."
+  },
+  {
+   "p": "14.4 The end of the Agreement does not affect the rights and obligations that arose before its date and have not yet been settled, nor the clauses whose nature requires them to survive it."
+  },
+  {
+   "p": "14.5 Each shareholder remains bound by confidentiality, non-competition and non-solicitation after his exit or after the end of the Agreement within the limits stated in it."
+  },
+  {
+   "p": "14.6 On termination, the entitlements for what was actually performed are settled, each party retains his right to compensation, and the rights arising before termination remain until they are satisfied."
+  },
+  {
+   "h": "Clause 15: Correspondence and General Provisions"
+  },
+  {
+   "p": "15.1 Correspondence and notices under this Agreement are in writing and are sent to the addresses stated in the Agreement particulars, and correspondence sent from the registered email or WhatsApp number is deemed valid notice producing its effects."
+  },
+  {
+   "p": "15.2 Each shareholder undertakes to notify the other shareholders in writing of any change in his address, his email or his WhatsApp number within ........ (........) days of the change, failing which correspondence to the previous address remains valid."
+  },
+  {
+   "p": "15.3 Partial invalidity: if any clause of this Agreement is invalid or impossible to perform, the rest of the Agreement is not invalidated, and the invalid clause is replaced by another that achieves the purpose intended by it as closely as possible."
+  },
+  {
+   "p": "15.4 Amendment: this Agreement may not be amended except by a written annex signed by all the shareholders, and an oral amendment produces no effect."
+  },
+  {
+   "p": "15.5 Courts: this Contract and its interpretation are subject to the provisions of Egyptian law, and the courts of the Arab Republic of Egypt have jurisdiction to hear any dispute arising from its performance or its interpretation, unless the parties agree in writing to arbitration."
+  },
+  {
+   "p": "15.6 Acknowledgment of review and copies of the Contract: the shareholders acknowledge that they have reviewed all the clauses of this Agreement and understood their content, that signature came after negotiation and satisfaction, and that this Contract was drawn up in two originals, each party holding a copy to act upon."
+  }
+ ],
+ "faq": [
+  [
+   "What does the template cover?",
+   "The template contains 15 clauses: the preamble and definitions, the binding effect of the preamble and the agreement documents, the subject of the agreement and its parties, the capital and the shares, governance and the board, the reserved matters, distributions and dividend policy, funding and financial obligations, the trading of shares, the right of priority and joint sale, the obligations of the shareholders, disclosure and reports, exit and acquisition, confidentiality and data protection, breach and termination, and correspondence and general provisions."
+  ],
+  [
+   "Is this a substitute for legal advice?",
+   "No. It is a template for reading and reference, and it is not legal advice. Have it reviewed by a lawyer for your own case."
+  ],
+  [
+   "Can I edit the text?",
+   "Yes. The text is on the page and in the Word file, and you can fill in the blanks and the particulars with your own details."
+  ],
+  [
+   "Does the agreement bind a buyer who later takes a share?",
+   "Yes. The template provides that it applies to the signing shareholders and to any person to whom a share is transferred under its provisions, and that a buyer shall be bound by it before a sale to an outside party."
+  ]
+ ],
+ "related": [
+  {
+   "slug": "company-incorporation",
+   "title": "Company Incorporation Contract (Limited Liability Company)"
+  },
+  {
+   "slug": "share-sale",
+   "title": "Share Sale Contract"
+  }
+ ]
+}

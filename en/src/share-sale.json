@@ -1,0 +1,491 @@
+{
+ "title": "Share Sale Contract",
+ "slug": "share-sale",
+ "lang": "en",
+ "meta_description": "Share sale contract: the share sold and its rights, price and payment, conditions of completion and approvals, representations and warranties of seller and buyer, transfer and entry in the partners' register, post-completion obligations, indemnity and liability limits.",
+ "note_line": "This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.",
+ "cat": "companies",
+ "kind": "contract",
+ "lede": "A share sale contract - the full text is on this page for reading and reference. It is not legal advice.",
+ "when": "Use it when a shareholder sells his share in a company to a buyer, with the price, the instalments, the conditions of completion and the entry in the partners' register set out in one document.",
+ "mistakes": "The commonest mistake is treating the signature as the transfer, when the sale takes effect against the company only from the entry in the partners' register.",
+ "blocks": [
+  {
+   "h": "Contract particulars"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Contract No.",
+     "............."
+    ],
+    [
+     "Date of execution",
+     "............./............./............. "
+    ],
+    [
+     "Place of execution",
+     "............."
+    ],
+    [
+     "Date of completion of the sale",
+     "............./............./............. "
+    ],
+    [
+     "Percentage of the share sold",
+     "............. % of the company's capital"
+    ],
+    [
+     "Currency",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Company particulars"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Company name",
+     "............."
+    ],
+    [
+     "Legal form",
+     "............."
+    ],
+    [
+     "Commercial register No.",
+     "............."
+    ],
+    [
+     "Capital",
+     "............."
+    ],
+    [
+     "Total number of shares",
+     "............."
+    ],
+    [
+     "Registered office",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "First Party (Seller)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Name / establishment",
+     "............."
+    ],
+    [
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity",
+     "Owner of the share sold"
+    ],
+    [
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Second Party (Buyer)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Name / establishment",
+     "............."
+    ],
+    [
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity",
+     "Buyer of the share"
+    ],
+    [
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Clause 1: Preamble and Definitions"
+  },
+  {
+   "p": "1.1 The preamble in this Clause is treated as the basis for interpreting the Contract, and it identifies the parties and the company of whose capital the share sold forms part."
+  },
+  {
+   "p": "1.2 The Seller owns ........ (........) shares of the company representing ........ (........) % of its capital, and wishes to sell them to the Buyer, and the Buyer wishes to buy them in accordance with the terms stated in this Contract."
+  },
+  {
+   "p": "1.3 \"Share sold\" means the amount the Seller sells of his shares in the company in accordance with Clause 3, and \"company\" means the company whose particulars are stated in this Contract."
+  },
+  {
+   "p": "1.4 \"Completion date\" means the date on which the conditions of Clause 5 are fulfilled and on which the effect of the sale passes to the Buyer, and \"documents\" means the partners' register, the articles of association and the financial records of the company."
+  },
+  {
+   "p": "1.5 \"Financial obligations\" means every debt or obligation existing against the company before the completion date, whether appearing in its records or concealed from them, and \"party\" means either party to this Contract."
+  },
+  {
+   "p": "1.6 Terms in this Contract are read in the singular and the plural, the masculine includes the feminine where the context so requires, and no term is understood in a sense that conflicts with the definition in this Clause."
+  },
+  {
+   "h": "Clause 2: Binding Effect of the Preamble and Contract Documents"
+  },
+  {
+   "p": "2.1 The preamble in Clause 1 is an integral part of this Contract and has full binding force in interpreting the clauses and determining the scope of the obligations."
+  },
+  {
+   "p": "2.2 The Contract documents consist of: this Contract, the list of shares sold, the articles of association of the company, the latest approved financial statements, and any annex or acknowledgment signed by the parties."
+  },
+  {
+   "p": "2.3 Where any annex or document conflicts with the text of this Contract, the provisions of this Contract prevail, unless the annex expressly states that it amends a particular clause."
+  },
+  {
+   "p": "2.4 No prior or subsequent oral understanding or promise is taken into account on signature of the Contract, and this Contract together with all its annexes is the final expression of the will of the parties."
+  },
+  {
+   "p": "2.5 The parties acknowledge that they have read the Contract documents in full, and that any document not attached to this Contract may not be relied on against either of them."
+  },
+  {
+   "p": "2.6 Each term not defined in this Clause is construed according to its sense commonly recognised in the activity of ........ (........), and in a way that does not conflict with the nature and purpose of the Contract."
+  },
+  {
+   "h": "Clause 3: Subject of the Contract and the Share Sold"
+  },
+  {
+   "p": "3.1 The Seller sells to the Buyer the share sold, being ........ (........) shares representing ........ (........) % of the capital of the company, by a final sale not open to rescission, in accordance with the terms stated in this Contract."
+  },
+  {
+   "p": "3.2 The share sold includes everything connected with it of the financial and administrative rights fixed for the partner in the articles of association of the company, including the right to profits declared after the completion date, the right to vote and the right to attend general meetings."
+  },
+  {
+   "p": "3.3 The share sold does not include profits declared before the completion date, nor any entitlements of the Seller arising before that date, unless the parties agree otherwise in writing."
+  },
+  {
+   "p": "3.4 The Seller acknowledges that the share sold is owned by him in full ownership, free of any mortgage, attachment, lien or disposal in favour of others, and that it is not disputed in any existing or anticipated action."
+  },
+  {
+   "p": "3.5 The Buyer acknowledges that he has reviewed the articles of association of the company and its latest financial statements, and that he bought the share on the basis of his own valuation after sufficient study, without any warranty from the Seller as to the future value of the share."
+  },
+  {
+   "p": "3.6 If the First Party requests work outside the agreed scope, a written request and an estimate of its effect on the consideration and the term are submitted, and it is not performed before it is approved in writing by both parties."
+  },
+  {
+   "h": "Clause 4: Price and Payment"
+  },
+  {
+   "p": "4.1 The total price of the share sold is the sum of ........ (........), payable as set out in this Clause, and the price is deemed the consideration for the share and its accessories, not for the assets of the company separately."
+  },
+  {
+   "p": "4.2 The sum of ........ (........) is paid on signature of this Contract as an advance payment and is counted within the total price. It falls due on completion of what corresponds to it, not on signature, and there is deducted from it what corresponds to an unremedied breach."
+  },
+  {
+   "p": "4.3 The sum of ........ (........) is paid on the completion date after the conditions of Clause 5 are fulfilled and the entry in the partners' register is closed."
+  },
+  {
+   "p": "4.4 The sum of ........ (........) is paid within ........ (........) days of the completion date, and delay in paying this instalment is deemed a material breach of the Contract."
+  },
+  {
+   "p": "4.5 Payment is made by bank transfer to the account stated in the Contract particulars, and the transfer receipt or deposit notice is deemed sufficient evidence of payment."
+  },
+  {
+   "p": "4.6 If the Buyer delays payment of any instalment beyond its date for more than ........ (........) days, the Seller is entitled to notify him in writing, and may terminate the Contract and recover the share, or claim the price together with compensation for actual damage."
+  },
+  {
+   "h": "Clause 5: Conditions of Completion of the Sale and Approvals"
+  },
+  {
+   "p": "5.1 Completion of the sale requires the Buyer to obtain the consent of the other partners to the transfer of the share, where the articles of association of the company so require, or their written waiver of their right of priority."
+  },
+  {
+   "p": "5.2 It is required that the Seller provide what establishes the lapse or waiver by others of any right of pre-emption or right of priority in the share sold, and provide an acknowledgment that there has been no prior disposal of it."
+  },
+  {
+   "p": "5.3 It is required that the Seller provide financial statements of the company covering the last ........ (........) months, and provide an acknowledgment of the financial obligations or existing disputes he knows of that are not included in the statements."
+  },
+  {
+   "p": "5.4 If the conditions of this Clause are not fulfilled within ........ (........) days of the signature of the Contract, either party may terminate the Contract by written notice, and the advance payment is returned in full without deduction within ........ (........) days."
+  },
+  {
+   "p": "5.5 Completion of the sale takes effect against the company from the date of closing the entry in the partners' register, and takes effect against third parties from the date of completing the procedures the applicable law provides."
+  },
+  {
+   "p": "5.6 Acceptance by either party of the other's delay in claiming a right is not a waiver of it, and the right remains until it is satisfied or lapses by law."
+  },
+  {
+   "h": "Clause 6: Representations and Warranties of the Seller"
+  },
+  {
+   "p": "6.1 The Seller acknowledges that he is the owner of the share sold in valid ownership, and that nothing prevents its sale or restricts disposal of it. He provides what establishes that cover remains in force throughout the term, and notifies the First Party of any amendment to it."
+  },
+  {
+   "p": "6.2 The Seller acknowledges that the company is existing and active, that its commercial and financial records are correct, and that nothing has been issued that suspends its activity or liquidates it."
+  },
+  {
+   "p": "6.3 The Seller acknowledges that he has disclosed to the Buyer in writing every existing dispute, claim, action or administrative violation connected with the company or its assets."
+  },
+  {
+   "p": "6.4 The Seller acknowledges that he has not concluded any side agreement with a partner or with a third party granting rights in the share sold or in the profits of the company that he has not disclosed to the Buyer."
+  },
+  {
+   "p": "6.5 The representations in this Clause are deemed correct at the time of signature and at the time of completion, and proof that they are contrary to fact is deemed a material breach of the Contract."
+  },
+  {
+   "p": "6.6 The Second Party provides what establishes the existence of insurance cover in force throughout the term of the Contract covering the damage that may arise from its performance, and notifies the First Party of any amendment to it or suspension of it."
+  },
+  {
+   "h": "Clause 7: Representations and Warranties of the Buyer"
+  },
+  {
+   "p": "7.1 The Buyer acknowledges his statutory capacity to contract, and that he has the resources necessary to pay the price at its agreed times."
+  },
+  {
+   "p": "7.2 The Buyer acknowledges that he has carried out his own examination of the company, its shares and its obligations, and that he did not rely in his decision on any oral statement of the Seller outside this Contract and its annexes."
+  },
+  {
+   "p": "7.3 The Buyer acknowledges that he does not work for a competitor of the company, and that he is not prevented from owning the share by a judgment, decision or prior agreement."
+  },
+  {
+   "p": "7.4 The Buyer undertakes not to dispose of the share sold to others before the entry in the partners' register is closed, and not to harm the interests of the company during that period."
+  },
+  {
+   "p": "7.5 The Buyer undertakes to complete the procedures of transfer of ownership and entry within the agreed periods, and to bear the expenses or administrative fines resulting from his delay."
+  },
+  {
+   "p": "7.6 The Second Party undertakes to compensate the First Party for the direct damage he suffers because of his breach, within the limits covered by the insurance and beyond it."
+  },
+  {
+   "h": "Clause 8: Transfer of Ownership and Entry in the Company's Register"
+  },
+  {
+   "p": "8.1 The Seller and the Buyer undertake to sign the document of transfer of the share and to close the entry in the partners' register within ........ (........) days of fulfilling the conditions of Clause 5."
+  },
+  {
+   "p": "8.2 The Seller undertakes to attend the transfer procedures and to hand the documents of the company and its shares in his possession to the Buyer or to whom he designates in writing. This includes the files and sources handed over, and the right remains after the end of the Contract."
+  },
+  {
+   "p": "8.3 The parties undertake to notify the manager of the company or his delegate in writing of the transfer of the share, and to request the entry of the Buyer in the partners' register and in the minutes of the next general meeting."
+  },
+  {
+   "p": "8.4 The company or the Buyer bears the fees on the transfer of the share that the applicable law provides, unless the parties agree in writing on their distribution between them."
+  },
+  {
+   "p": "8.5 The Seller is not deemed a partner in the company after the closing of the entry, and no administrative or financial right accrues to him against the company after that date except what this Contract provides."
+  },
+  {
+   "p": "8.6 Ownership of the deliverables passes to the First Party on payment of the full consideration, and the Second Party undertakes to hand over what is necessary for independent use, and acknowledges that the deliverables do not infringe the rights of others."
+  },
+  {
+   "h": "Clause 9: Obligations of the Seller after Completion of the Sale"
+  },
+  {
+   "p": "9.1 The Seller undertakes to hand the Buyer, within ........ (........) days of completion, all the documents, correspondence, keys and access data in his possession connected with the company or its shares."
+  },
+  {
+   "p": "9.2 The Seller undertakes not to disclose any confidential information about the company, its clients, its prices or its commercial methods, during the term of the Contract and for five years following the completion date."
+  },
+  {
+   "p": "9.3 The Seller undertakes not to compete with the company or deal with its clients in the same activity for ........ (........) months from the completion date, and within a geographical scope not exceeding what the parties agree in writing."
+  },
+  {
+   "p": "9.4 The Seller undertakes to cooperate with the Buyer in answering any inquiry connected with the period of his ownership of the share, and to attend to give evidence if requested to do so in a dispute relating to that period."
+  },
+  {
+   "p": "9.5 Nothing in this Clause affects the right of the Buyer to compensation for any breach established in the period before completion. Breach of that is deemed a material breach that permits termination after written notice of ........ (........) days."
+  },
+  {
+   "p": "9.6 The Second Party submits a periodic report every ........ (........) on the progress of performance and what obstructs it, and failure to submit it is deemed a breach capable of remedy after written notice."
+  },
+  {
+   "h": "Clause 10: Indemnity for Prior Obligations and Limits of Liability"
+  },
+  {
+   "p": "10.1 The Seller undertakes to indemnify the Buyer for every financial obligation or claim arising before the completion date that was not disclosed in writing, where it is established by a document or by a judgment."
+  },
+  {
+   "p": "10.2 The amount of the indemnity is deducted from any remaining entitlements of the Seller under this Contract, and the difference is paid within ........ (........) days of the claim being established."
+  },
+  {
+   "p": "10.3 The Seller is not liable for an obligation arising after the completion date or for an administrative decision taken by the Buyer in his capacity as a partner. (........) days."
+  },
+  {
+   "p": "10.4 The liability of the Seller under this Clause does not exceed the sum of ........ (........) or ........ (........) % of the total price, whichever is lower, except in cases of fraud or wilful breach."
+  },
+  {
+   "p": "10.5 The right of the Buyer to claim compensation remains for ........ (........) months from the completion date, and lapses after that unless he brings his action or serves a written claim within the period."
+  },
+  {
+   "p": "10.6 The Second Party undertakes to work according to the specifications the First Party requests that do not conflict with the Contract, and to re-perform at his own expense whatever conflicts with the specifications."
+  },
+  {
+   "h": "Clause 11: Confidentiality and Data Protection"
+  },
+  {
+   "p": "11.1 Confidential information means all information either party becomes aware of by reason of this Contract and which relates to the company, its clients, its prices, its financial data or its commercial methods, whether written, oral or electronic."
+  },
+  {
+   "p": "11.2 Each party undertakes to maintain the confidentiality of this information and not to disclose it or use it for purposes other than performing the Contract, during the term of the Contract and for five years following its end, whatever the reason for the end."
+  },
+  {
+   "p": "11.3 Each party undertakes not to copy or store the data of the other party or the data of the company outside the systems approved by it, and not to retain a copy after the end of the Contract except what the laws require."
+  },
+  {
+   "p": "11.4 Each party undertakes to report immediately any incident of leakage or unauthorised access to that information or data. This obligation remains in force after the end of the Contract for ........ (........) years, and covers the data of employees."
+  },
+  {
+   "p": "11.5 The provisions of this Clause survive the end or termination of the Contract, and are an obligation independent of the other obligations of the Contract."
+  },
+  {
+   "p": "11.6 The Second Party undertakes to restrict access to confidential information to those whose tasks require it, to bind them in writing to preserve it, and to return or destroy it with written confirmation at the end of the Contract."
+  },
+  {
+   "h": "Clause 12: Liability and Compensation"
+  },
+  {
+   "p": "12.1 Each party bears liability for the direct damage caused to the other party as a result of its breach of its obligations under this Contract. Leniency in applying any provision is not a waiver of it, and it remains in force on every subsequent breach."
+  },
+  {
+   "p": "12.2 The Seller undertakes to compensate the Buyer for the direct damage resulting from his representations being contrary to fact or from a disposal before the sale that was not disclosed."
+  },
+  {
+   "p": "12.3 The Buyer undertakes to compensate the Seller for the direct damage resulting from his delay in payment or from a disposal of the share before the closing of the entry."
+  },
+  {
+   "p": "12.4 Neither party is liable for indirect or consequential damage or loss of profit, except in cases of wilful breach or fraud."
+  },
+  {
+   "p": "12.5 No amount may be deducted from the entitlements of either party in compensation for damage except under a judgment or a written agreement between the parties."
+  },
+  {
+   "h": "Clause 13: Termination of the Contract"
+  },
+  {
+   "p": "13.1 The Contract ends on the full performance of the obligations of the parties, the closing of the entry in the company's register and the payment of the price. Before that, written notice of ........ (........) days and an opportunity to remedy are required, except in the case of serious breach."
+  },
+  {
+   "p": "13.2 Either party may terminate the Contract where the other party breaches a material obligation, and after notifying him in writing to remedy the breach within ........ (........) days of the date of the notice."
+  },
+  {
+   "p": "13.3 The Buyer may terminate the Contract before completion if a material discrepancy in the representations of the Seller is established, or a material financial obligation not disclosed appears, with the full recovery of what he has paid."
+  },
+  {
+   "p": "13.4 The Seller may terminate the Contract before completion if the Buyer does not fulfil the conditions of Clause 5 for reasons attributable to him, or delays payment for more than ........ (........) days."
+  },
+  {
+   "p": "13.5 On termination of the Contract for any reason, the payments made are returned or counted according to what was actually performed, and each party is restored to his position before contracting with settlement of the documented expenses incurred."
+  },
+  {
+   "p": "13.6 Termination of the Contract does not affect the clauses whose nature requires them to survive the end, in particular confidentiality, non-competition, compensation and the settlement of accounts."
+  },
+  {
+   "h": "Clause 14: Force Majeure"
+  },
+  {
+   "p": "14.1 Neither party is liable for any delay or failure in performance arising from force majeure beyond its control, where it establishes that it prevented performance."
+  },
+  {
+   "p": "14.2 Force majeure includes every event beyond control that prevents performance, such as natural disasters, fires, epidemics or decisions that stop the activity or prevent the transfer of ownership."
+  },
+  {
+   "p": "14.3 The affected party undertakes to notify the other party in writing within ........ (........) days of the occurrence of the event, and to make the effort necessary to reduce its effects."
+  },
+  {
+   "p": "14.4 If the force majeure continues for more than ........ (........) days, either party may terminate the Contract by written notice without compensation, with settlement of what has been performed and its return."
+  },
+  {
+   "p": "14.5 The Contract may not be assigned, nor may any part of it be subcontracted, without prior written consent, and the party remains responsible for the acts of the person he contracts with as if he had performed them himself."
+  },
+  {
+   "h": "Clause 15: Correspondence and General Provisions"
+  },
+  {
+   "p": "15.1 Correspondence and notices under this Contract are in writing and are sent to the addresses stated in the Contract particulars, and correspondence sent from the registered email or WhatsApp number is deemed valid notice producing its effects."
+  },
+  {
+   "p": "15.2 Each party undertakes to notify the other in writing of any change in its address, its email or its WhatsApp number within ........ (........) days of the change, failing which correspondence to the previous address remains valid."
+  },
+  {
+   "p": "15.3 Partial invalidity: if any clause of this Contract is invalid or impossible to perform, the rest of the Contract is not invalidated, and the invalid clause is replaced by another that achieves the purpose intended by it as closely as possible."
+  },
+  {
+   "p": "15.4 Amendment: this Contract may not be amended except by a written annex signed by the parties, and an oral amendment produces no effect."
+  },
+  {
+   "p": "15.5 Courts: this Contract and its interpretation are subject to the provisions of Egyptian law, and the courts of the Arab Republic of Egypt have jurisdiction to hear any dispute arising from its performance or its interpretation, unless the parties agree in writing to arbitration."
+  },
+  {
+   "p": "15.6 Acknowledgment of review and copies of the Contract: the parties acknowledge that they have reviewed all the clauses of this Contract and understood their content, that signature came after negotiation and satisfaction, and that the Contract was drawn up in two originals, each party holding a copy to act upon."
+  }
+ ],
+ "faq": [
+  [
+   "What does the template cover?",
+   "The template contains 15 clauses: the preamble and definitions, the binding effect of the preamble and the contract documents, the subject of the contract and the share sold, the price and payment, the conditions of completion of the sale and the approvals, the representations and warranties of the seller, the representations and warranties of the buyer, the transfer of ownership and entry in the company's register, the obligations of the seller after completion, indemnity for prior obligations and limits of liability, confidentiality and data protection, liability and compensation, termination, force majeure, and correspondence and general provisions."
+  ],
+  [
+   "Is this a substitute for legal advice?",
+   "No. It is a template for reading and reference, and it is not legal advice. Have it reviewed by a lawyer for your own case."
+  ],
+  [
+   "Can I edit the text?",
+   "Yes. The text is on the page and in the Word file, and you can fill in the blanks and the particulars with your own details."
+  ],
+  [
+   "When does the buyer become a partner in the company?",
+   "The template provides that the sale takes effect against the company from the date of closing the entry in the partners' register, and against third parties from the date of completing the procedures the applicable law provides."
+  ]
+ ],
+ "related": [
+  {
+   "slug": "shareholders-agreement",
+   "title": "Shareholders Agreement"
+  },
+  {
+   "slug": "company-incorporation",
+   "title": "Company Incorporation Contract"
+  }
+ ]
+}

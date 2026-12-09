@@ -1,0 +1,532 @@
+{
+ "title": "Land Lease Contract",
+ "slug": "land-lease",
+ "lang": "en",
+ "meta_description": "Land lease contract: the preamble and its binding effect, the contract documents, the land and its description, the purpose of use, the term and delivery, the rent, the security deposit, the obligations of the landlord and the tenant, construction and improvements, utilities, subletting, breach and termination, confidentiality, force majeure, liability and general provisions.",
+ "note_line": "This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.",
+ "cat": "leases",
+ "kind": "contract",
+ "when": "Use it when a plot of land is leased for a fixed term and an agreed purpose, with the boundaries, the rent schedule, the deposit and what happens to the structures at the end fixed in one contract.",
+ "mistakes": "The commonest mistake is leaving the description of the land and the fate of the structures blank, then arguing at the end of the term over what stays on the land and who removes it.",
+ "blocks": [
+  {
+   "h": "Contract particulars"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Contract No.",
+     ".............."
+    ],
+    [
+     "Date of execution",
+     "....../....../........ "
+    ],
+    [
+     "Place of execution",
+     ".........."
+    ]
+   ]
+  },
+  {
+   "h": "First Party (Landlord)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Party name / company",
+     "................"
+    ],
+    [
+     "ID / commercial register No.",
+     "................"
+    ],
+    [
+     "Capacity / legal representative",
+     "................"
+    ],
+    [
+     "National address",
+     "................"
+    ],
+    [
+     "Email",
+     "................"
+    ],
+    [
+     "WhatsApp number",
+     "................"
+    ]
+   ]
+  },
+  {
+   "h": "Second Party (Tenant)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Party name / company",
+     "................"
+    ],
+    [
+     "ID / commercial register No.",
+     "................"
+    ],
+    [
+     "Capacity / legal representative",
+     "................"
+    ],
+    [
+     "National address",
+     "................"
+    ],
+    [
+     "Email",
+     "................"
+    ],
+    [
+     "WhatsApp number",
+     "................"
+    ]
+   ]
+  },
+  {
+   "h": "Land and contract data"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Land description: location, area, boundaries, plot and deed numbers",
+     "...................."
+    ],
+    [
+     "Easement rights, access points and access roads",
+     "...................."
+    ],
+    [
+     "Agreed purpose",
+     "...................."
+    ],
+    [
+     "Rent, payment schedule and payment account",
+     "...................."
+    ],
+    [
+     "Security deposit amount",
+     "...................."
+    ],
+    [
+     "Drawings and authorised works",
+     "...................."
+    ],
+    [
+     "Fate of the structures at the end of the lease",
+     "...................."
+    ],
+    [
+     "Utilities and services and who bears their cost",
+     "...................."
+    ]
+   ]
+  },
+  {
+   "h": "Preamble"
+  },
+  {
+   "p": "Whereas the First Party owns the land described in this contract and in Annex No. (1) in full ownership, and wishes to lease it for the purpose stated in it."
+  },
+  {
+   "p": "And whereas the Second Party wishes to lease the land to use it for the agreed purpose, and has inspected it and ascertained its location, area and boundaries."
+  },
+  {
+   "p": "And the will of the two parties has met on the clauses and conditions set out in this contract."
+  },
+  {
+   "p": "And the will of the two parties has met on the following:"
+  },
+  {
+   "h": "Clause 1: Preamble and Its Binding Effect"
+  },
+  {
+   "p": "1.1 The preamble at the head of this contract is an integral part of it and completes its provisions, and no clause of it may be interpreted in a manner that conflicts with what is stated in the preamble."
+  },
+  {
+   "p": "1.2 The clauses of this contract are read together as one whole, and each clause is interpreted in the light of the subject of the contract and the common intent of the parties as it appears from the sum of its texts."
+  },
+  {
+   "p": "1.3 The headings in this contract are for indication and guidance only, and do not restrict the content of the clauses or widen their scope."
+  },
+  {
+   "p": "1.4 Any particulars, descriptions, amounts or periods in this contract left without specification are completed in writing on signature or in Annex No. (1), and whatever is written in the blank is read as part of the contract."
+  },
+  {
+   "h": "Clause 2: Contract Documents and the Supremacy of Its Texts"
+  },
+  {
+   "p": "2.1 This contract consists of: (a) the body of this contract; (b) Annex No. (1) signed by the parties; (c) change orders and additional annexes signed by the parties; (d) the documents agreed in writing to be treated as part of the contract."
+  },
+  {
+   "p": "2.2 The contract documents are one whole, each is read in the light of the others, and no clause of them is interpreted in isolation from the rest of the documents."
+  },
+  {
+   "p": "2.3 Where the texts of this body and the annexes conflict in determining the scope of use, the description of the leased property or the dates, the texts of this body prevail unless the parties agree otherwise in writing."
+  },
+  {
+   "p": "2.4 This contract is the entire agreement between the parties on its subject, and replaces all prior negotiations, offers, correspondence or oral or written agreements concerning it."
+  },
+  {
+   "h": "Clause 3: The Land, Its Description and Its Boundaries"
+  },
+  {
+   "p": "3.1 The First Party leases to the Second Party the land described in Annex No. (1) with its area, location, boundaries and appurtenances, for the agreed purpose alone."
+  },
+  {
+   "p": "3.2 The descriptions, areas and boundaries recorded in Annex No. (1) and the documents attached to it are the ones relied on between the parties in any dispute over delimitation."
+  },
+  {
+   "p": "3.3 If a difference appears between the area recorded in the ownership document and the actual area, the parties deal with it on the basis of ........ (........), and the difference alone is not a ground for terminating the contract."
+  },
+  {
+   "p": "3.4 The lease includes the easement rights, utilities, access points and access roads recorded in Annex No. (1), and does not include what is recorded in it as excluded."
+  },
+  {
+   "p": "3.5 The First Party undertakes to deliver copies of the ownership documents, the drawings and the documents relating to the land shown in Annex No. (1)."
+  },
+  {
+   "h": "Clause 4: Purpose of Use"
+  },
+  {
+   "p": "4.1 The Second Party may not use the land or any part of it for other than the agreed purpose, nor for a purpose that harms the land, the neighbours or its surroundings."
+  },
+  {
+   "p": "4.2 The Second Party undertakes to obtain the licences and approvals his activity requires and to renew them at his own expense, and not to begin the activity before obtaining them."
+  },
+  {
+   "p": "4.3 The Second Party may not set up structures or carry out works on the land that conflict with the agreed purpose or with the drawings approved in Annex No. (1)."
+  },
+  {
+   "p": "4.4 If the Second Party is prevented from using the land for the agreed purpose for a reason beyond his control and the matter is not remedied within ........ (........) days, he may terminate the contract by written notice without compensation."
+  },
+  {
+   "h": "Clause 5: Term and Delivery"
+  },
+  {
+   "p": "5.1 The term of the lease is ........ (........), beginning on ....../....../........ and ending on ....../....../........, unless renewed by written agreement."
+  },
+  {
+   "p": "5.2 The First Party delivers the land on the start date of the lease free of persons and things and of everything that obstructs its use for the agreed purpose, and a handover record signed by the parties is drawn up."
+  },
+  {
+   "p": "5.3 The term of the lease is extended by the period of delay in delivery for which the Second Party is not responsible, if the Second Party requests that in writing."
+  },
+  {
+   "p": "5.4 If the First Party delays delivery beyond the agreed date, he undertakes to compensate the Second Party for the direct damage established against him, and the Second Party may terminate the contract if the delay exceeds ........ (........) days."
+  },
+  {
+   "h": "Clause 6: Rent and Method of Payment"
+  },
+  {
+   "p": "6.1 The agreed rent is ........ (only ................................ and no more) in the currency ................ for the full term of the lease, and is paid as set out in Annex No. (1)."
+  },
+  {
+   "p": "6.2 The rent is paid in ........ instalments falling due at the start of each period, and delay in paying any instalment for more than ........ (........) days from its due date is a material breach after written notice."
+  },
+  {
+   "p": "6.3 No return or interest is due on any amount of the rent, whatever the reason for delay in paying it."
+  },
+  {
+   "p": "6.4 The rent may be reviewed on renewal by a maximum of ........ (........) of the previous rent, and it may not be increased during the term of the lease unless the parties agree otherwise in writing."
+  },
+  {
+   "p": "6.5 The First Party issues a receipt or discharge on receiving each instalment, and the receipt of a transfer to the account recorded in Annex No. (1) is a discharge to the extent of the amount transferred."
+  },
+  {
+   "h": "Clause 7: Security Deposit"
+  },
+  {
+   "p": "7.1 The Second Party pays a security deposit of ........ on signature of this contract, as security for the performance of his obligations and for payment of what is established against him of damage, shortfall or amounts due."
+  },
+  {
+   "p": "7.2 The security deposit is returned on the end of the lease and the return of the land in the agreed condition and after payment of all that is due, within ........ (........) days of the date of return."
+  },
+  {
+   "p": "7.3 The First Party may deduct from the deposit the amounts established, after notifying the Second Party in writing of their statement, and undertakes to return the remainder."
+  },
+  {
+   "h": "Clause 8: Obligations of the Landlord"
+  },
+  {
+   "p": "8.1 Delivery of the land free on the start date of the lease and in the condition described in Annex No. (1)."
+  },
+  {
+   "p": "8.2 Not to interfere with the Second Party in his use of the land or in his agreed activity."
+  },
+  {
+   "p": "8.3 Payment of the fees and taxes imposed on the land that relate to ownership."
+  },
+  {
+   "p": "8.4 Immediate notification to the Second Party of any matter affecting the land or the possibility of using it for the agreed purpose."
+  },
+  {
+   "h": "Clause 9: Obligations of the Tenant"
+  },
+  {
+   "p": "9.1 Payment of the rent and the deposit at the agreed times, and payment of the fees and service consumption arising from his activity."
+  },
+  {
+   "p": "9.2 Use of the land for the agreed purpose alone, and in a way that does not harm the land, the neighbours or the surrounding environment."
+  },
+  {
+   "p": "9.3 Preserving the boundaries of the land and its marks, and not removing or altering the structures or marks the First Party puts up."
+  },
+  {
+   "p": "9.4 Immediate notification to the First Party of any encroachment on the land or its boundaries or of any danger threatening it."
+  },
+  {
+   "p": "9.5 Enabling the First Party to inspect and visit after prior notice within ........ (........) hours, and at a time that does not disrupt the activity."
+  },
+  {
+   "h": "Clause 10: Construction, Improvements and Priority of Ownership"
+  },
+  {
+   "p": "10.1 The Second Party may not put up a building or structure or carry out improvements on the land except in accordance with drawings approved in writing by the First Party, and after obtaining the licences required."
+  },
+  {
+   "p": "10.2 The authorised works are carried out at the expense of the Second Party and by a qualified party, and in a way that does not affect the safety of the land or the neighbours."
+  },
+  {
+   "p": "10.3 Annex No. (1) states the fate of the structures the Second Party puts up at the end of the lease: remaining without consideration, removal at his expense, or sale to the First Party at the value agreed."
+  },
+  {
+   "p": "10.4 If the parties agree in writing to give the Second Party a priority in owning the land when it is offered for sale, that is drawn up in a separate annex stating its term and the valuation mechanism, and it is not in itself a promise of sale."
+  },
+  {
+   "p": "10.5 The Second Party undertakes to remove what shall be removed and to return the land to its original condition at the end of the lease if the First Party requests that in writing."
+  },
+  {
+   "h": "Clause 11: Utilities and Services"
+  },
+  {
+   "p": "11.1 Annex No. (1) states what is connected to the land of utilities and services, and who bears the cost of connecting and consuming them."
+  },
+  {
+   "p": "11.2 The Second Party bears the cost of consuming the services arising from his activity and their bills at their due times."
+  },
+  {
+   "p": "11.3 If an essential service is cut for a reason beyond the control of the Second Party, the rent is reduced in proportion to the period of the cut out of the term of the lease, and that is not a breach by the First Party if he did what was in his power to restore the service."
+  },
+  {
+   "h": "Clause 12: Assignment and Subletting"
+  },
+  {
+   "p": "12.1 The Second Party may not sublet the land, assign the lease or enable others to use it independently without the prior written consent of the First Party."
+  },
+  {
+   "p": "12.2 If the First Party consents to the subletting, the Second Party remains liable to the First Party for all the obligations of this contract."
+  },
+  {
+   "p": "12.3 Subletting or assignment without written consent is a material breach permitting termination of the contract."
+  },
+  {
+   "h": "Clause 13: Breach and Termination"
+  },
+  {
+   "p": "13.1 If either party breaches a material obligation and does not remedy it within ........ (........) days of being notified in writing, the other party may terminate the contract by written notice while preserving his right to compensation for direct damage."
+  },
+  {
+   "p": "13.2 Either party may terminate the contract before the end of its term without giving reasons by written notice at least ........ (........) days in advance, with the rent accrued up to the date of termination remaining due."
+  },
+  {
+   "p": "13.3 The following are material breaches: non-payment of the rent after notice, use of the land for other than the agreed purpose, subletting without consent, and causing serious damage to the land."
+  },
+  {
+   "p": "13.4 On the end of the contract the Second Party undertakes to return the land free of persons and of things not agreed to remain, and to pay what fell due up to the actual date of return."
+  },
+  {
+   "h": "Clause 14: Effect of the End and Return of the Land"
+  },
+  {
+   "p": "14.1 On the end of the lease a handover record is drawn up, signed by the parties, stating the condition of the land and what has been put up on it, and it is read together with the first handover record."
+  },
+  {
+   "p": "14.2 What is due between the parties of rent, services and damage is settled, and the security deposit or what remains of it is returned in accordance with the security deposit clause."
+  },
+  {
+   "p": "14.3 If the Second Party refuses to return the land after the end of the contract, he is liable for a rent equivalent to the market for the period of overholding, while preserving the right of the First Party to compensation for direct damage."
+  },
+  {
+   "h": "Clause 15: Confidentiality"
+  },
+  {
+   "p": "15.1 Each party undertakes to maintain the confidentiality of every piece of information, statement, document or work data he becomes aware of by reason of this contract, not to disclose it to others and not to use it for purposes other than performing the obligations arising on him, and this obligation continues during the term of the contract and for ........ (........) after its end, whatever the reason for the end."
+  },
+  {
+   "p": "15.2 The obligation does not cover information that was public before disclosure, or became public without breach by the receiving party, or came to him from another source entitled to disclose it, or whose disclosure was obligatory under an order issued by a competent authority, provided that the party obliged to disclose notifies the other party in writing before disclosure to the extent possible."
+  },
+  {
+   "p": "15.3 Access to confidential information is limited to those who need it of the employees, consultants and contractors of each party, and the party undertakes to bind them to this same obligation, and remains liable for their breach of it."
+  },
+  {
+   "p": "15.4 The party whose contract has ended undertakes to return to the other party the documents and data of his that he holds, and to delete the electronic copies of them he holds, except what he is required to keep under a professional or regulatory obligation."
+  },
+  {
+   "h": "Clause 16: Force Majeure"
+  },
+  {
+   "p": "16.1 Force majeure is an external, unforeseen event that cannot be repelled and in which neither party has a hand, and which prevents performance of the obligation in whole or in part."
+  },
+  {
+   "p": "16.2 The affected party is not liable for delay or breach arising from force majeure to the extent it prevented it, and he undertakes to notify the other party in writing within ........ (........) days of learning of it, to provide what proves it, and to do what is in his power to reduce its effect."
+  },
+  {
+   "p": "16.3 The affected obligations are suspended for the duration of the force majeure, and the agreed dates are extended by the period of suspension without that being a breach."
+  },
+  {
+   "p": "16.4 If the force majeure continues for more than ........ (........) days, either party may terminate the contract by written notice without compensation, with what fell due before that remaining due and payable, and with the settlement of the work completed up to the date of termination."
+  },
+  {
+   "h": "Clause 17: Liability and Indemnity"
+  },
+  {
+   "p": "17.1 Compensation is limited to the actual direct damage whose occurrence, cause and amount are established, and no compensation is due for indirect damage or loss of profit except to the extent it is established to be a direct result of the breach."
+  },
+  {
+   "p": "17.2 No clause of this contract limits liability for fraud, gross error or deliberate harm, nor liability for compensating third-party claims arising from disclosure of confidential information."
+  },
+  {
+   "p": "17.3 Save for that, the liability of either party for the total claims arising from this contract does not exceed ........ (........) of the value of the consideration agreed in it."
+  },
+  {
+   "p": "17.4 Neither party is liable for a breach arising from an order issued by a competent authority or from force majeure in accordance with the force majeure clause."
+  },
+  {
+   "p": "17.5 The party causing the breach undertakes to indemnify the other party against the claims raised by third parties as a result of his breach, and for the costs of defending them, after notifying him of them in writing and enabling him to conduct the defence."
+  },
+  {
+   "h": "Clause 18: Notices and Correspondence"
+  },
+  {
+   "p": "18.1 Each party states at the head of this contract his name, address, email and WhatsApp number, and these particulars are deemed a chosen domicile for the exchange of correspondence and notices relating to this contract."
+  },
+  {
+   "p": "18.2 Ongoing correspondence by email or by the WhatsApp application to the particulars recorded in this contract is valid, and is deemed an approved means of notice, approval, consents and requests for change, unless another clause requires a signed instrument."
+  },
+  {
+   "p": "18.3 Notices relating to termination, rescission, claims or amendment of the contract are by a written instrument by a means by which receipt can be proved, and may be exchanged by email with proof of sending and receipt."
+  },
+  {
+   "p": "18.4 A notice is deemed delivered on the date of its sending if sent on a working day, and otherwise on the next working day, and a WhatsApp notice is deemed delivered when the delivery mark appears."
+  },
+  {
+   "p": "18.5 Each party undertakes to notify the other in writing of any change in his particulars within ........ (........) days of the date of the change, and a notice sent to the previous particulars remains valid until the change arrives."
+  },
+  {
+   "h": "Clause 19: Amendment of the Contract"
+  },
+  {
+   "p": "19.1 This contract may not be amended or completed except by a written instrument signed by the parties or their representatives, and no oral amendment or correspondence not issued in the form of a signed amendment is taken into account."
+  },
+  {
+   "p": "19.2 Any amendment to the scope of use, the description of the leased property, the dates or the consideration is drawn up in a signed annex stating the scope of the amendment and its effect on the consideration and the dates, and it is not binding before signature."
+  },
+  {
+   "p": "19.3 This contract may not be amended on the basis of the conduct of the parties, a previous dealing between them or a custom that has run between them."
+  },
+  {
+   "h": "Clause 20: Partial Invalidity"
+  },
+  {
+   "p": "20.1 If a clause of this contract is invalid or impossible to perform, the rest remains valid and in force, and the invalid clause is replaced by another that achieves the intent of the parties from it within the limits the applicable rules permit."
+  },
+  {
+   "p": "20.2 The invalidity of an annex or a document of its documents does not affect the validity of the rest of the contract."
+  },
+  {
+   "h": "Clause 21: No Waiver and Transfer of Rights"
+  },
+  {
+   "p": "21.1 The forbearance of either party over a right of his, or his delay in exercising it, is not a waiver of it, and the right is not lost except by a written waiver."
+  },
+  {
+   "p": "21.2 Neither party may transfer this contract or assign any of his rights or obligations arising from it to others without the prior written consent of the other party."
+  },
+  {
+   "p": "21.3 This contract does not create between the parties a partnership, a general agency or an employment relationship, and neither party may bind or act in the name of the other except under a written authorisation."
+  },
+  {
+   "h": "Clause 22: Language, Copies and Signature"
+  },
+  {
+   "p": "22.1 This contract is drawn up in Arabic, which is the language relied on in its interpretation and performance, and if it is translated into another language the translation is for information only and is not taken into account in case of conflict."
+  },
+  {
+   "p": "22.2 This contract is drawn up in copies, each party holding a copy, all of which are deemed one original, and the signature of the parties on them is an acknowledgment of what is stated in them."
+  },
+  {
+   "p": "22.3 This contract and its annexes may be signed by electronic signature, and a verifiable electronic signature is deemed a substitute for a handwritten signature and has the same effects, and signed copies may be exchanged by email or by the WhatsApp application."
+  },
+  {
+   "h": "Signatures"
+  },
+  {
+   "table": [
+    [
+     "First Party (Landlord)",
+     "Second Party (Tenant)"
+    ],
+    [
+     "Name: ......................................",
+     ""
+    ],
+    [
+     "Signature and date: ................................",
+     ""
+    ]
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "What does the template cover?",
+   "The template contains 22 clauses and 85 sub-clauses: the preamble and its binding effect, the contract documents, the land and its description, the purpose of use, the term and delivery, the rent and method of payment, the security deposit, the obligations of the landlord, the obligations of the tenant, construction and improvements, utilities and services, assignment and subletting, breach and termination, the return of the land, confidentiality, force majeure, liability, notices, amendment, partial invalidity, no waiver, and language, copies and signature."
+  ],
+  [
+   "Is this a substitute for legal advice?",
+   "No. It is a template for reading and reference, and it is not legal advice. Have it reviewed by a lawyer for your own case."
+  ],
+  [
+   "Can I edit the text?",
+   "Yes. The text is on the page and in the Word file, and you can fill in the blanks and the particulars with your own details."
+  ],
+  [
+   "What happens to the buildings the tenant puts up?",
+   "Annex No. (1) states it: they remain without consideration, or the tenant removes them at his expense, or they are sold to the landlord at the value agreed."
+  ]
+ ],
+ "related": [
+  {
+   "slug": "vacant-land-lease",
+   "title": "Vacant Land Lease Contract"
+  },
+  {
+   "slug": "commercial-lease",
+   "title": "Commercial Lease Contract"
+  }
+ ]
+}

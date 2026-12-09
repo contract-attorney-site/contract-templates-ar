@@ -1,0 +1,521 @@
+{
+ "title": "Maintenance Contract",
+ "slug": "maintenance-contract",
+ "lang": "en",
+ "meta_description": "Maintenance contract: the systems and site covered, the type and frequency of maintenance, response times and working hours, spare parts and materials, term, consideration and payment, obligations of each party, warranty on the works, safety, breach and termination, confidentiality, force majeure, liability, notices and applicable law. Full text, ready to copy and edit, not legal advice.",
+ "note_line": "This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.",
+ "cat": "services",
+ "kind": "contract",
+ "when": "",
+ "mistakes": "",
+ "blocks": [
+  {
+   "h": "Contract particulars"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Contract No.",
+     "............."
+    ],
+    [
+     "Date of execution",
+     "............./............./............. "
+    ],
+    [
+     "Place of execution",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "First Party (Service Requester)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Party name / company",
+     "............."
+    ],
+    [
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity / legal representative",
+     "............."
+    ],
+    [
+     "National address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Second Party (Maintenance Service Provider)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Party name / company",
+     "............."
+    ],
+    [
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity / legal representative",
+     "............."
+    ],
+    [
+     "National address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Annex No. (1): Maintenance Contract"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Site and systems covered by maintenance",
+     "............."
+    ],
+    [
+     "Type of maintenance, its frequency and acceptance criteria",
+     "............."
+    ],
+    [
+     "Working hours and response times",
+     "............."
+    ],
+    [
+     "Consideration and payment schedule",
+     "............."
+    ],
+    [
+     "Spare parts included in the consideration",
+     "............."
+    ],
+    [
+     "Warranty period for the works",
+     "............."
+    ],
+    [
+     "Assigned staff and technicians",
+     "............."
+    ],
+    [
+     "What is not included in the scope of maintenance",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Annex No. (1): Maintenance Contract - Signature"
+  },
+  {
+   "table": [
+    [
+     "First Party (Service Requester)",
+     "Second Party (Maintenance Service Provider)"
+    ],
+    [
+     "Name: .............",
+     "Name: ............."
+    ],
+    [
+     "Signature and date: .............",
+     "Signature and date: ............."
+    ]
+   ]
+  },
+  {
+   "h": "Clause 1: Preamble and Its Binding Effect"
+  },
+  {
+   "p": "1.1 The preamble at the head of this Contract forms an integral part of it and completes its provisions, and no clause of it may be construed in a way that conflicts with what it states."
+  },
+  {
+   "p": "1.2 The clauses of this Contract are read together as one whole, and each clause is construed in the light of the subject of the Contract and the parties' common intention as it appears from the whole of its texts."
+  },
+  {
+   "p": "1.3 The headings in this Contract are for reference and guidance only and do not restrict the content of the clauses or widen their scope. Each term is read in the sense known in this activity, not in its general sense outside the context of the Contract."
+  },
+  {
+   "p": "1.4 Any statement, description, amount or period in this Contract left without specification is completed in writing on signature or in Annex No. (1), and what is written in the blank is read as part of the Contract."
+  },
+  {
+   "h": "Clause 2: Contract Documents and the Precedence of Their Texts"
+  },
+  {
+   "p": "2.1 This Contract consists of: (a) the body of this Contract; (b) Annex No. (1) signed by the two parties; (c) change orders and additional annexes signed by the two parties; (d) the documents agreed in writing to be treated as part of the Contract."
+  },
+  {
+   "p": "2.2 The Contract documents are one whole, each read in the light of the others, and no clause of them is construed in isolation from the rest of the documents. No document is relied on that the two parties did not sign or that was not attached to the Contract at the time of its signature."
+  },
+  {
+   "p": "2.3 Where the texts of this body and the annexes conflict in defining the scope of obligations, the specifications or the times, the texts of this body prevail unless the two parties agree otherwise in writing."
+  },
+  {
+   "p": "2.4 This Contract is the complete agreement between the two parties on its subject and replaces all prior negotiations, offers, correspondence or oral or written agreements concerning it."
+  },
+  {
+   "h": "Clause 3: Subject of the Maintenance and Scope of Works"
+  },
+  {
+   "p": "3.1 The First Party contracts with the Second Party for the maintenance of the works and systems set out in Annex No. (1) at the agreed site, in accordance with this Contract."
+  },
+  {
+   "p": "3.2 The scope of works is defined in Annex No. (1) by stating the systems covered, the type of maintenance, its frequency and the acceptance criteria, and prevails over any general description in this Contract."
+  },
+  {
+   "p": "3.3 No system or work not stated in Annex No. (1) or in a change order signed by the two parties is part of the scope of works."
+  },
+  {
+   "p": "3.4 Maintenance includes the periodic preventive works and the corrective works needed to return the system to its usual operating condition. Everything stated in the Annex is part of the scope, and no work outside it is carried out before it is approved in writing."
+  },
+  {
+   "p": "3.5 Maintenance does not include replacing assets or complete equipment unless Annex No. (1) provides otherwise."
+  },
+  {
+   "h": "Clause 4: Periodic Works and Maintenance Requests"
+  },
+  {
+   "p": "4.1 The Second Party undertakes to carry out the preventive works according to the frequency fixed in Annex No. (1) and at the agreed times. Leniency in applying any provision is not a waiver of it, and it remains in force on every later breach."
+  },
+  {
+   "p": "4.2 Corrective maintenance requests are submitted in writing or by the means agreed in Annex No. (1), and each request is recorded with a number, a date and a description of the fault."
+  },
+  {
+   "p": "4.3 The Second Party undertakes to notify the First Party of any fault or shortage in the parts that need replacing before the replacement is carried out."
+  },
+  {
+   "p": "4.4 If the same fault recurs more than ........ (........) times within ........ (........), the Second Party undertakes to study its cause, treat it at the root and submit a report on that."
+  },
+  {
+   "h": "Clause 5: Response Times and Working Hours"
+  },
+  {
+   "p": "5.1 The agreed working hours are from ........ (........) to ........ (........) on the days of ........ (........), unless otherwise agreed in writing."
+  },
+  {
+   "p": "5.2 The Second Party undertakes to respond to a corrective maintenance request within ........ (........) of receiving the request, and to deal with emergency faults within ........ (........)."
+  },
+  {
+   "p": "5.3 If the Second Party delays in responding beyond the agreed period, the First Party may have the fault dealt with by another and deduct the cost from the Second Party's entitlements."
+  },
+  {
+   "p": "5.4 Faults that threaten safety or stop the activity are emergency faults dealt with immediately, without waiting for working hours."
+  },
+  {
+   "h": "Clause 6: Spare Parts and Materials"
+  },
+  {
+   "p": "6.1 Annex No. (1) sets out the spare parts and materials included in the consideration, and those of them charged to the First Party at cost price."
+  },
+  {
+   "p": "6.2 The Second Party may not use spare parts that do not conform to the specifications or that are not approved by the First Party."
+  },
+  {
+   "p": "6.3 The Second Party undertakes to return the replaced parts to the First Party or to destroy them in its presence, unless otherwise agreed."
+  },
+  {
+   "p": "6.4 The prices of spare parts not included are presented to the First Party for approval before supply, and the Second Party undertakes to provide the purchase documents."
+  },
+  {
+   "h": "Clause 7: Term, Consideration and Payment"
+  },
+  {
+   "p": "7.1 The term of this Contract is ........ (........); it begins on the date of ........ (........) and ends on ........ (........), unless renewed by written agreement."
+  },
+  {
+   "p": "7.2 The agreed consideration is ........ (........) (only ........ (........) and no more) in the currency of ........ (........), and is paid as set out in Annex No. (1)."
+  },
+  {
+   "p": "7.3 Payments are made ........ (........) at the beginning of each period, and no return or interest of any kind is due on any amount, whatever the cause of the delay."
+  },
+  {
+   "p": "7.4 Works outside the scope are calculated under a signed change order stating the work, its consideration and its effect on the times, and the Second Party is not bound to them before signing it."
+  },
+  {
+   "p": "7.5 The consideration may be reviewed on renewal by written agreement, and may not be raised during the term of the Contract. This period is calculated in calendar days from the date of the written notice, not from the date of knowledge."
+  },
+  {
+   "h": "Clause 8: Obligations of the Service Requester"
+  },
+  {
+   "p": "8.1 Enabling the Second Party to enter the site and reach the systems covered during the agreed working hours. Breach of this is a material breach permitting termination after a written notice of ........ (........) days."
+  },
+  {
+   "p": "8.2 Delivering to the Second Party the drawings, technical data and operating records it holds relating to the systems covered."
+  },
+  {
+   "p": "8.3 Appointing a representative of its own for communication, requesting maintenance and approving the works, and notifying the Second Party of his details and of any change to them in writing."
+  },
+  {
+   "p": "8.4 Paying the consideration on its dates, and paying the value of the approved spare parts."
+  },
+  {
+   "p": "8.5 Not operating the systems in breach of the operating instructions, and not making any modification to them through another without notifying the Second Party."
+  },
+  {
+   "h": "Clause 9: Obligations of the Service Provider"
+  },
+  {
+   "p": "9.1 Carrying out the maintenance works to the standards of the trade and with the care and professionalism usual in their like, and through qualified technicians."
+  },
+  {
+   "p": "9.2 Keeping to the agreed response times and notifying the First Party of any delay and its causes."
+  },
+  {
+   "p": "9.3 Preserving the site and its contents, and repairing at its own expense any damage it causes through its works."
+  },
+  {
+   "p": "9.4 Recording the works performed in a maintenance log stating the date, the work, the parts replaced and the observations, and submitting a periodic report every ........ (........)."
+  },
+  {
+   "p": "9.5 Notifying the First Party immediately of any material defect or danger threatening the safety of the site or its users."
+  },
+  {
+   "h": "Clause 10: Quality and Warranty on the Works"
+  },
+  {
+   "p": "10.1 The Second Party warrants the works it carries out and the spare parts it supplies for a period of ........ (........) from the date of carrying out the work."
+  },
+  {
+   "p": "10.2 If a defect appears in a work carried out during the warranty period, the Second Party undertakes to repair it or carry it out again at its own expense within ........ (........) of being notified."
+  },
+  {
+   "p": "10.3 The warranty does not cover defects arising from misuse by the First Party, from a modification made by another, or from force majeure."
+  },
+  {
+   "p": "10.4 The First Party's acceptance of a work carried out is not a release of the Second Party from liability for latent defects."
+  },
+  {
+   "h": "Clause 11: Safety and the Site"
+  },
+  {
+   "p": "11.1 The Second Party undertakes to secure the place of work and the means of safety, and to protect the workers and users from the risks of the works."
+  },
+  {
+   "p": "11.2 The Second Party may not carry out work affecting the operation or the safety of the site without notifying the First Party and taking the necessary precautions."
+  },
+  {
+   "p": "11.3 The Second Party bears liability for accidents arising from its works or the negligence of its workers, and undertakes to indemnify those harmed by them."
+  },
+  {
+   "p": "11.4 The Second Party undertakes to remove the residue and put the place of work in order after every maintenance visit."
+  },
+  {
+   "h": "Clause 12: Breach and Termination"
+  },
+  {
+   "p": "12.1 If either party breaches a material obligation and does not correct it within ........ (........) days of a written notice, the other party may terminate the Contract by written notice, reserving its right to compensation for direct damage."
+  },
+  {
+   "p": "12.2 The First Party may terminate the Contract immediately if the Second Party's delay in responding recurs ........ (........) times, or if it is negligent in safety in a way that threatens the site or its users."
+  },
+  {
+   "p": "12.3 Either party may terminate the Contract before the end of its term without giving reasons by a written notice at least ........ (........) days in advance."
+  },
+  {
+   "p": "12.4 On termination the works carried out are settled in proportion, and the Second Party undertakes to hand over the maintenance log, the keys and the parts belonging to the First Party."
+  },
+  {
+   "h": "Clause 13: Effect of Termination"
+  },
+  {
+   "p": "13.1 On the end of the Contract the Second Party undertakes to hand over the maintenance records, the technical documents, the parts and the equipment belonging to the First Party."
+  },
+  {
+   "p": "13.2 The obligations of confidentiality and of warranty on the works carried out continue after the end of the Contract as their nature requires."
+  },
+  {
+   "p": "13.3 The end of the Contract does not affect the rights and obligations that arose before it."
+  },
+  {
+   "h": "Clause 14: Confidentiality"
+  },
+  {
+   "p": "14.1 Each party undertakes to preserve the confidentiality of every piece of information, data, document or business data it has access to by reason of this Contract, not to disclose it to others and not to use it for anything other than performing the obligations imposed on it, and this obligation continues during the term of the Contract and for ........ (........) after its end, whatever the cause of the end."
+  },
+  {
+   "p": "14.2 The obligation does not cover information that was public before disclosure, or that became public without breach by the receiving party, or that reached it from another source entitled to disclose it, or whose disclosure was required under an order issued by a competent authority, provided that the party obliged to disclose notifies the other party in writing before disclosure to the extent possible."
+  },
+  {
+   "p": "14.3 Access to confidential information is limited to those of each party's workers, advisers and contractors who need it, and the party undertakes to bind them to this same obligation, and remains liable for their breach of it."
+  },
+  {
+   "p": "14.4 The party whose Contract has ended undertakes to return to the other party the documents and data of its own that it holds, and to delete the electronic copies of them that it holds, except what it is required to retain under a professional or regulatory obligation."
+  },
+  {
+   "p": "14.5 The confidentiality obligation remains in force after the end of the Contract for five years, and covers the data of workers and counterparties and every piece of information that was not public."
+  },
+  {
+   "h": "Clause 15: Force Majeure"
+  },
+  {
+   "p": "15.1 Force majeure is an external, unforeseen event that cannot be prevented and in which neither party has a hand, and that prevents performance of the obligation in whole or in part."
+  },
+  {
+   "p": "15.2 The affected party is not liable for delay or breach arising from force majeure to the extent it prevented it, and undertakes to notify the other party in writing within ........ (........) days of learning of it, to submit what proves it, and to do what it can to reduce its effect."
+  },
+  {
+   "p": "15.3 The affected obligations are suspended for as long as the force majeure continues, and the agreed times are extended by the period of suspension without that being a breach."
+  },
+  {
+   "p": "15.4 If the force majeure continues for more than ........ (........) days, either party may terminate the Contract by written notice without compensation, while what fell due before that remains due and payable, and what was performed up to the date of termination is settled."
+  },
+  {
+   "h": "Clause 16: Liability and Indemnity"
+  },
+  {
+   "p": "16.1 Compensation is limited to the actual direct damage whose occurrence, cause and amount are established, and no compensation is due for indirect damage or loss of profit except to the extent it is established to be a direct result of the breach."
+  },
+  {
+   "p": "16.2 No clause of this Contract limits liability for fraud, gross error or wilful harm, or liability to indemnify third-party claims arising from disclosure of confidential information."
+  },
+  {
+   "p": "16.3 Apart from that, neither party's liability for the total claims arising from this Contract exceeds ........ (........) of the value of the consideration agreed in it."
+  },
+  {
+   "p": "16.4 Neither party is liable for a breach arising from an order issued by a competent authority or from force majeure in accordance with the force majeure clause."
+  },
+  {
+   "p": "16.5 The party causing the breach undertakes to indemnify the other party for the claims raised by third parties as a result of its breach, and for the costs of defending them, after notifying it of them in writing and enabling it to conduct the defence."
+  },
+  {
+   "h": "Clause 17: Notices and Correspondence"
+  },
+  {
+   "p": "17.1 Each party states at the head of this Contract its name, address, email and WhatsApp number, and these details are treated as a chosen domicile for the exchange of correspondence and notices relating to this Contract."
+  },
+  {
+   "p": "17.2 Correspondence conducted by email or by the WhatsApp application at the details fixed in this Contract is valid, and is an approved means of notice, approval, consents and change requests, unless another clause provides that a signed instrument is required."
+  },
+  {
+   "p": "17.3 Notices relating to termination, rescission, claims or amendment of the Contract shall be in a written instrument by a means whose receipt can be proved, and may be exchanged by email with proof of sending and receipt."
+  },
+  {
+   "p": "17.4 A notice is deemed delivered on the date it is sent if sent on a working day, and otherwise on the next working day, and a WhatsApp notice is deemed delivered when the delivery mark appears."
+  },
+  {
+   "p": "17.5 Each party undertakes to notify the other in writing of any change in its details within ........ (........) days of the date of the change, and a notice sent to the previous details remains valid until the change is received."
+  },
+  {
+   "h": "Clause 18: Amendment of the Contract"
+  },
+  {
+   "p": "18.1 This Contract may not be amended or completed except by a written instrument signed by the two parties or their representatives, and no oral amendment, or correspondence not issued in the form of a signed amendment, is relied on."
+  },
+  {
+   "p": "18.2 Any amendment to the scope of works, the specifications, the times or the consideration is drawn up in a signed change order or annex stating the scope of the amendment and its effect on the consideration and the times, and is not binding before it is signed."
+  },
+  {
+   "p": "18.3 This Contract may not be amended on the basis of the conduct of the two parties, of a previous dealing between them, or of a usage that has run between them."
+  },
+  {
+   "h": "Clause 19: Partial Invalidity"
+  },
+  {
+   "p": "19.1 If a clause of this Contract is void or its performance is impossible, the rest of it remains valid and in force, and the void clause is replaced by another that achieves the intention of the two parties within the limits the applicable rules allow."
+  },
+  {
+   "p": "19.2 The invalidity of one of the annexes or of one of its documents does not affect the validity of the rest of the Contract."
+  },
+  {
+   "p": "19.3 The Contract may not be assigned, and no part of it may be subcontracted, without prior written consent, and the party remains liable for the acts of the one it contracts with as if it had carried them out itself."
+  },
+  {
+   "h": "Clause 20: No Waiver and Transfer of Rights"
+  },
+  {
+   "p": "20.1 A party's forbearance from a right, or its delay in exercising it, is not a waiver of it, and the right is not lost except by a written waiver."
+  },
+  {
+   "p": "20.2 Neither party may transfer this Contract, or assign any of the rights or obligations arising from it, to another without the prior written consent of the other party."
+  },
+  {
+   "p": "20.3 This Contract does not create between the two parties a relationship of partnership, general agency or employment, and neither party may bind or act in the name of the other except under a written authorisation."
+  },
+  {
+   "h": "Clause 21: Language, Copies and Signature"
+  },
+  {
+   "p": "21.1 This Contract is drawn up in the Arabic language, and that is the language adopted in its construction and performance, and if it is translated into another language the translation is for information only and is not relied on in case of conflict."
+  },
+  {
+   "p": "21.2 This Contract is drawn up in copies, each party holding one, all of them forming one original, and the signature of the two parties on them is an acknowledgement of what they contain."
+  },
+  {
+   "p": "21.3 This Contract and its annexes may be signed by electronic signature, and a verifiable electronic signature is a substitute for a handwritten signature and has the same effects, and signed copies may be exchanged by email or by the WhatsApp application."
+  },
+  {
+   "p": "21.4 A party's signature on this Contract is its acknowledgement that it has read all its clauses and annexes and accepted them, and it is not accepted for it to plead ignorance of any clause after signature."
+  },
+  {
+   "h": "Clause 22: Governing Law and Settlement of Disputes"
+  },
+  {
+   "p": "22.1 This Contract and its construction are governed by the provisions of Egyptian law."
+  },
+  {
+   "p": "22.2 The two parties shall seek to settle any dispute arising from this Contract amicably within thirty days of one of them informing the other in writing, and failing that the competent court has jurisdiction to hear it."
+  },
+  {
+   "p": "22.3 A party's acceptance of the other's delay in claiming a right is not a waiver of it, and the right remains until it is satisfied or lost under the law."
+  },
+  {
+   "p": "22.4 The courts of the Arab Republic of Egypt have jurisdiction to hear any dispute arising from this Contract, and each party retains its right to resort to arbitration if the two agree in writing."
+  },
+  {
+   "p": "22.5 If a clause of this Contract is void or its performance is impossible, the remaining clauses remain in force, and the void clause is replaced by what comes close to its purpose and accords with the provisions of the law."
+  }
+ ],
+ "faq": [],
+ "related": [
+  {
+   "slug": "services-agreement",
+   "title": "Services Agreement"
+  },
+  {
+   "slug": "cleaning-services",
+   "title": "Cleaning Services Contract"
+  }
+ ]
+}

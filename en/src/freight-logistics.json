@@ -1,0 +1,434 @@
+{
+ "title": "Freight and Logistics Services Contract",
+ "slug": "freight-logistics",
+ "lang": "en",
+ "meta_description": "Freight and logistics services contract between a client and a carrier: the scope of carriage and the routes, the contract term, the obligations of each party, the consideration and how it is paid, delivery and receipt, liability for damage, loss and delay, insurance and claims, personnel, equipment and safety, confidentiality, termination, liability and compensation, force majeure and notices. Full text, ready to copy and edit, not legal advice.",
+ "note_line": "This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.",
+ "cat": "trade",
+ "kind": "contract",
+ "when": "This contract is signed when a business hands its goods to a carrier for carriage and needs the logistics connected with it: collection from loading points, carriage to delivery points, proof of delivery and tracking. It fixes the routes, the dates, the fare and the liability of each party for damage, loss and delay.",
+ "mistakes": "The mistake is leaving the routes and the loading and delivery dates out of the attached schedule, so every shipment becomes a separate argument. The second mistake is not fixing the limit of compensation and the period for notifying damage, so a claim surfaces months later with no agreed ceiling.",
+ "blocks": [
+  {
+   "h": "Contract particulars"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Contract No.",
+     "............."
+    ],
+    [
+     "Date of execution",
+     "............./............./............. "
+    ],
+    [
+     "Freight lines",
+     "............."
+    ],
+    [
+     "Start date of performance",
+     "............./............./............. "
+    ],
+    [
+     "Contract term",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "First Party (Client)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Party name / company",
+     "............."
+    ],
+    [
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity / legal representative",
+     "............."
+    ],
+    [
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Second Party (Carrier)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Party name / company",
+     "............."
+    ],
+    [
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Licence No.",
+     "............."
+    ],
+    [
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Clause 1: Preamble and Definitions"
+  },
+  {
+   "p": "1.1 This Contract is concluded between the two parties named in the particulars above, and they have agreed that the Carrier shall carry the Client's goods and provide the logistics services connected with them, in accordance with the following clauses and conditions."
+  },
+  {
+   "p": "1.2 The following words have the meanings shown beside them, unless the context of the text requires otherwise: \"the Contract\": this Contract and its annexes. \"the Client\": the First Party. \"the Carrier\": the Second Party. \"the Goods\": whatever the Client entrusts to the Carrier to carry. \"the Consignment\": every dispatch delivered to the Carrier under a transport document. \"the Transport Document\": a bill of lading or loading order showing the consignment and its route. \"the Consideration\": the transport fare agreed in Clause 6. \"Confidential Information\": everything defined in Clause 12."
+  },
+  {
+   "p": "1.3 The words used in this Contract are interpreted according to their meaning customary in carriage and logistics work, and the clauses are read together in a way that preserves the purpose of the Contract."
+  },
+  {
+   "p": "1.4 Words in this Contract are read in the singular and the plural, the masculine includes the feminine where the context so requires, and no term is understood in a sense contrary to the definition set out in this Clause."
+  },
+  {
+   "p": "1.5 Any term not defined in this Clause is interpreted according to its meaning customary in the activity of ........ (........), and in a way that does not conflict with the nature and purpose of the Contract."
+  },
+  {
+   "p": "1.6 Where a term appears in two languages, the Arabic wording prevails, and the translation is not relied on except to show the meaning where it is ambiguous. Each term is read according to its meaning customary in this activity, not its general meaning outside the context of the Contract."
+  },
+  {
+   "h": "Clause 2: Binding Force of the Preamble and the Contract Documents"
+  },
+  {
+   "p": "2.1 The preamble set out in Clause 1 is an integral part of this Contract and has full binding force in interpreting the clauses and defining the scope of the obligations."
+  },
+  {
+   "p": "2.2 The contract documents consist of: this Contract, the schedule of freight lines and prices, the transport documents, and any annex signed by the two parties."
+  },
+  {
+   "p": "2.3 Where an annex conflicts with the text of this Contract, the provisions of this Contract prevail, unless the annex states expressly that it amends a particular clause."
+  },
+  {
+   "p": "2.4 No prior or later oral understanding or promise is taken into account on signing the Contract, and this Contract together with all its annexes is the final expression of the will of the two parties."
+  },
+  {
+   "p": "2.5 The giving of any heading to a clause of the Contract does not change its scope or its effect, and the text, not the heading, is relied on in interpretation."
+  },
+  {
+   "h": "Clause 3: Subject Matter and Scope of the Services"
+  },
+  {
+   "p": "3.1 The Carrier undertakes to carry the Client's goods and provide the following logistics services: ........ (........). Everything stated in the Annex is deemed part of the scope, and no work outside it is performed before it is approved in writing."
+  },
+  {
+   "p": "3.2 The services include specifically: receiving the consignments at the loading points, carrying them to the delivery points, documenting delivery, and tracking the consignment. Everything stated in the Annex is deemed part of the scope, and no work outside it is performed before it is approved in writing."
+  },
+  {
+   "p": "3.3 The route and the loading and delivery dates are fixed in a schedule attached to the Contract, and any additional route is a new request whose consideration is agreed in writing."
+  },
+  {
+   "p": "3.4 The Contract does not include storage, packing or customs clearance unless an independent annex provides for them."
+  },
+  {
+   "p": "3.5 The Carrier may not assign the carriage in whole or in part to another carrier without the prior written consent of the Client, and it remains liable to the Client for the consignment along its whole route."
+  },
+  {
+   "p": "3.6 The Carrier undertakes to carry on its activity under the licence granted to it, and to observe the regulations relating to carriage and safety."
+  },
+  {
+   "h": "Clause 4: Term of the Contract"
+  },
+  {
+   "p": "4.1 The term of the Contract begins on the start date of performance stated in the particulars of the Contract and continues for ........ (........), ending on ........ (........)."
+  },
+  {
+   "p": "4.2 The Contract may be renewed by a written annex signed by the two parties not less than ........ (........) days before its expiry."
+  },
+  {
+   "p": "4.3 The continuation of carriage after the term expires is not an implied renewal except under a written annex."
+  },
+  {
+   "p": "4.4 The Contract ends before its term in the cases of termination provided for in Clause 13."
+  },
+  {
+   "p": "4.5 If performance of the Contract continues after its term expires with written agreement, the new term is counted from the date of the previous expiry, and the same conditions apply to the later work without need for a new contract."
+  },
+  {
+   "p": "4.6 Periods are counted in calendar days, and if the last day falls on an official holiday it is extended to the next working day."
+  },
+  {
+   "h": "Clause 5: Obligations of the Carrier"
+  },
+  {
+   "p": "5.1 It undertakes to carry the goods at the agreed times and by means suited to their nature. Breach of that is a material breach permitting termination after written notice of ........ (........) days."
+  },
+  {
+   "p": "5.2 It undertakes to receive the goods and to verify their condition and number on loading, and to record any remark in the transport document."
+  },
+  {
+   "p": "5.3 It undertakes to preserve the goods throughout the period of carriage, and not to open them, dispose of them or deliver them to anyone other than the consignee."
+  },
+  {
+   "p": "5.4 It undertakes to notify the Client immediately of any delay, incident or damage affecting the consignment, and to record the event in a minute."
+  },
+  {
+   "p": "5.5 It undertakes to provide the transport documents and the proofs of delivery, and to make tracking of the consignment available to the Client."
+  },
+  {
+   "p": "5.6 It undertakes to insure the goods during carriage if the Contract so provides, and to name the Client as beneficiary of the cover."
+  },
+  {
+   "p": "5.7 It undertakes to preserve the confidentiality of the Client's data and consignments in accordance with Clause 12."
+  },
+  {
+   "h": "Clause 6: Consideration and Mechanism of Payment"
+  },
+  {
+   "p": "6.1 The Client undertakes to pay the Carrier a consideration for the carriage services as follows: the carriage fare for each route: ........ (........); additional services: ........ (........); waiting or additional loading: ........ (........)."
+  },
+  {
+   "p": "6.2 The amounts are paid as follows: advance payment: ........ (........) paid within ........ (........) days of signing the Contract. Periodic payment: ........ (........) after the transport documents are submitted. Remaining payment: ........ (........) after the last consignment."
+  },
+  {
+   "p": "6.3 The amounts are paid in the agreed manner: bank transfer to account No. ........ (........) or any other means agreed by the two parties in writing. The amount falls due on completion of what it corresponds to, not on signature, and what corresponds to a breach that has not been remedied is deducted from it."
+  },
+  {
+   "p": "6.4 Invoices fall due for payment within ........ (........) days of their date of issue, unless the Client objects in writing to an item in them within ........ (........) days."
+  },
+  {
+   "p": "6.5 The prices may not be amended except by a written annex signed by the two parties or by written notice ........ (........) days before it takes effect."
+  },
+  {
+   "p": "6.6 Invoices are paid within ........ (........) days of receiving them and their attachments, and delay in payment is a breach permitting suspension of performance after notice, without prejudice to the right to compensation."
+  },
+  {
+   "h": "Clause 7: Obligations of the Client"
+  },
+  {
+   "p": "7.1 It undertakes to pay the consideration at the agreed times."
+  },
+  {
+   "p": "7.2 It undertakes to deliver the goods packed and marked in a way that preserves them and suffices to identify the consignor and the consignee."
+  },
+  {
+   "p": "7.3 It undertakes to provide the documents needed for carriage, and to disclose the nature of the goods if they require special handling."
+  },
+  {
+   "p": "7.4 It undertakes to prepare the loading and delivery points so as to enable the Carrier to perform its work at the agreed times."
+  },
+  {
+   "p": "7.5 It undertakes not to send materials that are contrary to the regulations or dangerous without written notice and agreed measures."
+  },
+  {
+   "p": "7.6 It undertakes to preserve the confidentiality of the Carrier's data and prices in accordance with Clause 12."
+  },
+  {
+   "h": "Clause 8: Delivery, Receipt and Liability for the Goods"
+  },
+  {
+   "p": "8.1 The Carrier undertakes to deliver the consignment to the consignee named in the transport document, and to obtain a signed or electronically authenticated proof of delivery. Leniency in applying any provision is not a waiver of it, and it remains in force on every later breach."
+  },
+  {
+   "p": "8.2 If delivery is impossible for a reason not attributable to the Carrier, it undertakes to notify the Client immediately and to await its instructions, and the Client bears the agreed consideration for waiting."
+  },
+  {
+   "p": "8.3 The consignment is deemed received if the consignee signs the proof of delivery without remark, and that is not a waiver of the Client's right to claim a hidden defect."
+  },
+  {
+   "p": "8.4 The Client undertakes to notify the Carrier in writing of any shortage or damage within ........ (........) days of delivery, failing which its right to claim lapses where the shortage or damage was apparent."
+  },
+  {
+   "p": "8.5 The risk in the goods passes to the Client on delivery to the consignee, and remains with the Carrier before that."
+  },
+  {
+   "p": "8.6 The acceptance by one party of the other's delay in claiming a right is not a waiver of it, and the right remains in force until it is satisfied or lapses under the law."
+  },
+  {
+   "h": "Clause 9: Damage, Loss and Delay"
+  },
+  {
+   "p": "9.1 The Carrier bears liability for damage to, loss of or shortage in the goods during carriage, unless it proves that the cause is outside its control. The application of that does not affect the right of the First Party to terminate or to compensation, and it is calculated on the basis of ........ (........)."
+  },
+  {
+   "p": "9.2 The Carrier is not liable for damage resulting from the nature of the goods, from unsuitable packing, or from the Client's negligence in disclosing their nature."
+  },
+  {
+   "p": "9.3 The Carrier undertakes to compensate the Client for the value of the damaged or lost goods according to their value recorded in the consignment documents, and not exceeding ........ (........), unless an annex provides otherwise."
+  },
+  {
+   "p": "9.4 The Carrier undertakes to compensate the Client for delay exceeding the agreed period by an amount of ........ (........) for each day of delay, and not exceeding ........ (........) of the fare of the consignment."
+  },
+  {
+   "p": "9.5 The Carrier is released from compensation if it proves that the delay is due to a circumstance outside its control or to the instructions of the Client."
+  },
+  {
+   "p": "9.6 The penalty is calculated on the basis of ........ (........) of the value of the consideration for each day of delay, with a maximum of ........ (........) of its value, and it is not applied except after written notice of ........ (........) days."
+  },
+  {
+   "h": "Clause 10: Insurance and Claims"
+  },
+  {
+   "p": "10.1 Who insures the goods and who bears the insurance instalments is fixed as follows: ........ (........). Proof that the cover is in force throughout the term is provided, and the First Party is notified of any amendment to it."
+  },
+  {
+   "p": "10.2 The party responsible for insurance undertakes to provide proof of the cover on request. Proof that the cover is in force throughout the term is provided, and the First Party is notified of any amendment to it."
+  },
+  {
+   "p": "10.3 The Carrier undertakes to cooperate in providing the Client with the documents of the insurance claim."
+  },
+  {
+   "p": "10.4 Insurance compensation does not affect the right of the Client to have recourse against the Carrier for what exceeds the insured amount if the breach of the Carrier is established."
+  },
+  {
+   "p": "10.5 The Second Party provides proof that insurance cover in force throughout the term of the Contract exists, covering the damage that may arise from its performance, and notifies the First Party of any amendment to it or of its suspension."
+  },
+  {
+   "p": "10.6 The Second Party undertakes to compensate the First Party for the direct damage it suffers because of its breach, within the limits of what the insurance covers and of what exceeds it."
+  },
+  {
+   "h": "Clause 11: Personnel, Equipment and Safety"
+  },
+  {
+   "p": "11.1 The Carrier undertakes to provide sound vehicles and qualified drivers, and to comply with the traffic and safety regulations."
+  },
+  {
+   "p": "11.2 The drivers and workers of the Carrier are its subordinates, and it alone bears their obligations, their wages and their dues."
+  },
+  {
+   "p": "11.3 This Contract creates no employment relationship between the Client and the workers of the Carrier."
+  },
+  {
+   "p": "11.4 The Carrier undertakes to notify the Client immediately of any incident affecting the consignment or disrupting carriage."
+  },
+  {
+   "p": "11.5 The Contract may not be assigned and no part of it may be subcontracted except with prior written consent, and the party remains liable for the acts of the person it contracts with as if it had performed them itself."
+  },
+  {
+   "h": "Clause 12: Confidentiality and Data Protection"
+  },
+  {
+   "p": "12.1 Confidential Information is every piece of information that either party comes to know by virtue of this Contract and that relates to the goods, the consignments, the clients or the prices or the operating methods, whether it is written, oral or electronic."
+  },
+  {
+   "p": "12.2 Each party undertakes to keep this information confidential, and not to disclose it or use it for purposes other than performing the Contract, during the term of the Contract and for five years following its expiry, whatever the reason for expiry."
+  },
+  {
+   "p": "12.3 The Carrier undertakes not to use the customer data of the Client for anything other than performing the carriage, and not to share it with others."
+  },
+  {
+   "p": "12.4 Each party undertakes to report immediately any incident of leakage or unauthorised access to the data."
+  },
+  {
+   "p": "12.5 The provisions of this Clause remain in force after the Contract expires or is cancelled, and are an obligation independent of the other obligations of the Contract."
+  },
+  {
+   "h": "Clause 13: Termination of the Contract"
+  },
+  {
+   "p": "13.1 The Contract ends on the expiry of its term or by written agreement of the two parties."
+  },
+  {
+   "p": "13.2 Either party may terminate the Contract in the event of a material breach by the other party, and after notifying it in writing to remedy the breach within ........ (........) days of the date of the notice."
+  },
+  {
+   "p": "13.3 The Client may terminate the Contract immediately in the event of repeated delay by the Carrier or damage to consignments through its negligence, or in the event that it is established that it opened the consignments or disposed of them."
+  },
+  {
+   "p": "13.4 Either party may terminate the Contract by written notice ........ (........) days in advance without giving a reason, with payment of the amounts due up to the date of termination."
+  },
+  {
+   "p": "13.5 On the expiry of the Contract, the provisions on liability for the existing consignments remain in force, and the amounts due are settled within ........ (........) days."
+  },
+  {
+   "p": "13.6 Termination of the Contract does not affect the clauses whose nature requires them to survive after it, in particular confidentiality and the settlement of accounts."
+  },
+  {
+   "h": "Clause 14: Liability and Compensation"
+  },
+  {
+   "p": "14.1 Each party bears liability for the direct damage that befalls the other party as a result of its breach of its obligations under this Contract."
+  },
+  {
+   "p": "14.2 The Carrier undertakes to compensate the Client for the direct damage resulting from its negligence, its breach of the confidentiality clause, or its disposal of the consignment."
+  },
+  {
+   "p": "14.3 The Client undertakes to compensate the Carrier for the direct damage resulting from its delay in payment, from incorrect data about the goods, or from unsuitable packing."
+  },
+  {
+   "p": "14.4 Neither party is liable for indirect or consequential damage or for loss of profit, except in cases of deliberate breach or fraud."
+  },
+  {
+   "p": "14.5 No amount may be deducted from the dues of either party as compensation for damage except under a judgment or a written agreement between the two parties."
+  },
+  {
+   "h": "Clause 15: Force Majeure, Notices and General Provisions"
+  },
+  {
+   "p": "15.1 Neither party is liable for delay or breach in performance arising from force majeure outside its will, once it proves that it prevented performance, and the affected party undertakes to notify the other party in writing within ........ (........) days of the occurrence of the event."
+  },
+  {
+   "p": "15.2 The correspondence and notices under this Contract are made in writing, are sent to the addresses shown in the particulars of the Contract, and correspondence issued from the registered email or WhatsApp number is deemed valid notice producing its effects."
+  },
+  {
+   "p": "15.3 Each party undertakes to notify the other party in writing of any change in its address, its email or its WhatsApp number within ........ (........) days of the change, failing which correspondence sent to the previous address remains valid."
+  },
+  {
+   "p": "15.4 Partial invalidity: if any clause of this Contract is void or its performance is impossible, the rest of the Contract is not void, and the void clause is replaced by another clause that achieves the purpose intended by it as closely as possible."
+  },
+  {
+   "p": "15.5 Amendment: this Contract may not be amended except by a written annex signed by the two parties, and an oral amendment produces no effect."
+  },
+  {
+   "p": "15.6 Courts: this Contract and its interpretation are subject to the provisions of Egyptian law, and the courts of the Arab Republic of Egypt have jurisdiction to hear any dispute arising from its performance or its interpretation, unless the two parties agree in writing on arbitration."
+  },
+  {
+   "p": "15.7 Acknowledgment of review and copies of the Contract: the two parties acknowledge that they have reviewed all the clauses of this Contract and understood their content, that they signed it after negotiation and with consent, and that the Contract is drawn up in two original copies, each party holding one to act upon."
+  }
+ ],
+ "faq": [],
+ "related": [
+  {
+   "slug": "supply-agreement",
+   "title": "Supply Agreement"
+  },
+  {
+   "slug": "distribution-agreement",
+   "title": "Distribution Agreement"
+  }
+ ]
+}

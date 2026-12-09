@@ -1,0 +1,607 @@
+{
+ "title": "Lease Renewal Request Form",
+ "slug": "lease-renewal-request",
+ "lang": "en",
+ "meta_description": "Lease renewal request form: the tenant's particulars, the proposed terms, the landlord's decision and the notice period, in full text you can edit and print.",
+ "note_line": "This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.",
+ "cat": "real-estate-leases",
+ "kind": "form",
+ "when": "Use it when a tenant wants to renew a lease before the term ends and needs the request, the proposed terms and the landlord's decision recorded in writing.",
+ "mistakes": "The commonest mistake is asking for renewal by phone, so the notice period passes with nothing in writing and the tenant loses the renewal he thought was agreed.",
+ "blocks": [
+  {
+   "h": "Request particulars"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Request No.",
+     "............."
+    ],
+    [
+     "Date of submission of the request",
+     "............./............./............. "
+    ],
+    [
+     "Reference / file No.",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "1. Particulars of the tenant"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Full four-part name",
+     "............."
+    ],
+    [
+     "ID / residence No.",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ],
+    [
+     "Current address",
+     "............."
+    ],
+    [
+     "Capacity of the tenant",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "2. Particulars of the unit and the lease contract"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Address of the unit",
+     "............."
+    ],
+    [
+     "Unit / flat No.",
+     "............."
+    ],
+    [
+     "Lease contract No. and date",
+     "............."
+    ],
+    [
+     "Start of the term of the lease",
+     "............./............./............. "
+    ],
+    [
+     "End of the term of the lease",
+     "............./............./............. "
+    ],
+    [
+     "Current rent",
+     "............."
+    ],
+    [
+     "Method of payment and number of instalments",
+     "............."
+    ],
+    [
+     "Amount of the deposit",
+     "............."
+    ],
+    [
+     "Use of the unit",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "3. The request for renewal and the period required"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Period required for renewal",
+     "............."
+    ],
+    [
+     "Start date of the renewal period",
+     "............./............./............. "
+    ],
+    [
+     "Date of submission of this request",
+     "............./............./............. "
+    ],
+    [
+     "Period of notice fixed by the contract",
+     "............."
+    ],
+    [
+     "Remaining part of the lease term on submission of the request",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "4. Proposed terms of renewal"
+  },
+  {
+   "table": [
+    [
+     "Item",
+     "Rent",
+     "Frequency of payment",
+     "Number of instalments in the period",
+     "Amount of the deposit",
+     "Use of the unit",
+     "Maintenance and repairs",
+     "Automatic renewal absent notice",
+     "Period of notice before non-renewal"
+    ],
+    [
+     ".............",
+     ".............",
+     ".............",
+     ".............",
+     ".............",
+     ".............",
+     ".............",
+     ".............",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "6. Record of compliance in the previous period"
+  },
+  {
+   "table": [
+    [
+     "Item",
+     "Status",
+     "Notes"
+    ],
+    [
+     "Rent paid at its dates",
+     "Regular / late",
+     "............."
+    ],
+    [
+     "Amounts outstanding at the date of submission of the request",
+     "None / yes",
+     "............."
+    ],
+    [
+     "Breaches established in the previous period",
+     "None / yes",
+     "............."
+    ],
+    [
+     "Maintenance works carried out by the tenant",
+     "None / yes",
+     "............."
+    ],
+    [
+     "Complaints recorded by neighbours or by the management",
+     "None / yes",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "10. Decision of the landlord"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Result of the request",
+     "Approval of the renewal / approval with amendments / refusal"
+    ],
+    [
+     "Period approved",
+     "............."
+    ],
+    [
+     "Rent for the renewal period",
+     "............."
+    ],
+    [
+     "Amendments to the proposed terms",
+     "............."
+    ],
+    [
+     "Reason for refusal",
+     "............."
+    ],
+    [
+     "Date of signature of the annex",
+     "............./............./............. "
+    ],
+    [
+     "Name of the approver, signature and date",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "11. Attachments"
+  },
+  {
+   "table": [
+    [
+     "No.",
+     "No. of pages"
+    ],
+    [
+     "1",
+     "............."
+    ],
+    [
+     "2",
+     "............."
+    ],
+    [
+     "3",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "12. Signatures"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Tenant",
+     "Name: ............. Signature: ............. Date: ............./............./............. "
+    ],
+    [
+     "Landlord / property manager",
+     "Name: ............. Signature: ............. Date: ............./............./............. "
+    ],
+    [
+     "Witness",
+     "Name: ............. Signature: ............. Date: ............./............./............. "
+    ]
+   ]
+  },
+  {
+   "h": "Clause 1: Preamble and Definitions"
+  },
+  {
+   "p": "1.1 The preamble at the head of this Contract is an integral part of its clauses, is read with them as one reading, and is relied on in interpreting them and determining the scope of the obligations."
+  },
+  {
+   "p": "1.2 The words in this Contract have the meanings commonly recognised in the activity that is the subject of the Contract, unless the context of the text requires otherwise."
+  },
+  {
+   "p": "1.3 The clauses of this Contract are read together, and each clause is given the meaning that achieves the purpose of the Contract and does not invalidate the other clauses."
+  },
+  {
+   "p": "1.4 The headings in this Contract are for indication only, and do not change the scope of any clause or its effect."
+  },
+  {
+   "p": "1.5 Words are read in the singular and the plural, and the masculine includes the feminine where the context so requires."
+  },
+  {
+   "p": "1.6 An obvious clerical error in the particulars or amounts of the Contract is corrected by written agreement between the parties, and everything else remains as it was."
+  },
+  {
+   "h": "Clause 2: Binding Effect of the Preamble and the Contract Documents"
+  },
+  {
+   "p": "2.1 This Contract consists of the body, the annexes and the documents signed by the parties, all of which are deemed an integral part of it."
+  },
+  {
+   "p": "2.2 If the body conflicts with any annex, the body prevails and the annexes are read in its light."
+  },
+  {
+   "p": "2.3 No document not signed by the parties or not attached to the Contract at the time of its signature is taken into account, and no reliance is placed on what has not been delivered to the other party."
+  },
+  {
+   "p": "2.4 The annexes are numbered and dated, the number of each annex is referred to in the clause that implements it, and no unnumbered annex is acted upon."
+  },
+  {
+   "p": "2.5 Each party is given a signed copy of the Contract and its documents at signature, and the original of each document is kept by the party whose activity requires it."
+  },
+  {
+   "p": "2.6 A party's signature on this Contract is an acknowledgement that it has reviewed all its clauses and annexes and accepted them, and no reliance may be placed on ignorance of any clause after signature."
+  },
+  {
+   "h": "Clause 3: What Has Changed in the Position of the Tenant"
+  },
+  {
+   "p": "3.1 Actual use of the unit: ........ (........)."
+  },
+  {
+   "p": "3.2 The scope of this Contract is read with its annexes, and no work outside it is carried out except by a written request approved by the parties."
+  },
+  {
+   "p": "3.3 The Contract does not cover any work or obligation not expressly mentioned in it, even if connected with its subject."
+  },
+  {
+   "p": "3.4 No text in this clause is interpreted in a manner that increases the obligations of the parties beyond what is expressly stated in the Contract."
+  },
+  {
+   "p": "3.5 Observations on this clause are recorded in a record signed by the parties, and the record is evidence of what is stated in it unless the contrary is established."
+  },
+  {
+   "h": "Clause 4: Record of Compliance in the Previous Period"
+  },
+  {
+   "p": "4.1 Statement - status - notes: rent paid at its dates: regular / late; amounts outstanding at the date of submission of the request: none / yes; breaches established in the previous period: none / yes; maintenance works carried out by the tenant: none / yes; complaints recorded by neighbours or by the management: none / yes. The status is written as it is in the records of the landlord, and whatever establishes payment of the outstanding amounts is attached to the request if their payment is disputed."
+  },
+  {
+   "p": "4.2 Periods are calculated in calendar days from the date of signature, and if the last day falls on an official holiday it extends to the next working day."
+  },
+  {
+   "p": "4.3 Continuation of the dealing after the end of the term does not result in an implied renewal, and a signed written document is required for that."
+  },
+  {
+   "p": "4.4 The day on which notice falls is counted as a full working day for the purposes of calculating the period."
+  },
+  {
+   "h": "Clause 5: The Specific Requests"
+  },
+  {
+   "p": "5.1 Renewal of the Contract for the period required, with a specified start date, and on the terms proposed in Section 4 or as agreed in writing."
+  },
+  {
+   "p": "5.2 The particulars, descriptions or dates established in this clause are the basis for measuring performance, and a clerical error in them is corrected by written agreement between the parties."
+  },
+  {
+   "p": "5.3 Everything stated in this clause is understood in the light of the purpose of the Contract, and is not given a meaning that increases the obligations of the parties beyond what is expressly stated."
+  },
+  {
+   "p": "5.4 The periods in this clause are calculated in calendar days, and if the last of them falls on an official holiday it extends to the next working day."
+  },
+  {
+   "h": "Clause 6: Effect of Failure to Reply"
+  },
+  {
+   "p": "6.1 The landlord's failure to reply to this request within ........ (........) days of the date of its receipt is deemed a refusal of the renewal, and the tenant is notified in writing of what results from that."
+  },
+  {
+   "p": "6.2 Amounts due are paid against what is actually carried out, and there is deducted from them what corresponds to a breach that was not remedied."
+  },
+  {
+   "p": "6.3 Invoices are issued stating the works they correspond to, and no amount whose counterpart is not stated is due."
+  },
+  {
+   "p": "6.4 The party holding the documents of this clause undertakes to deliver those relating to the other party on the end of the relationship within ........ (........) days of its request."
+  },
+  {
+   "h": "Clause 7: Acknowledgement of the Tenant"
+  },
+  {
+   "p": "7.1 He acknowledges that the particulars stated in this request are correct, and that what he has stated in Section 5 covers every change in the position and use of the unit."
+  },
+  {
+   "p": "7.2 The other party is notified in writing of any change affecting the performance of this clause within ........ (........) days of its occurrence, and what results from neglect of the notice is borne."
+  },
+  {
+   "p": "7.3 Any observation on performance under this clause is communicated in writing within ........ (........) days of becoming aware of it, otherwise it is deemed accepted."
+  },
+  {
+   "p": "7.4 Any amount due under this clause whose payment is delayed bears a delay compensation of ........ (........) monthly from the date of falling due until actual payment."
+  },
+  {
+   "h": "Clause 8: Decision of the Landlord"
+  },
+  {
+   "p": "8.1 Result of the request: approval of the renewal / approval with amendments / refusal. Period approved: ........ (........). Rent for the renewal period: ........ (........). Amendments to the proposed terms: ........ (........). Reason for refusal: ........ (........). Date of signature of the annex: ......../......../........ . Name of the approver, signature and date: ........ (........)."
+  },
+  {
+   "p": "8.2 The documents relating to this clause are kept for the term of the Contract and five years after it, and are made available to the other party on request within ........ (........) working days."
+  },
+  {
+   "p": "8.3 If the documents under this clause are multiple and differ in meaning, the most recent in date prevails, then the one expressly signed by the parties."
+  },
+  {
+   "p": "8.4 A party is not liable for a breach resulting from force majeure or an emergency beyond its will, provided that the other party is notified in writing within ........ (........) days of its occurrence."
+  },
+  {
+   "h": "Clause 9: Attachments"
+  },
+  {
+   "p": "9.1 Attachment - number of pages - notes: copy of the current lease contract: ........ (........)."
+  },
+  {
+   "p": "9.2 If performance of this clause becomes impossible for a reason beyond the will of the parties, its effect is settled by written agreement, without prejudice to the rights of either of them before that."
+  },
+  {
+   "p": "9.3 The periods in this clause are terms that are counted only from the date their condition is met, and are not extended except by a written annex before their expiry."
+  },
+  {
+   "p": "9.4 Performance of this clause is established by a record or a receipt signed by the representative of the parties, and the signature of the representative is evidence against the principal unless disputed in writing."
+  },
+  {
+   "h": "Clause 10: Signatures"
+  },
+  {
+   "p": "10.1 Tenant - Landlord / property manager - Witness: name: ........ name: ........ name: ........ signature: ........ signature: ........ signature: ........ date: ......../......../........ date: ......../......../........ date: ......../......../........ ."
+  },
+  {
+   "p": "10.2 Performance of this clause is measured by what is established in the handover records, the invoices and the documents signed by the parties, and what establishes it is provided on request."
+  },
+  {
+   "p": "10.3 In performing this clause, the requirements of the law as to licensing, safety or specifications are observed, and what establishes compliance with them is provided on request."
+  },
+  {
+   "p": "10.4 The other party is notified of any dispute or third-party claim connected with this clause within ........ (........) days of becoming aware of it, and the party concerned conducts the defence in coordination with it."
+  },
+  {
+   "h": "Clause 11: Provisions Regulating the Request"
+  },
+  {
+   "p": "11.1 The request is submitted in writing by the approved means of communication, and is registered with the date of receipt and a serial number in the file of the unit."
+  },
+  {
+   "p": "11.2 The other party's acceptance of what was carried out outside this clause is not consent to its amendment, and a signed annex stating its effect on the consideration and the period is required for that."
+  },
+  {
+   "p": "11.3 A party is not liable for the impossibility of performing this clause if the reason is attributable to the other party's breach of a corresponding obligation in the Contract."
+  },
+  {
+   "h": "Clause 12: Confidentiality and Data Protection"
+  },
+  {
+   "p": "12.1 Each party undertakes to preserve the confidentiality of the information or data reaching it relating to the other party or its activity, and not to use it except in performing this Contract."
+  },
+  {
+   "p": "12.2 Information that was known to the party before contracting, or became known from a source unconnected with the Contract, or whose disclosure was ordered by a competent authority, is not deemed confidential."
+  },
+  {
+   "p": "12.3 The confidentiality obligation remains in force after the end of the Contract for five years, and covers the data of employees and counterparties."
+  },
+  {
+   "p": "12.4 Access to confidential information is limited to those whose duties require it, and each person with access is bound in writing to preserve it."
+  },
+  {
+   "p": "12.5 The documents and data are returned on the end of the Contract or destroyed with written confirmation, and keeping copies of them after that is prohibited."
+  },
+  {
+   "p": "12.6 If the contract relates to the processing of personal data, it is not processed except for the agreed purposes, and the measures necessary to protect it from loss, alteration or unauthorised access are taken."
+  },
+  {
+   "p": "12.7 Data is not transferred to a party outside the scope of the Contract or outside the country except with the written permission of the other party or of the person to whom the data belongs."
+  },
+  {
+   "h": "Clause 13: Termination of the Contract"
+  },
+  {
+   "p": "13.1 If either party breaches a material obligation and does not remedy it within ........ (........) days of being notified in writing, the other party may terminate the Contract without prejudice to its right to compensation."
+  },
+  {
+   "p": "13.2 Total or partial impossibility of performance, repetition of the breach after warning, and violation of a provision affecting the subject of the Contract are deemed material breaches."
+  },
+  {
+   "p": "13.3 The Contract ends by the expiry of the term, by written agreement or by termination, and the amounts due for what was actually performed up to the date of the end are settled."
+  },
+  {
+   "p": "13.4 On the end, the documents and originals and what each party holds for the other are returned within ........ (........) days, and the work accomplished is delivered."
+  },
+  {
+   "p": "13.5 Provisions whose nature requires continuation remain in force after the end, such as confidentiality, compensation and the settlement of dues."
+  },
+  {
+   "p": "13.6 Termination is not a discharge from the obligations arising before its date, and each party keeps its rights against the other."
+  },
+  {
+   "h": "Clause 14: Liability and Indemnity"
+  },
+  {
+   "p": "14.1 Each party undertakes to compensate the other for the direct damage it suffers because of its breach of its obligations set out in this Contract."
+  },
+  {
+   "p": "14.2 A party is not liable for indirect damage or for loss of profit that was not expected at contracting, except in the case of fraud or gross negligence."
+  },
+  {
+   "p": "14.3 Compensation is not fixed at an amount less than the value of the agreed consideration, and liability is not excluded in the case of wilful breach."
+  },
+  {
+   "p": "14.4 Compensation awarded does not affect the right of the injured party to terminate or to require performance of the obligation in kind."
+  },
+  {
+   "p": "14.5 The injured party notifies the damage within ........ (........) days of becoming aware of it, and provides what establishes it."
+  },
+  {
+   "h": "Clause 15: Force Majeure, Correspondence and General Provisions"
+  },
+  {
+   "p": "15.1 This Contract and its interpretation are subject to the provisions of Egyptian law."
+  },
+  {
+   "p": "15.2 A party is not liable for delay or impossibility of performing its obligations because of force majeure beyond its control, provided that the other party is notified in writing within ........ (........) days of its occurrence."
+  },
+  {
+   "p": "15.3 What cannot be repelled is deemed force majeure, such as disasters, public decisions and the disruption of services and utilities, but not what is attributable to the negligence of the party."
+  },
+  {
+   "p": "15.4 The affected party makes reasonable efforts to mitigate and gives notice of the expected period of effect, otherwise its reliance on force majeure falls away."
+  },
+  {
+   "p": "15.5 If the effect of the force majeure continues for more than ........ (........) days, each party may terminate the Contract without compensation, and the amounts due for what was actually performed are settled."
+  },
+  {
+   "p": "15.6 Correspondence and notices are made in writing to the address and email established at the head of the Contract, and a notice is deemed received on the working day following sending by email."
+  },
+  {
+   "p": "15.7 No oral notice or notice through a channel not stated in this clause is taken into account, and a notice to the previous particulars remains valid until the change is communicated in writing."
+  },
+  {
+   "p": "15.8 This Contract is not amended except by a written document signed by the parties or their representatives, and no oral amendment is taken into account."
+  },
+  {
+   "p": "15.9 If a clause of this Contract is invalid or impossible to perform, the remaining clauses remain in force, and the invalid clause is replaced by what approximates its purpose and conforms to the provisions of the law."
+  },
+  {
+   "p": "15.10 A party's tolerance in applying a provision of the Contract is not a waiver of it, and the provision remains in force for every later breach."
+  },
+  {
+   "p": "15.11 The Contract or any right under it may not be assigned to another without the written consent of the other party, and the assignor remains liable for what arises from the assignment."
+  },
+  {
+   "p": "15.12 This Contract is drawn up in Arabic, and its Arabic version is the one relied on in case of any conflict with a translation, and each party is given a signed copy."
+  }
+ ],
+ "faq": [
+  [
+   "What does the template cover?",
+   "The form contains 15 clauses and 78 sub-clauses: the particulars of the tenant, the unit and the lease, the period required for renewal, the proposed terms, the record of compliance in the previous period, the specific requests, the effect of failure to reply, the acknowledgement of the tenant, the decision of the landlord, the attachments, the signatures, the provisions regulating the request, confidentiality and data protection, termination, liability and compensation, and force majeure and general provisions."
+  ],
+  [
+   "Is this a substitute for legal advice?",
+   "No. It is a template for reading and reference, and it is not legal advice. Have it reviewed by a lawyer for your own case."
+  ],
+  [
+   "Can I edit the text?",
+   "Yes. The text is on the page and in the Word file, and you can fill in the blanks and the particulars with your own details."
+  ],
+  [
+   "What happens if the landlord does not reply?",
+   "Clause 6.1 states that the landlord's failure to reply within the period stated in the contract is deemed a refusal of the renewal, and the tenant shall be notified in writing of what results."
+  ]
+ ],
+ "related": [
+  {
+   "slug": "residential-lease",
+   "title": "Residential Lease"
+  },
+  {
+   "slug": "furnished-property-lease",
+   "title": "Furnished Property Lease"
+  }
+ ]
+}

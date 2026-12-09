@@ -1,0 +1,459 @@
+{
+ "title": "Investment Contract",
+ "slug": "investment-contract",
+ "lang": "en",
+ "meta_description": "Investment contract between an investor and the party receiving the investment: the project and the scope of the investment, the term, the investment amount and its payment, the return and the distribution of profits and losses, the obligations of each party, management and governance, confidentiality, intellectual property, liability, termination and settlement, force majeure and general provisions. Full text, ready to copy and edit, not legal advice.",
+ "note_line": "This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.",
+ "cat": "companies",
+ "kind": "contract",
+ "when": "An investment contract is used where one party puts money into a project run by another and takes a share of its return: a commercial venture, an existing business or a project under establishment. The parts that prevent most disputes are the register of the investment amount and its uses, and the basis for calculating the return, because without them a share of profit cannot be measured.",
+ "mistakes": "The first mistake is writing the return as a percentage of revenue rather than of net profit after the agreed deductions. The second is leaving the material decisions and the investor's right to review the records unwritten, so the money goes in with no way to follow what happened to it.",
+ "blocks": [
+  {
+   "h": "Contract particulars"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Contract No.",
+     "............."
+    ],
+    [
+     "Date of execution",
+     "............./............./............. "
+    ],
+    [
+     "Place of execution",
+     "............."
+    ],
+    [
+     "Project invested in",
+     "............."
+    ],
+    [
+     "Start date of the investment",
+     "............./............./............. "
+    ]
+   ]
+  },
+  {
+   "h": "First Party (Investor)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Name / establishment",
+     "............."
+    ],
+    [
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity / authorised representative",
+     "............."
+    ],
+    [
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Second Party (Investee)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Name / establishment",
+     "............."
+    ],
+    [
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity / authorised representative",
+     "............."
+    ],
+    [
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Clause 1: Preamble and Definitions"
+  },
+  {
+   "p": "1.1 This Contract is concluded between the two parties named in the particulars above, who have agreed to inject the investment amount into the project stated in the Contract particulars and to distribute its return in accordance with the following terms and conditions."
+  },
+  {
+   "p": "1.2 The following words bear the meanings shown against them, unless the context of the text requires otherwise: \"Contract\": this Contract and its annexes. \"Investor\": the First Party. \"Investee\": the Second Party. \"Project\": the activity stated in the Contract particulars. \"Investment Amount\": the amount agreed in Clause 5. \"Return\": the net profit available for distribution in accordance with Clause 6. \"Financial Year\": twelve months beginning on the investment start date unless the two parties agree otherwise. \"Confidential Information\": everything defined in Clause 10."
+  },
+  {
+   "p": "1.3 The words in this Contract are construed according to their sense known in commercial dealings, and the clauses are read together so as to preserve the purpose of the Contract."
+  },
+  {
+   "p": "1.4 Terms in this Contract are read in the singular and the plural, the masculine includes the feminine where the context so requires, and no term is understood in a sense that conflicts with the definition in this Clause."
+  },
+  {
+   "p": "1.5 Each term not defined in this Clause is construed according to its sense known in the activity of ........ (........), and in a way that does not conflict with the nature and purpose of the Contract."
+  },
+  {
+   "p": "1.6 Where a term appears in two languages, the Arabic wording is adopted, and the translation is relied on only to show the meaning where it is ambiguous. Each term is read with its sense known in this activity, not with its general sense outside the context of the Contract."
+  },
+  {
+   "h": "Clause 2: Binding Effect of the Preamble and the Contract Documents"
+  },
+  {
+   "p": "2.1 The preamble in Clause 1 forms an integral part of this Contract and has full binding force in construing the clauses and determining the scope of the obligations."
+  },
+  {
+   "p": "2.2 The Contract documents consist of: this Contract, any annex signed by the two parties, and the financial statements and periodic reports agreed."
+  },
+  {
+   "p": "2.3 Where an annex conflicts with the text of this Contract, the provisions of this Contract prevail, unless the annex expressly states that it amends a particular clause."
+  },
+  {
+   "p": "2.4 No oral understanding or promise made before or after signature of the Contract is relied on, and this Contract together with all its annexes is the final expression of the will of the two parties."
+  },
+  {
+   "p": "2.5 The assignment of any title to a clause of the Contract does not change its scope or its effect, and the text, not the title, is relied on in construction."
+  },
+  {
+   "h": "Clause 3: Subject of the Contract and Scope of the Investment"
+  },
+  {
+   "p": "3.1 The Investor undertakes to inject the Investment Amount into the Project, and the Investee undertakes to allocate it to the purposes of the Project and to operate it as agreed. Everything stated in the annex is part of the scope, and no work outside it is carried out before it is approved in writing."
+  },
+  {
+   "p": "3.2 The scope of the investment is fixed as follows: ........ (........). Everything stated in the annex is part of the scope, and no work outside it is carried out before it is approved in writing."
+  },
+  {
+   "p": "3.3 The Investee may not change the activity of the Project or use the Investment Amount for purposes other than its own without the written consent of the Investor."
+  },
+  {
+   "p": "3.4 The Investor acknowledges that it reviewed the data and the financial position of the Project before signature, and that its decision to invest came from a study of its own."
+  },
+  {
+   "p": "3.5 This Contract is not a partnership in management, and it gives the Investor no capacity as manager or representative of the Project, unless the two parties agree otherwise in writing."
+  },
+  {
+   "p": "3.6 The Investee undertakes to notify the Investor in writing of any material event affecting the Project within ........ (........) days of its occurrence."
+  },
+  {
+   "h": "Clause 4: Term of the Contract"
+  },
+  {
+   "p": "4.1 The term of the Contract begins on the investment start date stated in the Contract particulars and continues for ........ (........) years, ending on ........ (........)."
+  },
+  {
+   "p": "4.2 The Contract may be renewed by a written annex signed by the two parties not less than ........ (........) days before its end. This period is calculated in calendar days from the date of written notice, not from the date of knowledge."
+  },
+  {
+   "p": "4.3 Continuation of the Project after the end of the term of the Contract is not an implied renewal, and the Return due up to the date of the end is settled in accordance with Clause 6."
+  },
+  {
+   "p": "4.4 The Contract ends before its term in the cases of termination provided for in Clause 13."
+  },
+  {
+   "p": "4.5 If performance of the Contract continues after the end of its term by written agreement, the new period is calculated from the date of the previous expiry, and the same terms apply to the later work without the need for a new contract."
+  },
+  {
+   "p": "4.6 Periods are calculated in calendar days, and if the last day falls on an official holiday it extends to the next working day."
+  },
+  {
+   "h": "Clause 5: Investment Amount and Mechanism of Payment"
+  },
+  {
+   "p": "5.1 The Investor undertakes to pay an investment amount of ........ (........) as follows: first instalment: ........ (........) payable within ........ (........) days of signature of the Contract. Second instalment: ........ (........) payable on ........ (........). Third instalment: ........ (........) payable on ........ (........)."
+  },
+  {
+   "p": "5.2 The instalments are paid by the agreed method: bank transfer to account No. ........ (........) or any other means agreed in writing by the two parties."
+  },
+  {
+   "p": "5.3 The Investee undertakes to issue a receipt for the receipt of each instalment, and to open a separate register for the Investment Amount and the purposes for which it is used. It falls due on the completion of what corresponds to it, not on signature, and there is deducted from it what corresponds to a breach that has not been remedied."
+  },
+  {
+   "p": "5.4 The Investee may not commit to any additional financing from the Investor outside this Contract without written consent."
+  },
+  {
+   "p": "5.5 If the Investor delays payment of any instalment beyond its date for a period exceeding ........ (........) days after being notified in writing, the Investee may terminate the Contract or adjust the plan of the Project in proportion to the amount actually paid."
+  },
+  {
+   "p": "5.6 Invoices are paid within ........ (........) days of receiving them and their attachments, and delay in payment is a breach permitting suspension of performance after notice, without prejudice to the right to compensation."
+  },
+  {
+   "h": "Clause 6: Return and Distribution of Profits and Losses"
+  },
+  {
+   "p": "6.1 The Return is calculated from the net profits of the Project after deducting the operating expenses, the financial obligations and the agreed reserves. Leniency in applying any provision is not a waiver of it, and it remains effective for every later breach."
+  },
+  {
+   "p": "6.2 The profits are distributed at ........ (........) to the Investor and ........ (........) to the Investee, and the distribution period is fixed at ........ (........); leniency in applying any provision is not a waiver of it, and it remains effective for every later breach."
+  },
+  {
+   "p": "6.3 The financial statements are the basis for calculating the Return, and the Investor is entitled to review them and to request their supporting documents within ........ (........) days of their preparation."
+  },
+  {
+   "p": "6.4 If no profits are realised in a financial year, no Return is due to the Investor for that year, and that is not a breach by the Investee provided it proves that it managed the Project as the Contract requires."
+  },
+  {
+   "p": "6.5 Losses are deducted from the profits of the following years before any Return is distributed, and the Investor is not liable for losses exceeding the Investment Amount actually paid, unless the two parties agree otherwise in writing."
+  },
+  {
+   "p": "6.6 The Investee undertakes to pay the Return due within ........ (........) days of the approval of the financial statements."
+  },
+  {
+   "h": "Clause 7: Obligations of the First Party"
+  },
+  {
+   "p": "7.1 The Investor undertakes to pay the Investment Amount on the agreed dates. Breach of this is a material breach permitting rescission after written notice of ........ (........) days."
+  },
+  {
+   "p": "7.2 To provide the data and documents needed to complete the Contract, and to cooperate in the statutory procedures relating to the investment. (........) day(s)."
+  },
+  {
+   "p": "7.3 To refrain from interfering in the day-to-day management of the Project except within the limits agreed in writing. (........) day(s)."
+  },
+  {
+   "p": "7.4 To preserve the confidentiality of the information of the Project in accordance with Clause 10. (........) day(s)."
+  },
+  {
+   "p": "7.5 To notify the Investee in writing of any change in its particulars or in the ownership of its share within ........ (........) days of the change."
+  },
+  {
+   "p": "7.6 The Second Party submits a periodic report every ........ (........) on the progress of performance and on what it encounters, and failure to provide it is a breach capable of being remedied after written notice."
+  },
+  {
+   "h": "Clause 8: Obligations of the Second Party"
+  },
+  {
+   "p": "8.1 The Investee undertakes to use the Investment Amount for the purposes of the Project and in a way that serves the interest of the two parties. (........) day(s)."
+  },
+  {
+   "p": "8.2 To manage the Project with the efficiency and care of a person ordinarily experienced in its activity, and with regard to the regulations and licences required for the activity. (........) day(s)."
+  },
+  {
+   "p": "8.3 To keep regular financial records, and to prepare financial statements for each financial year within ........ (........) days of its end. (........) day(s)."
+  },
+  {
+   "p": "8.4 To submit a periodic report on the progress of the Project every ........ (........) months, showing the revenues, the expenses and any obstacles. (........) day(s)."
+  },
+  {
+   "p": "8.5 To refrain from disposing of the material assets of the Project, mortgaging them or selling them without the written consent of the Investor. (........) day(s)."
+  },
+  {
+   "p": "8.6 To refrain from charging the Project with any obligations in its own favour or in favour of others in a way that conflicts with the purpose of the Contract. (........) day(s)."
+  },
+  {
+   "p": "8.7 To notify the Investor immediately of any dispute, claim or event that may affect the Project or the Investment Amount. (........) day(s)."
+  },
+  {
+   "h": "Clause 9: Management, Governance and Review"
+  },
+  {
+   "p": "9.1 The Investee manages the Project, and is responsible for the operational decisions before the Investor in accordance with this Contract."
+  },
+  {
+   "p": "9.2 The Investor is entitled to review the records of the Project and its financial documents during working hours, on written notice ........ (........) days in advance."
+  },
+  {
+   "p": "9.3 The following material decisions are adopted with the written consent of the Investor: changing the activity of the Project. Selling material assets or mortgaging them. Borrowing for the Project in excess of ........ (........). Admitting a new partner or amending the distribution ratios."
+  },
+  {
+   "p": "9.4 The Investee undertakes to keep the documents of the Project for not less than ........ (........) years from the date of the end of the Contract."
+  },
+  {
+   "p": "9.5 Silence of the Investor on any notice is not consent to a decision, unless the Contract expressly provides otherwise."
+  },
+  {
+   "p": "9.6 Acceptance by either party of the other's delay in claiming a right is not a waiver of it, and the right remains until it is satisfied or lapses under the law."
+  },
+  {
+   "h": "Clause 10: Confidentiality and Data Protection"
+  },
+  {
+   "p": "10.1 Confidential Information is every piece of information that either party comes to know by virtue of this Contract and that relates to the Project, its financial figures, its clients, or its technical or commercial methods, whether written, oral or electronic."
+  },
+  {
+   "p": "10.2 Each party undertakes to preserve the confidentiality of this information, not to disclose it and not to use it for purposes other than the performance of the Contract, during the term of the Contract and for five years following its end whatever the cause of the end."
+  },
+  {
+   "p": "10.3 Each party undertakes not to copy or store the data of the other party outside the systems approved by it, and not to keep a copy of it after the end of the Contract except what the regulations require."
+  },
+  {
+   "p": "10.4 Each party undertakes to report immediately any incident of leakage or unauthorised access to the data."
+  },
+  {
+   "p": "10.5 The provisions of this Clause remain in force after the end of the Contract or its cancellation, and are an obligation independent of the other obligations of the Contract."
+  },
+  {
+   "p": "10.6 The Second Party undertakes to restrict access to Confidential Information to those whose duties require it, to bind them in writing to preserve it, and to return or destroy it with written confirmation on the end of the Contract."
+  },
+  {
+   "h": "Clause 11: Intellectual Property"
+  },
+  {
+   "p": "11.1 The marks, names, designs, programs and content of each party are its property alone, and this Contract grants the other party no right in them."
+  },
+  {
+   "p": "11.2 The Investee undertakes not to use the name or mark of the Investor in any advertisement or marketing material without written consent."
+  },
+  {
+   "p": "11.3 The works, programs and designs produced for the Project are the property of the Project, and are registered in the name agreed by the two parties in writing."
+  },
+  {
+   "p": "11.4 Each party acknowledges that what it provides to the other does not infringe the intellectual property rights of others, and undertakes to indemnify the other party against any claim arising from that."
+  },
+  {
+   "p": "11.5 Ownership of the outputs passes to the First Party on payment of the full consideration, the Second Party undertakes to deliver what is needed for independent use, and acknowledges that the outputs do not infringe the rights of others."
+  },
+  {
+   "p": "11.6 The Second Party acknowledges that it does not use in performing the Contract any programs or materials it has no right to use, and bears the consequence of any breach of that."
+  },
+  {
+   "h": "Clause 12: Liability and Indemnity"
+  },
+  {
+   "p": "12.1 Each party bears liability for the direct damage suffered by the other party as a result of its breach of its obligations under this Contract."
+  },
+  {
+   "p": "12.2 The Investee undertakes to indemnify the Investor for the direct damage resulting from its gross negligence, its use of the Investment Amount for purposes other than its own, or its breach of the confidentiality clause."
+  },
+  {
+   "p": "12.3 The Investor undertakes to indemnify the Investee for the direct damage resulting from its delay in paying the Investment Amount or its breach of the confidentiality clause."
+  },
+  {
+   "p": "12.4 Neither party is charged with liability for indirect or consequential damage or loss of profit, except in cases of wilful breach or breach of confidentiality."
+  },
+  {
+   "p": "12.5 The liability of the Investee towards the Investor does not exceed the total Investment Amount actually paid, except in cases of wilful breach or fraud."
+  },
+  {
+   "h": "Clause 13: Termination of the Contract and Exit"
+  },
+  {
+   "p": "13.1 The Contract ends on the expiry of its term or by written agreement of the two parties."
+  },
+  {
+   "p": "13.2 Either party may terminate the Contract where the other breaches a material obligation, after giving it written notice to correct the breach within ........ (........) days of the date of the notice."
+  },
+  {
+   "p": "13.3 The Investor may terminate the Contract if it is established that the Investment Amount was used for purposes other than those of the Project, or that the agreed reports were not provided for a period exceeding ........ (........) days after being notified in writing."
+  },
+  {
+   "p": "13.4 The Investee may terminate the Contract if the Investor delays payment of any instalment for a period exceeding ........ (........) days after being notified in writing."
+  },
+  {
+   "p": "13.5 On termination of the Contract for any reason, a final settlement is carried out covering: the value of the Investment Amount paid, the Return due up to the date of termination, and the obligations outstanding on the Project, and the balance due is paid within ........ (........) days of the approval of the settlement."
+  },
+  {
+   "p": "13.6 The termination of the Contract does not prejudice the clauses that by their nature shall remain after the end, in particular confidentiality, intellectual property and the settlement of accounts."
+  },
+  {
+   "h": "Clause 14: Force Majeure"
+  },
+  {
+   "p": "14.1 Neither party is liable for delay in or breach of performance arising from force majeure beyond its control, provided it proves that the event prevented performance."
+  },
+  {
+   "p": "14.2 Force majeure includes every event beyond control that prevents performance, such as natural disasters, fires, epidemics or decisions that stop the activity of the Project."
+  },
+  {
+   "p": "14.3 The affected party undertakes to notify the other party in writing within ........ (........) days of the occurrence of the event, and to make the effort needed to reduce its effects."
+  },
+  {
+   "p": "14.4 If the force majeure continues for a period exceeding ........ (........) days, either party may terminate the Contract by written notice without compensation, with the accounts settled up to the date of the end."
+  },
+  {
+   "p": "14.5 The Contract may not be assigned, and no part of it may be subcontracted, without prior written consent, and the party remains liable for the acts of the party it contracts with as if it had performed them itself."
+  },
+  {
+   "h": "Clause 15: Correspondence and General Provisions"
+  },
+  {
+   "p": "15.1 Correspondence and notices under this Contract shall be in writing and sent to the addresses stated in the Contract particulars, and correspondence issued from the registered email or WhatsApp number is a valid notice producing its effects."
+  },
+  {
+   "p": "15.2 Each party undertakes to notify the other in writing of any change in its address, its email or its WhatsApp number within ........ (........) days of the change, failing which correspondence to the previous address remains valid."
+  },
+  {
+   "p": "15.3 Partial invalidity: if any clause of this Contract is void or its performance is impossible, the rest of the Contract is not void, and the void clause is replaced by another clause that achieves its intended purpose as nearly as possible."
+  },
+  {
+   "p": "15.4 Amendment: this Contract may not be amended except by a written annex signed by the two parties, and an oral amendment produces no effect."
+  },
+  {
+   "p": "15.5 Courts: this Contract and its construction are governed by the provisions of Egyptian law, and the courts of the Arab Republic of Egypt have jurisdiction over any dispute arising from its performance or construction, unless the two parties agree in writing to arbitration."
+  },
+  {
+   "p": "15.6 Acknowledgement and copies: the two parties acknowledge that they have read all the clauses of this Contract and understood their content, that signature came after negotiation and consent, and that the Contract was drawn up in two originals, each party holding one to work by."
+  }
+ ],
+ "faq": [
+  [
+   "What does the template cover?",
+   "The template contains fifteen clauses: the preamble and definitions, the binding effect of the preamble and the contract documents, the subject and scope of the investment, the term, the investment amount and its payment, the return and the distribution of profits and losses, the obligations of each party, management and governance, confidentiality and data protection, intellectual property, liability and indemnity, termination and exit, force majeure, and correspondence and general provisions."
+  ],
+  [
+   "Is the template ready to use?",
+   "The template is made to be a clear starting point: you fill in the parties' details and the figures of the investment, and edit what concerns your case, and it may need adjustment according to the facts of the contract."
+  ],
+  [
+   "Can I edit the clauses?",
+   "The full text is on the page, ready to copy and edit."
+  ],
+  [
+   "Is this legal advice?",
+   "No. The templates are for guidance and are not legal advice, and they do not replace reviewing a qualified lawyer where needed."
+  ],
+  [
+   "Which contract do I need?",
+   "Try the selection guide: the templates are for guidance and are not legal advice."
+  ]
+ ],
+ "related": [
+  {
+   "slug": "partnership-contract",
+   "title": "Partnership Contract"
+  },
+  {
+   "slug": "company-management",
+   "title": "Company Management Contract"
+  },
+  {
+   "slug": "services-agreement",
+   "title": "Services Agreement"
+  }
+ ]
+}

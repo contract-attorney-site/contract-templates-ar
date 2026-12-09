@@ -1,0 +1,452 @@
+{
+ "title": "Online Store Management Contract",
+ "slug": "e-store-management",
+ "lang": "en",
+ "meta_description": "Online store management contract between the store owner and the manager: the scope of management and the performance indicators, the contract term, the fees and how they are paid, the powers of the manager and their limits, the obligations of each party, the accounts and monthly reports, products, prices and stock, payment, shipping and returns, confidentiality, termination, liability and compensation, force majeure and notices. Full text, ready to copy and edit, not legal advice.",
+ "note_line": "This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.",
+ "cat": "trade",
+ "kind": "contract",
+ "when": "This contract is signed when the owner of an online store hands its day-to-day running to a manager: updating products, handling orders, answering customers, running campaigns and reporting monthly. It fixes the limits of the manager's powers, who holds the accounts and the money, and the fee.",
+ "mistakes": "The mistake is leaving the manager's powers open, so he changes prices, picks a payment gateway or signs with a courier in the store's name. The second mistake is not fixing the monthly report and the right to inspect the store's dashboard, so the owner learns the sales figures only at the end of the term.",
+ "blocks": [
+  {
+   "h": "Contract particulars"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Contract No.",
+     "............."
+    ],
+    [
+     "Date of execution",
+     "....../....../........ "
+    ],
+    [
+     "Store",
+     "............."
+    ],
+    [
+     "Start date of performance",
+     "....../....../........ "
+    ],
+    [
+     "Contract term",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "First Party (Store Owner)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Party name / company",
+     "............."
+    ],
+    [
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity / legal representative",
+     "............."
+    ],
+    [
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Second Party (Store Manager)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Party name / company",
+     "............."
+    ],
+    [
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity / legal representative",
+     "............."
+    ],
+    [
+     "Address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Clause 1: Preamble and Definitions"
+  },
+  {
+   "p": "1.1 This Contract is concluded between the two parties named in the particulars above, and they have agreed that the Manager shall manage and operate the agreed online store for the account of the Owner, in accordance with the following clauses and conditions."
+  },
+  {
+   "p": "1.2 The following words have the meanings shown beside them, unless the context of the text requires otherwise: \"the Contract\": this Contract and its annexes. \"the Owner\": the First Party. \"the Manager\": the Second Party. \"the Store\": the online store and its accounts that are the subject of the management. \"the Management\": the works agreed in Clause 3. \"the Platform\": the entity through which the Store hosts its services. \"the Fees\": the consideration for the management agreed in Clause 5. \"Confidential Information\": everything defined in Clause 12."
+  },
+  {
+   "p": "1.3 The words used in this Contract are interpreted according to their meaning customary in the work of managing online stores, and the clauses are read together in a way that preserves the purpose of the Contract."
+  },
+  {
+   "p": "1.4 Words in this Contract are read in the singular and the plural, the masculine includes the feminine where the context so requires, and no term is understood in a sense contrary to the definition set out in this Clause."
+  },
+  {
+   "p": "1.5 Any term not defined in this Clause is interpreted according to its meaning customary in the activity of ........ (........), and in a way that does not conflict with the nature and purpose of the Contract."
+  },
+  {
+   "p": "1.6 Where a term appears in two languages, the Arabic wording prevails, and the translation is not relied on except to show the meaning where it is ambiguous. Each term is read according to its meaning customary in this activity, not its general meaning outside the context of the Contract."
+  },
+  {
+   "h": "Clause 2: Binding Force of the Preamble and the Contract Documents"
+  },
+  {
+   "p": "2.1 The preamble set out in Clause 1 is an integral part of this Contract and has full binding force in interpreting the clauses and defining the scope of the obligations."
+  },
+  {
+   "p": "2.2 The contract documents consist of: this Contract, the document of the scope of management, the list of products and prices, and any annex signed by the two parties."
+  },
+  {
+   "p": "2.3 Where an annex conflicts with the text of this Contract, the provisions of this Contract prevail, unless the annex states expressly that it amends a particular clause."
+  },
+  {
+   "p": "2.4 No prior or later oral understanding or promise is taken into account on signing the Contract, and this Contract together with all its annexes is the final expression of the will of the two parties."
+  },
+  {
+   "p": "2.5 The giving of any heading to a clause of the Contract does not change its scope or its effect, and the text, not the heading, is relied on in interpretation."
+  },
+  {
+   "h": "Clause 3: Subject Matter and Scope of Management"
+  },
+  {
+   "p": "3.1 The Manager carries out the following works in the Store: ........ (........). Everything stated in the Annex is deemed part of the scope, and no work outside it is performed before it is approved in writing."
+  },
+  {
+   "p": "3.2 The Management includes: updating the products, their descriptions and their images, managing the orders and following them up, answering the customers' enquiries, preparing the periodic reports, and carrying out the agreed promotional campaigns."
+  },
+  {
+   "p": "3.3 The Management does not include any financial obligation on the Owner beyond what is agreed in writing, nor the purchase of stock or contracting with suppliers except under an independent annex."
+  },
+  {
+   "p": "3.4 The Management does not include the technical work of developing the Platform or amending its software except by independent agreement. Everything stated in the Annex is deemed part of the scope, and no work outside it is performed before it is approved in writing."
+  },
+  {
+   "p": "3.5 The scope of the management and the performance indicators are fixed in an attached document, and are the basis for assessing the performance of the Contract."
+  },
+  {
+   "p": "3.6 The Manager may not assign the management in whole or a material part of it to another without the prior written consent of the Owner."
+  },
+  {
+   "h": "Clause 4: Term of the Contract"
+  },
+  {
+   "p": "4.1 The term of the Contract begins on the start date of performance stated in the particulars of the Contract and continues for ............... ending on ....../....../........ ."
+  },
+  {
+   "p": "4.2 The Contract may be renewed by a written annex signed by the two parties not less than ............... days before its expiry."
+  },
+  {
+   "p": "4.3 The continuation of the Manager in the management after the term expires is not an implied renewal except under a written annex."
+  },
+  {
+   "p": "4.4 The Contract ends before its term in the cases of termination provided for in Clause 13."
+  },
+  {
+   "p": "4.5 If performance of the Contract continues after its term expires with written agreement, the new term is counted from the date of the previous expiry, and the same conditions apply to the later work without need for a new contract."
+  },
+  {
+   "h": "Clause 5: Fees and Mechanism of Payment"
+  },
+  {
+   "p": "5.1 The Owner undertakes to pay the Manager fees as follows: fixed monthly fee: ...............; consideration for performance calculated as follows: ...............; consideration for additional campaigns:"
+  },
+  {
+   "p": "5.2 The monthly fees are paid within ............... days of the end of each month after the monthly report is submitted. They fall due on completion of what they correspond to, not on signature, and what corresponds to a breach that has not been remedied is deducted from them."
+  },
+  {
+   "p": "5.3 The amounts due are paid in the agreed manner: bank transfer to account No. ............... or any other means agreed by the two parties in writing."
+  },
+  {
+   "p": "5.4 The operating expenses approved are disbursed from the Store's accounts or by the Owner as agreed in writing, and are not deducted from the Fees."
+  },
+  {
+   "p": "5.5 The Manager may not collect any amount from the Store's customers for himself, nor collect cash amounts in the name of the Store."
+  },
+  {
+   "p": "5.6 The Fees may not be amended except by a written annex signed by the two parties."
+  },
+  {
+   "h": "Clause 6: Powers of the Manager and Their Limits"
+  },
+  {
+   "p": "6.1 The Manager exercises his powers within the limits of the agreed scope of management and of what the Owner approves in writing. Leniency in applying any provision is not a waiver of it, and it remains in force on every later breach."
+  },
+  {
+   "p": "6.2 The Manager may not change the prices of the main products or the policy of exchange and return without written consent."
+  },
+  {
+   "p": "6.3 The Manager may not grant any discounts exceeding the agreed percentage, which is ..............., without written consent."
+  },
+  {
+   "p": "6.4 The Manager may not contract with a shipping company or a payment gateway or any supplier in the name of the Store without written consent."
+  },
+  {
+   "p": "6.5 The Manager may not change the bank details of the Store or the means of receiving the amounts."
+  },
+  {
+   "p": "6.6 The Manager may not destroy any data or delete any records from the Store, and undertakes to retain them for the term of the Contract."
+  },
+  {
+   "h": "Clause 7: Obligations of the Manager"
+  },
+  {
+   "p": "7.1 It undertakes to manage the Store with professional knowledge and the customary care. Breach of that is a material breach permitting termination after written notice of ........ (........) days."
+  },
+  {
+   "p": "7.2 It undertakes to update the products, the prices and the stock on the basis of the data approved by the Owner."
+  },
+  {
+   "p": "7.3 It undertakes to answer the customers' enquiries within ............... hours during the agreed working times."
+  },
+  {
+   "p": "7.4 It undertakes to follow up the orders until they are delivered, and to notify the Owner of any material complaint or request for return."
+  },
+  {
+   "p": "7.5 It undertakes to prepare a monthly report showing the sales, the orders, the returns and the performance of the campaigns."
+  },
+  {
+   "p": "7.6 It undertakes to notify the Owner immediately of any technical fault or event affecting the reputation of the Store."
+  },
+  {
+   "p": "7.7 It undertakes to preserve the confidentiality of the data of the Store and the customers in accordance with Clause 12."
+  },
+  {
+   "h": "Clause 8: Obligations of the Owner"
+  },
+  {
+   "p": "8.1 It undertakes to pay the Fees at their agreed times."
+  },
+  {
+   "p": "8.2 It undertakes to provide the products, their data and their approved prices, and to guarantee the availability of the announced stock."
+  },
+  {
+   "p": "8.3 It undertakes to hand the Manager the access powers needed to manage the Store, and not to change them without notice."
+  },
+  {
+   "p": "8.4 It undertakes to answer the Manager's requests and approve his decisions within ............... working days."
+  },
+  {
+   "p": "8.5 It undertakes to provide the Store's statutory documents and its official contact details."
+  },
+  {
+   "p": "8.6 It undertakes to preserve the confidentiality of the Manager's methods and his fees in accordance with Clause 12."
+  },
+  {
+   "h": "Clause 9: Accounts and Reports"
+  },
+  {
+   "p": "9.1 The Store's accounts and its bank account remain in the name of the Owner, and no new account may be opened in the name of the Store without his consent."
+  },
+  {
+   "p": "9.2 The Manager undertakes to provide a monthly report on the sales, the orders and the operating expenses."
+  },
+  {
+   "p": "9.3 The Owner has the right to inspect the Store's dashboard and its data at any time."
+  },
+  {
+   "p": "9.4 The Manager undertakes to support every operating expense with a document, and no expense that is not documented is taken into account."
+  },
+  {
+   "p": "9.5 The monthly report is approved if the Owner does not object to it in writing within ............... days of its submission."
+  },
+  {
+   "p": "9.6 The Manager undertakes to provide a monthly statement of the cancelled orders and their reasons, and an analysis of the agreed performance indicators."
+  },
+  {
+   "h": "Clause 10: Products, Prices and Stock"
+  },
+  {
+   "p": "10.1 The Owner undertakes that the descriptions and specifications of the products are correct and conform to the regulations."
+  },
+  {
+   "p": "10.2 The Manager may not list a product not approved by the Owner or change its description contrary to the truth."
+  },
+  {
+   "p": "10.3 The Manager undertakes to notify the Owner when the stock falls below the agreed limit."
+  },
+  {
+   "p": "10.4 The Owner bears responsibility for the availability of the product and its ability to fulfil the accepted orders."
+  },
+  {
+   "p": "10.5 The Manager bears responsibility for any error in entering the prices or the descriptions that is attributable to him, and undertakes to correct it immediately."
+  },
+  {
+   "p": "10.6 The Owner undertakes to notify the Manager of any change in the prices or the stock before carrying it out."
+  },
+  {
+   "h": "Clause 11: Payment, Shipping and Returns"
+  },
+  {
+   "p": "11.1 The agreed means of payment and the payment gateways are fixed in an attached annex, and no other means may be added without written consent."
+  },
+  {
+   "p": "11.2 The Manager undertakes to follow up the doubtful payment operations and to report them to the Owner."
+  },
+  {
+   "p": "11.3 The policy of shipping, exchange and return is fixed in writing, and the Manager undertakes to apply it towards the customers."
+  },
+  {
+   "p": "11.4 The Owner bears the cost of the shipped products and the returns according to his policy, unless the error is attributable to the Manager."
+  },
+  {
+   "p": "11.5 The Manager undertakes to document every request for return and its reasons, and to process it within the agreed period."
+  },
+  {
+   "h": "Clause 12: Confidentiality and Data Protection"
+  },
+  {
+   "p": "12.1 Confidential information is every piece of information that either party comes to know by virtue of this Contract and that relates to the Store or the products or the sales or the customers' data or the prices, whether it is written, oral or electronic."
+  },
+  {
+   "p": "12.2 Each party undertakes to keep this information confidential, and not to disclose it or use it for purposes other than performing the Contract, during the term of the Contract and for five years following its expiry, whatever the reason for expiry."
+  },
+  {
+   "p": "12.3 The Manager undertakes not to use the Store's customer data in any marketing for his own account or for the account of another, and not to transfer it outside the Store."
+  },
+  {
+   "p": "12.4 Each party undertakes to report immediately any incident of leakage or unauthorised access to the data."
+  },
+  {
+   "p": "12.5 The provisions of this Clause remain in force after the Contract expires or is cancelled, and are deemed an obligation independent of the other obligations of the Contract."
+  },
+  {
+   "h": "Clause 13: Termination of the Contract"
+  },
+  {
+   "p": "13.1 The Contract ends on the expiry of its term or by written agreement of the two parties."
+  },
+  {
+   "p": "13.2 Either party may terminate the Contract in the event of a breach by the other party of a material obligation, and after notifying it in writing to remedy the breach within ............... days of the date of the notice."
+  },
+  {
+   "p": "13.3 The Owner may terminate the Contract immediately if it is established that the Manager collected amounts for himself, used the customer data for his own account, or changed the prices or the accounts in breach."
+  },
+  {
+   "p": "13.4 Either party may terminate the Contract by written notice ............... days in advance without giving a reason, with payment of the Fees up to the date of termination."
+  },
+  {
+   "p": "13.5 On the expiry of the Contract, the Manager undertakes to hand the Owner the powers and the accounts of the Store, and to return everything relating to the Store of data and documents."
+  },
+  {
+   "p": "13.6 Termination of the Contract does not affect the clauses whose nature requires them to survive after it, in particular confidentiality and the settlement of accounts."
+  },
+  {
+   "p": "13.7 If a party delays beyond the agreed time of performance, the other party is entitled to a delay penalty on the basis of ........ (........) for each day, with a maximum of ........ (........) of the value of the consideration, without prejudice to the right to terminate and to compensation."
+  },
+  {
+   "h": "Clause 14: Liability and Compensation"
+  },
+  {
+   "p": "14.1 Each party bears liability for the direct damage that befalls the other party as a result of its breach of its obligations under this Contract."
+  },
+  {
+   "p": "14.2 The Manager undertakes to compensate the Owner for the direct damage resulting from his negligence, his exceeding his powers, or his breach of the confidentiality clause."
+  },
+  {
+   "p": "14.3 The Owner undertakes to compensate the Manager for the direct damage resulting from his delay in payment or from incorrect data about the products and the stock."
+  },
+  {
+   "p": "14.4 The Manager is not liable for the results of the decisions approved by the Owner or for a fall in sales resulting from market conditions."
+  },
+  {
+   "p": "14.5 Neither party is held liable for indirect or consequential damage or for loss of profit, except in cases of deliberate breach or fraud."
+  },
+  {
+   "p": "14.6 No amount may be deducted from the dues of either party as compensation for damage except under a judgment or a written agreement between the two parties."
+  },
+  {
+   "h": "Clause 15: Force Majeure, Notices and General Provisions"
+  },
+  {
+   "p": "15.1 Neither party is liable for delay or breach in performance arising from force majeure outside its will, once it proves that it prevented performance, and the affected party undertakes to notify the other party in writing within ............... days of the occurrence of the event."
+  },
+  {
+   "p": "15.2 The correspondence and notices under this Contract are made in writing, are sent to the addresses shown in the particulars of the Contract, and correspondence issued from the registered email or WhatsApp number is deemed valid notice producing its effects."
+  },
+  {
+   "p": "15.3 Each party undertakes to notify the other party in writing of any change in its address, its email or its WhatsApp number within ............... days of the change, failing which correspondence sent to the previous address remains valid."
+  },
+  {
+   "p": "15.4 Partial invalidity: if any clause of this Contract is void or its performance is impossible, the rest of the Contract is not void, and the void clause is replaced by another clause that achieves the purpose intended by it as closely as possible."
+  },
+  {
+   "p": "15.5 Amendment: this Contract may not be amended except by a written annex signed by the two parties, and an oral amendment is deemed to produce no effect."
+  },
+  {
+   "p": "15.6 Courts: this Contract and its interpretation are subject to the provisions of Egyptian law, and the courts of the Arab Republic of Egypt have jurisdiction to hear any dispute arising from its performance or its interpretation, unless the two parties agree in writing on arbitration."
+  },
+  {
+   "p": "15.7 Acknowledgment of review and copies of the Contract: the two parties acknowledge that they have reviewed all the clauses of this Contract and understood their content, that they signed it after negotiation and with consent, and that the Contract is drawn up in two original copies, each party holding one to act upon."
+  },
+  {
+   "p": "15.8 The courts of the Arab Republic of Egypt have jurisdiction to hear any dispute arising from this Contract, and each party retains its right to resort to arbitration if the two agree in writing."
+  },
+  {
+   "p": "15.9 The signature by a party of this Contract is an acknowledgment by it that it has reviewed all its clauses and annexes and accepted them, and it is not accepted to plead ignorance of any clause after signature."
+  },
+  {
+   "p": "15.10 Neither party may assign the Contract or any right under it to another without the written consent of the other party, and the assignor remains liable for everything arising from the assignment."
+  },
+  {
+   "p": "15.11 This Contract may not be amended except by a written document signed by the two parties or their representatives, and no oral amendment or amendment through correspondence alone is taken into account."
+  },
+  {
+   "p": "15.12 This Contract is drawn up in Arabic, and its Arabic version is the authoritative one in the event of any conflict with a translation, and each party is handed a signed copy of it."
+  }
+ ],
+ "faq": [],
+ "related": [
+  {
+   "slug": "distribution-agreement",
+   "title": "Distribution Agreement"
+  },
+  {
+   "slug": "supply-agreement",
+   "title": "Supply Agreement"
+  }
+ ]
+}

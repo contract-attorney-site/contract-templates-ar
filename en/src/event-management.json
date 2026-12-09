@@ -1,0 +1,452 @@
+{
+ "title": "Event Management Contract",
+ "slug": "event-management",
+ "lang": "en",
+ "meta_description": "Event management contract: scope of organisation, term and timetable, budget and payment, obligations of the organiser and the client, licences, permits and safety, subcontractors, cancellation and postponement, intellectual property, insurance and liability, confidentiality and termination.",
+ "note_line": "This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.",
+ "cat": "services",
+ "kind": "contract",
+ "lede": "An event management contract - the full text is on this page for reading and reference. It is not legal advice.",
+ "when": "Use it when a client engages an organiser to run a conference or event, with the scope, the timetable, the budget and the instalments fixed in one document.",
+ "mistakes": "The commonest mistake is leaving the scope document and the cancellation percentages blank, then arguing over what was included and what the client owes when the event is called off.",
+ "blocks": [
+  {
+   "h": "Contract particulars"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Contract No.",
+     "............."
+    ],
+    [
+     "Date of execution",
+     "....../....../........ "
+    ],
+    [
+     "Event and venue",
+     "........................"
+    ],
+    [
+     "Date of the event",
+     "....../....../........ "
+    ],
+    [
+     "Expected attendance",
+     "................"
+    ]
+   ]
+  },
+  {
+   "h": "First Party (Client)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Name / establishment",
+     "................................"
+    ],
+    [
+     "ID / commercial register No.",
+     "................................"
+    ],
+    [
+     "Capacity / authorised representative",
+     "................................"
+    ],
+    [
+     "Address",
+     "................................"
+    ],
+    [
+     "Email",
+     "................................"
+    ],
+    [
+     "WhatsApp number",
+     "................................"
+    ]
+   ]
+  },
+  {
+   "h": "Second Party (Organiser)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Details"
+    ],
+    [
+     "Name / establishment",
+     "................................"
+    ],
+    [
+     "ID / commercial register No.",
+     "................................"
+    ],
+    [
+     "Licence No.",
+     "................................"
+    ],
+    [
+     "Address",
+     "................................"
+    ],
+    [
+     "Email",
+     "................................"
+    ],
+    [
+     "WhatsApp number",
+     "................................"
+    ]
+   ]
+  },
+  {
+   "h": "Clause 1: Preamble and Definitions"
+  },
+  {
+   "p": "1.1 This Contract is concluded between the two parties named in the particulars above, and they have agreed that the Organiser shall organise the agreed event for the Client, in accordance with the following clauses and conditions."
+  },
+  {
+   "p": "1.2 The following words bear the meanings shown against them, unless the context of the text requires otherwise: \"Contract\": this Contract and its annexes. \"Client\": the First Party. \"Organiser\": the Second Party. \"Event\": the conference or activity that is the subject of the organisation. \"Deliverables\": the equipment, services and materials agreed in Clause 3. \"Budget\": the value agreed in Clause 5. \"Venue\": the site of the event. \"Confidential information\": everything defined in Clause 13."
+  },
+  {
+   "p": "1.3 The words in this Contract are construed according to their sense commonly recognised in event organisation work, and the clauses are read together so as to preserve the purpose of the Contract."
+  },
+  {
+   "p": "1.4 Terms in this Contract are read in the singular and the plural, the masculine includes the feminine where the context so requires, and no term is understood in a sense that conflicts with the definition in this Clause."
+  },
+  {
+   "p": "1.5 Each term not defined in this Clause is construed according to its sense commonly recognised in the activity of ........ (........), and in a way that does not conflict with the nature and purpose of the Contract."
+  },
+  {
+   "p": "1.6 Where a term appears in two languages, the Arabic wording prevails, and the translation is resorted to only to clarify meaning where there is ambiguity. Each term is read in its sense commonly recognised in this activity, not in its general sense outside the context of the Contract."
+  },
+  {
+   "h": "Clause 2: Binding Effect of the Preamble and Contract Documents"
+  },
+  {
+   "p": "2.1 The preamble in Clause 1 is an integral part of this Contract and has full binding force in interpreting the clauses and determining the scope of the obligations."
+  },
+  {
+   "p": "2.2 The Contract documents consist of: this Contract, the document of the scope of organisation, the timetable of performance, and any annex signed by the parties."
+  },
+  {
+   "p": "2.3 Where any annex conflicts with the text of this Contract, the provisions of this Contract prevail, unless the annex expressly states that it amends a particular clause."
+  },
+  {
+   "p": "2.4 No prior or subsequent oral understanding or promise is taken into account on signature of the Contract, and this Contract together with all its annexes is the final expression of the will of the parties."
+  },
+  {
+   "p": "2.5 The assignment of any heading to any clause of the Contract does not change its scope or its effect, and the text, not the heading, is relied on in interpretation."
+  },
+  {
+   "h": "Clause 3: Subject of the Contract and Scope of Organisation"
+  },
+  {
+   "p": "3.1 The Organiser undertakes to carry out the following works to organise the event: ........ (........). Everything stated in the annex is deemed part of the scope, and no work outside it is performed before it is approved in writing."
+  },
+  {
+   "p": "3.2 The services include: preparing the venue, sound and lighting, registration and hospitality, managing attendance, photography, and coordinating the programme with the Client. Everything stated in the annex is deemed part of the scope, and no work outside it is performed before it is approved in writing."
+  },
+  {
+   "p": "3.3 The scope of organisation, the number of halls, seats and equipment are fixed in an attached scope document, and any addition outside it is deemed additional work for a consideration agreed in writing."
+  },
+  {
+   "p": "3.4 The services do not include organising the travel or accommodation of the guests except under a separate annex."
+  },
+  {
+   "p": "3.5 The Organiser may not entrust the performance, in whole or in part, to another contractor without the prior written consent of the Client."
+  },
+  {
+   "p": "3.6 The Organiser may not change the venue, the date or the programme without the written consent of the Client."
+  },
+  {
+   "h": "Clause 4: Term of the Contract and the Timetable"
+  },
+  {
+   "p": "4.1 The Contract begins on the date of its signature, and its works continue until the end of the event and the delivery of the deliverables on ....../....../........ . This period is calculated in Gregorian days from the date of the written notice, not from the date of knowledge."
+  },
+  {
+   "p": "4.2 The Organiser undertakes to provide a detailed timetable of the preparation stages ........ days before the date of the event."
+  },
+  {
+   "p": "4.3 The Organiser undertakes to notify the Client of any delay in preparation as soon as he learns of it, and not later than ........ hours from its occurrence."
+  },
+  {
+   "p": "4.4 Delay by the Client in approving or in providing data is not deemed delay by the Organiser, and the periods resulting from it are extended by the amount of the delay."
+  },
+  {
+   "p": "4.5 If performance of the Contract continues after expiry of its term with written agreement, the new period is counted from the date of the previous expiry, and the same terms apply to the subsequent work without need for a new contract."
+  },
+  {
+   "p": "4.6 Periods are calculated in Gregorian days, and if the last day falls on an official holiday it extends to the next working day."
+  },
+  {
+   "h": "Clause 5: Consideration and Payment Mechanism"
+  },
+  {
+   "p": "5.1 The Client undertakes to pay the Organiser a total consideration of ........ for organising the event, as follows: advance payment: ........ paid within ........ days of the signature of the Contract. Payment before the event: ......... Remaining payment: ........ after delivery of the closing report."
+  },
+  {
+   "p": "5.2 The amounts due are paid by the agreed method: bank transfer to account No. ........ or any other means agreed by the parties in writing. It falls due on completion of what corresponds to it, not on signature, and there is deducted from it what corresponds to an unremedied breach."
+  },
+  {
+   "p": "5.3 Operating expenses are paid out of the Budget as agreed, and the Organiser may not exceed the items of the Budget without written consent."
+  },
+  {
+   "p": "5.4 The Organiser undertakes to issue a detailed invoice for each item of cost and its supporting document, and no amount not invoiced may be relied on."
+  },
+  {
+   "p": "5.5 The Budget may not be amended except by a written annex signed by the parties."
+  },
+  {
+   "p": "5.6 Invoices are paid within ........ (........) days of their receipt together with their attachments, and delay in payment is deemed a breach that permits suspension of performance after notice, without prejudice to the right to compensation."
+  },
+  {
+   "h": "Clause 6: Obligations of the Organiser"
+  },
+  {
+   "p": "6.1 The Organiser undertakes to carry out the organisation works in accordance with the scope document and at the agreed times. Breach of that is a material breach that permits termination after written notice of ........ (........) days."
+  },
+  {
+   "p": "6.2 The Organiser undertakes to provide qualified staff and equipment fit for use. (........) days."
+  },
+  {
+   "p": "6.3 The Organiser undertakes to maintain the quality of the service and to deal with any defect during the event immediately. (........) days."
+  },
+  {
+   "p": "6.4 The Organiser undertakes to notify the Client of any matter affecting the event, its reputation or the safety of those attending. (........) days."
+  },
+  {
+   "p": "6.5 The Organiser undertakes to submit a closing report after the event showing what was performed, the attendance and the observations. (........) days."
+  },
+  {
+   "p": "6.6 The Organiser undertakes to remove the equipment and to restore the venue to its condition after the end of the event. (........) days."
+  },
+  {
+   "p": "6.7 The Organiser undertakes to preserve the confidentiality of the data of the Client and of the programme of the event in accordance with Clause 13. (........) days."
+  },
+  {
+   "p": "6.8 The Organiser undertakes to keep a record of attendance and the recordings for ........ days after the event, and to provide it to the Client on request. (........) days."
+  },
+  {
+   "h": "Clause 7: Obligations of the Client"
+  },
+  {
+   "p": "7.1 The Client undertakes to pay the consideration at its agreed times. (........) days."
+  },
+  {
+   "p": "7.2 The Client undertakes to provide the programme, the list of speakers and the special requirements before the agreed times. (........) days."
+  },
+  {
+   "p": "7.3 The Client undertakes to approve the designs and the media materials within ........ working days of their submission. (........) days."
+  },
+  {
+   "p": "7.4 The Client undertakes to provide the list of guests and any permits necessary for entry to the venue where agreed. (........) days."
+  },
+  {
+   "p": "7.5 The Client undertakes not to charge any other party with works falling within the scope of the Contract without notifying the Organiser. (........) days."
+  },
+  {
+   "p": "7.6 The Client undertakes to preserve the confidentiality of the prices of the Organiser and his suppliers in accordance with Clause 13. (........) days."
+  },
+  {
+   "h": "Clause 8: Licences, Permits and Safety"
+  },
+  {
+   "p": "8.1 The Organiser undertakes to obtain the licences and permits necessary to hold the event sufficiently before its date. Leniency in applying any provision is not a waiver of it, and it remains in force on every subsequent breach."
+  },
+  {
+   "p": "8.2 The Organiser undertakes to apply the safety requirements, the emergency exits and the capacity of the venue, and not to exceed the authorised capacity."
+  },
+  {
+   "p": "8.3 The Organiser undertakes to provide the staff responsible for organising entry and safety during the event."
+  },
+  {
+   "p": "8.4 The Organiser bears responsibility for any fine or stoppage resulting from his breach of the licences or the safety requirements."
+  },
+  {
+   "p": "8.5 The Client undertakes to obtain the permits relating to him for content or photography where needed."
+  },
+  {
+   "p": "8.6 The Contract may not be assigned, nor may any part of it be subcontracted, without prior written consent, and the party remains responsible for the acts of the person he contracts with as if he had performed them himself."
+  },
+  {
+   "h": "Clause 9: Subcontractors and Suppliers"
+  },
+  {
+   "p": "9.1 The Organiser may contract with suppliers to perform parts of the services, and remains responsible to the Client for their performance."
+  },
+  {
+   "p": "9.2 The Organiser undertakes that his contracts with suppliers shall be consistent with his obligations under this Contract."
+  },
+  {
+   "p": "9.3 The Organiser may not collect from the Client any sums for the services of his suppliers exceeding what is agreed in the Budget."
+  },
+  {
+   "p": "9.4 The Organiser bears the differences in price resulting from his contracting with his suppliers, unless otherwise agreed in writing."
+  },
+  {
+   "p": "9.5 The Organiser undertakes to notify the Client of any supplier whose replacement would affect the Budget or the programme before it is done."
+  },
+  {
+   "h": "Clause 10: Cancellation, Postponement and Changes"
+  },
+  {
+   "p": "10.1 If the Contract is cancelled more than ........ days before the event, the Organiser is entitled only to the expenses he has actually incurred and established."
+  },
+  {
+   "p": "10.2 If the Contract is cancelled less than the period stated before the event, the Organiser is entitled to ........ of the Budget against the commitments he has entered into."
+  },
+  {
+   "p": "10.3 If the event is postponed for a reason not attributable to the Organiser, it is held on the new date without additional consideration, and any new costs are renegotiated."
+  },
+  {
+   "p": "10.4 If the Contract is cancelled because of a breach by the Organiser, the Client may recover what he has paid, with his right to compensation."
+  },
+  {
+   "p": "10.5 The Organiser may not cancel the Contract or withdraw after preparation has begun except for a reason beyond his control and with immediate written notice."
+  },
+  {
+   "h": "Clause 11: Intellectual Property and Media Materials"
+  },
+  {
+   "p": "11.1 The materials and designs prepared by the Organiser remain his property, and the Client is granted a licence to use them within the limits of the event. This includes the files and sources handed over, and the right remains after the end of the Contract."
+  },
+  {
+   "p": "11.2 The materials provided by the Client remain his property, and the Organiser may not use them outside the event."
+  },
+  {
+   "p": "11.3 Neither party may use the name or the mark of the other party in any announcement outside the scope of the event without written consent."
+  },
+  {
+   "p": "11.4 The Organiser undertakes to deliver to the Client a copy of the photographed materials and the final recordings after the event."
+  },
+  {
+   "p": "11.5 The Organiser acknowledges that the materials he uses do not infringe the intellectual property rights of others, and undertakes to compensate the Client for any claim arising from that."
+  },
+  {
+   "h": "Clause 12: Insurance and Liability"
+  },
+  {
+   "p": "12.1 The Organiser undertakes to insure his liability towards third parties and for the workers during the preparation and the holding of the event."
+  },
+  {
+   "p": "12.2 The Organiser undertakes to provide what establishes the insurance cover on request."
+  },
+  {
+   "p": "12.3 The Organiser bears responsibility for the damage caused to the venue or to the equipment of the Client through his negligence or his breach of the safety requirements."
+  },
+  {
+   "p": "12.4 The Organiser is not liable for damage resulting from instructions issued by the Client or from materials he provided that conflict with the laws."
+  },
+  {
+   "p": "12.5 Neither party is liable for indirect or consequential damage or loss of profit, except in cases of wilful breach or fraud."
+  },
+  {
+   "p": "12.6 The liability of the Organiser towards the Client does not exceed the value of the agreed Budget, except in cases of wilful breach or breach of confidentiality."
+  },
+  {
+   "h": "Clause 13: Confidentiality and Data Protection"
+  },
+  {
+   "p": "13.1 Confidential information means all information either party becomes aware of by reason of this Contract and which relates to the programme of the event, the attendance list or the prices of the Organiser and his suppliers, whether written, oral or electronic."
+  },
+  {
+   "p": "13.2 Each party undertakes to maintain the confidentiality of this information and not to disclose it or use it for purposes other than performing the Contract, during the term of the Contract and for five years following its end, whatever the reason for the end."
+  },
+  {
+   "p": "13.3 The Organiser undertakes not to use the data of the guests for purposes other than those of the event, and not to share it with others except with written consent."
+  },
+  {
+   "p": "13.4 Each party undertakes to report immediately any incident of leakage or unauthorised access to the data."
+  },
+  {
+   "p": "13.5 The provisions of this Clause survive the end or cancellation of the Contract, and are an obligation independent of the other obligations of the Contract."
+  },
+  {
+   "h": "Clause 14: Termination of the Contract"
+  },
+  {
+   "p": "14.1 The Contract ends on the end of the event, the delivery of the deliverables and the closing report, and the payment of the amounts due."
+  },
+  {
+   "p": "14.2 Either party may terminate the Contract where the other party breaches a material obligation, and after notifying him in writing to remedy the breach within ........ days of the date of the notice."
+  },
+  {
+   "p": "14.3 The Client may terminate the Contract immediately where the Organiser has not obtained the licences or the safety requirements, or where his disclosure of the data of the event is established."
+  },
+  {
+   "p": "14.4 Either party may terminate the Contract by written notice ........ days in advance without giving a reason, with the provisions of cancellation in Clause 10 applied."
+  },
+  {
+   "p": "14.5 On the end of the Contract, the Organiser undertakes to deliver the materials, the reports and what belongs to the Client, and the amounts due are settled within ........ days."
+  },
+  {
+   "p": "14.6 The termination of the Contract does not affect the clauses whose nature requires them to survive the end, in particular confidentiality and intellectual property."
+  },
+  {
+   "h": "Clause 15: Force Majeure, Correspondence and General Provisions"
+  },
+  {
+   "p": "15.1 Neither party is liable for any delay or failure in performance arising from force majeure beyond its control, where it establishes that it prevented performance, and the affected party undertakes to notify the other party in writing within ........ days of the occurrence of the event."
+  },
+  {
+   "p": "15.2 Correspondence and notices under this Contract are in writing and are sent to the addresses stated in the Contract particulars, and correspondence sent from the registered email or WhatsApp number is deemed valid notice producing its effects."
+  },
+  {
+   "p": "15.3 Each party undertakes to notify the other in writing of any change in its address, its email or its WhatsApp number within ........ days of the change, failing which correspondence to the previous address remains valid."
+  },
+  {
+   "p": "15.4 Partial invalidity: if any clause of this Contract is invalid or impossible to perform, the rest of the Contract is not invalidated, and the invalid clause is replaced by another that achieves the purpose intended by it as closely as possible."
+  },
+  {
+   "p": "15.5 Amendment: this Contract may not be amended except by a written annex signed by the parties, and an oral amendment produces no effect."
+  },
+  {
+   "p": "15.6 Courts: this Contract and its interpretation are subject to the provisions of Egyptian law, and the courts of the Arab Republic of Egypt have jurisdiction to hear any dispute arising from its performance or its interpretation, unless the parties agree in writing to arbitration."
+  },
+  {
+   "p": "15.7 Acknowledgment of review and copies of the Contract: the parties acknowledge that they have reviewed all the clauses of this Contract and understood their content, that signature came after negotiation and satisfaction, and that the Contract was drawn up in two originals, each party holding a copy to act upon."
+  }
+ ],
+ "faq": [
+  [
+   "What does the template cover?",
+   "The template contains 15 clauses: the preamble and definitions, the binding effect of the preamble and the contract documents, the subject of the contract and the scope of organisation, the term and the timetable, the consideration and the payment mechanism, the obligations of the organiser, the obligations of the client, licences, permits and safety, subcontractors and suppliers, cancellation, postponement and changes, intellectual property and media materials, insurance and liability, confidentiality and data protection, termination, and force majeure, correspondence and general provisions."
+  ],
+  [
+   "Is this a substitute for legal advice?",
+   "No. It is a template for reading and reference, and it is not legal advice. Have it reviewed by a lawyer for your own case."
+  ],
+  [
+   "Can I edit the text?",
+   "Yes. The text is on the page and in the Word file, and you can fill in the blanks and the particulars with your own details."
+  ],
+  [
+   "What happens if the event is cancelled?",
+   "The template scales the organiser's entitlement to how close the cancellation is: before the stated period he is entitled only to the expenses actually incurred, and after it to a fixed percentage of the budget against the commitments he has entered into."
+  ]
+ ],
+ "related": [
+  {
+   "slug": "catering-supply",
+   "title": "Catering Supply Agreement"
+  },
+  {
+   "slug": "services-agreement",
+   "title": "Services Agreement"
+  }
+ ]
+}

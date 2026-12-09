@@ -1,0 +1,788 @@
+{
+ "title": "School Transport Contract",
+ "slug": "school-transport",
+ "lang": "en",
+ "meta_description": "School transport contract: routes and timetables, vehicles and safety requirements, drivers and supervisors, obligations of the school, student safety and emergencies, insurance, supervision and reports, liability, confidentiality, termination, force majeure, notices and dispute settlement.",
+ "note_line": "This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.",
+ "cat": "services",
+ "kind": "contract",
+ "lede": "A school transport contract - the full text is on this page for reading and reference. It is not legal advice.",
+ "when": "Use it when a school engages a carrier to move students between pick-up points and the school each day, with the routes, the vehicles, the drivers and the safety requirements written into one document.",
+ "mistakes": "The commonest mistake is leaving the routes annex and the replacement-vehicle time blank, so nobody can tell on the morning of a breakdown who is responsible for what.",
+ "blocks": [
+  {
+   "h": "First: contract particulars"
+  },
+  {
+   "table": [
+    [
+     "Contract No.",
+     "Date of the contract",
+     "Place of conclusion"
+    ],
+    [
+     "........",
+     "....../....../........ AH, corresponding to ....../....../........ ",
+     "........"
+    ]
+   ]
+  },
+  {
+   "h": "Particulars of the First Party (the contracting body)"
+  },
+  {
+   "table": [
+    [
+     "First Party - the contracting body (the beneficiary of the service)",
+     "First Party - the contracting body (the beneficiary of the service)"
+    ],
+    [
+     "Name",
+     "........"
+    ],
+    [
+     "Identity or register",
+     "........"
+    ],
+    [
+     "Capacity",
+     "........"
+    ],
+    [
+     "Address",
+     "........"
+    ],
+    [
+     "Email",
+     "........"
+    ],
+    [
+     "WhatsApp",
+     "........"
+    ]
+   ]
+  },
+  {
+   "h": "Particulars of the Second Party (the carrier)"
+  },
+  {
+   "table": [
+    [
+     "Second Party - the carrier (the service provider)",
+     "Second Party - the carrier (the service provider)"
+    ],
+    [
+     "Name",
+     "........"
+    ],
+    [
+     "Identity or register",
+     "........"
+    ],
+    [
+     "Capacity",
+     "........"
+    ],
+    [
+     "Address",
+     "........"
+    ],
+    [
+     "Email",
+     "........"
+    ],
+    [
+     "WhatsApp",
+     "........"
+    ]
+   ]
+  },
+  {
+   "h": "Annex No. (1) - the route"
+  },
+  {
+   "table": [
+    [
+     "No.",
+     "Route"
+    ],
+    [
+     "Starting point",
+     "Arrival point"
+    ],
+    [
+     "Outward time",
+     "Return time"
+    ],
+    [
+     "Vehicle No. and model",
+     "Number of students"
+    ],
+    [
+     "1",
+     "........",
+     "........",
+     "........"
+    ],
+    [
+     "2",
+     "........",
+     "........",
+     "........"
+    ],
+    [
+     "3",
+     "........",
+     "........",
+     "........"
+    ],
+    [
+     "4",
+     "........",
+     "........",
+     "........"
+    ],
+    [
+     "5",
+     "........",
+     "........",
+     "........"
+    ],
+    [
+     "6",
+     "........",
+     "........",
+     "........"
+    ]
+   ]
+  },
+  {
+   "h": "Annex No. (1) - name"
+  },
+  {
+   "table": [
+    [
+     "No.",
+     "Name",
+     "Capacity (driver / supervisor)",
+     "ID No.",
+     "Licence No.",
+     "Contact No.",
+     "Vehicle assigned"
+    ],
+    [
+     "1",
+     "........",
+     "........",
+     "........",
+     "........",
+     "........",
+     "........"
+    ],
+    [
+     "2",
+     "........",
+     "........",
+     "........",
+     "........",
+     "........",
+     "........"
+    ],
+    [
+     "3",
+     "........",
+     "........",
+     "........",
+     "........",
+     "........",
+     "........"
+    ],
+    [
+     "4",
+     "........",
+     "........",
+     "........",
+     "........",
+     "........",
+     "........"
+    ],
+    [
+     "5",
+     "........",
+     "........",
+     "........",
+     "........",
+     "........",
+     "........"
+    ]
+   ]
+  },
+  {
+   "h": "Annex No. (1) - student name"
+  },
+  {
+   "table": [
+    [
+     "No.",
+     "Student name",
+     "Class",
+     "Pick-up point",
+     "Guardian's name",
+     "Contact No."
+    ],
+    [
+     "1",
+     "........",
+     "........",
+     "........",
+     "........",
+     "........"
+    ],
+    [
+     "2",
+     "........",
+     "........",
+     "........",
+     "........",
+     "........"
+    ],
+    [
+     "3",
+     "........",
+     "........",
+     "........",
+     "........",
+     "........"
+    ],
+    [
+     "4",
+     "........",
+     "........",
+     "........",
+     "........",
+     "........"
+    ],
+    [
+     "5",
+     "........",
+     "........",
+     "........",
+     "........",
+     "........"
+    ],
+    [
+     "6",
+     "........",
+     "........",
+     "........",
+     "........",
+     "........"
+    ]
+   ]
+  },
+  {
+   "h": "Annex No. (1) - statement of instalment"
+  },
+  {
+   "table": [
+    [
+     "No.",
+     "Statement of instalment",
+     "Its percentage or amount",
+     "The amount",
+     "Due date",
+     "Notes"
+    ],
+    [
+     "1",
+     "........",
+     "........",
+     "........",
+     "........",
+     "........"
+    ],
+    [
+     "2",
+     "........",
+     "........",
+     "........",
+     "........",
+     "........"
+    ],
+    [
+     "3",
+     "........",
+     "........",
+     "........",
+     "........",
+     "........"
+    ],
+    [
+     "4",
+     "........",
+     "........",
+     "........",
+     "........",
+     "........"
+    ],
+    [
+     "5",
+     "........",
+     "........",
+     "........",
+     "........",
+     "........"
+    ]
+   ]
+  },
+  {
+   "h": "Annex No. (1) - signature"
+  },
+  {
+   "table": [
+    [
+     "",
+     "First Party",
+     "Second Party"
+    ],
+    [
+     "Name",
+     "........",
+     "........"
+    ],
+    [
+     "Capacity",
+     "........",
+     "........"
+    ],
+    [
+     "Signature",
+     "........",
+     "........"
+    ],
+    [
+     "Stamp",
+     "........",
+     "........"
+    ],
+    [
+     "Date",
+     "........",
+     "........"
+    ]
+   ]
+  },
+  {
+   "h": "Clause 1: Binding Effect of the Preamble and Contract Documents"
+  },
+  {
+   "p": "1.1 The preamble stated in this Contract is an integral part of this Contract and has full binding force in interpreting the clauses and determining the scope of the obligations."
+  },
+  {
+   "p": "1.2 The Contract documents consist of: this Contract, the table of routes, stopping points and times, the list of students covered, and any annex signed by the parties."
+  },
+  {
+   "p": "1.3 Where any annex conflicts with the text of this Contract, the provisions of this Contract prevail, unless the annex expressly states that it amends a particular clause."
+  },
+  {
+   "p": "1.4 No prior or subsequent oral understanding or promise is taken into account on signature of the Contract, and this Contract together with all its annexes is the final expression of the will of the parties."
+  },
+  {
+   "h": "Clause 2: Definitions and Interpretation"
+  },
+  {
+   "p": "2.1 The following words and expressions, wherever they appear in this Contract, bear the meanings shown against each of them, unless the context of the text requires otherwise:"
+  },
+  {
+   "p": "2.2 \"Service\": transporting the students to and from between the assembly points and the place of study in accordance with the provisions of this Contract."
+  },
+  {
+   "p": "2.3 \"Students\": the students benefiting from the service whose particulars are set out in the annex."
+  },
+  {
+   "p": "2.4 \"Vehicles\": the buses and vehicles allocated to perform the service whose specifications and numbers are stated in the annex."
+  },
+  {
+   "p": "2.5 \"Driver\": the person charged by the Second Party with driving the vehicle."
+  },
+  {
+   "p": "2.6 \"Supervisor\": the person charged by the Second Party with accompanying the students and following up on them inside the vehicle."
+  },
+  {
+   "p": "2.7 \"Route\": the fixed path of the vehicle with its boarding and alighting points and their times as stated in the annex."
+  },
+  {
+   "p": "2.8 \"Operating period\": the actual school days during the term of the Contract according to the calendar announced by the First Party."
+  },
+  {
+   "p": "2.9 \"Contract\": this document with its preamble, its clauses and its annex, and the written amendments signed by the parties and attached to it."
+  },
+  {
+   "p": "2.10 \"The parties\": the First Party and the Second Party together, and the word \"party\" means either of them alone."
+  },
+  {
+   "p": "2.11 \"Annex\": Annex No. (1) attached to this Contract containing the detailed particulars and tables."
+  },
+  {
+   "p": "2.12 The headings of the clauses are placed for ease of reference and guidance only, and may not be relied on to interpret the provisions of the Contract or to restrict them."
+  },
+  {
+   "h": "Clause 3: Subject of the Contract"
+  },
+  {
+   "p": "3.1 The parties have agreed that the Second Party shall transport the students whose numbers and assembly points are stated in Annex No. (1) from the assembly points to the place of study outward, and from the place to the assembly points on the return, in accordance with the routes and times fixed in this Contract and its annex."
+  },
+  {
+   "p": "3.2 The Second Party undertakes to perform the service by means of ........ (........) vehicles, the capacity of each of which is ........ (........) passengers at most, according to what is recorded in Annex No. (1)."
+  },
+  {
+   "p": "3.3 The service operates on the actual school days during the term of the Contract, and stops during the holidays and breaks announced by the First Party in writing, and the Second Party is notified of them at least ........ (........) days in advance."
+  },
+  {
+   "p": "3.4 If the First Party wishes to increase or reduce the number of students or the routes, it shall notify the Second Party in writing, and the effect of that on the financial consideration is agreed in a written annex signed by the parties."
+  },
+  {
+   "p": "3.5 The Second Party may not transport persons other than the students listed, nor use the vehicles allocated to this Contract for other purposes during the agreed operating times."
+  },
+  {
+   "h": "Clause 4: Term of the Contract and Its Operation"
+  },
+  {
+   "p": "4.1 This Contract takes effect from the date of ........ AH, corresponding to ........ AD, and continues for a period of ........ (........) academic months, unless it is terminated before that in accordance with its provisions."
+  },
+  {
+   "p": "4.2 The term of the Contract is calculated on the basis of the academic year, and stops during the holidays without any consideration becoming due for them, unless otherwise agreed in Annex No. (1)."
+  },
+  {
+   "p": "4.3 This Contract may be renewed for a similar term or terms by written agreement signed by the parties, provided that the party wishing to renew notifies the other in writing before the end of the term of the Contract by a period of not less than ........ (........) days."
+  },
+  {
+   "p": "4.4 The continuation of either party in performing his obligations after the end of the term of the Contract is not deemed an implied renewal of it, and creates no right for either party unless that is agreed in writing."
+  },
+  {
+   "p": "4.5 The provisions whose nature requires them to continue after the end of the Contract, including the provisions of confidentiality, liability, compensation and dispute settlement, remain in force against the parties."
+  },
+  {
+   "h": "Clause 5: Financial Consideration and Method of Payment"
+  },
+  {
+   "p": "5.1 The First Party pays the Second Party a total financial consideration of ........ (........) in the currency agreed between the parties for the whole term of the Contract, or the equivalent of ........ (........) for each student monthly according to what is stated in Annex No. (1)."
+  },
+  {
+   "p": "5.2 The Second Party is not entitled to any consideration for days on which the service is not performed for a reason attributable to him, and the equivalent of the trips not performed is deducted from the consideration."
+  },
+  {
+   "p": "5.3 The financial consideration is paid according to the table of instalments stated in Annex No. (1), and where no specific table is stated it is paid as follows:"
+  },
+  {
+   "p": "5.4 The Second Party submits an invoice or a detailed financial claim for each instalment due, accompanied by what establishes the performance of the obligations corresponding to it, and the First Party undertakes to pay it within ........ (........) days of the date of receiving it complete."
+  },
+  {
+   "p": "5.5 Payment is made by bank transfer to the account the Second Party designates in writing (name of the bank: ........, name of the account holder: ........, account number: ........ ), and payment to any account other than this does not discharge the First Party."
+  },
+  {
+   "p": "5.6 The agreed sums include all the costs of the Second Party necessary to perform his obligations, unless the Contract expressly provides otherwise, and the Second Party is not entitled to claim any additional sums except under a prior written agreement."
+  },
+  {
+   "p": "5.7 Each party bears the fees or taxes falling on him according to their nature and as the competent authorities decide, and they are shown clearly in the invoice if they exist."
+  },
+  {
+   "p": "5.8 If the First Party delays payment without an acceptable excuse, the Second Party may notify it in writing to pay within ........ (........) days, and if it does not pay the Second Party may suspend performance of his obligations until payment, without that being deemed a breach by him."
+  },
+  {
+   "p": "5.9 If the First Party objects to part of the invoice, he shall notify the Second Party in writing of the reasons for his objection within ........ (........) days of receiving it, and pay the part not objected to at its time."
+  },
+  {
+   "h": "Clause 6: Vehicles and Safety Requirements"
+  },
+  {
+   "p": "6.1 The Second Party undertakes to provide modern vehicles fit for use, with a sound body, fixed seats and seat belts in working order, and equipped with adequate air-conditioning and ventilation, provided that the age of each vehicle does not exceed ........ (........) years from the date of manufacture."
+  },
+  {
+   "p": "6.2 The Second Party undertakes that the vehicles shall be licensed, with a valid periodic inspection, and satisfying the conditions of the competent authorities, and that he shall provide the First Party with copies of their ownership, licensing and inspection documents on signature of the Contract and each time they are renewed."
+  },
+  {
+   "p": "6.3 Each vehicle shall carry a distinguishing mark indicating that it is allocated to transporting students, and shall be equipped with a first-aid bag, a serviceable fire extinguisher and a working emergency exit."
+  },
+  {
+   "p": "6.4 The Second Party carries out periodic maintenance of the vehicles and a daily check before operation of the tyres, brakes and lights, and keeps a maintenance record made available to the First Party whenever he requests."
+  },
+  {
+   "p": "6.5 If a vehicle breaks down during operation, the Second Party shall provide a replacement vehicle meeting the specifications within ........ (........) minutes, and bear any cost arising from that without any increase in the consideration."
+  },
+  {
+   "p": "6.6 The First Party has the right to stop any vehicle shown to be unfit or in breach of the terms of the Contract, and to require the Second Party to replace it immediately."
+  },
+  {
+   "h": "Clause 7: Drivers and Supervisors"
+  },
+  {
+   "p": "7.1 The Second Party undertakes to appoint qualified drivers holding valid driving licences suited to the type of vehicle, with experience of not less than ........ (........) years, and to provide their particulars and documents to the First Party before operation begins."
+  },
+  {
+   "p": "7.2 The Second Party provides the First Party with what establishes the good health of the drivers and supervisors, their fitness to perform the work, and that they have no record conflicting with dealing with students, and the First Party has the right to request the replacement of anyone he does not consider suitable without giving reasons."
+  },
+  {
+   "p": "7.3 The Second Party allocates a male or female supervisor in each vehicle to follow up on the students, their boarding and alighting and their discipline, and the number of supervisors and their sex shall be as the First Party fixes in Annex No. (1)."
+  },
+  {
+   "p": "7.4 The Second Party binds his drivers and supervisors to the uniform and to carrying a visible identity card, to proper dealings with the students and their guardians, and to refraining from using the telephone while driving, smoking, or doing what distracts them from performing their tasks."
+  },
+  {
+   "p": "7.5 The Second Party alone is responsible for the wages of the drivers and supervisors, their rights and his obligations towards them, and no employment relationship arises between them and the First Party in any case."
+  },
+  {
+   "h": "Clause 8: Obligations of the School"
+  },
+  {
+   "p": "8.1 The school undertakes to pay the consideration at its agreed times."
+  },
+  {
+   "p": "8.2 The school undertakes to provide the list of students covered and the particulars of the stopping points and the means of contacting their families before performance begins."
+  },
+  {
+   "p": "8.3 The school undertakes to notify the carrier of any addition to or deletion from the list of students, or amendment of the stopping points, ........ working days in advance."
+  },
+  {
+   "p": "8.4 The school undertakes to make the students and their families aware of the transport times, the stopping points and the safety rules."
+  },
+  {
+   "p": "8.5 The school undertakes to specify who has the right to receive the student from the vehicle where agreed."
+  },
+  {
+   "p": "8.6 The school undertakes to preserve the confidentiality of the data and prices of the carrier in accordance with Clause 14."
+  },
+  {
+   "h": "Clause 9: Routes and Operating Times"
+  },
+  {
+   "p": "9.1 The routes, the boarding and alighting points and the departure and arrival times are fixed in Annex No. (1), and the Second Party undertakes to observe them and not to change them except with the written consent of the First Party."
+  },
+  {
+   "p": "9.2 The Second Party undertakes to bring the students to the place of study not less than ........ (........) minutes before the start of the school day, and to return them at the end of the school day without unjustified delay, and the duration of a single trip may not exceed ........ (........) minutes."
+  },
+  {
+   "p": "9.3 A vehicle may not wait at any point for more than ........ (........) minutes, and the Second Party shall verify the delivery of the student to the person receiving him at the alighting point as the First Party determines."
+  },
+  {
+   "p": "9.4 The Second Party shall observe the speed limits and the traffic rules and avoid the roads that pose a danger to the students, and he alone bears the fines and penalties resulting from his traffic violations."
+  },
+  {
+   "p": "9.5 The Second Party shall notify the First Party immediately of any delay exceeding ........ (........) minutes beyond the time, with a statement of its causes, and a delay penalty of ........ (........) is calculated for each repeated delay without an acceptable excuse."
+  },
+  {
+   "h": "Clause 10: Student Safety and Emergency Procedures"
+  },
+  {
+   "p": "10.1 The safety of the students is a paramount priority for both parties, and the Second Party undertakes to take all the measures necessary to protect them from the moment of their boarding the vehicle until the moment of their delivery at the alighting point."
+  },
+  {
+   "p": "10.2 The Second Party and those working for him are prohibited from leaving any student alone in the vehicle, from setting him down other than at his fixed point, or from delivering him to anyone other than the person the First Party or his guardian designates in writing."
+  },
+  {
+   "p": "10.3 In the event of an accident, an injury, a breakdown threatening safety or the loss of a student, the Second Party undertakes to provide immediate first aid, to call the competent authorities, to notify the First Party and the guardians within ........ (........) minutes, and to submit a detailed written report within ........ (........) hours."
+  },
+  {
+   "p": "10.4 The Second Party prepares a written emergency plan covering evacuation, communication and alternatives, trains his drivers and supervisors on it, and hands a copy of it to the First Party before operation begins."
+  },
+  {
+   "p": "10.5 Transporting students in vehicles exceeding their capacity is prohibited, and students standing while the vehicle is moving is prohibited, and the supervisor undertakes to make sure the seat belts are fastened."
+  },
+  {
+   "p": "10.6 The data of the students and the numbers of their guardians are provided to the Second Party for the purpose of performing the Contract only, and may not be used or disclosed for anything else. Clause 11: Insurance, Supervision and Reports."
+  },
+  {
+   "h": "Clause 11: Insurance, Supervision and Reports"
+  },
+  {
+   "p": "11.1 The Second Party undertakes to insure each vehicle with a valid insurance covering the passengers and third parties throughout the term of the Contract, and to hand the First Party a copy of the insurance policy before operation begins and at each renewal."
+  },
+  {
+   "p": "11.2 The First Party or his delegate has the right to inspect the vehicles, to review the documents of the drivers and supervisors, to accompany the trips and to verify compliance with the Contract, at any time and without prior notice."
+  },
+  {
+   "p": "11.3 The Second Party submits a monthly report including the number of trips performed, the delays, the accidents, the maintenance requests, the complaints and what has been done about them."
+  },
+  {
+   "p": "11.4 The Second Party appoints a coordination officer who can be contacted during operating times, whose name is ........ and telephone number is ........, and he notifies the First Party of any change in him."
+  },
+  {
+   "p": "11.5 A penalty of ........ (........) is calculated for each breach of the requirements of safety, vehicles or drivers for each occurrence, deducted from any entitlements of the Second Party after notifying him in writing, and that does not affect the right of the First Party to terminate or to compensation. Clause 12: Liability and Compensation."
+  },
+  {
+   "h": "Clause 12: Liability and Compensation"
+  },
+  {
+   "p": "12.1 Each party is liable for the direct damage caused to the other party as a result of his breach of any of his obligations under this Contract, or as a result of his fault, negligence or shortcoming."
+  },
+  {
+   "p": "12.2 The Second Party is fully liable for any injury or damage caused to the students, to third parties or to property during the performance of the service, where it arises from a fault or negligence on his part or on the part of his drivers or supervisors, or from a defect in the vehicles."
+  },
+  {
+   "p": "12.3 Neither party is liable for indirect or contingent damage or loss of profit, unless it arises from fraud, gross fault or wilful act."
+  },
+  {
+   "p": "12.4 Each party undertakes to compensate the other party for any claims or actions brought by another party because of his breach of his obligations, or because of the acts of his subordinates, his employees or those he engages in performance."
+  },
+  {
+   "p": "12.5 The affected party notifies the other party in writing of the damage, its nature and its approximate amount as soon as he learns of it, and gives him a period of ........ (........) days to deal with it before claiming compensation, unless the damage cannot bear delay."
+  },
+  {
+   "p": "12.6 The breaching party bears the reasonable and established expenses the other party incurs to obtain his rights arising from this Contract. Clause 13: Confidentiality and Protection of Information."
+  },
+  {
+   "h": "Clause 13: Confidentiality and Protection of Information"
+  },
+  {
+   "p": "13.1 All information, data and documents that either party reviews on the occasion of this Contract are confidential, including the data of the students and their guardians, their addresses, their contact numbers and what relates to their health, and they may not be disclosed or used for any purpose other than performing the Contract."
+  },
+  {
+   "p": "13.2 Each party undertakes to restrict access to confidential information to his employees whose tasks require it, to bind them in writing to preserve its confidentiality, and he is responsible for any breach committed by them."
+  },
+  {
+   "p": "13.3 The provisions of confidentiality do not apply to information that is publicly available without breach by the receiving party, or that was lawfully in his possession before the conclusion of the Contract, or that he is obliged to disclose under an order issued by a competent authority, provided that the other party is notified in advance where possible."
+  },
+  {
+   "p": "13.4 Each party undertakes, at the end of the Contract or on the request of the other party, to return all confidential documents and materials or to destroy them and to confirm that in writing."
+  },
+  {
+   "p": "13.5 The obligations of confidentiality continue in force for ........ (........) years after the end of this Contract or its termination for any reason. Clause 14: Termination and Rescission of the Contract."
+  },
+  {
+   "h": "Clause 14: Termination and Rescission of the Contract"
+  },
+  {
+   "p": "14.1 Either party may terminate this Contract by written notice addressed to the other party ........ (........) days before the date intended for termination, with both parties undertaking to perform their obligations until that date."
+  },
+  {
+   "p": "14.2 The First Party has the right to rescind the Contract after warning the Second Party in writing and granting him a period of ........ (........) days to remedy the breach without success, in any of the following cases: (1) breach by the Second Party of any material obligation of his under the Contract; (2) breach by the Second Party of the safety requirements or the use of vehicles or drivers not satisfying the conditions; (3) repeated delay beyond the operating times more than ........ (........) times in a single month; (4) the occurrence of a serious accident resulting from the negligence of the Second Party or those working for him; (5) the expiry of the insurance or licensing documents without renewal."
+  },
+  {
+   "p": "14.3 The Second Party has the right to rescind the Contract after warning the First Party in writing and granting him a period of ........ (........) days to remedy the breach without success, in any of the following cases: (1) delay by the First Party in paying any amount due after the expiry of the notice period; (2) breach by the First Party of his obligations in a way that obstructs the performance of the service; (3) breach by the First Party of any other material obligation of his under the Contract."
+  },
+  {
+   "p": "14.4 Rescission results in the settlement of the rights and obligations exchanged for the period preceding it, and the Second Party is entitled to the consideration for what he has actually performed as established before the date of rescission, with the right of the affected party preserved to compensation for the damage he has suffered."
+  },
+  {
+   "p": "14.5 The termination or rescission of the Contract is not deemed to extinguish any right that arose for either party before the date of termination or rescission."
+  },
+  {
+   "p": "14.6 Each party undertakes, on the end of the Contract for any reason, to deliver the money, documents or materials in his possession belonging to the other party within ........ (........) days. Clause 15: Force Majeure."
+  },
+  {
+   "h": "Clause 15: Force Majeure"
+  },
+  {
+   "p": "15.1 Force majeure is every event beyond the will of the parties that cannot be foreseen or prevented, and that makes the performance of the obligation impossible or gravely burdensome, including natural disasters, floods, severe storms, fires, epidemics and the official closure of roads or schools by decision of a competent authority."
+  },
+  {
+   "p": "15.2 The affected party is excused from liability for the delay or non-performance to the extent that the force majeure prevented performance and for its duration only."
+  },
+  {
+   "p": "15.3 The affected party undertakes to notify the other party in writing within ........ (........) days of the occurrence of the event, stating its nature, the obligations affected and the expected duration of its continuance, and to make every reasonable effort to limit its effects."
+  },
+  {
+   "p": "15.4 If the force majeure continues for more than ........ (........) consecutive days, either party may terminate the Contract by written notice without compensation, with settlement of the entitlements for what was performed before its occurrence."
+  },
+  {
+   "p": "15.5 Circumstances that can be avoided by exercising ordinary care, or that arise from the shortcoming of the affected party, are not deemed force majeure. Clause 16: Notices and General Provisions."
+  },
+  {
+   "h": "Clause 16: Notices and General Provisions"
+  },
+  {
+   "p": "16.1 All notices and correspondence between the parties are addressed in writing to the addresses, email and WhatsApp number stated in the tables of the two parties, and are deemed received on delivery by hand against a signature of receipt, or after ........ (........) days of their being sent by registered post, or on the date of their being sent by email where that is established."
+  },
+  {
+   "p": "16.2 Each party shall notify the other in writing of any change in his particulars, his address or the means of contacting him within ........ (........) days of its occurrence, failing which notices addressed to the particulars recorded in the Contract are taken as valid."
+  },
+  {
+   "p": "16.3 Neither party may assign this Contract, or any right or obligation arising from it, to others, nor subcontract it in whole or in part, except with the prior written consent of the other party."
+  },
+  {
+   "p": "16.4 This Contract together with its annex constitutes the complete agreement between the parties, and replaces all previous negotiations, understandings and correspondence relating to its subject."
+  },
+  {
+   "p": "16.5 This Contract or any of its clauses may not be amended except by a written agreement signed by the parties, and every such amendment is deemed an annex supplementing the Contract."
+  },
+  {
+   "p": "16.6 If any clause of the Contract is found to be void or incapable of performance, that does not affect the validity of the remaining clauses, which continue in force, and the parties seek to replace the void clause with a valid one that achieves its purpose."
+  },
+  {
+   "p": "16.7 The leniency of either party in claiming any of his rights is not deemed a waiver of it, and a waiver is not taken into account unless it is in writing and issued by the person having the authority."
+  },
+  {
+   "p": "16.8 The preamble and Annex No. (1) are deemed an integral part of this Contract and supplementary to it, and where they conflict with the clauses of the Contract, the texts of the clauses of the Contract apply."
+  },
+  {
+   "p": "16.9 This Contract was drawn up in two originals, each party receiving a copy to act upon. Clause 17: Settlement of Disputes and Jurisdiction."
+  },
+  {
+   "h": "Clause 17: Settlement of Disputes and Jurisdiction"
+  },
+  {
+   "p": "17.1 The parties seek to settle any dispute arising from the interpretation or performance of this Contract amicably, and the dispute is referred within ........ (........) days of either party notifying the other of it in writing to authorised representatives of theirs to negotiate in good faith."
+  },
+  {
+   "p": "17.2 If the amicable settlement is not possible within the stated period, either party may resort to mediation before a neutral mediator agreed by the parties, whose fees are divided between them equally."
+  },
+  {
+   "p": "17.3 If the mediation does not succeed within ........ (........) days, the dispute is referred to the competent judicial or arbitral body in the city of ........, as the parties agree and record here:"
+  },
+  {
+   "p": "17.4 The parties continue to perform their undisputed obligations during the period of consideration of the dispute."
+  },
+  {
+   "p": "17.5 The clauses of this Contract are construed according to the intentions of the parties, its express texts and the custom prevailing in the field of its subject."
+  },
+  {
+   "p": "17.6 The obligation of confidentiality remains in force after the end of the Contract for five years, and covers the data of employees and counterparties and every information that has not been announced."
+  },
+  {
+   "p": "17.7 The courts of the Arab Republic of Egypt have jurisdiction to hear any dispute arising from this Contract, and each party retains his right to resort to arbitration if the two agree in writing."
+  },
+  {
+   "p": "17.8 The signature of a party on this Contract is deemed an acknowledgment by him of having reviewed all its clauses and annexes and accepted them, and it is not accepted to rely on his ignorance of any clause after signature."
+  },
+  {
+   "p": "17.9 Neither party may assign the Contract or any right under it to others without the written consent of the other party, and the assignor remains responsible for everything arising from the assignment."
+  },
+  {
+   "p": "17.10 If a clause of this Contract is void or cannot be performed, the remaining clauses remain in force, and the void clause is replaced by what comes close to its purpose and complies with the provisions of the law."
+  },
+  {
+   "p": "17.11 This Contract may not be amended except by a written document signed by the parties or their representatives, and no oral amendment or amendment by correspondence alone is taken into account."
+  },
+  {
+   "p": "17.12 This Contract was drawn up in the Arabic language, and its Arabic version is the authoritative one in the event of any conflict with a translation, and each party is handed a signed copy of it."
+  }
+ ],
+ "faq": [
+  [
+   "What does the template cover?",
+   "The template contains 17 clauses: the binding effect of the preamble and the contract documents, the definitions and interpretation, the subject of the contract, the term and its operation, the financial consideration and the method of payment, the vehicles and safety requirements, the drivers and supervisors, the obligations of the school, the routes and operating times, student safety and emergency procedures, insurance, supervision and reports, liability and compensation, confidentiality and protection of information, termination and rescission, force majeure, notices and general provisions, and the settlement of disputes and jurisdiction."
+  ],
+  [
+   "Is this a substitute for legal advice?",
+   "No. It is a template for reading and reference, and it is not legal advice. Have it reviewed by a lawyer for your own case."
+  ],
+  [
+   "Can I edit the text?",
+   "Yes. The text is on the page and in the Word file, and you can fill in the blanks and the particulars with your own details."
+  ],
+  [
+   "Does the carrier's staff become employees of the school?",
+   "No. The template states that the carrier alone is responsible for the wages of the drivers and supervisors and their rights, and that no employment relationship arises between them and the school in any case."
+  ]
+ ],
+ "related": [
+  {
+   "slug": "transport-vehicle-lease",
+   "title": "Transport Vehicle Lease"
+  },
+  {
+   "slug": "services-agreement",
+   "title": "Services Agreement"
+  }
+ ]
+}

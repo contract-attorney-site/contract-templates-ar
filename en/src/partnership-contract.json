@@ -11,7 +11,7 @@
  "related": [
   {
    "slug": "partner-contributions-schedule",
-   "title": "Partners' Contributions Schedule"
+   "title": "Partners' Contributions Annex"
   },
   {
    "slug": "partners-dispute-notice",
@@ -283,6 +283,9 @@
    "p": "9.4 On the end of the Partnership, each partner returns the Partnership's documents and data it holds, deletes the copies it has, and what the law requires to be kept is excepted."
   },
   {
+   "p": "9.5 The confidentiality obligation remains after the end of the Contract for five years, and covers the data of staff and counterparties and every piece of information that was not public."
+  },
+  {
    "h": "Clause 10: Non-Competition"
   },
   {
@@ -343,6 +346,9 @@
    "p": "12.6 If the disagreement is a deadlock on one of the reserved decisions and is not resolved after the steps in 12.1 and 12.2, the proposal put forward on that matter lapses and the position continues as it was before it was put forward, the court is not resorted to on it, and either partner may begin the exit procedure under Clause 11."
   },
   {
+   "p": "12.7 The courts of the Arab Republic of Egypt have jurisdiction to hear any dispute arising from this Contract, and each party keeps its right to resort to arbitration if the two agree in writing."
+  },
+  {
    "h": "Clause 13: Breach, Termination and Liquidation"
   },
   {
@@ -362,6 +368,9 @@
   },
   {
    "p": "13.6 The end of the Contract does not affect the rights and obligations that arose before it, or the clauses whose nature requires them to continue, such as confidentiality, non-competition, intellectual property and liability."
+  },
+  {
+   "p": "13.7 If a party delays the agreed due date, the other party is entitled to a delay penalty of ........ (........) for each day, up to a maximum of ........ (........) of the value of the consideration, without prejudice to the right to terminate and to compensation."
   },
   {
    "h": "Clause 14: Force Majeure"
@@ -400,7 +409,7 @@
    "p": "16.1 Each party sets out at the head of this Contract its address, email and WhatsApp number, and those details are a chosen domicile for correspondence relating to the Contract."
   },
   {
-   "p": "16.2 Ordinary correspondence by email or WhatsApp is valid, but notices concerning termination, amendment, exit or claims must be in writing by a means that can prove receipt."
+   "p": "16.2 Ordinary correspondence by email or WhatsApp is valid, but notices concerning termination, amendment, exit or claims shall be in writing by a means that can prove receipt."
   },
   {
    "p": "16.3 A notice is deemed delivered on the date it is sent if sent on a working day, and otherwise on the next working day, while a notice by registered post is deemed delivered seven days after the date it was sent."
@@ -443,6 +452,18 @@
   },
   {
    "p": "17.11 This Contract is drawn up in Arabic, which is the language authoritative for its interpretation and performance, and if it is translated into another language the translation is for reference only and is not relied on where they conflict."
+  },
+  {
+   "p": "17.12 This Contract consists of the body and the signed annexes, the annexes are an integral part of it, and if the body conflicts with an annex the body prevails and the annexes are read in its light."
+  },
+  {
+   "p": "17.13 A party's signature of this Contract is an acknowledgement that it has read all its clauses and annexes and accepted them, and it is not accepted to rely on its ignorance of any clause after signature."
+  },
+  {
+   "p": "17.14 Neither party may assign the Contract or any right under it to another without the written consent of the other party, and the assignor remains liable for everything arising from the assignment."
+  },
+  {
+   "p": "17.15 If a clause of this Contract is void or its performance is impossible, the remaining clauses stay in force, and the void clause is replaced by what comes close to its purpose and agrees with the provisions of the law."
   },
   {
    "h": "Annex (1): Statement of the Shares and What Each Partner Contributed"

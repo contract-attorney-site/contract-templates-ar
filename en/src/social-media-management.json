@@ -301,6 +301,9 @@
    "p": "11.4 At the end of the Contract the Second Party undertakes to return to the First Party the documents, data and content it holds, and to delete from its devices and accounts the copies of the login details for the Accounts, except what the law requires it to keep."
   },
   {
+   "p": "11.5 The confidentiality obligation remains after the end of the Contract for five years, and covers the data of staff and counterparties and every piece of information that was not public."
+  },
+  {
    "h": "Clause 12: Breach and Termination"
   },
   {
@@ -326,6 +329,9 @@
   },
   {
    "p": "12.8 The end of the Contract does not affect rights and obligations that arose before it, or the clauses whose nature requires them to continue, such as confidentiality, intellectual property and liability."
+  },
+  {
+   "p": "12.9 If a party delays the agreed due date, the other party is entitled to a delay penalty of ........ (........) for each day, up to a maximum of ........ (........) of the value of the consideration, without prejudice to the right to terminate and to compensation."
   },
   {
    "h": "Clause 13: Force Majeure"
@@ -361,13 +367,16 @@
    "p": "15.1 Each party sets out at the head of this Contract its address, email address and WhatsApp number, and those details are deemed a chosen domicile for correspondence relating to the Contract."
   },
   {
-   "p": "15.2 Ordinary correspondence by email or WhatsApp is valid, but notices concerning termination, amendment or claims must be in writing by a means that can prove receipt."
+   "p": "15.2 Ordinary correspondence by email or WhatsApp is valid, but notices concerning termination, amendment or claims shall be in writing by a means that can prove receipt."
   },
   {
    "p": "15.3 A notice is deemed delivered on the date it is sent if sent on a Business Day, and otherwise on the next Business Day, while a notice by registered post is deemed delivered seven days after the date it was sent."
   },
   {
    "p": "15.4 Each party undertakes to notify the other in writing of any change in its details within five days of the date of the change, failing which a notice sent to the previous details remains valid."
+  },
+  {
+   "p": "15.5 This Contract may not be amended except by a written document signed by the two parties or their representatives, and no oral amendment or amendment through correspondence alone is relied on."
   },
   {
    "h": "Clause 16: General Provisions"
@@ -401,6 +410,21 @@
   },
   {
    "p": "16.10 This Contract is drawn up in Arabic, which is the language adopted for its interpretation and performance, and if it is translated into another language the translation is for information only and may not be relied on in the event of a conflict."
+  },
+  {
+   "p": "16.11 This Contract consists of the body and the signed annexes, the annexes are an integral part of it, and if the body conflicts with an annex the body prevails and the annexes are read in its light."
+  },
+  {
+   "p": "16.12 The courts of the Arab Republic of Egypt have jurisdiction to hear any dispute arising from this Contract, and each party keeps its right to resort to arbitration if the two agree in writing."
+  },
+  {
+   "p": "16.13 A party's signature of this Contract is an acknowledgement that it has read all its clauses and annexes and accepted them, and it is not accepted to rely on its ignorance of any clause after signature."
+  },
+  {
+   "p": "16.14 Neither party may assign the Contract or any right under it to another without the written consent of the other party, and the assignor remains liable for everything arising from the assignment."
+  },
+  {
+   "p": "16.15 If a clause of this Contract is void or its performance is impossible, the remaining clauses stay in force, and the void clause is replaced by what comes close to its purpose and agrees with the provisions of the law."
   },
   {
    "p": "Annex (1): Scope of Services"

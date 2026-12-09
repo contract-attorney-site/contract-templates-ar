@@ -126,6 +126,9 @@
    "p": "3.2 The lease includes the appurtenances, facilities, parking and meters established in Annex (1), and does not include what is stated in it as excluded."
   },
   {
+   "p": "3.3 The clauses of the Contract are read and construed so as to achieve its lawful purpose, and no provision is given a meaning that voids it where it has a valid meaning."
+  },
+  {
    "h": "Clause 4: Term, Handover and Taking Over"
   },
   {
@@ -267,7 +270,10 @@
    "h": "Clause 13: Visits and Inspection"
   },
   {
-   "p": "13.1 The First Party may not enter the leased premises in the absence of the Second Party except in a case of danger or emergency threatening the safety of the property or the neighbours, and it must notify the Second Party immediately."
+   "p": "13.1 The First Party may not enter the leased premises in the absence of the Second Party except in a case of danger or emergency threatening the safety of the property or the neighbours, and it shall notify the Second Party immediately."
+  },
+  {
+   "p": "13.2 The Contract may not be assigned, and no part of it may be subcontracted, without prior written consent, and the party remains liable for the acts of the one it contracts with as if it had carried them out itself."
   },
   {
    "h": "Clause 14: Breach, Termination and Vacating"
@@ -288,10 +294,16 @@
    "p": "14.5 If the Second Party refuses to vacate after the end of the Contract, it undertakes to pay an equivalent rent for the period of the excess occupation, while the First Party keeps its right to claim compensation for the direct loss."
   },
   {
+   "p": "14.6 If a party delays the agreed due date, the other party is entitled to a delay penalty of ........ (........) for each day, up to a maximum of ........ (........) of the value of the consideration, without prejudice to the right to terminate and to compensation."
+  },
+  {
    "h": "Clause 15: Effect of the End of the Contract and Return of the Premises"
   },
   {
    "p": "15.1 The Second Party undertakes to return the leased premises clean and free of its belongings, and to remove any alterations it made that were not agreed to remain."
+  },
+  {
+   "p": "15.2 A party's acceptance of the other's delay in claiming a right is not a waiver of it, and the right remains until it is satisfied or lapses under the law."
   },
   {
    "h": "Clause 16: Confidentiality"
@@ -306,7 +318,10 @@
    "p": "16.3 Access to confidential information is limited to those of each party's staff, consultants and contractors who need it, and the party undertakes to bind them to the same obligation and remains liable for their breach of it."
   },
   {
-   "p": "16.4 The party whose Contract has ended undertakes to return to the other party the documents and data belonging to it that it holds, and to delete the electronic copies it holds, except what it must keep under a professional or regulatory obligation."
+   "p": "16.4 The party whose Contract has ended undertakes to return to the other party the documents and data belonging to it that it holds, and to delete the electronic copies it holds, except what it shall keep under a professional or regulatory obligation."
+  },
+  {
+   "p": "16.5 The confidentiality obligation remains after the end of the Contract for five years, and covers the data of staff and counterparties and every piece of information that was not public."
   },
   {
    "h": "Clause 17: Force Majeure"
@@ -324,7 +339,7 @@
    "p": "17.4 If the force majeure continues for more than ............. (.............) days, either party may terminate the Contract by written notice without compensation, with what fell due before that remaining due and payable, and with the work performed up to the termination date settled."
   },
   {
-   "h": "Clause 18: Liability and Compensation"
+   "h": "Clause 18: Liability and Indemnity"
   },
   {
    "p": "18.1 Compensation is limited to the actual direct loss whose occurrence, cause and amount are proved, and no compensation is due for indirect loss or loss of profit except to the extent that it is proved to be a direct result of the breach."
@@ -351,7 +366,7 @@
    "p": "19.2 Ordinary correspondence by email or by WhatsApp application to the details recorded in this Contract is valid, and is an approved means of notice, approval, consents and change requests, unless another clause requires a signed instrument."
   },
   {
-   "p": "19.3 Notices concerning termination, rescission, claims or amendment of the Contract must be in a written instrument by a means that can prove receipt, and may be exchanged by email with proof of sending and receipt."
+   "p": "19.3 Notices concerning termination, rescission, claims or amendment of the Contract shall be in a written instrument by a means that can prove receipt, and may be exchanged by email with proof of sending and receipt."
   },
   {
    "p": "19.4 A notice is deemed delivered on the date it is sent if sent on a business day, and otherwise on the next business day, and a WhatsApp notice is deemed delivered when the delivery mark appears."
@@ -405,13 +420,22 @@
    "p": "23.3 This Contract and its annexes may be signed by electronic signature, and a verifiable electronic signature is a substitute for a handwritten signature and has the same effects, and signed copies may be exchanged by email or by WhatsApp application."
   },
   {
-   "h": "Clause 24: Applicable Law and Settlement of Disputes"
+   "p": "23.4 A party's signature of this Contract is an acknowledgement that it has read all its clauses and annexes and accepted them, and it is not accepted to rely on its ignorance of any clause after signature."
+  },
+  {
+   "h": "Clause 24: Governing Law and Settlement of Disputes"
   },
   {
    "p": "24.1 This Contract and its interpretation are governed by the law applicable in the State of ............."
   },
   {
    "p": "24.2 The two parties seek to settle any dispute arising from this Contract amicably within thirty days of one of them informing the other in writing, failing which the competent court has jurisdiction to hear it."
+  },
+  {
+   "p": "24.3 The courts of the Arab Republic of Egypt have jurisdiction to hear any dispute arising from this Contract, and each party keeps its right to resort to arbitration if the two agree in writing."
+  },
+  {
+   "p": "24.4 If a clause of this Contract is void or its performance is impossible, the remaining clauses stay in force, and the void clause is replaced by what comes close to its purpose and agrees with the provisions of the law."
   },
   {
    "h": "Annex (1): Residential Lease Contract"
