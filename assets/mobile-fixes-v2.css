@@ -810,11 +810,13 @@ html body:has(.ccbar) .wafloat.wafloat{--wab:66px}
 }
 
 
+/* cookie accept button: hit area 38 */
+html body .ccbar .ccb{min-height:38px!important;height:38px!important;padding-block:0!important;box-sizing:border-box!important}
 /* touch-targets 24x24 (WCAG 2.2 AA) — cookie close, favorites checkbox, sort select */
-html body .ccbar .ccx{width:32px!important;min-width:32px!important;height:32px!important;min-height:32px!important;padding:0!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;font-size:20px!important;line-height:1!important;box-sizing:border-box!important}
+html body .ccbar .ccx{width:38px!important;min-width:38px!important;height:38px!important;min-height:38px!important;padding:0!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;font-size:20px!important;line-height:1!important;box-sizing:border-box!important}
 label.favonly{display:inline-flex!important;align-items:center!important;gap:4px!important;position:relative!important;padding:6px 2px!important;margin:-6px -2px!important;cursor:pointer!important}
 label.favonly input[type="checkbox"]{width:13px!important;height:13px!important;margin:0!important;flex:0 0 auto!important}
-#sort{min-height:24px!important;height:24px!important;box-sizing:border-box!important}
+#sort{min-height:38px!important;height:38px!important;box-sizing:border-box!important;padding-block:4px!important}
 
 
 /* chips scroll affordance: fade the edge that has hidden content (only while scrollable) */
@@ -843,3 +845,14 @@ html body ul.clauses a{color:#12263A!important;text-decoration:underline!importa
 html body ul.clauses a::after{color:#8A6D3B!important}
 /* clause-count chip in the h1 must not be copied with the title */
 h1 .ac-count{user-select:none!important;-webkit-user-select:none!important}
+
+/* F6 — صفحات الكتالوج: إخفاء زر واتساب العائم على الشاشات الصغيرة (أيقونة الهيدر موجودة) */
+@media (max-width:480px){
+  html body[data-catalog-page] .wafloat.wafloat,
+  html body[data-catalog-page] .wafloat.wafloat.wa-idle,
+  html body[data-catalog-page] .wafloat.wafloat.wa-nohead,
+  html body[data-catalog-page] .wafloat.wafloat.wa-hide,
+  html.floats-scrolling body[data-catalog-page] .wafloat.wafloat{
+    display:none!important;visibility:hidden!important;opacity:0!important;pointer-events:none!important;transform:none!important;
+  }
+}

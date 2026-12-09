@@ -88,12 +88,13 @@
     return true;
   }
 
+  function hitTitle(r,term){ return (norm(r.t)+' '+norm(r.y||'')).indexOf(term)>-1; }
   function doSearch(t){
     var term=norm(t||'');
     return idx.filter(function(r){
       if(!keep(r)) return false;
       if(!term) return true;
-      return (norm(r.t)+' '+norm(r.d)+' '+norm(r.th)+' '+norm(r.fi)+' '+(r.y||'')).indexOf(term)>=0;
+      return hitTitle(r,term)||norm(r.d).indexOf(term)>-1;
     });
   }
 
@@ -102,7 +103,7 @@
     var pre=[];
     idx.forEach(function(r){
       if(!keep(r)) return;
-      pre.push({r:r,t:norm(r.t),d:norm(r.d),c:norm(r.th)+' '+norm(r.fi)});
+      pre.push({r:r,t:norm(r.t),d:norm(r.d),c:norm(r.y||'')});
     });
     var total=pre.length; if(!total) return [];
     var df={};
@@ -137,7 +138,7 @@
   function buildVocab(){
     if(VL.length) return;
     idx.forEach(function(r){
-      (r.t+' '+r.th+' '+r.fi).split(/[^0-9a-z\u0621-\u064A]+/).forEach(function(w0){
+      (r.t+' '+(r.y||'')).split(/[^0-9a-z\u0621-\u064A]+/).forEach(function(w0){
         var w=norm(w0);
         if(w.length<2||V[w]) return;
         V[w]=w0; VL.push(w);
