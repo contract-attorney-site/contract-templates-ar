@@ -529,6 +529,15 @@ ul{margin:0;padding:0;list-style:none}
 .results .rt{display:block}
 .results .rn{display:block}
 .results .rd{display:block;margin-top:3px}
+/* بطاقة الكتالوج + مسار «مش لاقي عقدك» */
+#featured .ffind{display:grid;gap:10px;margin-top:12px}
+@media(min-width:821px){#featured .ffind{grid-template-columns:1fr auto;align-items:center;gap:16px}}
+#featured .fcat{display:flex;align-items:center;gap:12px;background:var(--navy);color:#fff;border-radius:14px;padding:14px 18px;text-decoration:none;min-height:64px}
+#featured .fcat .fn{font:800 26px/1 "IBM Plex Sans Arabic",system-ui,sans-serif;color:#E3C88E}
+#featured .fcat .fl{font-size:14px;line-height:1.5;color:#DCE4EC}
+#featured .fcat .fa{margin-inline-start:auto;font-size:13px;font-weight:700;color:#E3C88E;white-space:nowrap}
+#featured .fhint{margin:0;font-size:13.5px;color:var(--mut);line-height:1.7}
+#featured .fhint a{color:var(--gold-t);font-weight:700;text-decoration:underline;text-underline-offset:3px}
 </style>
 </head>
 
@@ -661,6 +670,14 @@ ul{margin:0;padding:0;list-style:none}
         <span class="fd">نطاق الأعمال والمدة والدفعات والتسليم.</span>
         <span class="fm">افتح النموذج ←</span>
       </a>
+    </div>
+    <div class="ffind">
+      <a class="fcat" href="/catalog.html">
+        <span class="fn">1052</span>
+        <span class="fl">نموذجًا · تحميل مباشر مجانًا</span>
+        <span class="fa">افتح الكتالوج ←</span>
+      </a>
+      <p class="fhint">مش لاقي عقدك؟ <a href="/all-templates.html">ابحث في الفهرس الأبجدي</a> — كل النماذج مرتبة بالاسم.</p>
     </div>
   </div>
 </section>
@@ -1102,6 +1119,28 @@ ul{margin:0;padding:0;list-style:none}
 <script src="/assets/ac-ui.js?v=130ecc95" defer></script>
 <script src="/assets/wa-float.js?v=cb581848" defer></script>
 <script src="/extras.js?v=11d1bdef" defer></script>
+<script>
+/* أول ما يدوس على الخانة وهي فاضية: ٤ تصنيفات حقيقية بأعدادها */
+(function(){
+  var q=document.getElementById('q'), box=document.getElementById('results');
+  if(!q||!box) return;
+  var CATS=[
+    {n:'عقود', c:182, u:'/catalog.html?cat='+encodeURIComponent('عقود')},
+    {n:'خدمات واستشارات', c:55, u:'/catalog.html?cat='+encodeURIComponent('خدمات واستشارات')},
+    {n:'إيجارات ووحدات', c:29, u:'/catalog.html?cat='+encodeURIComponent('إيجارات ووحدات')},
+    {n:'توظيف وعقود عمل', c:23, u:'/catalog.html?cat='+encodeURIComponent('توظيف وعقود عمل')}
+  ];
+  function openCats(){
+    if(q.value.trim()) return;
+    box.innerHTML=CATS.map(function(c){
+      return '<a href="'+c.u+'"><span class="rt">تصنيف · '+c.c+' نموذجًا</span><span class="rn">'+c.n+'</span></a>';
+    }).join('')+'<div class="empty">أو ابحث بكلمة — اكتب اسم العقد أو موضوعه.</div>';
+    box.classList.add('on');
+  }
+  q.addEventListener('focus', openCats);
+  q.addEventListener('click', openCats);
+})();
+</script>
 <script>
 /* Enter و«ابحث» يودّوا لنتيجة: أول اقتراح ظاهر، وإلا نتيجة البحث في الكتالوج */
 (function(){
