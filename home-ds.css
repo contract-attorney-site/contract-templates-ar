@@ -224,3 +224,16 @@ a.skip:focus{left:8px!important;width:auto;height:auto;overflow:visible;padding:
       --ac-font-head:'Tajawal','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif}
 html body{font-family:var(--ac-font-body)}
 h1,h2,h3,h4,.logo b{font-family:var(--ac-font-head)}
+
+/* ==== سلوتات الإعلانات على الرئيسية (9/12) ====
+   الرئيسية مش بتحمّل ac-blocks.css، فقاعدتين السلوت مش موجودة عندها.
+   دول نفس القاعدتين من ac-blocks.css بنفس النطاق (من غير data-catalog-page). */
+
+body:not([data-catalog-page]) .ad-slot:has(ins[data-ad-status="unfilled"]){
+  display:none !important;
+}
+body:not([data-catalog-page]) .ad-slot:not(:has(ins[data-ad-status])){
+  min-height:0 !important;
+  height:0 !important;
+  overflow:hidden !important;
+}
