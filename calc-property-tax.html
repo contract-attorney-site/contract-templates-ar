@@ -263,6 +263,7 @@ h2.sec:after{content:"";display:block;width:52px;height:3px;border-radius:3px;ba
    <dt>النص الساري</dt><dd>المادة ٤٢ المستبدلة بالقانون رقم ١٥١ لسنة ٢٠٢٦ بتعديل بعض أحكام قانون الضريبة على الدخل.</dd>
    <dt>النشر</dt><dd>الجريدة الرسمية، العدد ٣٠ مكرر (أ)، في ٢٨ يوليو ٢٠٢٦.</dd>
    <dt>العمل به</dt><dd>من اليوم التالي للنشر، أي ٢٩ يوليو ٢٠٢٦. والتصرفات حتى ٢٨ يوليو ٢٠٢٦ يحكمها النص السابق.</dd>
+   <dt>النص السابق</dt><dd>التصرفات حتى ٢٨ يوليو ٢٠٢٦ يحكمها نص المادة ٤٢ السابق: نسبة ٢٫٥٪ ومهلة سداد ثلاثين يومًا من تاريخ التصرف، ويمكن مراجعته في <a href="https://www.wipo.int/wipolex/ar/text/578784" target="_blank" rel="noopener nofollow">نسخة القانون ٩١ لسنة ٢٠٠٥ المعدلة حتى ٢٠٢٠ على WIPO Lex</a>. تاريخ التحقق: ٩ ديسمبر ٢٠٢٦.</dd>
    <dt>استدراك رسمي</dt><dd>الجريدة الرسمية، العدد ٣٢ مكرر، في ٨ أغسطس ٢٠٢٦: استدراك يصحح رقم المادة من ٤٣ إلى ٤٢، ويصحح لفظ «العقارات المبنية» في صدر المادة.</dd>
    <dt>النص الرسمي</dt><dd>
     <a href="https://eta.gov.eg/sites/default/files/2026-08/law.no_.151.of_.2026.pdf" rel="noopener">قانون ١٥١ لسنة ٢٠٢٦ (PDF) على موقع مصلحة الضرائب المصرية</a><br>
@@ -275,13 +276,12 @@ h2.sec:after{content:"";display:block;width:52px;height:3px;border-radius:3px;ba
  </div>
 
  <h2 class="sec">الأرقام المستخدمة في الحاسبة</h2>
- <table class="nums">
-  <thead><tr><th>البند</th><th>القيمة</th><th>تاريخ التحقق</th></tr></thead>
+ <table class="nums" style="table-layout:fixed"><colgroup><col style="width:36%"><col style="width:26%"><col style="width:22%"><col style="width:16%"></colgroup><thead><tr><th>البند</th><th>القيمة</th><th>ساري من</th><th>تاريخ التحقق</th></tr></thead>
   <tbody>
-   <tr><td>نسبة الضريبة</td><td data-k="rate">—</td><td data-k="rateV">—</td></tr>
-   <tr><td>مهلة السداد في النص الحالي (من ٢٩ يوليو ٢٠٢٦)</td><td data-k="days">—</td><td data-k="daysV">—</td></tr>
-   <tr><td>مهلة السداد في النص السابق (حتى ٢٨ يوليو ٢٠٢٦)</td><td data-k="daysOld">—</td><td data-k="daysV2">—</td></tr>
-   <tr><td>بداية العمل بالنص الحالي</td><td data-k="from">—</td><td data-k="rateV2">—</td></tr>
+   <tr><td>نسبة الضريبة</td><td data-k="rate">—</td><td>٢٩ يوليو ٢٠٢٦، وكانت ٢٫٥٪ في النص السابق أيضًا</td><td data-k="rateV">—</td></tr>
+   <tr><td>مهلة السداد في النص الحالي</td><td data-k="days">—</td><td>٢٩ يوليو ٢٠٢٦</td><td data-k="daysV">—</td></tr>
+   <tr><td>مهلة السداد في النص السابق</td><td data-k="daysOld">—</td><td>حتى ٢٨ يوليو ٢٠٢٦</td><td data-k="daysV2">—</td></tr>
+   <tr><td>بداية العمل بالنص الحالي</td><td data-k="from">—</td><td>٢٩ يوليو ٢٠٢٦</td><td data-k="rateV2">—</td></tr>
   </tbody>
  </table>
  <p style="margin:-6px 0 20px;font-size:13px;color:#5a6b80">كل الأرقام تُقرأ من ملف واحد مركزي هو <code>assets/legal-calc-rates.js</code>، وتاريخ آخر تحديث للملف: <span id="rates-updated">—</span>. أي تعديل تشريعي يُعدَّل في هذا الملف مرة واحدة.</p>
@@ -370,8 +370,12 @@ h2.sec:after{content:"";display:block;width:52px;height:3px;border-radius:3px;ba
     var d=new Date(date.getTime()); d.setDate(d.getDate()+days);
     due=df.format(d)+' ('+nf.format(days)+' يومًا)';
    }
-   if((dtype==='sale'||dtype==='gift')&&party==='relative'&&!after){
-    flag='التصرف قبل 29 يوليو 2026 يحكمه النص السابق، وفيه كان البيع خاضعًا أيًا كان المشتري، لأن عبارة «لغير الأصول أو الأزواج أو الفروع» كانت تلي الهبة وحدها.';
+   if(date&&!after){
+    var oldNote='تصرفك قبل ٢٩ يوليو ٢٠٢٦، فالنص الساري وقته هو المادة ٤٢ السابقة (كما عدلت بالقانون ١٥٨ لسنة ٢٠١٨): النسبة ٢٫٥٪ والمهلة ٣٠ يومًا، وهي المطبقة في الحساب أعلاه. أما النص الحالي (٦٠ يومًا وصياغة الإعفاءات الجديدة) فساري من ٢٩ يوليو ٢٠٢٦ ولا ينطبق على تصرفك. راجع النص السابق أو المأمورية قبل الاعتماد.';
+    flag=oldNote;
+    if((dtype==='sale'||dtype==='gift')&&party==='relative'){
+     flag='في النص السابق كان البيع خاضعًا أيًا كان المشتري، لأن عبارة «لغير الأصول أو الأزواج أو الفروع» كانت تلي الهبة وحدها. و'+oldNote;
+    }
    }
   }
 

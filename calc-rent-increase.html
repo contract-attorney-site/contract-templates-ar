@@ -270,20 +270,20 @@ h2.sec:after{content:"";display:block;width:52px;height:3px;border-radius:3px;ba
  </div>
 
  <h2 class="sec">الأرقام المستخدمة في الحاسبة</h2>
- <table class="nums">
-  <thead><tr><th>البند</th><th>القيمة</th><th>المادة</th><th>تاريخ التحقق</th></tr></thead>
+ <table class="nums" style="table-layout:fixed"><colgroup><col style="width:36%"><col style="width:28%"><col style="width:20%"><col style="width:16%"></colgroup>
+  <thead><tr><th>البند</th><th>القيمة</th><th>ساري من</th><th>تاريخ التحقق</th></tr></thead>
   <tbody>
-   <tr><td>معامل المنطقة المتميزة (سكني)</td><td data-k="mD">—</td><td>٤</td><td data-k="vD">—</td></tr>
-   <tr><td>الحد الأدنى للمنطقة المتميزة</td><td data-k="fD">—</td><td>٤</td><td data-k="vD2">—</td></tr>
-   <tr><td>معامل المنطقة المتوسطة (سكني)</td><td data-k="mM">—</td><td>٤</td><td data-k="vD3">—</td></tr>
-   <tr><td>الحد الأدنى للمنطقة المتوسطة</td><td data-k="fM">—</td><td>٤</td><td data-k="vD4">—</td></tr>
-   <tr><td>معامل المنطقة الاقتصادية (سكني)</td><td data-k="mE">—</td><td>٤</td><td data-k="vD5">—</td></tr>
-   <tr><td>الحد الأدنى للمنطقة الاقتصادية</td><td data-k="fE">—</td><td>٤</td><td data-k="vD6">—</td></tr>
-   <tr><td>معامل غير السكني (شخص طبيعي)</td><td data-k="mN">—</td><td>٥</td><td data-k="vN">—</td></tr>
-   <tr><td>الزيادة السنوية الدورية</td><td data-k="inc">—</td><td>٦</td><td data-k="vInc">—</td></tr>
-   <tr><td>الأجرة المؤقتة حتى انتهاء لجان الحصر</td><td data-k="tmp">—</td><td>٤</td><td data-k="vTmp">—</td></tr>
-   <tr><td>مدة انتهاء عقود السكني</td><td data-k="endR">—</td><td>٢</td><td data-k="vEnd">—</td></tr>
-   <tr><td>مدة انتهاء عقود غير السكني للأشخاص الطبيعية</td><td data-k="endN">—</td><td>٢</td><td data-k="vEnd2">—</td></tr>
+   <tr><td>معامل المتميز (سكني) م٤</td><td data-k="mD">—</td><td rowspan="11" style="vertical-align:middle">٥ أغسطس ٢٠٢٥</td><td data-k="vD">—</td></tr>
+   <tr><td>الحد الأدنى للمتميز</td><td data-k="fD">—</td><td data-k="vD2">—</td></tr>
+   <tr><td>معامل المتوسط (سكني) م٤</td><td data-k="mM">—</td><td data-k="vD3">—</td></tr>
+   <tr><td>الحد الأدنى للمتوسط</td><td data-k="fM">—</td><td data-k="vD4">—</td></tr>
+   <tr><td>معامل الاقتصادي (سكني) م٤</td><td data-k="mE">—</td><td data-k="vD5">—</td></tr>
+   <tr><td>الحد الأدنى للاقتصادي</td><td data-k="fE">—</td><td data-k="vD6">—</td></tr>
+   <tr><td>معامل غير السكني م٥</td><td data-k="mN">—</td><td data-k="vN">—</td></tr>
+   <tr><td>الزيادة السنوية م٦</td><td data-k="inc">—</td><td data-k="vInc">—</td></tr>
+   <tr><td>الأجرة المؤقتة م٤</td><td data-k="tmp">—</td><td data-k="vTmp">—</td></tr>
+   <tr><td>مدة السكني م٢</td><td data-k="endR">—</td><td data-k="vEnd">—</td></tr>
+   <tr><td>مدة غير السكني م٢</td><td data-k="endN">—</td><td data-k="vEnd2">—</td></tr>
   </tbody>
  </table>
  <p style="margin:-6px 0 20px;font-size:13px;color:#5a6b80">كل الأرقام تُقرأ من ملف واحد مركزي هو <code>assets/legal-calc-rates.js</code>، وتاريخ آخر تحديث للملف: <span id="rates-updated">—</span>.</p>
