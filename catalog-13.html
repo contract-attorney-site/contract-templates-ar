@@ -80,6 +80,12 @@ padding:2px 0 6px!important;gap:6px!important;overscroll-behavior-x:auto}
 .chips>.chip{flex:0 0 auto!important;white-space:nowrap}
 }
 
+@media(max-width:640px){
+.chips{flex-wrap:nowrap!important;overflow-x:auto!important;overflow-y:hidden!important;height:52px!important;align-items:center!important;scrollbar-width:none;-ms-overflow-style:none}
+.chips::-webkit-scrollbar{display:none;width:0;height:0}
+.chips>.chip{flex:0 0 auto!important;white-space:nowrap}
+}
+
 @media(min-width:1180px){
 .chips{gap:5px!important}
 .chips>.chip{font-size:12px!important;padding:4px 8px!important;line-height:1.4!important}
