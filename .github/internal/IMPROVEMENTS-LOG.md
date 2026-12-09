@@ -478,3 +478,20 @@
 - **القياس الحي بعد الدفع:** يُسجَّل في المدخل ٥٣.
 
 **قاعدة سارية من الآن (قرار المالك ٢٢:٠٢، ٩ ديسمبر):** `?v=` = **أول ٨ حروف من sha256 الملف**، دايمًا — مش عشوائي ولا يدوي. لو محتاج تكسر كاش من غير ما المحتوى يتغيّر: غيّر سطر تعليق في الملف نفسه. المفتاح العشوائي = **FAIL في البوابة**. وقبل كل بوش: خريطة «صفحة → ملف/مفتاح» على كل صفحات الريبو، وأي زوج غلط = وقف.
+
+## 53. 2026-12-10 00:20 — `cleaning-services-contract`: مفتاحا docx/pdf + فحص ١٢ صفحة سايتماب (صفر مؤهل) + باتش الشرائح مفقود
+
+- **اللي اتغيّر:** `cleaning-services-contract.html` — **مفتاحان بس**: `files/cleaning-services-contract.docx` `805f70fc` → **`3f566de1`** (١٤١٬٨١٩ بايت) · `files/cleaning-services-contract.pdf` `263a5cad` → **`bf536df7`** (٧٤٬٩٠٩ بايت). صفر نص، صفر أي شيء تاني.
+- **مصدر الغلط:** آخر كوميت لمس الملفين هو `7945077e82` (٢٠٢٦-١٢-٠٩ ٠٠:٣٠ — «rebuild 742 contract pages… add 1201 docx/pdf files»)، والصفحة فضلت على المفتاحين القديمين من ساعتها. **مش من البوش اللي فات** (`5bcedd3cb5` ما لمسش الملفين).
+- **التحقق قبل الدفع:** الملفان بقوا مطابقين لهاشهم بالبايت. باقي `files/*` (٦٠+ زوج) لسه على مفاتيح قديمة — **بوش منفصل** بقرار المالك.
+- **١٢ صفحة مرشحة للسايتماب: صفر اتضاف.** كل واحدة فشلت في شرط من شروط القبول:
+  - **٩ صفحات alias** الـcanonical بتاعها بيشاور على URL تاني (وده السبب إنها برّه السايتماب من الأصل): `marketing-ads-contract` → marketing-services · `freelance` → free-work · `full-time-employment-contract` → full-time · `mutual-nda-agreement` → nda-mutual · `partner` → partnership-contract · `residential-lease-contract` → residential-lease · `sale-of-vacant-land` → vacant-land-sale-contract · `services` → services-agreement · `tpl-digital-marketing` → social-media-management.
+  - `hr-forms-all` — ٢٠٠، لكن canonical → `/hr-forms.html`.
+  - `c72-w14-business-sale` — ٢٠٠، لكن **noindex** وcanonical → `/catalog.html`.
+  - `encyclopedia/work/catalog` — **٤٠٤ على اللايف**.
+- **عدد مسارات السايتماب: قبل = بعد.** `sitemap.xml` **٢٥٢٧ مسار فريد** و`sitemap-en.xml` **١١٩**. المتبقي من الـ١٢: **١٢** (صفر مؤهل) — مفيش زيادة لأن مفيش إضافة.
+- **باتش الشرائح:** `/downloads/chips-scroll-cleanup.PATCH.md` **مش موجود** (بحث في الجذر كله؛ الموجود ملفات `.patch` قديمة من ٨ ديسمبر لمواضيع تانية). **البند متوقف، ومفيش أي تعديل CSS اتعمل.**
+- **٧ صفحات بصفر لينك داخلي (تقرير، مفيش تعديل):** كلها self-canonical وبلا noindex. الستة دول **عقود/محاضر حقيقية**: `c62-05` محضر تسليم ابتدائي · `c63-c11` عمولة كود خصم مؤثر · `c63-c13` توريد وتركيب أنظمة أمنية · `catering` عقد تموين وإعاشة · `qard-hasan` عقد قرض حسن · `travel-agency` عقد وكالة سفر. و`not-fit.html` صفحة خدمة («ماذا لو لم يناسبني النموذج؟») وعندها لينك واحد من `broker.html`.
+  - **السبب الجذري أوسع من السبعة:** عائلة `c6x-*` كلها **٢٧ صفحة، ٣ بس عندهم لينك داخلي**، و`catalog.html` **صفر** لينك لأي واحدة منهم، وستة من صفحات `explained/` التوأم (`catering-supply` · `interest-free-loan` · `travel-agency` · `security-systems` · `influencer-marketing` · `construction-works`) **مش بتوصل** لصفحات العقود المقابلة.
+  - **مكان اللينك المقترح (مش تنفيذ):** من صفحة `explained/` التوأم في قسم «النموذج الجاهز»، + قسم مقابل في `catalog.html`. مستني قرار المالك.
+- **القياس الحي بعد الدفع:** يُسجَّل في مدخل ٥٤ — مفيش كوميت للسجل لوحده.
