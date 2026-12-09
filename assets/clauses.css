@@ -68,7 +68,7 @@
 .cl-table tr:last-child td{border-bottom:0}
 .cl-table td:first-child{color:#826536;font-weight:700}
 /* نسب الأعمدة ثابتة على الشاشات الواسعة: عمود البند أضيق، وعمود «ما تطلبه» أوسع */
-@media(min-width:761px){.cl-table{table-layout:fixed}.cl-table th:nth-child(1),.cl-table td:nth-child(1){width:26%}.cl-table th:nth-child(2),.cl-table td:nth-child(2){width:26%}.cl-table th:nth-child(3),.cl-table td:nth-child(3){width:48%}}
+@media(min-width:761px){.cl-table{table-layout:fixed}.cl-table th:nth-child(1),.cl-table td:nth-child(1){width:22%}.cl-table th:nth-child(2),.cl-table td:nth-child(2){width:22%}.cl-table th:nth-child(3),.cl-table td:nth-child(3){width:56%}}
 
 /* الأساس القانوني */
 .cl-law{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}
