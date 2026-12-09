@@ -815,3 +815,10 @@ html body .ccbar .ccx{width:32px!important;min-width:32px!important;height:32px!
 label.favonly{display:inline-flex!important;align-items:center!important;gap:4px!important;position:relative!important;padding:6px 2px!important;margin:-6px -2px!important;cursor:pointer!important}
 label.favonly input[type="checkbox"]{width:13px!important;height:13px!important;margin:0!important;flex:0 0 auto!important}
 #sort{min-height:24px!important;height:24px!important;box-sizing:border-box!important}
+
+
+/* chips scroll affordance: fade the edge that has hidden content (only while scrollable) */
+.chips{position:relative}
+.chips[data-sc="start"]{mask-image:linear-gradient(to left,#000 calc(100% - 34px),transparent 100%)!important;-webkit-mask-image:linear-gradient(to left,#000 calc(100% - 34px),transparent 100%)!important}
+.chips[data-sc="end"]{mask-image:linear-gradient(to right,transparent 0,#000 34px)!important;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 34px)!important}
+.chips[data-sc="mid"]{mask-image:linear-gradient(to right,transparent 0,#000 34px,#000 calc(100% - 34px),transparent 100%)!important;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 34px,#000 calc(100% - 34px),transparent 100%)!important}
