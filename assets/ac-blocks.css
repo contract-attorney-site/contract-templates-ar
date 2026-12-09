@@ -79,3 +79,7 @@ body[data-catalog-page] .ad-slot:not(:has(ins[data-ad-status])){min-height:0!imp
 .ac-bbar a:hover{text-decoration:underline}
 .ac-bbar-src{margin:6px 0 0;font:600 13.5px/1.8 "IBM Plex Sans Arabic",system-ui,sans-serif;color:#5b6472}
 .ac-bbar-src a{color:#8A6D2F;font-weight:800;text-decoration:none}
+
+/* -- kind-badge: شارة نوع المستند جنب العنوان -- */
+.hero h1 .kind{font-size:13px;line-height:1.5;vertical-align:middle;margin-inline-start:10px;padding:2px 9px;border-radius:999px;white-space:nowrap}
+@media (min-width:821px){.hero h1 .kind{font-size:14px}}
