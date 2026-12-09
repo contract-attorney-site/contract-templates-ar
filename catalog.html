@@ -74,11 +74,14 @@ a.thumb,a.thumb.tile,.card a,.cd a,.hero a,.hero p a,p a:not(.cta):not(.btn):not
 #main.wrap{padding-top:40px!important;padding-bottom:40px!important}
 #ac-herocta{margin-bottom:8px!important}
 .ac-chips-more{margin-bottom:6px!important}
-.chips{flex-wrap:nowrap!important;overflow-x:auto!important;overflow-y:hidden!important;
-padding:2px 0 6px!important;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;
-scrollbar-width:none;-ms-overflow-style:none}
-.chips::-webkit-scrollbar{display:none;width:0;height:0}
+.chips{flex-wrap:wrap!important;overflow:visible!important;overflow-x:visible!important;overflow-y:visible!important;
+padding:2px 0 6px!important;gap:6px!important;overscroll-behavior-x:auto}
 .chips>.chip{flex:0 0 auto!important;white-space:nowrap}
+@media(min-width:1000px){
+.chips{gap:6px!important}
+.chips>.chip{font-size:12.5px!important;padding:5px 9px!important;line-height:1.45!important}
+}
+
 }
 </style>
 <style id="more-css">
