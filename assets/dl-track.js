@@ -215,6 +215,48 @@
     }
   }
 
+
+  /* ===== ١.٦) الكتالوج: حيط التصنيفات — سطرين + «كل التصنيفات» ===== */
+  function chips() {
+    var box = document.querySelector('.chips');
+    if (!box) return;
+    var first = box.querySelector('.chip');
+    if (!first || !/^الكل/.test((first.textContent || '').trim())) return;   /* صفحة الكتالوج بس */
+    if (box.getAttribute('data-ac-chips')) return;
+    box.setAttribute('data-ac-chips', '1');
+    if (!document.getElementById('ac-chips-css')) {
+      var st = document.createElement('style');
+      st.id = 'ac-chips-css';
+      st.textContent = [
+        '.chips.ac-closed{max-height:96px;overflow:hidden;',
+        '-webkit-mask-image:linear-gradient(180deg,#000 55%,rgba(0,0,0,.15) 100%);mask-image:linear-gradient(180deg,#000 55%,rgba(0,0,0,.15) 100%)}',
+        '.ac-chips-more{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 16px;margin:0 0 10px;',
+        'border-radius:999px;border:1px solid #B08D57;background:#fff;color:#12263A;',
+        'font:700 13.5px/1 "IBM Plex Sans Arabic",system-ui,sans-serif;cursor:pointer}',
+        '.ac-chips-more:hover{background:#F7F5F0}',
+        '.ac-chips-more svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;transition:transform .18s}',
+        '.ac-chips-more[aria-expanded="true"] svg{transform:rotate(180deg)}'
+      ].join('\n');
+      document.head.appendChild(st);
+    }
+    var n = box.querySelectorAll('.chip').length;
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'ac-chips-more';
+    btn.setAttribute('aria-expanded', 'false');
+    btn.innerHTML = '<span>كل التصنيفات (' + n + ')</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
+    box.parentNode.insertBefore(btn, box);   /* الزرار فوق التصنيفات: مبيتحركش لما تتفتح */
+    box.classList.add('ac-closed');
+    /* لو التصنيفات أصلًا في سطرين أو أقل: مفيش زرار ولا قص */
+    if (box.scrollHeight <= 100) { btn.style.display = 'none'; box.classList.remove('ac-closed'); return; }
+    btn.addEventListener('click', function () {
+      var open = btn.getAttribute('aria-expanded') !== 'true';
+      box.classList.toggle('ac-closed', !open);
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.querySelector('span').textContent = open ? 'أقل' : 'كل التصنيفات (' + n + ')';
+    });
+  }
+
   /* ===== ٢) الكتالوج: «شوف المزيد» بيتحمّل لوحده عند التمرير ===== */
   function catalog() {
     var more = document.getElementById('more');
@@ -232,6 +274,6 @@
     io.observe(more);
   }
 
-  function boot() { try { contractHero(); } catch (e) {} try { bar(); } catch (e) {} try { catalog(); } catch (e) {} }
+  function boot() { try { contractHero(); } catch (e) {} try { bar(); } catch (e) {} try { catalog(); } catch (e) {} try { chips(); } catch (e) {} }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
 })();
