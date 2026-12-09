@@ -488,6 +488,7 @@ body:has(.ccbar) .wafloat{display:none!important}
 
 /* مكان الإعلان يظهر بس لما يتحمّل إعلان فعلي، عشان مفيش فراغ في التصميم قبل موافقة أدسنس */
 .ad-slot:has(ins[data-ad-status="unfilled"]){display:none!important}
+.ad-slot:not(:has(ins[data-ad-status])){min-height:0!important;height:0!important;overflow:hidden!important}
 @supports not selector(:has(*)){.ad-slot{display:block!important}}
 
 /* رابط التخطي كان بيوسّع الصفحة 9999px لبره، فبيسمح بسكرول أفقي وفراغ على الموبايل */

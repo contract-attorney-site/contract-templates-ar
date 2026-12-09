@@ -280,3 +280,11 @@ html[lang="en"] .hero-dark{outline:0!important}
   html[lang="en"] #grid .card .tag{align-self:flex-start}
   html[lang="en"] #grid .card .row{width:100%}
 }
+
+/* ===== وحدات أدسنس — نفس قواعد mobile-fixes-v2 ===== */
+.ad-slot{display:block;margin:24px 0;text-align:center;min-width:0}
+.ad-slot:empty{display:none}
+.ad-slot ins.adsbygoogle{display:block;width:100%;min-width:0}
+.ad-slot:has(ins[data-ad-status="unfilled"]){display:none!important}
+.ad-slot:not(:has(ins[data-ad-status])){min-height:0!important;height:0!important;overflow:hidden!important}
+@supports not selector(:has(*)){.ad-slot{display:block!important}}
