@@ -153,6 +153,9 @@ ul{margin:0;padding:0;list-style:none}
 /* ---------- sections ---------- */
 .sec{padding-block:58px}
 .sec.alt{background:var(--paper-2);border-block:1px solid var(--line)}
+/* فاصل موحّد بين الأقسام: ١px في كل حد، ومن غير خط فوق أول قسم */
+main > .sec ~ .sec{border-top:1px solid var(--line)}
+main > .sec.alt{border-bottom:0}
 .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:26px}
 .sec-head .tt{display:flex;align-items:flex-start;gap:14px}
 .sec-num{font-family:var(--serif);font-size:15px;color:var(--gold-ink);border:1px solid var(--line-2);background:#fff;border-radius:8px;padding:2px 9px;line-height:1.6;flex:0 0 auto;margin-top:4px}
