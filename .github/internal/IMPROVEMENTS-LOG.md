@@ -699,3 +699,11 @@
 - **sha256 الحزمة:** يبدأ `c5e0119f` · **٣٧ ملف**.
 - **المحتوى:** ٥ صفحات عقود (`saudi-employment-contract` · `services-provision-contract` · `general-power-of-attorney` · `settlement-agreement` · `mou-between-companies`) + `files/` + `catalog-index.json` + `sitemap.xml` (**٢٥٣٠ loc**) + ١٩ صفحة كتالوج (`catalog-2` … `catalog-19`) + `namadhij/employment/index.html`.
 - **صفر ملفات حذف** (٣٧ معدّل، صفر محذوف).
+
+## 71. 2026-12-10 01:35 — إصلاح سطر الشرح في كارت Word داخل `.ac-dl` (`assets/ac-blocks.css`)
+
+- **ملف واحد:** `assets/ac-blocks.css` · **14,155 B → 14,872 B** · **`8a8a18b9` → `c6b7e9dd`** (sha256 الكامل `c6b7e9ddc161e0d1fcd6158bdda2888c65dfaef7334da4ee0b9bf08baf3c4f2f`).
+- **الفرق:** بلوك واحد مضاف (+٧ أسطر، صفر محذوف): ثلاث قواعد `.ac-dl #ac-herocta#ac-herocta#ac-herocta` بتخفّض 16px/11.5px لـ15px/10.5px **داخل `.ac-dl` بس**. القاعدة القديمة بالـ٣ معرفات من غير `.ac-dl` سايباها زي ما هي.
+- **سبب العيب:** القاعدة القديمة كانت بتفرض 16px على زر Word، فسطر الشرح كان بيلف سطرين على ١٢٨٠ بينما كارت PDF سطر واحد.
+- **صفر صفحة اتلمست في البوش ده** · `?v=` في الصفحات **لسه `8a8a18b9`** (٢٢٨٢ مرجع) — مخالف لقاعدة «`?v=` = أول ٨ من sha256»؛ محتاج قرار الأب بخصوص re-key.
+- **تصحيح للمدخل ٧٠:** الكوميت `55327f68a2` كان فيه كمان إصلاح مفتاح `mobile-menu.js` من `29a01eb7` لـ`50f71c53` على ٢٥ صفحة جوه الحزمة (المفتاح الغلط كان جاي من الزيب).
