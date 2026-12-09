@@ -268,3 +268,4 @@ html body .ad-slot[data-slot="page-bottom"] ins{
 html body .ad-slot:has(ins[data-ad-status="unfilled"]){
   display: none !important;
 }
+/* r2 9dec: key rotated to bypass a CDN entry cached before deploy */
