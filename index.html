@@ -152,7 +152,7 @@ var q=document.getElementById('q'),sort=document.getElementById('sort'),
 var cur='الكل';
 chips.forEach(function(b){var k=b.getAttribute('data-c');var n=0;
 cards.forEach(function(c){if(k==='الكل'||c.getAttribute('data-cat')===k)n++;});
-b.textContent=k+' ('+n+')';});
+var L=b.getAttribute('data-label')||k;b.textContent=L+' ('+n+')';});
 function apply(){var term=(q&&q.value||'').trim().toLowerCase(),n=0;
 cards.forEach(function(c){var ok=(cur==='الكل'||c.getAttribute('data-cat')===cur);
 if(ok&&term){var hay=((c.getAttribute('data-syn')||'')+' '+(c.getAttribute('data-s')||'')).toLowerCase();ok=hay.indexOf(term)>-1;}
@@ -199,7 +199,7 @@ var q=document.getElementById('q'),cnt=document.getElementById('homecount'),
 var cur='الكل',LIMIT=12;
 chips.forEach(function(b){var k=b.getAttribute('data-c'),n=0;
 cards.forEach(function(c){if(k==='الكل'||c.getAttribute('data-cat')===k)n++;});
-if(k!=='الكل')b.textContent=k+' ('+n+')';});
+if(k!=='الكل')var L=b.getAttribute('data-label')||k;b.textContent=L+' ('+n+')';});
 function apply(){var term=(q&&q.value||'').trim().toLowerCase(),vis=0,shownN=0;
 cards.forEach(function(c){
  var ok=(cur==='الكل'||c.getAttribute('data-cat')===cur);
