@@ -128,7 +128,22 @@ details.ac-fold>summary{display:none}
 #ac-tocbar{display:none!important}
 }
 </style>
-</head>
+<style id="dlsticky-css">
+.dlsticky{position:sticky;bottom:0;z-index:2147483000;display:flex;gap:10px;align-items:center;padding:10px 12px;background:#fff;border-top:1px solid #E4E0D6;box-shadow:0 -6px 18px rgba(0,0,0,.18);margin-top:18px;isolation:isolate}
+.dlsticky a{flex:1;display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:10px;background:linear-gradient(135deg,#D8B95C,#C9A94E);color:#12263A;font-weight:800;font-size:15px;text-decoration:none}
+.dlsticky a.wa{flex:0 0 52px;background:#25D366}
+.dlsticky a.wa svg{width:24px;height:24px;fill:#fff}
+@media(min-width:821px){.dlsticky{display:none}}
+@media print{.dlsticky{display:none!important}}
+</style><style id="b5-head">
+.logo .bn{display:flex!important;flex-direction:column!important;align-items:flex-start!important;line-height:1.2!important;padding-block:0!important}
+.logo .bn b,.logo .bn small{position:static!important;display:block!important;margin:0!important;transform:none!important;float:none!important}
+.logo .bn b{font-size:1rem!important;line-height:1.2!important}
+.logo .bn small{font-size:.74rem!important;line-height:1.25!important;opacity:.8}
+a.skip{position:absolute!important;left:-9999px!important;right:auto!important;top:0!important;width:1px;height:1px;overflow:hidden}
+a.skip:focus{left:8px!important;width:auto;height:auto;overflow:visible;padding:.6rem 1rem;background:#fff;color:#000;z-index:9999}
+@media(max-width:520px){.logo .bn b{font-size:.9rem!important}.logo .bn small{font-size:.68rem!important}}
+</style></head>
 <body>
 <header class="top">
  <div class="wrap bar"><button class="menu-btn" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="sitenav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
@@ -319,23 +334,8 @@ function closeLb(){var lb=document.getElementById('lb');if(lb)lb.classList.remov
 document.addEventListener('keydown',function(e){if(e.key==='Escape'||e.keyCode===27)closeLb();});
 </script>
 
-<style id="dlsticky-css">
-.dlsticky{position:sticky;bottom:0;z-index:2147483000;display:flex;gap:10px;align-items:center;padding:10px 12px;background:#fff;border-top:1px solid #E4E0D6;box-shadow:0 -6px 18px rgba(0,0,0,.18);margin-top:18px;isolation:isolate}
-.dlsticky a{flex:1;display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:10px;background:linear-gradient(135deg,#D8B95C,#C9A94E);color:#12263A;font-weight:800;font-size:15px;text-decoration:none}
-.dlsticky a.wa{flex:0 0 52px;background:#25D366}
-.dlsticky a.wa svg{width:24px;height:24px;fill:#fff}
-@media(min-width:821px){.dlsticky{display:none}}
-@media print{.dlsticky{display:none!important}}
-</style>
-<style id="b5-head">
-.logo .bn{display:flex!important;flex-direction:column!important;align-items:flex-start!important;line-height:1.2!important;padding-block:0!important}
-.logo .bn b,.logo .bn small{position:static!important;display:block!important;margin:0!important;transform:none!important;float:none!important}
-.logo .bn b{font-size:1rem!important;line-height:1.2!important}
-.logo .bn small{font-size:.74rem!important;line-height:1.25!important;opacity:.8}
-a.skip{position:absolute!important;left:-9999px!important;right:auto!important;top:0!important;width:1px;height:1px;overflow:hidden}
-a.skip:focus{left:8px!important;width:auto;height:auto;overflow:visible;padding:.6rem 1rem;background:#fff;color:#000;z-index:9999}
-@media(max-width:520px){.logo .bn b{font-size:.9rem!important}.logo .bn small{font-size:.68rem!important}}
-</style>
+
+
 <script src="/assets/cookie-consent.js?v=85ce20ef" defer></script>
 <script defer src="/assets/dl-track.js?v=4e161083"></script>
 <script defer src="/assets/ac-ui.js?v=130ecc95"></script>
