@@ -724,7 +724,6 @@ footer a{display:inline-flex;align-items:center;min-height:24px!important;line-h
      */
   html body footer > p:not(.legal-note):not(.rights):not(#z):not(#z){font-size:0!important;text-align:center}
   html body footer > p:not(.legal-note):not(.rights):not(#z):not(#z) > a{display:inline-block!important;font-size:15px!important;min-height:26px!important;line-height:26px!important;margin:2px 6px}
-  footer > a[href="/for-sale.html"]{display:block!important;text-align:center;margin:12px auto 0!important}
 }
 /* F) the cookie bar is a <div>, so style.css's html body :not(#z):not(#z):is(...,div,...){font-size:17px!important}
    wins over the 13.5px the bar's own script sets (not !important) - the bar grows to 108px on the pages that
