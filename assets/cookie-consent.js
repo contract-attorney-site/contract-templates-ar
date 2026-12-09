@@ -1,5 +1,5 @@
 (function(){
-  try{ if(localStorage.getItem('cc_ok')==='1') return; }catch(e){}
+  try{ if(localStorage.getItem('cc_ok')==='1'||localStorage.getItem('cc_dismissed')==='1') return; }catch(e){}
   var CSS='.ccbar{position:fixed;left:0;right:0;bottom:0;z-index:99999;display:flex;flex-wrap:nowrap!important;gap:6px;align-items:center;background:#0a234c;color:#fff;font:13.5px/1.5 system-ui,"Segoe UI",Tahoma,sans-serif;padding:8px 12px calc(8px + env(safe-area-inset-bottom));box-shadow:0 -4px 14px rgba(10,35,76,.25);direction:rtl}'
    +'.ccbar .cct{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}'
    +'.ccbar a{color:#e8c66a;text-decoration:underline}'
@@ -20,7 +20,7 @@
       if(h>0) document.body.style.paddingBottom=h+'px';
     }
     function close(ok){
-      if(ok){ try{ localStorage.setItem('cc_ok','1'); }catch(e){} }
+      try{ localStorage.setItem(ok?'cc_ok':'cc_dismissed','1'); }catch(e){}
       d.remove(); document.body.style.paddingBottom='';
     }
     d.querySelector('.ccb').addEventListener('click',function(){close(true);});
