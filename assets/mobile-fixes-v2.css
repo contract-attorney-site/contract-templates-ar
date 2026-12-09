@@ -888,3 +888,21 @@ html body .ac-pager-pos b{margin-inline:5px!important;unicode-bidi:isolate!impor
 @media (max-width:820px){
   body:has(#ac-dlbar:not(.ac-hide)) .wafloat{bottom:calc(50px + 96px)!important}
 }
+
+/* ===== دفعة ٩ ديسمبر: (أ) فاصل ١٦px بين شريط التحميل وشريط الكوكيز على الموبايل ===== */
+@media (max-width:900px){
+  body:has(.ccbar) #ac-dlbar{ bottom:66px !important; }
+  body:has(.ccbar):has(#ac-dlbar:not(.ac-hide)) .wafloat{ bottom:calc(66px + 96px) !important; }
+}
+/* ===== دفعة ٩ ديسمبر: (ب) جداول «بيانات العقد» تدخل جوّه الكارت عند ١٠٢٤ وفوق،
+   والسكرول الأفقي يفضل للموبايل بس ===== */
+@media (min-width:1024px){
+  #contract-fulltext .ft-scroll{ overflow-x:visible !important; }
+  #contract-fulltext .ft-scroll table.ft-table.ft-wide{
+    min-width:0 !important; width:100% !important; max-width:100% !important; table-layout:fixed !important;
+  }
+  #contract-fulltext .ft-scroll table.ft-table.ft-wide th,
+  #contract-fulltext .ft-scroll table.ft-table.ft-wide td{
+    min-width:0 !important; word-break:break-word !important; overflow-wrap:anywhere !important;
+  }
+}
