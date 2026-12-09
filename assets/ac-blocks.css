@@ -46,3 +46,10 @@ font:700 13.5px/1 "IBM Plex Sans Arabic",system-ui,sans-serif;cursor:pointer}
    القاعدة دي كانت في style.css بس، والكتالوج مش بيحمّله. */
 body[data-catalog-page] .ad-slot:has(ins[data-ad-status="unfilled"]){display:none!important}
 body[data-catalog-page] .ad-slot:not(:has(ins[data-ad-status])){min-height:0!important;height:0!important;overflow:hidden!important}
+
+/* زرار الهيرو: style.css فيها قاعدة وزنها آي‌ديّين
+   html body :not(#z):not(#z):is(...){font-size:17px!important;line-height:1.8!important}
+   فبتغلب #ac-herocta رغم إنه آي‌دي. تكرار الآي‌دي بيدّي وزن أعلى. */
+#ac-herocta#ac-herocta#ac-herocta{font-size:16px!important;line-height:1.15!important}
+#ac-herocta#ac-herocta#ac-herocta span{font-size:16px!important;line-height:1.15!important}
+#ac-herocta#ac-herocta#ac-herocta small{font-size:11.5px!important;line-height:1.2!important}
