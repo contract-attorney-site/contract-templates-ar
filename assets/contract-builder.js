@@ -19,9 +19,9 @@
       hint: 'العقد يُنسب إلى هذا الاسم في كل بند وفي صفحة التوقيع.' },
     { id: 'job', label: 'المسمى الوظيفي', type: 'text', req: true,
       hint: 'يُكتب في بند الوظيفة وفي الملحق، وكلما كان أدق قلّ الخلاف على المهام.' },
-    { id: 'wage', label: 'الأجر الشهري', type: 'number', req: true, ph: '15000',
+    { id: 'wage', label: 'الأجر الشهري', type: 'digits', req: true, ph: '15000',
       hint: 'بالأرقام فقط؛ العقد يكتبه رقمًا وبالحروف معًا، والعملة تبقى فراغًا.' },
-    { id: 'months', label: 'مدة العقد بالأشهر', type: 'number', req: true, ph: '12', val: '12',
+    { id: 'months', label: 'مدة العقد بالأشهر', type: 'digits', req: true, ph: '12', val: '12',
       hint: 'تاريخ الانتهاء يُحسب تلقائيًا من تاريخ البداية ومن هذه المدة.' },
     { id: 'start', label: 'تاريخ بداية العمل', type: 'date', req: true,
       hint: 'تاريخ المباشرة الفعلي، وهو الأساس في المدة التجريبية والإجازات.' },
@@ -32,6 +32,15 @@
   ];
 
   /* ================= أدوات ================= */
+  /* تطبيع الإدخال الرقمي: هندية وفارسية ← إنجليزية، وشفط الفواصل والمسافات */
+  var AR2EN = { '\u0660':'0','\u0661':'1','\u0662':'2','\u0663':'3','\u0664':'4','\u0665':'5','\u0666':'6','\u0667':'7','\u0668':'8','\u0669':'9',
+                '\u06F0':'0','\u06F1':'1','\u06F2':'2','\u06F3':'3','\u06F4':'4','\u06F5':'5','\u06F6':'6','\u06F7':'7','\u06F8':'8','\u06F9':'9' };
+  function normalizeDigits(raw) {
+    var s = String(raw == null ? '' : raw)
+      .replace(/[\u0660-\u0669\u06F0-\u06F9]/g, function (ch) { return AR2EN[ch] || ch; })
+      .replace(/[\u066C\u060C,\s\u00A0\u2009\u202F]/g, '');
+    return s.replace(/^0+(?=[0-9])/, '');
+  }
   function arDigits(v) {
     return String(v).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; });
   }
@@ -105,17 +114,20 @@
     var months = (+a.months || 0);
     var tokens = {
       '{{today}}': fmtDate(todayISO()),
-      '{{employer}}': a.employer || '.............',
-      '{{worker}}': a.worker || '.............',
-      '{{job}}': a.job || '.............',
+      '{{employer}}': convDigits(a.employer || '.............'),
+      '{{worker}}': convDigits(a.worker || '.............'),
+      '{{job}}': convDigits(a.job || '.............'),
       '{{wageNum}}': wageNum ? arDigits(wageNum) : '.............',
       '{{wageWords}}': wageNum ? numWords(wageNum) : '.............',
       '{{duration}}': months ? monthsText(months) : '.............',
       '{{startDate}}': a.start ? fmtDate(a.start) : '.............',
       '{{endDate}}': (a.start && months) ? fmtDate(addMonths(a.start, months)) : '.............',
-      '{{workplace}}': a.workplace || '.............',
-      '{{hours}}': a.hours || '.............'
+      '{{workplace}}': convDigits(a.workplace || '.............'),
+      '{{hours}}': convDigits(a.hours || '.............')
     };
+    function convDigits(v) {
+      return String(v).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'.charAt(+d); });
+    }
     function sub(s) {
       return String(s).replace(/\{\{[a-zA-Z]+\}\}/g, function (m) {
         return Object.prototype.hasOwnProperty.call(tokens, m) ? tokens[m] : m;
@@ -255,7 +267,8 @@
     o = o || {};
     var ppr = '<w:pPr><w:bidi/>' +
       (o.align ? '<w:jc w:val="' + o.align + '"/>' : '<w:jc w:val="both"/>') +
-      (o.before || o.after ? '<w:spacing w:before="' + (o.before || 0) + '" w:after="' + (o.after || 0) + '"/>' : '') +
+      ((o.before || o.after || o.exact) ? '<w:spacing w:before="' + (o.before || 0) + '" w:after="' + (o.after || 0) + '"' +
+        (o.exact ? ' w:line="' + o.exact + '" w:lineRule="exact"' : '') + '/>' : '') +
       (o.keepNext ? '<w:keepNext/>' : '') +
       '<w:rPr><w:rFonts w:ascii="Amiri" w:hAnsi="Amiri" w:cs="Amiri"/>' +
       (o.bold ? '<w:b/><w:bCs/>' : '') +
@@ -275,11 +288,13 @@
       '</w:tblBorders><w:tblCellMar><w:top w:w="60" w:type="dxa"/><w:left w:w="90" w:type="dxa"/>' +
       '<w:bottom w:w="60" w:type="dxa"/><w:right w:w="90" w:type="dxa"/></w:tblCellMar></w:tblPr>' +
       '<w:tblGrid>' + widths.map(function (w) { return '<w:gridCol w:w="' + w + '"/>'; }).join('') + '</w:tblGrid>';
-    rows.forEach(function (r) {
-      xml += '<w:tr>';
+    rows.forEach(function (r, ri) {
+      var last = ri === rows.length - 1;
+      xml += '<w:tr><w:trPr><w:cantSplit/></w:trPr>';
       r.forEach(function (cell, i) {
         xml += '<w:tc><w:tcPr><w:tcW w:w="' + widths[i] + '" w:type="dxa"/></w:tcPr>' +
-          docxPara(cell, { bold: !!opts.head && i === 0, sz: 24, align: 'start' }) + '</w:tc>';
+          docxPara(cell, { bold: !!opts.head && i === 0, sz: 24, align: 'start',
+            keepNext: !last && !!opts.keep }) + '</w:tc>';
       });
       xml += '</w:tr>';
     });
@@ -288,35 +303,69 @@
 
   function docxCover(m) {
     var NAVY = '0B2452', GOLD = 'C9A227', CREAM = 'F6F1E3';
-    function p(text, sz, bold, after) {
-      return docxPara(text, { sz: sz, bold: bold, color: CREAM, align: 'center', after: after || 0 });
+    /* المسافات (twips) مضبوطة على مواضع عناصر غلاف الـPDF */
+    var S = { r1: 580, r2b: 287, r2a: 600, parties: 1937, cover: 726, rule3: 4955, dom: 120 };
+    function p(text, sz, bold, before, after) {
+      return docxPara(text, { sz: sz, bold: bold, color: CREAM, align: 'center',
+        before: before || 0, after: after || 0, exact: Math.round((sz || 24) * 13.2) });
     }
-    var inner = p('', 24, false, 0) +
-      p(m.title, 52, true, 240) +
-      p('الطرف الأول (صاحب العمل): ' + m.employerName, 26, false, 60) +
-      p('الطرف الثاني (العامل): ' + m.workerName, 26, false, 60) +
-      p(m.coverLine, 24, false, 900) +
-      p('arabiccontracts.com', 24, true, 0);
-    return '<w:tbl><w:tblPr><w:tblW w:w="9638" w:type="dxa"/><w:jc w:val="center"/>' +
+    function rule(width, before, after, edge) {
+      var ind = Math.round((10866 - width) / 2);
+      return '<w:p><w:pPr><w:spacing w:before="' + (before || 0) + '" w:after="' + (after || 0) + '"' +
+        ' w:line="20" w:lineRule="exact"/>' +
+        '<w:ind w:left="' + ind + '" w:right="' + ind + '"/>' +
+        '<w:pBdr><w:' + edge + ' w:val="single" w:sz="8" w:space="1" w:color="' + GOLD + '"/></w:pBdr>' +
+        '<w:rPr><w:sz w:val="2"/><w:szCs w:val="2"/></w:rPr></w:pPr></w:p>';
+    }
+    var inner = rule(4400, S.r1, 0, 'bottom') +
+      p(m.title, 64, true, S.r2b, S.r2a) +
+      rule(4400, 0, S.parties, 'top') +
+      p('الطرف الأول (صاحب العمل): ' + m.employerName, 26, false, 0, 0) +
+      p('الطرف الثاني (العامل): ' + m.workerName, 26, false, 0, S.cover) +
+      p(m.coverLine, 24, false, 0, S.rule3) +
+      rule(2400, 0, S.dom, 'top') +
+      p('arabiccontracts.com', 24, true, 0, 0);
+    var frame = '<w:tbl><w:tblPr><w:tblW w:w="10866" w:type="dxa"/>' +
       '<w:tblBorders>' + ['top', 'left', 'bottom', 'right'].map(function (b) {
-        return '<w:' + b + ' w:val="double" w:sz="12" w:space="0" w:color="' + GOLD + '"/>';
+        return '<w:' + b + ' w:val="double" w:sz="24" w:space="0" w:color="' + GOLD + '"/>';
       }).join('') + '</w:tblBorders>' +
       '<w:tblCellMar><w:top w:w="0" w:type="dxa"/><w:left w:w="0" w:type="dxa"/>' +
       '<w:bottom w:w="0" w:type="dxa"/><w:right w:w="0" w:type="dxa"/></w:tblCellMar></w:tblPr>' +
-      '<w:tblGrid><w:gridCol w:w="9638"/></w:tblGrid>' +
-      '<w:tr><w:trPr><w:trHeight w:val="13950" w:hRule="exact"/></w:trPr>' +
-      '<w:tc><w:tcPr><w:tcW w:w="9638" w:type="dxa"/><w:shd w:val="clear" w:color="auto" w:fill="' + NAVY + '"/>' +
-      '<w:tcMar><w:top w:w="1800" w:type="dxa"/></w:tcMar><w:vAlign w:val="center"/></w:tcPr>' +
+      '<w:tblGrid><w:gridCol w:w="10866"/></w:tblGrid>' +
+      '<w:tr><w:trPr><w:trHeight w:val="15800" w:hRule="exact"/></w:trPr>' +
+      '<w:tc><w:tcPr><w:tcW w:w="10866" w:type="dxa"/>' +
+      '<w:tcMar><w:top w:w="2454" w:type="dxa"/></w:tcMar><w:vAlign w:val="top"/></w:tcPr>' +
       inner + '</w:tc></w:tr></w:tbl>';
+    /* الكحلي: جدول بعرض الصفحة وارتفاعها يلف الصفحة، والإطار الذهبي جواه على ٢٦pt من الحرف */
+    return '<w:tbl><w:tblPr><w:tblW w:w="11906" w:type="dxa"/>' +
+      '<w:tblBorders>' + ['top', 'left', 'bottom', 'right'].map(function (b) {
+        return '<w:' + b + ' w:val="none" w:sz="0" w:space="0" w:color="auto"/>';
+      }).join('') + '</w:tblBorders>' +
+      '<w:tblCellMar><w:top w:w="0" w:type="dxa"/><w:left w:w="0" w:type="dxa"/>' +
+      '<w:bottom w:w="0" w:type="dxa"/><w:right w:w="0" w:type="dxa"/></w:tblCellMar></w:tblPr>' +
+      '<w:tblGrid><w:gridCol w:w="11906"/></w:tblGrid>' +
+      '<w:tr><w:trPr><w:trHeight w:val="16800" w:hRule="exact"/></w:trPr>' +
+      '<w:tc><w:tcPr><w:tcW w:w="11906" w:type="dxa"/>' +
+      '<w:shd w:val="clear" w:color="auto" w:fill="' + NAVY + '"/>' +
+      '<w:tcMar><w:top w:w="520" w:type="dxa"/><w:left w:w="520" w:type="dxa"/>' +
+      '<w:bottom w:w="0" w:type="dxa"/><w:right w:w="520" w:type="dxa"/></w:tcMar>' +
+      '<w:vAlign w:val="top"/></w:tcPr>' +
+      '<w:p><w:pPr><w:spacing w:before="0" w:after="0" w:line="20" w:lineRule="exact"/>' +
+      '<w:rPr><w:sz w:val="2"/><w:szCs w:val="2"/></w:rPr></w:pPr></w:p>' +
+      frame +
+      '<w:p><w:pPr><w:spacing w:before="0" w:after="0" w:line="20" w:lineRule="exact"/>' +
+      '<w:rPr><w:sz w:val="2"/><w:szCs w:val="2"/></w:rPr></w:pPr></w:p>' +
+      '</w:tc></w:tr></w:tbl>';
   }
 
   function buildDocx(m) {
     var body = [];
-    var sectCover = '<w:sectPr><w:footerReference w:type="default" r:id="rId3"/><w:type w:val="nextPage"/>' +
-      '<w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1134" w:right="1134" w:bottom="1134" w:left="1134" ' +
-      'w:header="709" w:footer="709" w:gutter="0"/><w:bidi/></w:sectPr>';
+    var sectCover = '<w:sectPr><w:type w:val="nextPage"/>' +
+      '<w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="0" w:right="0" w:bottom="0" w:left="0" ' +
+      'w:header="240" w:footer="240" w:gutter="0"/><w:bidi/></w:sectPr>';
     body.push(docxCover(m));
-    body.push('<w:p><w:pPr><w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/>' +
+    body.push('<w:p><w:pPr><w:spacing w:before="0" w:after="0" w:line="20" w:lineRule="exact"/>' +
+      '<w:shd w:val="clear" w:color="auto" w:fill="0B2452"/>' +
       '<w:rPr><w:sz w:val="2"/><w:szCs w:val="2"/></w:rPr>' + sectCover + '</w:pPr></w:p>');
     body.push(docxPara(m.title, { bold: true, sz: 40, align: 'center', after: 240 }));
     body.push(docxPara('بيانات العقد', { bold: true, sz: 30, after: 80, keepNext: true }));
@@ -334,9 +383,9 @@
       c.p.forEach(function (p) { body.push(docxPara(p, { sz: 25, after: 90 })); });
     });
     body.push(docxPara('الملحق رقم (١): بيانات الوظيفة والأجر', { bold: true, sz: 28, before: 240, after: 100, keepNext: true }));
-    body.push(docxTable([['الحقل', 'البيان']].concat(m.annex), { head: true }));
+    body.push(docxTable([['الحقل', 'البيان']].concat(m.annex), { head: true, keep: true }));
 
-    var sect = '<w:sectPr><w:footerReference w:type="default" r:id="rId2"/><w:pgNumType w:start="1"/>' +
+    var sect = '<w:sectPr><w:footerReference w:type="default" r:id="rId2"/><w:pgNumType w:start="1" w:fmt="hindiNumbers"/>' +
       '<w:pgSz w:w="11906" w:h="16838"/>' +
       '<w:pgMar w:top="1134" w:right="1134" w:bottom="1134" w:left="1134" w:header="709" w:footer="709" w:gutter="0"/>' +
       '<w:bidi/><w:docGrid w:linePitch="360"/></w:sectPr>';
@@ -388,14 +437,15 @@
       '<dc:creator>محامي عقود — arabiccontracts.com</dc:creator>' +
       '</cp:coreProperties>';
 
-    var rprF = '<w:rPr><w:rFonts w:ascii="Amiri" w:hAnsi="Amiri" w:cs="Amiri"/><w:sz w:val="18"/><w:szCs w:val="18"/><w:rtl/></w:rPr>';
+    var rprF = '<w:rPr><w:rFonts w:ascii="Amiri" w:hAnsi="Amiri" w:cs="Amiri"/><w:sz w:val="18"/><w:szCs w:val="18"/>' +
+      '<w:rtl/><w:lang w:val="ar-EG" w:bidi="ar-EG"/></w:rPr>';
     var footerNum = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
       '<w:ftr xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">' +
       '<w:p><w:pPr><w:bidi/><w:jc w:val="center"/></w:pPr>' +
       '<w:r>' + rprF + '<w:t xml:space="preserve">صفحة </w:t></w:r>' +
       '<w:fldSimple w:instr=" PAGE "><w:r>' + rprF + '<w:t>1</w:t></w:r></w:fldSimple>' +
       '<w:r>' + rprF + '<w:t xml:space="preserve"> من </w:t></w:r>' +
-      '<w:fldSimple w:instr=" SECTIONPAGES "><w:r>' + rprF + '<w:t>1</w:t></w:r></w:fldSimple>' +
+      '<w:fldSimple w:instr=" SECTIONPAGES "><w:r>' + rprF + '<w:t>9</w:t></w:r></w:fldSimple>' +
       '</w:p></w:ftr>';
     var footerEmpty = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
       '<w:ftr xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:p><w:pPr><w:bidi/></w:pPr></w:p></w:ftr>';
@@ -532,13 +582,26 @@
   var MIRROR = { 0x28: 0x29, 0x29: 0x28, 0x5B: 0x5D, 0x5D: 0x5B, 0x7B: 0x7D, 0x7D: 0x7B, 0x3C: 0x3E, 0x3E: 0x3C };
 
   function visualOrder(items) {
-    var runs = [], cur = null;
-    for (var i = 0; i < items.length; i++) {
-      var cp = items[i].cp;
-      var d = isRtlCp(cp) ? 'R' : (isLtrCp(cp) ? 'L' : 'N');
-      if (d === 'N') { d = cur ? cur.dir : 'R'; }
+    var runs = [], cur = null, i0, j0;
+    /* اتجاه كل حرف، ثم حل المحايدات (المسافات) بقاعدة UAX#9 N1/N2:
+       لو الحرفان القويان حوالين المحايد بنفس الاتجاه يأخذه، وإلا يأخذ اتجاه الفقرة (R).
+       بدون كده المسافة بين رقم عربي ونص عربي تتلزق في الترتيب المرئي وتضيع عند النسخ. */
+    var dirs = [];
+    for (i0 = 0; i0 < items.length; i0++) {
+      var c0 = items[i0].cp;
+      dirs.push(isRtlCp(c0) ? 'R' : (isLtrCp(c0) ? 'L' : 'N'));
+    }
+    for (i0 = 0; i0 < dirs.length; i0++) {
+      if (dirs[i0] !== 'N') { continue; }
+      var prev = 'R', next = 'R';
+      for (j0 = i0 - 1; j0 >= 0; j0--) { if (dirs[j0] !== 'N') { prev = dirs[j0]; break; } }
+      for (j0 = i0 + 1; j0 < dirs.length; j0++) { if (dirs[j0] !== 'N') { next = dirs[j0]; break; } }
+      dirs[i0] = (prev === next) ? prev : 'R';
+    }
+    for (i0 = 0; i0 < items.length; i0++) {
+      var d = dirs[i0];
       if (!cur || cur.dir !== d) { cur = { dir: d, items: [] }; runs.push(cur); }
-      cur.items.push(items[i]);
+      cur.items.push(items[i0]);
     }
     var out = [];
     for (var r = runs.length - 1; r >= 0; r--) {
@@ -867,8 +930,8 @@
       '<div class="cb-step">سؤال ' + arDigits(i + 1) + ' من ' + arDigits(QS.length) + '</div>' +
       '<label class="cb-label" for="cb-in">' + esc(q.label) + (q.req ? ' <span class="cb-req">مطلوب</span>' : ' <span class="cb-opt">اختياري</span>') + '</label>' +
       '<p class="cb-hint">' + esc(q.hint) + '</p>' +
-      '<input id="cb-in" class="cb-input" type="' + q.type + '" ' +
-      (q.type === 'number' ? 'inputmode="numeric" min="1" step="1" ' : '') +
+      '<input id="cb-in" class="cb-input" type="' + (q.type === 'digits' ? 'text' : q.type) + '" ' +
+      (q.type === 'digits' ? 'inputmode="numeric" ' : '') +
       'placeholder="' + esc(q.ph || '') + '" value="' + esc(state.answers[q.id] || '') + '" autocomplete="off">' +
       '<p class="cb-err" id="cb-err" role="alert" hidden></p>' +
       '<div class="cb-nav">' +
@@ -892,6 +955,18 @@
     });
     var input = els.q.querySelector('#cb-in');
     input.addEventListener('input', function () { els.q.querySelector('#cb-err').hidden = true; });
+    if (q.type === 'digits') {
+      input.addEventListener('input', function () {
+        var raw = input.value;
+        var s = normalizeDigits(raw);
+        if (s !== raw) { input.value = s; }
+        if (!/^[0-9]*$/.test(s)) {
+          var e2 = els.q.querySelector('#cb-err');
+          e2.textContent = 'أرقام فقط، بدون كسور أو رموز.';
+          e2.hidden = false;
+        }
+      });
+    }
     input.addEventListener('keydown', function (e) {
       if (e.key === 'Enter') { e.preventDefault(); next(); }
     });
@@ -904,6 +979,7 @@
     var input = els.q.querySelector('#cb-in');
     if (!input) { return; }
     var v = input.value.trim();
+    if (q.type === 'digits' && v && !/^[0-9]+$/.test(v)) { return; }
     if (v) { state.answers[q.id] = v; } else { delete state.answers[q.id]; }
   }
 
@@ -918,7 +994,14 @@
       input.focus();
       return;
     }
-    if (q.type === 'number' && v && !(+v > 0)) {
+    if (q.type === 'digits' && v && !/^[0-9]+$/.test(v)) {
+      var errD = els.q.querySelector('#cb-err');
+      errD.textContent = 'أرقام فقط، بدون كسور أو رموز.';
+      errD.hidden = false;
+      input.focus();
+      return;
+    }
+    if ((q.type === 'number' || q.type === 'digits') && v && !(+v > 0)) {
       var err2 = els.q.querySelector('#cb-err');
       err2.textContent = 'اكتب رقمًا أكبر من صفر.';
       err2.hidden = false;

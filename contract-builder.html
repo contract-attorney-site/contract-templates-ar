@@ -46,6 +46,9 @@
 .cb-dot.is-done{background:#c9b28a}
 .cb-dot.is-on{background:#12263a}
 .cb-dot:disabled{opacity:.45;cursor:default}
+/* مساحة لمس ٢٤×٤٤ لنقاط التقدّم مع الحفاظ على شكل النقطة ٢٢×٦ */
+.cb-dot{position:relative}
+.cb-dot::after{content:"";position:absolute;left:50%;top:0;transform:translateX(-50%);width:24px;height:44px}
 .cb-actions{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 0}
 .cb-status{margin:10px 0 0;font-size:13.5px;color:#3b6b3b;min-height:20px}
 .cb-previewbox{max-height:60vh;overflow:auto;border:1px solid #e3e8ef;border-radius:12px;background:#fbfcfe;padding:14px 12px;margin-top:10px;-webkit-overflow-scrolling:touch}
@@ -120,8 +123,8 @@
  <div class="wrap">عقود ونماذج إدارية، نماذج وصياغة العقود · <a href="index.html">المتجر</a> · <a href="/privacy/">الخصوصية</a> · <a href="/cookies/">الكوكيز</a> · <a href="/disclaimer/">إخلاء المسؤولية</a> · <a href="/terms/">الشروط</a> · <a href="/refund/">الاسترجاع والتسليم</a> · <a href="/contact/">اتصل بنا</a></div>
 <p class="rights" style="margin:14px 0 0;font-size:13.5px;color:#5a6b80">© ٢٠٢٦ محامي عقود — جميع الحقوق محفوظة</p></footer>
 
-<script src="assets/contract-builder-data.js?v=3382302d"></script>
+<script src="assets/contract-builder-data.js?v=5954d048"></script>
 <script src="assets/amiri-metrics.js?v=81fcd457"></script>
-<script src="assets/contract-builder.js?v=0def5e11"></script>
+<script src="assets/contract-builder.js?v=cd75b8d2"></script>
 </body>
 </html>
