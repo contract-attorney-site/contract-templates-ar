@@ -22,10 +22,11 @@
     var tot=idx.length, by={}, kn=0;
     idx.forEach(function(r){ by[r.c]=(by[r.c]||0)+1; if(r.k==='contract') kn++; });
     chips.forEach(function(b){
+      if(/\d/.test(b.textContent)) return;   /* الرقم جاي من السيرفر - متلمسوش */
       var k=b.getAttribute('data-c')||'';
       b.textContent=k+' ('+((k==='\u0627\u0644\u0643\u0644')?tot:(by[k]||0))+')';
     });
-    if(kindChip) kindChip.textContent='\u0639\u0642\u0648\u062F ('+kn+')';
+    if(kindChip && !/\d/.test(kindChip.textContent)) kindChip.textContent='\u0639\u0642\u0648\u062F ('+kn+')';
   }
 
   function fetchIndex(){
