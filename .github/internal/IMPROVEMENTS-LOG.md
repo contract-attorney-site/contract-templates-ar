@@ -599,3 +599,17 @@
 - **السايتماب:** الـ`<url>` بتاعها اتشال → **٢٬٥٢٦ ← ٢٬٥٢٥** `loc`.
 
 **تمييز مهم في الـgrep:** كلمة `sponsors` مش بتنزل لصفر في الريبو، وده مقصود: عائلة **«عقد رعاية»** (`sponsorship-contract.html` · `sponsorship.html` · `explained/sponsorship.html` · `articles/sponsorship-contract-essentials.html` · `files/sponsorship-contract.docx|pdf`) محتوى تعاقدي حقيقي مش صفحة رعاية الموقع، وما اتلمستش. اللي اتحذف هو **مسار `/sponsors/`** فقط. بعد الحذف: صفر مرجع لـ`/sponsors/` في أي ملف.
+
+## 60. 2026-12-10 00:50 — تصليح ٢٧ لينك داخلي مكسور + رقم قديم في H1 على ٧ صفحات (أمر المالك)
+
+**١) ٢٧ لينك داخلي مكسور في `encyclopedia/work/` (٩ صفحات × ٣):** الصفحات كانت بتستخدم مسارات نسبية من جوه `encyclopedia/work/`، فبتتحل لمسارات مش موجودة:
+- `href="catalog.html?cat=خطابات المقاولات"` → كان بيروح `/encyclopedia/work/catalog.html` (**٤٠٤**) → بقى `/catalog.html?cat=…`
+- `href="articles/"` → كان بيروح `/encyclopedia/work/articles/` (**٤٠٤**) → بقى `/articles/`
+- `href="about/"` → كان بيروح `/encyclopedia/work/about/` (**٤٠٤**) → بقى `/about/`
+الصفحات التسعة: index · contract-types · foreign-workers · probation · end-of-service · remote-flexible · termination · wage · working-hours. **صفر لينك داخلي مكسور في الريبو بعد التعديل** (الفحص بيفلتر لينكات المشاركة الخارجية و`cdn-cgi`).
+
+**٢) رقم قديم ظاهر للمستخدم:** `<h1>كل النماذج (1000)</h1>` على **٧ صفحات** → **`(1131)`**. الرقم الصح مقيس من الكتالوج الحقيقي (١٬١٣١ نموذج). الصفحات السبع: `c72-w14-business-sale` · `letters-pack` · `m66-m01-employment-contract-review-pack` · `resignation-letters-pack` · `tpl-realestate-sale` · `tpl-software-dev` · `web-development`.
+
+**٣) تصحيح على بند الـH1 الناقص:** الخمس صفحات اللي بدون `<h1>` طلعوا مش صفحات محتوى: `googled47c16d407e5e39e.html` (٩٨ بايت — **ملف تحقق Google**، مكانه مش H1) و`contract-templates-en/` · `guides-hub/` · `legal-library/` · `sa/` (١٩٠٠–٢٢٠٠ بايت — **صفحات تحويل** عنوانها «تم نقل الصفحة»). إضافة H1 لهم هتحط عنوان محتوى على صفحة مش محتوى — **محتاج قرار المالك** قبل التنفيذ.
+
+**٤) الـ٣ «لينكات مكسورة» بجافاسكريبت** (`'+c.s+'.html` و`'+esc(r[0])+'.html`) طلعت **مش لينكات مكسورة**: دي سلاسل جافاسكريبت بتبني `href` وقت التشغيل جوه `index.html` و`favorites/index.html`. ما اتلمستش — تصليحها كان هيكسر السكربت.
