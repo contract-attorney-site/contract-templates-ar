@@ -28,8 +28,8 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ما الذي يغطيه النموذج؟", "acceptedAnswer": {"@type": "Answer", "text": "يتضمن النموذج أربعة بنود: بيانات المصاب، بيانات الحادث، الإجراءات الفورية، المتابعة."}}, {"@type": "Question", "name": "هل النموذج جاهز للاستخدام؟", "acceptedAnswer": {"@type": "Answer", "text": "النموذج معدّ ليكون نقطة بداية واضحة: تملأ بيانات الأطراف وتعدّل ما يخص حالتك، وقد تحتاج إلى تعديل بحسب حالتك."}}, {"@type": "Question", "name": "هل أستطيع تعديل النموذج عند الاستخدام؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم، النص قابل للتعديل، والتعديل مسؤوليتك."}}, {"@type": "Question", "name": "هل هذا استشارة قانونية؟", "acceptedAnswer": {"@type": "Answer", "text": "لا. النماذج إرشادية وليست استشارة قانونية، ولا تغني عن مراجعة محامٍ مختص عند الحاجة."}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"المتجر","item":"https://arabiccontracts.com/"},{"@type":"ListItem","position":2,"name":"بلاغ حادث عمل","item":"https://arabiccontracts.com/work-accident-report.html"}]}</script>
 
-<link rel="stylesheet" href="assets/mobile-fixes-v2.css?v=2e42cd1f">
-<link rel="stylesheet" href="/assets/ac-blocks.css?v=8a8a18b9"><link rel="stylesheet" href="/assets/contract-design.css?v=9f0f5312"><script defer src="assets/mobile-menu.js?v=45c6b3e7"></script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7169278292124775" crossorigin="anonymous"></script><style id="wa-float-fix">.wafloat{position:fixed;bottom:22px;left:22px;width:56px;height:56px;border-radius:50%;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(0,0,0,.28);z-index:9998;text-decoration:none;transition:transform .18s ease,background .18s ease}@media(min-width:768px){.wafloat{width:60px;height:60px;bottom:26px;left:26px}}.wafloat:hover,.wafloat:focus{background:#1EBE5D;transform:scale(1.06)}.wafloat svg{width:30px;height:30px;fill:#fff}body{padding-bottom:96px}
+<link rel="stylesheet" href="assets/mobile-fixes-v2.css?v=b4c15eb0">
+<link rel="stylesheet" href="/assets/ac-blocks.css?v=8a8a18b9"><link rel="stylesheet" href="/assets/contract-design.css?v=672d86bb"><script defer src="assets/mobile-menu.js?v=45c6b3e7"></script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7169278292124775" crossorigin="anonymous"></script><style id="wa-float-fix">.wafloat{position:fixed;bottom:22px;left:22px;width:56px;height:56px;border-radius:50%;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(0,0,0,.28);z-index:9998;text-decoration:none;transition:transform .18s ease,background .18s ease}@media(min-width:768px){.wafloat{width:60px;height:60px;bottom:26px;left:26px}}.wafloat:hover,.wafloat:focus{background:#1EBE5D;transform:scale(1.06)}.wafloat svg{width:30px;height:30px;fill:#fff}body{padding-bottom:96px}
 .ft-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0 14px}
 .ft-scroll .ft-table{margin:0}
 @media(max-width:640px){.ft-scroll .ft-table{min-width:720px;table-layout:auto;word-break:normal;overflow-wrap:normal}}
@@ -133,7 +133,6 @@ ul.clauses a::after{content:" \2039";color:#B08D57;font-weight:800;text-decorati
 @media (min-width:821px){
 details.ac-fold{border:0;margin:0;padding:0}
 details.ac-fold>summary{display:none}
-#ac-tocbar{display:none!important}
 }
 </style>
 <style id="contract-fulltext-css">#contract-fulltext{background:#fff;border:1px solid #e2ddd3;border-radius:12px;padding:22px 20px;margin:26px auto;max-width:75ch;text-align:right;line-height:2}#contract-fulltext h2{font-size:22px;margin:0 0 6px;font-weight:800}.fulltext-h{max-width:75ch;margin:34px auto 0;text-align:right;font-size:22px}#contract-fulltext .art{margin:20px 0 0}#contract-fulltext .art h3{font-size:16px;margin:0 0 6px;font-weight:800;color:#12203a}#contract-fulltext .art p{margin:0 0 8px;font-size:16px;color:#1c1c1c}#contract-fulltext table.ft-table{width:100%;border-collapse:collapse;margin:10px 0 14px;font-size:15px;line-height:1.8}#contract-fulltext table.ft-table th,#contract-fulltext table.ft-table td{border:1px solid #ddd;padding:8px 10px;text-align:right;vertical-align:top}#contract-fulltext table.ft-table th{background:#f6f2ea;font-weight:800}#contract-fulltext .copy-note{margin-top:18px;padding-top:12px;border-top:1px solid #eee;font-size:13px;color:#8a6d3b;font-weight:700}</style><style id="dlsticky-css">
@@ -335,7 +334,8 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'||e.keyCode==
   function syncToc(){
     if(!toc||!bar){ return; }
     var r=toc.getBoundingClientRect();
-    var past=(r.bottom<58);
+    var hb=hdr?hdr.getBoundingClientRect().bottom:0;
+var past=(r.top<hb)&&(r.bottom>hb);
     if(past!==on){ on=past; bar.classList.toggle('on',on); }
     if(on){ var hb=hdr?hdr.getBoundingClientRect().bottom:0; bar.style.top=Math.max(0,Math.round(hb))+'px'; }
   }
