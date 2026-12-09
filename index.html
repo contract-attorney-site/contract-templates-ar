@@ -1267,13 +1267,24 @@ section[id],span[id]{scroll-margin-top:84px}
 (function(){
   var zone=document.querySelector('.adzone'), slot=zone?zone.querySelector('.ad-slot'):null;
   if(zone&&slot){
-    var ins=slot.querySelector('ins.adsbygoogle');
+    var insList=zone.querySelectorAll('ins.adsbygoogle');
     var open=function(){zone.classList.remove('ad-wait','ad-off');zone.classList.add('ad-on');};
     var shut=function(){zone.classList.remove('ad-wait','ad-on');zone.classList.add('ad-off');};
+    /* an ad is really there only when Google put a sized iframe inside an ins.
+       data-ad-status is not set on every fluid unit, so it can never be the only signal. */
+    var hasAd=function(){
+      return [].some.call(insList,function(x){var f=x.querySelector('iframe');
+        return !!(f&&f.getBoundingClientRect().height>50);});
+    };
+    var allZero=function(){
+      return [].every.call(insList,function(x){return x.getBoundingClientRect().height<=0;});
+    };
+    var status=function(){
+      var v=null;[].forEach.call(insList,function(x){v=v||x.getAttribute('data-ad-status');});return v;
+    };
     var check=function(){
-      var st=ins?ins.getAttribute('data-ad-status'):null;
-      if(st==='filled'){open();return 'filled';}
-      if(st==='unfilled'){shut();return 'unfilled';}
+      if(hasAd()){open();return 'ad';}
+      if(allZero()&&status()==='unfilled'){shut();return 'empty';}
       return null;
     };
     zone.classList.add('ad-wait');
@@ -1281,10 +1292,11 @@ section[id],span[id]{scroll-margin-top:84px}
     setTimeout(function(){
       clearInterval(t1);
       if(check())return;
-      shut();
-      var t2=setInterval(function(){if(check())clearInterval(t2);},1200);
-      setTimeout(function(){clearInterval(t2);},60000);
-    },4000);
+      /* no answer yet: keep the 90px waiting band (never a 390px hole, never a hard close)
+         and keep listening for 60s so a late fill still opens the zone */
+      var t2=setInterval(function(){if(check())clearInterval(t2);},1000);
+      setTimeout(function(){clearInterval(t2);if(!hasAd()&&allZero())shut();},60000);
+    },12000);
   }
   var root=document.documentElement;
   function upd(){
