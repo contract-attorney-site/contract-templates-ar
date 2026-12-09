@@ -655,3 +655,8 @@ footer .rights{display:none!important}
   header .wa-head svg,header.top .wa-head svg{width:18px!important;height:18px!important}
   header .wa-head::after,header.top .wa-head::after{content:"";position:absolute;top:-5px;right:-5px;bottom:-5px;left:-5px;border-radius:50%}
 }
+
+/* first-paint rule: without this the actions row renders as a 270px flex column and then
+   collapses to a 36px inline-flex row after the page-level <style> parses (CLS 0.17-0.20
+   on contract pages). Same declaration as the inline rule, but present before first paint. */
+@media (max-width:820px){.ac-actions{display:inline-flex!important}}
