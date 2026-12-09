@@ -12,8 +12,17 @@ def sh(*a):
 
 
 def main():
+    # المرجع البعيد لازم يتحدّث الأول. من غير fetch، origin/main بيبقى قديم، والأداة
+    # بتقول «مفيش فرق» وفيه كوميتات مش مدفوعة. ولما origin/main مايكونش موجود، المقارنة
+    # بـ main المحلي بتبقى بلا معنى (main المحلي = HEAD بعد الكوميت) — فبتطلع صفر دايمًا.
+    sh('git', 'fetch', '--quiet', 'origin')
     if not sh('git', 'rev-parse', '--verify', BASE).strip():
-        BASE2 = 'main'
+        if sh('git', 'rev-parse', '--verify', 'origin/main').strip():
+            BASE2 = 'origin/main'
+            print('تحذير: %s مش موجود — بقارن بـ origin/main بعد fetch.' % BASE)
+        else:
+            BASE2 = 'main'
+            print('تحذير: مفيش origin/main في الشجرة دي. المقارنة بـ main المحلي مش دليل على إن مفيش شغل مش مدفوع — استخدم push الأول أو حدّد مرجع.')
     else:
         BASE2 = BASE
     files = [l for l in sh('git', 'diff', '--name-only', '%s..HEAD' % BASE2).split('\n') if l]
