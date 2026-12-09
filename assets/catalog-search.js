@@ -22,11 +22,10 @@
     var tot=idx.length, by={}, kn=0;
     idx.forEach(function(r){ by[r.c]=(by[r.c]||0)+1; if(r.k==='contract') kn++; });
     chips.forEach(function(b){
-      if(/\d/.test(b.textContent)) return;   /* الرقم جاي من السيرفر - متلمسوش */
       var k=b.getAttribute('data-c')||'';
       b.textContent=k+' ('+((k==='\u0627\u0644\u0643\u0644')?tot:(by[k]||0))+')';
     });
-    if(kindChip && !/\d/.test(kindChip.textContent)) kindChip.textContent='\u0639\u0642\u0648\u062F ('+kn+')';
+    if(kindChip) kindChip.textContent='\u0639\u0642\u0648\u062F ('+kn+')';
   }
 
   function fetchIndex(){
@@ -62,11 +61,61 @@
 
   function label(){ return curKind?'\u0639\u0642\u0648\u062F':(curCat==='\u0627\u0644\u0643\u0644'?'\u0643\u0644 \u0627\u0644\u0646\u0645\u0627\u0630\u062C':curCat); }
 
+  var noneTxtEl=document.getElementById('noneTxt');
+  var noneTxt0=noneTxtEl?noneTxtEl.textContent:'';
+
+  function words(term){
+    var all=[], seen={};
+    (term||'').split(/[^0-9a-z\u0621-\u064A]+/).forEach(function(w){
+      if(w.length<3||seen[w]) return;
+      seen[w]=1; all.push(w);
+    });
+    var long=all.filter(function(w){ return w.length>3; });
+    return long.length?long:all;
+  }
+
+  function rankRelaxed(term){
+    var ws=words(term); if(!ws.length) return [];
+    var pre=[];
+    idx.forEach(function(r){
+      if(curKind && r.k!==curKind) return;
+      if(curCat!=='\u0627\u0644\u0643\u0644' && r.c!==curCat) return;
+      pre.push({r:r,t:norm(r.t),d:norm(r.d),c:norm(r.c)});
+    });
+    var total=pre.length; if(!total) return [];
+    var df={};
+    ws.forEach(function(w){
+      var n=0;
+      pre.forEach(function(o){ if(o.t.indexOf(w)>=0||o.d.indexOf(w)>=0||o.c.indexOf(w)>=0) n++; });
+      df[w]=n;
+    });
+    var rare=[], any=[];
+    ws.forEach(function(w){
+      if(!df[w]) return;
+      any.push(w);
+      if(df[w]<=total*0.6) rare.push(w);
+    });
+    var use=rare.length?rare:any;
+    if(!use.length) return [];
+    var hits=[];
+    pre.forEach(function(o,i){
+      var sc=0,h=0;
+      use.forEach(function(w){
+        var wt=1000/df[w];
+        var inT=o.t.indexOf(w)>=0, inD=o.d.indexOf(w)>=0, inC=o.c.indexOf(w)>=0;
+        if(inT||inD||inC){ h++; sc+=wt*((inT?3:0)+(inD?2:0)+(inC?1:0)); }
+      });
+      if(h) hits.push({r:o.r,h:h,sc:sc,i:i});
+    });
+    hits.sort(function(a,b){ return (b.h-a.h)||(b.sc-a.sc)||(a.i-b.i); });
+    return hits.map(function(o){ return o.r; });
+  }
+
   function apply(){
     var term=norm((q&&q.value||'').trim());
     var filtering=(term.length>0)||(curCat!=='\u0627\u0644\u0643\u0644')||(curKind!=='');
     pagers.forEach(function(n){ n.style.display = filtering ? 'none' : ''; });
-    var list;
+    var list, relaxed=false;
     if(!filtering){
       list=base.slice();
       grid.innerHTML='';
@@ -81,14 +130,20 @@
         if(!term) return true;
         return (norm(r.t)+' '+norm(r.d)+' '+norm(r.c)+' '+(r.y||'')).indexOf(term)>=0;
       });
+      if(term && list.length===0){
+        list=rankRelaxed(term);
+        relaxed=list.length>0;
+      }
       grid.innerHTML='';
       list.slice(0,200).forEach(function(r){grid.appendChild(rec2card(r));});
     }
     if(desc){
-      if(filtering){ desc.textContent=label()+' \u2014 '+list.length+(curKind?' \u0639\u0642\u062F\u064B\u0627':' \u0646\u0645\u0648\u0630\u062C'); desc.hidden=false; }
+      if(filtering){ desc.textContent=label()+' \u2014 '+list.length+(curKind?' \u0639\u0642\u062F\u064B\u0627':' \u0646\u0645\u0648\u0630\u062C')+(relaxed?' (\u0623\u0642\u0631\u0628 \u0646\u062A\u0627\u0626\u062C)':''); desc.hidden=false; }
       else { desc.textContent=desc0; desc.hidden=descH0; }
     }
-    if(none) none.hidden=!(filtering&&list.length===0);
+    var empty=filtering&&list.length===0;
+    if(noneTxtEl) noneTxtEl.textContent=empty?'\u0644\u0627 \u062A\u0648\u062C\u062F \u0646\u062A\u0627\u0626\u062C \u0645\u0637\u0627\u0628\u0642\u0629. \u062C\u0631\u0651\u0628 \u0643\u0644\u0645\u0629 \u0648\u0627\u062D\u062F\u0629 \u0641\u0642\u0637\u060C \u0645\u062B\u0644 \u00AB\u0625\u064A\u062C\u0627\u0631\u00BB \u0623\u0648 \u00AB\u0635\u064A\u0627\u0646\u0629\u00BB.':noneTxt0;
+    if(none) none.hidden=!empty;
     if(shown) shown.textContent=filtering?('\u0638\u0627\u0647\u0631 '+Math.min(list.length,200)+' \u0645\u0646 '+list.length):'';
     if(cnt) cnt.textContent=filtering?('('+list.length+')'):cnt0;
   }
