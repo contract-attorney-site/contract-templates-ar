@@ -141,10 +141,11 @@ document.querySelectorAll('main table').forEach(function(tb){
     st.textContent =
       'footer p.lh-links{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 4px}' +
       'footer p.lh-links>*{flex:0 0 auto!important;width:auto!important;display:inline-block!important}' +
-      'footer p.lh-links>*+*::before{content:"\u00b7";margin:0 7px;opacity:.55}' +
+      'footer p.lh-links>*{white-space:nowrap}' +
+      'footer p.lh-links>*:not(:last-child)::after{content:"\u00b7";margin:0 7px;opacity:.55}' +
       '@media (max-width:640px){' +
         'footer p.lh-links{gap:0 2px;line-height:1.95}' +
-        'footer p.lh-links>*+*::before{content:none!important;margin:0}' +
+        'footer p.lh-links>*:not(:last-child)::after{margin:0 5px}' +
       '}';
     (document.head || document.documentElement).appendChild(st);
   }
