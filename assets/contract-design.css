@@ -260,3 +260,25 @@ html body:has(#contract-fulltext) details > p{
     width:26px !important;height:26px !important;
   }
 }
+
+/* ==== إصلاح ٩/١٢: فهرس البنود كان غير مرئي على الهيرو الغامق ====
+   الحبر كان مثبّت نيفي #12263A بـ-webkit-text-fill-color، وعلى الصفحات اللي
+   فهرسها جوه هيرو متدرّج غامق (employee-secondment / hr-annual-leave-plan)
+   بقى نيفي على نيفي. الحل: الحبر يتبع اللون المحسوب بدل ما يتثبّت. */
+html body:has(#contract-fulltext) ul.clauses a{
+  -webkit-text-fill-color:currentColor !important;
+}
+html body:has(#contract-fulltext) ul.clauses a::after{
+  -webkit-text-fill-color:currentColor !important;
+}
+
+/* ==== عمود القراءة على صفحات النماذج اللي مش جوه هيرو (9/12) ====
+   commercial-lease وproperty-management كان النص بعرض 1074px = 121.6 حرف في السطر،
+   لأن قاعدة .hero p{max-width:640px} في style.css مش بتوصل لهم (مفيش .hero في المسار).
+   دلوقتي النص 70 حرف متمركز، والجداول بعرضها زي ما هي. */
+html body:has(#contract-fulltext) #contract-fulltext > p,
+html body:has(#contract-fulltext) #contract-fulltext > h3,
+html body:has(#contract-fulltext) #contract-fulltext > ul{
+  max-width:70ch !important;
+  margin-inline:auto !important;
+}
