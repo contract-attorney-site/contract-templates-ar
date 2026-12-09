@@ -83,20 +83,37 @@
     try { if ('MutationObserver' in window) new MutationObserver(syncCC).observe(document.body, { childList: true }); } catch (e) {}
     try { var cc0 = document.querySelector('.ccbar'); if (cc0 && 'ResizeObserver' in window) new ResizeObserver(syncCC).observe(cc0); } catch (e) {}
 
-    /* يختفي لما نص أول زرار تحميل حقيقي يبان في الشاشة */
-    var firstDl = document.querySelector('.egy-dl a[href*="/files/"]') || document.querySelector('.egy-dl');
-    if (firstDl) {
-      var raf = 0;
-      var syncBar = function () {
-        var r = firstDl.getBoundingClientRect();
+    /* يختفي وهو أي زر تحميل جوّه الصفحة ظاهر، ويرجع أول ما يخرج منها */
+    var cands = [], heroFound = false;
+    var collect = function () {
+      if (!cands.length) {
+        var row = document.querySelector('.egy-dl a[href*="/files/"]') || document.querySelector('.egy-dl');
+        if (row) cands.push(row);
+      }
+      if (!heroFound) {
+        var hero = document.getElementById('ac-herocta');
+        if (hero) { cands.push(hero); heroFound = true; }
+      }
+    };
+    var raf = 0;
+    var syncBar = function () {
+      collect();
+      if (!cands.length) return;
+      var on = false;
+      for (var i = 0; i < cands.length; i++) {
+        var r = cands[i].getBoundingClientRect();
         var vis = Math.min(r.bottom, window.innerHeight) - Math.max(r.top, 0);
-        el.classList.toggle('ac-hide', r.height > 0 && vis >= r.height * 0.5);
-      };
-      var onScroll = function () { if (raf) return; raf = requestAnimationFrame(function () { raf = 0; syncBar(); }); };
-      window.addEventListener('scroll', onScroll, { passive: true });
-      window.addEventListener('resize', onScroll, { passive: true });
-      syncBar();
-    }
+        if (r.height > 0 && vis >= r.height * 0.5) { on = true; break; }
+      }
+      el.classList.toggle('ac-hide', on);
+    };
+    var onScroll = function () { if (raf) return; raf = requestAnimationFrame(function () { raf = 0; syncBar(); }); };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll, { passive: true });
+    window.addEventListener('load', syncBar);
+    syncBar();
+    setTimeout(syncBar, 400);
+    setTimeout(syncBar, 1500);
   }
 
   /* ===== ١.٥) صفحة العقد: زرار تحميل ذهبي في الهيرو + صف أيقونات ===== */

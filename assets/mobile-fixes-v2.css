@@ -646,3 +646,12 @@ footer .rights{display:none!important}
    بقت #3d4a5c = 8.18:1، والحد الأدنى 12px. (k-contract فضلت زي ما هي: أبيض على كحلي.) */
 .k-form{background:#f3f4f6!important;color:#3d4a5c!important;border-color:#e5e7eb!important}
 .card .kind{font-size:12px!important}
+
+/* أمر المالك ٩ ديسمبر (ب): أيقونة الواتساب في الهيدر كانت 44×44 وزر القائمة 42 — الأيقونة كانت
+   أتقل بصريًا من الزر اللي جنبها. بقت 34×34 (الأيقونة الداخلية 18) ومساحة اللمس فضلت 44 عن طريق
+   ::after شفاف، فمفيش خسارة في سهولة الضغط. */
+@media(max-width:640px){
+  header .wa-head,header.top .wa-head{width:34px!important;height:34px!important;min-width:34px!important;position:relative}
+  header .wa-head svg,header.top .wa-head svg{width:18px!important;height:18px!important}
+  header .wa-head::after,header.top .wa-head::after{content:"";position:absolute;top:-5px;right:-5px;bottom:-5px;left:-5px;border-radius:50%}
+}

@@ -1,22 +1,73 @@
 (function(){
   var f=document.querySelector('.wafloat'); if(!f) return;
+
+  /* ١) الحجم: ٤٨ بدل ٥٦ + زرار «أعلى» يتحرك معاه تلقائيًا (بيقرا نفس المتغيّرات) */
+  var st=document.createElement('style');
+  st.id='wa-float-v2-css';
+  st.textContent=':root{--wa-s:48px}.wafloat svg{width:24px;height:24px}'+
+    '.wafloat,.totop{transition:opacity .2s ease,transform .2s ease}'+
+    '.floats-scrolling .wafloat,.floats-scrolling .totop{opacity:0;pointer-events:none}'+
+    '.wafloat.wa-idle{opacity:.45}'+
+    /* موبايل بس: طول ما أيقونة الهيدر على الشاشة العائم مخفي */
+    '@media(max-width:820px){.wafloat.wa-nohead{opacity:0;pointer-events:none;transform:translateY(10px)}}'+
+    /* حلقة بيضاء بتفصل الزر عن أي خلفية غامقة تحته */
+    '.wafloat{box-shadow:0 0 0 3px rgba(255,255,255,.92),0 8px 20px rgba(0,0,0,.3)}'+
+    '.totop{box-shadow:0 0 0 3px rgba(255,255,255,.92),0 4px 12px rgba(0,0,0,.22)}';
+  document.head.appendChild(st);
+
+  /* ٢) يختفي وقت التمرير ويرجع بعد الوقوف (٤٢٠ms) */
+  var root=document.documentElement, t=0, idle=0;
+  function rest(){
+    root.classList.remove('floats-scrolling');
+    clearTimeout(idle);
+    idle=setTimeout(function(){ if(!f.classList.contains('wa-hide')) f.classList.add('wa-idle'); },4000);
+  }
+  function wake(){
+    root.classList.add('floats-scrolling');
+    f.classList.remove('wa-idle');
+    clearTimeout(t); clearTimeout(idle);
+    t=setTimeout(rest,420);
+  }
+  addEventListener('scroll',wake,{passive:true});
+  addEventListener('touchstart',wake,{passive:true});
+  addEventListener('focusin',wake);
+
+  /* ٣) نفس أسباب الإخفاء القديمة (CTA / الفوتر / الشريط الثابت) */
   var hidden=false, reasons={};
+  /* ٠) العائم مبيظهرش طول ما فيه أيقونة واتساب في الهيدر على الشاشة:
+     أول شاشة عندها وسيلة تواصل، فالعائم تكرار بيغطي نص.
+     مراقبة العنصر نفسه (IntersectionObserver) مش رقم بكسل ثابت — فلو الهيدر ثابت
+     (sticky) العائم بيفضل مخفي، ولو الهيدر خرج من الشاشة العائم بياخد مكانه. */
+  /* مفيش أيقونة في الهيدر؟ مفيش قاعدة خفي — العائم بيشتغل عادي.
+     (ماينفعش نراقب الهيدر نفسه: ثابت في الموقع كله فالعائم هيختفي للأبد من غير سبب.) */
+  var hd=document.querySelector('header a[href*="wa.me"]');
+  if(hd && 'IntersectionObserver' in window){
+    new IntersectionObserver(function(es){
+      var on=es[0].isIntersecting;
+      if(on) f.classList.remove('wa-idle');
+      f.classList.toggle('wa-nohead',on);
+    },{threshold:0}).observe(hd);
+  } else if(hd){
+    var headCheck=function(){ var on=hd.getBoundingClientRect().bottom>0; if(on) f.classList.remove('wa-idle'); f.classList.toggle('wa-nohead',on); };
+    addEventListener('scroll',headCheck,{passive:true}); addEventListener('resize',headCheck); headCheck();
+  }
   function upd(){
     var h=!!(reasons.buy||reasons.foot||reasons.sticky);
     if(h!==hidden){ hidden=h; f.classList.toggle('wa-hide',h); }
   }
   if(document.querySelector('.sticky-bar')) reasons.sticky=true;
-  var t=document.querySelector('.cta-row');
+  var cta=document.querySelector('.cta-row');
   function buyCheck(){
-    if(!t){return;}
-    var r=t.getBoundingClientRect();
+    if(!cta){return;}
+    var r=cta.getBoundingClientRect();
     reasons.buy = (r.bottom>0 && r.top<window.innerHeight);
     upd();
   }
-  if(t){ addEventListener('scroll',buyCheck,{passive:true}); addEventListener('resize',buyCheck); buyCheck(); }
+  if(cta){ addEventListener('scroll',buyCheck,{passive:true}); addEventListener('resize',buyCheck); buyCheck(); }
   var ft=document.querySelector('footer');
   if(ft && 'IntersectionObserver' in window){
     new IntersectionObserver(function(es){ reasons.foot=es[0].isIntersecting; upd(); },{rootMargin:'0px 0px -10px 0px'}).observe(ft);
   }
   upd();
+  rest();
 })();
