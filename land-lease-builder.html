@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>اعمل عقد إيجار أراضي — أسئلة قصيرة وعقد جاهز | محامي عقود</title>
-<meta name="description" content="جاوب ٦ أسئلة قصيرة واحصل على عقد إيجار أراضي جاهز للتحميل بصيغة Word وPDF، من نص النموذج المنشور على الموقع.">
+<meta name="description" content="جاوب ٧ أسئلة قصيرة واحصل على عقد إيجار أراضي جاهز للتحميل بصيغة Word وPDF، من نص النموذج المنشور على الموقع.">
 <link rel="canonical" href="https://arabiccontracts.com/land-lease-builder.html">
-<meta property="og:title" content="اعمل عقد إيجار أراضي في ٦ أسئلة">
+<meta property="og:title" content="اعمل عقد إيجار أراضي في ٧ أسئلة">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://arabiccontracts.com/contract-builder.html">
 <meta property="og:locale" content="ar_AR">
@@ -82,7 +82,7 @@
 
 <main class="cb-wrap">
  <div class="cb-head">
-  <h1>اعمل عقد إيجار أراضي في ٦ أسئلة</h1><p class="ac-bbar-src">النموذج الأصلي: <a href="/land-lease.html">عقد إيجار أراضي</a></p>
+  <h1>اعمل عقد إيجار أراضي في ٧ أسئلة</h1><p class="ac-bbar-src">النموذج الأصلي: <a href="/land-lease.html">عقد إيجار أراضي</a></p>
   <p class="cb-lead">تجاوب على أسئلة قصيرة، وتطلعلك نسخة من عقد إيجار أراضي مكتوب فيها اسم المؤجر والمستأجر ووصف الأرض والغرض والأجرة والضمان، جاهزة للتحميل Word وPDF.</p>
  </div>
 
@@ -90,7 +90,7 @@
  <section id="cb-intro" class="cb-card" aria-labelledby="cb-intro-h">
   <h2 id="cb-intro-h" class="cb-label">قبل ما تبدأ</h2>
   <ul class="cb-list">
-   <li>٦ أسئلة قصيرة، كل سؤال مكتوب تحته سبب طرحه.</li>
+   <li>٧ أسئلة قصيرة، كل سؤال مكتوب تحته سبب طرحه.</li>
    <li>الأسئلة الاختيارية تقدر تتخطاها، وترجع لأي سؤال في أي وقت.</li>
    <li>تشوف العقد كامل قبل التحميل، وتنزّله Word وPDF.</li>
   </ul>
@@ -138,6 +138,8 @@ window.CB_CONTRACT = {
     hint: 'أول سطر في الملحق رقم (١)، وكل نزاع على العين يرجع له.' },
   { id: 'purpose', label: 'الغرض المتفق عليه', type: 'text', req: true, ph: 'مثال: نشاط زراعي',
     hint: 'الغرض بيحدد حدود الانتفاع، وتغييره بيحتاج موافقة كتابية.' },
+  { id: 'rentAmount', label: 'قيمة الأجرة', type: 'digits', req: true, ph: '8000',
+    hint: 'بالأرقام فقط؛ العقد بيكتبها رقمًا وبالحروف في بند الأجرة. جدول السداد في السؤال اللي بعده.' },
   { id: 'rent', label: 'الأجرة وجدول الدفعات وحساب السداد', type: 'text', req: true,
     ph: 'مثال: ١٢٠ ألف جنيه سنويًا تُسدد على دفعتين',
     hint: 'البند ٦ بيحيل إلى الملحق في تحديد الأجرة والمواعيد.' },
@@ -153,15 +155,17 @@ window.CB_CONTRACT = {
    '{{lessee}}': L.convDigits(a.lessee || '.............'),
    '{{land}}': L.convDigits(a.land || '.............'),
    '{{purpose}}': L.convDigits(a.purpose || '.............'),
-   '{{rent}}': L.convDigits(a.rent || '.............'),
+   '{{rent}}': L.convDigits(a.rentAmount || '.............'),
+   '{{rentDesc}}': L.convDigits(a.rent || '.............'),
+   '{{rentWords}}': (function(){var v=(+a.rentAmount||0);return v?L.numWords(v):'.............';})(),
    '{{deposit}}': L.convDigits(a.deposit || '.............')
   };
  }
 };
 </script>
-<script src="assets/land-lease-data.js?v=7ee9f8f2"></script>
+<script src="assets/land-lease-data.js?v=7c28ee96"></script>
 <script src="assets/amiri-metrics.js?v=81fcd457"></script>
-<script src="assets/contract-builder.js?v=46793c47"></script>
+<script src="assets/contract-builder.js?v=55e1a6fa"></script>
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"41ac2d6668cc4a29bc85d17646adc845","r":1,"spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>

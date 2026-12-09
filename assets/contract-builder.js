@@ -130,15 +130,22 @@
   function numWords(n) {
     n = Math.floor(Math.abs(+n || 0));
     if (n === 0) { return 'صفر'; }
+    var G = [
+      { v: 1e9, one: 'مليار', two: 'ملياران', few: 'مليارات', many: 'مليارًا' },
+      { v: 1e6, one: 'مليون', two: 'مليونان', few: 'ملايين', many: 'مليونًا' },
+      { v: 1e3, one: 'ألف', two: 'ألفان', few: 'آلاف', many: 'ألفًا' }
+    ];
     var parts = [];
-    var thousands = Math.floor(n / 1000), rest = n % 1000;
-    if (thousands) {
-      if (thousands === 1) { parts.push('ألف'); }
-      else if (thousands === 2) { parts.push('ألفان'); }
-      else if (thousands <= 10) { parts.push(under1000(thousands) + ' آلاف'); }
-      else { parts.push(under1000(thousands) + ' ألفًا'); }
+    for (var i = 0; i < G.length; i++) {
+      var g = G[i], c = Math.floor(n / g.v);
+      n = n % g.v;
+      if (!c) { continue; }
+      if (c === 1) { parts.push(g.one); }
+      else if (c === 2) { parts.push(g.two); }
+      else if (c <= 10) { parts.push(under1000(c) + ' ' + g.few); }
+      else { parts.push(under1000(c) + ' ' + g.many); }
     }
-    if (rest) { parts.push(under1000(rest)); }
+    if (n) { parts.push(under1000(n)); }
     return parts.join(' و');
   }
   function monthsText(n) {
@@ -1011,6 +1018,7 @@
     if (!input) { return; }
     var v = input.value.trim();
     if (q.type === 'digits' && v && !/^[0-9]+$/.test(v)) { return; }
+    if ((q.type === 'number' || q.type === 'digits') && v && +v > 999999999999) { return; }
     if (v) { state.answers[q.id] = v; } else { delete state.answers[q.id]; }
   }
 
@@ -1036,6 +1044,13 @@
       var err2 = els.q.querySelector('#cb-err');
       err2.textContent = 'اكتب رقمًا أكبر من صفر.';
       err2.hidden = false;
+      return;
+    }
+    if ((q.type === 'number' || q.type === 'digits') && v && +v > 999999999999) {
+      var err3 = els.q.querySelector('#cb-err');
+      err3.textContent = 'المبلغ أكبر من الحد المدعوم.';
+      err3.hidden = false;
+      input.focus();
       return;
     }
     if (v) { state.answers[q.id] = v; } else { delete state.answers[q.id]; }

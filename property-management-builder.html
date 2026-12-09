@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>اعمل عقد إدارة أملاك — أسئلة قصيرة وعقد جاهز | محامي عقود</title>
-<meta name="description" content="جاوب ٨ أسئلة قصيرة واحصل على عقد إدارة أملاك جاهز للتحميل بصيغة Word وPDF، من نص النموذج المنشور على الموقع.">
+<meta name="description" content="جاوب ٩ أسئلة قصيرة واحصل على عقد إدارة أملاك جاهز للتحميل بصيغة Word وPDF، من نص النموذج المنشور على الموقع.">
 <link rel="canonical" href="https://arabiccontracts.com/property-management-builder.html">
-<meta property="og:title" content="اعمل عقد إدارة أملاك في ٨ أسئلة">
+<meta property="og:title" content="اعمل عقد إدارة أملاك في ٩ أسئلة">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://arabiccontracts.com/contract-builder.html">
 <meta property="og:locale" content="ar_AR">
@@ -82,7 +82,7 @@
 
 <main class="cb-wrap">
  <div class="cb-head">
-  <h1>اعمل عقد إدارة أملاك في ٨ أسئلة</h1><p class="ac-bbar-src">النموذج الأصلي: <a href="/property-management-contract.html">عقد إدارة أملاك</a></p>
+  <h1>اعمل عقد إدارة أملاك في ٩ أسئلة</h1><p class="ac-bbar-src">النموذج الأصلي: <a href="/property-management-contract.html">عقد إدارة أملاك</a></p>
   <p class="cb-lead">تجاوب على أسئلة قصيرة، وتطلعلك نسخة من عقد إدارة أملاك مكتوب فيها اسم المالك ومدير الأملاك وبيان العقارات والأتعاب وسقف الإنفاق، جاهزة للتحميل Word وPDF.</p>
  </div>
 
@@ -90,7 +90,7 @@
  <section id="cb-intro" class="cb-card" aria-labelledby="cb-intro-h">
   <h2 id="cb-intro-h" class="cb-label">قبل ما تبدأ</h2>
   <ul class="cb-list">
-   <li>٨ أسئلة قصيرة، كل سؤال مكتوب تحته سبب طرحه.</li>
+   <li>٩ أسئلة قصيرة، كل سؤال مكتوب تحته سبب طرحه.</li>
    <li>الأسئلة الاختيارية تقدر تتخطاها، وترجع لأي سؤال في أي وقت.</li>
    <li>تشوف العقد كامل قبل التحميل، وتنزّله Word وPDF.</li>
   </ul>
@@ -136,6 +136,8 @@ window.CB_CONTRACT = {
   { id: 'property', label: 'العقارات المشمولة: العناوين وعدد الوحدات وحالتها', type: 'text', req: true,
     ph: 'مثال: ٣ عمارات في مدينة نصر — ١٢ وحدة، ١٠ مؤجرة',
     hint: 'هذا البيان هو الملحق رقم (١)، وكل نزاع على نطاق الإدارة يرجع إليه.' },
+  { id: 'feeAmount', label: 'قيمة الأتعاب', type: 'digits', req: true, ph: '5000',
+    hint: 'بالأرقام فقط؛ العقد بيكتبها رقمًا وبالحروف في بند الأتعاب. الوصف وجدول السداد في السؤال اللي بعده.' },
   { id: 'fee', label: 'الأتعاب وأساس احتسابها ومواعيد استحقاقها', type: 'text', req: true,
     ph: 'مثال: ٥٪ من المتحصلات الشهرية، تُستحق آخر كل شهر',
     hint: 'البند التاسع يحيل إلى الملحق في تحديد الأتعاب، فاكتبها هنا بوضوح.' },
@@ -157,7 +159,9 @@ window.CB_CONTRACT = {
    '{{owner}}': L.convDigits(a.owner || '.............'),
    '{{manager}}': L.convDigits(a.manager || '.............'),
    '{{property}}': L.convDigits(a.property || '.............'),
-   '{{fee}}': L.convDigits(a.fee || '.............'),
+   '{{fee}}': L.convDigits(a.feeAmount || '.............'),
+   '{{feeDesc}}': L.convDigits(a.fee || '.............'),
+   '{{feeWords}}': (function(){var v=(+a.feeAmount||0);return v?L.numWords(v):'.............';})(),
    '{{spendCap}}': L.convDigits(a.spendCap || '.............'),
    '{{minRent}}': L.convDigits(a.minRent || '.............'),
    '{{trust}}': L.convDigits(a.trust || '.............'),
@@ -166,10 +170,10 @@ window.CB_CONTRACT = {
  }
 };
 </script>
-<script src="assets/property-management-data.js?v=03821a4b"></script>
+<script src="assets/property-management-data.js?v=fbe1c0b7"></script>
 
 <script src="assets/amiri-metrics.js?v=81fcd457"></script>
-<script src="assets/contract-builder.js?v=46793c47"></script>
+<script src="assets/contract-builder.js?v=55e1a6fa"></script>
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"41ac2d6668cc4a29bc85d17646adc845","r":1,"spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>
