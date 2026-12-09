@@ -42,7 +42,7 @@
   });
   document.body.appendChild(bar);
   var ro=null;
-  function pad(){var h=Math.round(bar.getBoundingClientRect().height);document.body.style.paddingBottom=h>0?h+'px':'';}
+  function pad(){var h=Math.round(bar.getBoundingClientRect().height);if(h>0)document.body.style.setProperty('padding-bottom',h+'px','important');else document.body.style.removeProperty('padding-bottom');}
   requestAnimationFrame(pad);
   if(window.ResizeObserver){try{ro=new ResizeObserver(pad);ro.observe(bar);}catch(e){ro=null;window.addEventListener('resize',pad);}}
   else{window.addEventListener('resize',pad);}

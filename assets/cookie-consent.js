@@ -17,7 +17,7 @@
       +'<button type="button" class="ccb">موافق</button><button type="button" class="ccx" aria-label="إغلاق">×</button>';
     function pad(){
       var h=Math.round(d.getBoundingClientRect().height);
-      if(h>0) document.body.style.paddingBottom=h+'px';
+      if(h>0) document.body.style.setProperty('padding-bottom',h+'px','important');
     }
     function close(ok){
       try{ localStorage.setItem(ok?'cc_ok':'cc_dismissed','1'); }catch(e){}
