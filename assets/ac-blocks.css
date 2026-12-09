@@ -83,3 +83,15 @@ body[data-catalog-page] .ad-slot:not(:has(ins[data-ad-status])){min-height:0!imp
 /* -- kind-badge: شارة نوع المستند جنب العنوان -- */
 .hero h1 .kind{font-size:13px;line-height:1.5;vertical-align:middle;margin-inline-start:10px;padding:2px 9px;border-radius:999px;white-space:nowrap}
 @media (min-width:821px){.hero h1 .kind{font-size:14px}}
+
+/* -- a11y+palette: :visited بلون ثابت + كلاس لينكات بدل الأنماط المضمّنة -- */
+.popular a:visited,#grid a:visited,.ac-link:visited{color:#826536}
+.ac-link{color:#826536;font-weight:700;text-decoration:none}
+.ac-link:hover,.ac-link:focus-visible{text-decoration:underline}
+/* -- chips: أعمدة مستوية (٦ ديسكتوب واسع / ٤ ديسكتوب / ٣ تابلت) — سكرول الموبايل زي ما هو -- */
+@media (min-width:1180px){.chips>.chip{flex:0 0 calc(16.666% - 6px)!important;min-width:0!important;justify-content:center!important;text-align:center!important}}
+@media (min-width:821px) and (max-width:1179px){.chips>.chip{flex:0 0 calc(25% - 6px)!important;min-width:0!important;justify-content:center!important;text-align:center!important}}
+@media (min-width:641px) and (max-width:820px){#main>.chips>.chip{flex:0 0 calc(33.333% - 6px)!important;min-width:0!important;justify-content:center!important;text-align:center!important}}
+/* -- الفلتر: مسافة أقل بين عنوان الكتالوج وقائمة الأكثر طلبًا -- */
+#main>h2#catalog{margin-bottom:4px!important}
+nav.popular{margin-top:6px!important}
