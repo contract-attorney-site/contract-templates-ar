@@ -7,34 +7,75 @@
   var D = window.CB_DATA;
   if (!D) { return; }
 
-  var DISCLAIMER = 'هذا النموذج استرشادي وليس رأيًا قانونيًا. يُعدَّل بحسب عقد العمل والنظام المطبَّق قبل التقديم.';
+  var DISCLAIMER = (window.CB_CONTRACT && window.CB_CONTRACT.disclaimer) ||
+    'هذا النموذج استرشادي وليس رأيًا قانونيًا. يُعدَّل بحسب عقد العمل والنظام المطبَّق قبل التقديم.';
 
-  /* ================= الأسئلة ================= */
-  var QS = [
-    { id: 'employer', label: 'اسم صاحب العمل', type: 'text', req: true,
-      ph: 'شركة / مؤسسة / اسم شخص',
-      hint: 'يُكتب في صدر العقد كطرف أول، اكتبه كما هو في السجل أو البطاقة.' },
-    { id: 'worker', label: 'اسم العامل', type: 'text', req: true,
-      ph: 'الاسم كما في بطاقة الهوية',
-      hint: 'العقد يُنسب إلى هذا الاسم في كل بند وفي صفحة التوقيع.' },
-    { id: 'job', label: 'المسمى الوظيفي', type: 'text', req: true,
-      hint: 'يُكتب في بند الوظيفة وفي الملحق، وكلما كان أدق قلّ الخلاف على المهام.' },
-    { id: 'wage', label: 'الأجر الشهري', type: 'digits', req: true, ph: '15000',
-      hint: 'بالأرقام فقط؛ العقد يكتبه رقمًا وبالحروف معًا، والعملة تبقى فراغًا.' },
-    { id: 'months', label: 'مدة العقد بالأشهر', type: 'digits', req: true, ph: '12', val: '12',
-      hint: 'تاريخ الانتهاء يُحسب تلقائيًا من تاريخ البداية ومن هذه المدة.' },
-    { id: 'start', label: 'تاريخ بداية العمل', type: 'date', req: true,
-      hint: 'تاريخ المباشرة الفعلي، وهو الأساس في المدة التجريبية والإجازات.' },
-    { id: 'workplace', label: 'مكان العمل', type: 'text', req: false,
-      hint: 'المدينة أو الفرع الذي يعمل فيه. اتركه فارغًا إذا لم يُحدَّد بعد.' },
-    { id: 'hours', label: 'ساعات العمل الأسبوعية', type: 'text', req: false, ph: '٤٨ ساعة على ٦ أيام',
-      hint: 'اتركه فارغًا إذا كانت اللائحة الداخلية هي التي تحدد الساعات.' }
-  ];
+  /* ================= إعداد العقد ================= */
+  /* كل عقد = ملف إعداد مستقل (window.CB_CONTRACT) + ملف نص (window.CB_DATA).
+     لو مفيش إعداد محمَّل، بنستخدم إعداد «عقد عمل بدوام كامل» الافتراضي — نفس السلوك القديم حرفيًا. */
+  var LIB = {
+    arDigits: arDigits, numWords: numWords, monthsText: monthsText,
+    fmtDate: fmtDate, todayISO: todayISO, addMonths: addMonths, convDigits: convDigits
+  };
+
+  var DEFAULT_CFG = {
+    id: 'full-time',
+    questions: [
+      { id: 'employer', label: 'اسم صاحب العمل', type: 'text', req: true,
+        ph: 'شركة / مؤسسة / اسم شخص',
+        hint: 'يُكتب في صدر العقد كطرف أول، اكتبه كما هو في السجل أو البطاقة.' },
+      { id: 'worker', label: 'اسم العامل', type: 'text', req: true,
+        ph: 'الاسم كما في بطاقة الهوية',
+        hint: 'العقد يُنسب إلى هذا الاسم في كل بند وفي صفحة التوقيع.' },
+      { id: 'job', label: 'المسمى الوظيفي', type: 'text', req: true,
+        hint: 'يُكتب في بند الوظيفة وفي الملحق، وكلما كان أدق قلّ الخلاف على المهام.' },
+      { id: 'wage', label: 'الأجر الشهري', type: 'digits', req: true, ph: '15000',
+        hint: 'بالأرقام فقط؛ العقد يكتبه رقمًا وبالحروف معًا، والعملة تبقى فراغًا.' },
+      { id: 'months', label: 'مدة العقد بالأشهر', type: 'digits', req: true, ph: '12', val: '12',
+        hint: 'تاريخ الانتهاء يُحسب تلقائيًا من تاريخ البداية ومن هذه المدة.' },
+      { id: 'start', label: 'تاريخ بداية العمل', type: 'date', req: true,
+        hint: 'تاريخ المباشرة الفعلي، وهو الأساس في المدة التجريبية والإجازات.' },
+      { id: 'workplace', label: 'مكان العمل', type: 'text', req: false,
+        hint: 'المدينة أو الفرع الذي يعمل فيه. اتركه فارغًا إذا لم يُحدَّد بعد.' },
+      { id: 'hours', label: 'ساعات العمل الأسبوعية', type: 'text', req: false, ph: '٤٨ ساعة على ٦ أيام',
+        hint: 'اتركه فارغًا إذا كانت اللائحة الداخلية هي التي تحدد الساعات.' }
+    ],
+    names: function (a) {
+      return { p1: a.employer || '.............', p2: a.worker || '.............' };
+    },
+    coverLine: function (a, L) {
+      return 'المسمى الوظيفي: ' + (a.job || '.............') + ' — تاريخ التحرير: ' + L.fmtDate(L.todayISO());
+    },
+    tokens: function (a, L) {
+      var wageNum = (+a.wage || 0);
+      var months = (+a.months || 0);
+      return {
+        '{{today}}': L.fmtDate(L.todayISO()),
+        '{{employer}}': L.convDigits(a.employer || '.............'),
+        '{{worker}}': L.convDigits(a.worker || '.............'),
+        '{{job}}': L.convDigits(a.job || '.............'),
+        '{{wageNum}}': wageNum ? L.arDigits(wageNum) : '.............',
+        '{{wageWords}}': wageNum ? L.numWords(wageNum) : '.............',
+        '{{duration}}': months ? L.monthsText(months) : '.............',
+        '{{startDate}}': a.start ? L.fmtDate(a.start) : '.............',
+        '{{endDate}}': (a.start && months) ? L.fmtDate(L.addMonths(a.start, months)) : '.............',
+        '{{workplace}}': L.convDigits(a.workplace || '.............'),
+        '{{hours}}': L.convDigits(a.hours || '.............')
+      };
+    }
+  };
+
+  var CFG = (window.CB_CONTRACT && window.CB_CONTRACT.questions) ? window.CB_CONTRACT : DEFAULT_CFG;
+  var QS = CFG.questions;
+  function LB(k, d) { var L = (window.CB_DATA && window.CB_DATA.labels) || {}; return L[k] || d; }
 
   /* ================= أدوات ================= */
   /* تطبيع الإدخال الرقمي: هندية وفارسية ← إنجليزية، وشفط الفواصل والمسافات */
   var AR2EN = { '\u0660':'0','\u0661':'1','\u0662':'2','\u0663':'3','\u0664':'4','\u0665':'5','\u0666':'6','\u0667':'7','\u0668':'8','\u0669':'9',
                 '\u06F0':'0','\u06F1':'1','\u06F2':'2','\u06F3':'3','\u06F4':'4','\u06F5':'5','\u06F6':'6','\u06F7':'7','\u06F8':'8','\u06F9':'9' };
+  function convDigits(v) {
+    return String(v).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'.charAt(+d); });
+  }
   function normalizeDigits(raw) {
     var s = String(raw == null ? '' : raw)
       .replace(/[\u0660-\u0669\u06F0-\u06F9]/g, function (ch) { return AR2EN[ch] || ch; })
@@ -110,24 +151,8 @@
 
   /* ================= تعبئة النموذج ================= */
   function fillModel(a) {
-    var wageNum = (+a.wage || 0);
-    var months = (+a.months || 0);
-    var tokens = {
-      '{{today}}': fmtDate(todayISO()),
-      '{{employer}}': convDigits(a.employer || '.............'),
-      '{{worker}}': convDigits(a.worker || '.............'),
-      '{{job}}': convDigits(a.job || '.............'),
-      '{{wageNum}}': wageNum ? arDigits(wageNum) : '.............',
-      '{{wageWords}}': wageNum ? numWords(wageNum) : '.............',
-      '{{duration}}': months ? monthsText(months) : '.............',
-      '{{startDate}}': a.start ? fmtDate(a.start) : '.............',
-      '{{endDate}}': (a.start && months) ? fmtDate(addMonths(a.start, months)) : '.............',
-      '{{workplace}}': convDigits(a.workplace || '.............'),
-      '{{hours}}': convDigits(a.hours || '.............')
-    };
-    function convDigits(v) {
-      return String(v).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'.charAt(+d); });
-    }
+    var tokens = CFG.tokens(a, LIB);
+    var nm = CFG.names(a, LIB);
     function sub(s) {
       return String(s).replace(/\{\{[a-zA-Z]+\}\}/g, function (m) {
         return Object.prototype.hasOwnProperty.call(tokens, m) ? tokens[m] : m;
@@ -143,10 +168,11 @@
         return { h: sub(c.h), p: c.p.map(sub) };
       }),
       annex: D.annex.map(function (r) { return [sub(r[0]), sub(r[1])]; }),
-      employerName: a.employer || '.............',
-      workerName: a.worker || '.............',
-      coverLine: 'المسمى الوظيفي: ' + (a.job || '.............') + ' — تاريخ التحرير: ' + fmtDate(todayISO()),
-      disclaimer: DISCLAIMER
+      employerName: nm.p1,
+      workerName: nm.p2,
+      coverLine: CFG.coverLine(a, LIB),
+      disclaimer: DISCLAIMER,
+      labels: D.labels || {}
     };
   }
 
@@ -161,11 +187,11 @@
     }
     var out = [];
     out.push('<h1 class="cb-doc-title">' + esc(m.title) + '</h1>');
-    out.push('<h2 class="cb-doc-h2">بيانات العقد</h2>');
+    out.push('<h2 class="cb-doc-h2">' + LB('metaTitle','بيانات العقد') + '</h2>');
     out.push(table([['الحقل', 'البيان']].concat(m.meta)));
-    out.push('<h2 class="cb-doc-h2">الطرف الأول (صاحب العمل)</h2>');
+    out.push('<h2 class="cb-doc-h2">' + LB('party1','الطرف الأول (صاحب العمل)') + '</h2>');
     out.push(table([['الحقل', 'البيان']].concat(m.employer)));
-    out.push('<h2 class="cb-doc-h2">الطرف الثاني (العامل)</h2>');
+    out.push('<h2 class="cb-doc-h2">' + LB('party2','الطرف الثاني (العامل)') + '</h2>');
     out.push(table([['الحقل', 'البيان']].concat(m.worker)));
     out.push('<h3 class="cb-doc-h3">التوقيع</h3>');
     out.push('<table class="cb-t cb-sign"><tbody>' + m.signature.map(function (r) {
@@ -175,7 +201,7 @@
       out.push('<h3 class="cb-doc-h3">' + esc(c.h) + '</h3>');
       c.p.forEach(function (p) { out.push('<p class="cb-doc-p">' + esc(p) + '</p>'); });
     });
-    out.push('<h3 class="cb-doc-h3">الملحق رقم (١): بيانات الوظيفة والأجر</h3>');
+    out.push('<h3 class="cb-doc-h3">' + LB('annexTitle','الملحق رقم (١): بيانات الوظيفة والأجر') + '</h3>');
     out.push(table([['الحقل', 'البيان']].concat(m.annex)));
     out.push('<p class="cb-doc-note">' + esc(m.disclaimer) + '</p>');
     return out.join('');
@@ -320,8 +346,8 @@
     var inner = rule(4400, S.r1, 0, 'bottom') +
       p(m.title, 64, true, S.r2b, S.r2a) +
       rule(4400, 0, S.parties, 'top') +
-      p('الطرف الأول (صاحب العمل): ' + m.employerName, 26, false, 0, 0) +
-      p('الطرف الثاني (العامل): ' + m.workerName, 26, false, 0, S.cover) +
+      p(LB('party1','الطرف الأول (صاحب العمل)') + ': ' + m.employerName, 26, false, 0, 0) +
+      p(LB('party2','الطرف الثاني (العامل)') + ': ' + m.workerName, 26, false, 0, S.cover) +
       p(m.coverLine, 24, false, 0, S.rule3) +
       rule(2400, 0, S.dom, 'top') +
       p('arabiccontracts.com', 24, true, 0, 0);
@@ -368,13 +394,13 @@
       '<w:shd w:val="clear" w:color="auto" w:fill="0B2452"/>' +
       '<w:rPr><w:sz w:val="2"/><w:szCs w:val="2"/></w:rPr>' + sectCover + '</w:pPr></w:p>');
     body.push(docxPara(m.title, { bold: true, sz: 40, align: 'center', after: 240 }));
-    body.push(docxPara('بيانات العقد', { bold: true, sz: 30, after: 80, keepNext: true }));
+    body.push(docxPara(LB('metaTitle','بيانات العقد'), { bold: true, sz: 30, after: 80, keepNext: true }));
     body.push(docxTable([['الحقل', 'البيان']].concat(m.meta), { head: true }));
     body.push(docxPara('', {}));
-    body.push(docxPara('الطرف الأول (صاحب العمل)', { bold: true, sz: 30, after: 80, keepNext: true }));
+    body.push(docxPara(LB('party1','الطرف الأول (صاحب العمل)'), { bold: true, sz: 30, after: 80, keepNext: true }));
     body.push(docxTable([['الحقل', 'البيان']].concat(m.employer), { head: true }));
     body.push(docxPara('', {}));
-    body.push(docxPara('الطرف الثاني (العامل)', { bold: true, sz: 30, after: 80, keepNext: true }));
+    body.push(docxPara(LB('party2','الطرف الثاني (العامل)'), { bold: true, sz: 30, after: 80, keepNext: true }));
     body.push(docxTable([['الحقل', 'البيان']].concat(m.worker), { head: true }));
     body.push(docxPara('التوقيع', { bold: true, sz: 28, before: 240, after: 100, keepNext: true }));
     body.push(docxTable(m.signature, { widths: [4500, 4500] }));
@@ -382,7 +408,7 @@
       body.push(docxPara(c.h, { bold: true, sz: 28, before: 240, after: 100, keepNext: true }));
       c.p.forEach(function (p) { body.push(docxPara(p, { sz: 25, after: 90 })); });
     });
-    body.push(docxPara('الملحق رقم (١): بيانات الوظيفة والأجر', { bold: true, sz: 28, before: 240, after: 100, keepNext: true }));
+    body.push(docxPara(LB('annexTitle','الملحق رقم (١): بيانات الوظيفة والأجر'), { bold: true, sz: 28, before: 240, after: 100, keepNext: true }));
     body.push(docxTable([['الحقل', 'البيان']].concat(m.annex), { head: true, keep: true }));
 
     var sect = '<w:sectPr><w:footerReference w:type="default" r:id="rId2"/><w:pgNumType w:start="1" w:fmt="hindiNumbers"/>' +
@@ -445,7 +471,7 @@
       '<w:r>' + rprF + '<w:t xml:space="preserve">صفحة </w:t></w:r>' +
       '<w:fldSimple w:instr=" PAGE "><w:r>' + rprF + '<w:t>1</w:t></w:r></w:fldSimple>' +
       '<w:r>' + rprF + '<w:t xml:space="preserve"> من </w:t></w:r>' +
-      '<w:fldSimple w:instr=" SECTIONPAGES "><w:r>' + rprF + '<w:t>9</w:t></w:r></w:fldSimple>' +
+      '<w:fldSimple w:instr=" SECTIONPAGES "><w:r>' + rprF + '<w:t>' + (D.pageCache || 9) + '</w:t></w:r></w:fldSimple>' +
       '</w:p></w:ftr>';
     var footerEmpty = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
       '<w:ftr xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:p><w:pPr><w:bidi/></w:pPr></w:p></w:ftr>';
@@ -777,8 +803,8 @@
     cv.y += 10;
     cv.line(PW / 2 - 110, cv.y, PW / 2 + 110, cv.y, GOLD_RGB, 0.8);
     cv.y = 380;
-    cv.text('الطرف الأول (صاحب العمل): ' + model.employerName, { size: 13, align: 'center', lh: 1.9, color: CREAM_RGB });
-    cv.text('الطرف الثاني (العامل): ' + model.workerName, { size: 13, align: 'center', lh: 1.9, color: CREAM_RGB });
+    cv.text(LB('party1','الطرف الأول (صاحب العمل)') + ': ' + model.employerName, { size: 13, align: 'center', lh: 1.9, color: CREAM_RGB });
+    cv.text(LB('party2','الطرف الثاني (العامل)') + ': ' + model.workerName, { size: 13, align: 'center', lh: 1.9, color: CREAM_RGB });
     cv.y += 24;
     cv.text(model.coverLine, { size: 12, align: 'center', lh: 1.9, color: CREAM_RGB });
     cv.y = PH - 130;
@@ -789,11 +815,11 @@
     /* ---- صفحات العقد ---- */
     cv.newPage();
     cv.text(model.title, { size: 19, bold: true, align: 'center', after: 4, lh: 1.4 });
-    cv.text('بيانات العقد', { size: 12.5, bold: true, after: 3 });
+    cv.text(LB('metaTitle','بيانات العقد'), { size: 12.5, bold: true, after: 3 });
     cv.table([['الحقل', 'البيان']].concat(model.meta));
-    cv.text('الطرف الأول (صاحب العمل)', { size: 12.5, bold: true, after: 3 });
+    cv.text(LB('party1','الطرف الأول (صاحب العمل)'), { size: 12.5, bold: true, after: 3 });
     cv.table([['الحقل', 'البيان']].concat(model.employer));
-    cv.text('الطرف الثاني (العامل)', { size: 12.5, bold: true, after: 3 });
+    cv.text(LB('party2','الطرف الثاني (العامل)'), { size: 12.5, bold: true, after: 3 });
     cv.table([['الحقل', 'البيان']].concat(model.worker));
     cv.text('التوقيع', { size: 12.5, bold: true, after: 3 });
     cv.table(model.signature);
@@ -803,7 +829,7 @@
       c.p.forEach(function (p) { cv.text(p, { size: 11, after: 4 }); });
     });
     cv.y += 8;
-    cv.text('الملحق رقم (١): بيانات الوظيفة والأجر', { size: 12, bold: true, after: 4, lh: 1.4 });
+    cv.text(LB('annexTitle','الملحق رقم (١): بيانات الوظيفة والأجر'), { size: 12, bold: true, after: 4, lh: 1.4 });
     cv.table([['الحقل', 'البيان']].concat(model.annex));
 
     /* ---- ترقيم الصفحات: الغلاف مستثنى ---- */
@@ -909,7 +935,8 @@
   }
   function fileName(m, ext) {
     var w = (m.workerName || '').replace(/[\\/:*?"<>|]/g, '').trim();
-    return 'عقد عمل بدوام كامل' + (w && w.indexOf('.....') === -1 ? ' - ' + w : '') + '.' + ext;
+    var base = (window.CB_DATA && window.CB_DATA.fileBase) || 'عقد عمل بدوام كامل';
+    return base + (w && w.indexOf('.....') === -1 ? ' - ' + w : '') + '.' + ext;
   }
 
   /* ================= الواجهة ================= */
