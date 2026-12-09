@@ -282,3 +282,12 @@ html body:has(#contract-fulltext) #contract-fulltext > ul{
   max-width:70ch !important;
   margin-inline:auto !important;
 }
+
+/* ==== أهداف اللمس للينكات الجوّه نص (9/12) ====
+   لينكات نصية inline بارتفاع 19px (خط 16px) كانت أقل من 24. البادينج الرأسي
+   بيكبّر مساحة اللمس لـ27px من غير أي إزاحة في التخطيط (السطر مش بيتحرك). */
+html body:has(#contract-fulltext) .crumbs a,
+html body:has(#contract-fulltext) .note p a,
+html body:has(#contract-fulltext) #contract-fulltext p a{
+  padding-block:4px !important;
+}
