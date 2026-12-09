@@ -808,3 +808,10 @@ html body:has(.ccbar) .wafloat.wafloat{--wab:66px}
   html body .wafloat.wafloat{width:64px!important;height:64px!important;min-width:64px!important;min-height:64px!important}
   html body .wafloat.wafloat svg{width:34px!important;height:34px!important}
 }
+
+
+/* touch-targets 24x24 (WCAG 2.2 AA) — cookie close, favorites checkbox, sort select */
+html body .ccbar .ccx{width:32px!important;min-width:32px!important;height:32px!important;min-height:32px!important;padding:0!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;font-size:20px!important;line-height:1!important;box-sizing:border-box!important}
+label.favonly{display:inline-flex!important;align-items:center!important;gap:4px!important;position:relative!important;padding:6px 2px!important;margin:-6px -2px!important;cursor:pointer!important}
+label.favonly input[type="checkbox"]{width:13px!important;height:13px!important;margin:0!important;flex:0 0 auto!important}
+#sort{min-height:24px!important;height:24px!important;box-sizing:border-box!important}
