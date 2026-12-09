@@ -1,0 +1,169 @@
+/* ==========================================================================
+   articles-design.PATCH.css  —  صفحات المقالات وشرح البنود
+   الموقع: arabiccontracts.com
+   نطاقين، كل واحد بهوك موجود في الماركب:
+     أ) قوالب المقالات:      html body:has(main#main > article)
+     ب) شرح البنود/النماذج:  html body:has(.cl-layout)
+   الغرض: طول سطر مقروء، هيرو أنضف على الموبايل، عناوين أوضح، صندوق النموذج
+          المرتبط وروابط التنقل أسهل في اللمس.
+   مفيش لمس لأي عنوان أو لينك أو JSON-LD: ستايلات بس.
+   ========================================================================== */
+
+/* ==========================================================================
+   أ) قوالب المقالات
+   ========================================================================== */
+
+/* طول السطر: 1000px كان ≈ 103 حرف على 1280. صار 680px ≈ 70 حرف */
+@media (min-width:900px){
+  html body:has(main#main > article) main#main.wrap{
+    max-width:720px !important;
+  }
+}
+
+html body:has(main#main > article) .crumbs{
+  font-size:13px !important;line-height:1.8 !important;
+  margin:14px 0 8px !important;color:#7a6a4f !important;
+}
+html body:has(main#main > article) .crumbs a{color:#8a6d3b !important;text-decoration:none !important}
+
+html body:has(main#main > article) article h1:not(#z):not(#z){
+  font-size:clamp(25px,3.2vw,38px) !important;line-height:1.35 !important;
+  margin:4px 0 14px !important;letter-spacing:0 !important;
+}
+
+/* ملخص أول المقالة في صندوق */
+html body:has(main#main > article) .intro{
+  background:#F8F5EE !important;
+  border:1px solid #E8E1D2 !important;
+  border-inline-start:4px solid #D8B95C !important;
+  border-radius:12px !important;
+  padding:14px 16px !important;
+  margin:16px 0 20px !important;
+}
+html body:has(main#main > article) .intro p{
+  font-size:16px !important;line-height:1.9 !important;
+  margin:0 0 10px !important;color:#2b3648 !important;
+}
+html body:has(main#main > article) .intro p:last-child{margin-bottom:0 !important}
+
+html body:has(main#main > article) article p{
+  font-size:17px !important;line-height:1.85 !important;margin:0 0 16px !important;
+}
+html body:has(main#main > article) article ul,
+html body:has(main#main > article) article ol{
+  padding-inline-start:22px !important;margin:0 0 16px !important;
+}
+html body:has(main#main > article) article li{
+  margin:7px 0 !important;line-height:1.85 !important;
+}
+
+/* عناوين الأقسام */
+html body:has(main#main > article) article h2{
+  font-size:clamp(19px,2.3vw,24px) !important;line-height:1.5 !important;
+  margin:34px 0 12px !important;padding-bottom:10px !important;position:relative !important;
+}
+html body:has(main#main > article) article h2::after{
+  content:"" !important;position:absolute !important;inset-inline-start:0 !important;bottom:0 !important;
+  width:52px !important;height:3px !important;border-radius:3px !important;background:#D8B95C !important;
+}
+
+/* الأسئلة الشائعة */
+html body:has(main#main > article) section.faq{
+  margin-top:30px !important;border-top:1px solid #e6e0d2 !important;padding-top:4px !important;
+}
+html body:has(main#main > article) section.faq h3{
+  font-size:17.5px !important;line-height:1.6 !important;margin:18px 0 6px !important;
+}
+html body:has(main#main > article) section.faq h3 + p{margin-bottom:14px !important}
+
+/* النموذج/المقالات المرتبطة: صفوف قابلة للمس بدل قائمة نقط */
+html body:has(main#main > article) .morearts{
+  border-top:1px solid #e4e0d6 !important;padding-top:16px !important;margin:26px 0 6px !important;
+}
+html body:has(main#main > article) .morearts h2{
+  font-size:19px !important;margin:0 0 12px !important;
+}
+html body:has(main#main > article) .morearts ul{
+  list-style:none !important;padding:0 !important;margin:0 !important;
+  display:grid !important;grid-template-columns:1fr !important;gap:8px !important;
+}
+@media (min-width:700px){
+  html body:has(main#main > article) .morearts ul{grid-template-columns:1fr 1fr !important}
+}
+html body:has(main#main > article) .morearts li{margin:0 !important}
+html body:has(main#main > article) .morearts li a{
+  display:flex !important;align-items:center !important;
+  min-height:46px !important;padding:10px 14px !important;
+  background:#fff !important;border:1px solid #e6e0d2 !important;border-radius:10px !important;
+  text-decoration:none !important;font-size:15.5px !important;line-height:1.5 !important;
+  color:#12263A !important;
+}
+html body:has(main#main > article) .morearts li a:hover,
+html body:has(main#main > article) .morearts li a:focus-visible{
+  border-color:#D8B95C !important;color:#8a6d3b !important;
+}
+
+/* صف المشاركة */
+html body:has(main#main > article) .share a{
+  display:inline-flex !important;align-items:center !important;
+  min-height:44px !important;
+}
+
+/* سطر التنبيه */
+html body:has(main#main > article) .note{
+  font-size:14px !important;line-height:1.8 !important;color:#5c6a7c !important;
+}
+
+/* على الموبايل: صفوف بخط فاصل بدل كروت، عشان الطول ما يتضاعفش */
+@media (max-width:699px){
+  html body:has(main#main > article) .morearts li a{
+    background:transparent !important;border:0 !important;border-bottom:1px solid #ece6d8 !important;
+    border-radius:0 !important;padding:8px 0 !important;min-height:46px !important;
+  }
+}
+
+/* ==========================================================================
+   ب) شرح البنود وصفحات النماذج المشروحة
+   ========================================================================== */
+
+/* طول السطر: 870px كان ≈ 98 حرف على 1280. صار 614px ≈ 70 حرف */
+@media (min-width:900px){
+  html body:has(.cl-layout) main.wrap,
+  html body:has(.cl-layout) .cl-hero .cl-wrap{
+    max-width:880px !important;
+  }
+}
+
+/* هيرو الموبايل: الشرائح تبقى صفوف صغيرة بدل بلوكات بعرض الشاشة */
+@media (max-width:640px){
+  html body:has(.cl-layout) .cl-hero{
+    padding:16px 0 14px !important;margin-bottom:18px !important;
+  }
+  html body:has(.cl-layout) .cl-hero .cl-lede{
+    font-size:15px !important;line-height:1.85 !important;
+  }
+  html body:has(.cl-layout) .cl-meta{
+    gap:6px !important;margin-top:10px !important;
+  }
+  html body:has(.cl-layout) .cl-meta > *{
+    flex:0 1 auto !important;font-size:12px !important;
+    line-height:1.7 !important;padding:3px 9px !important;
+  }
+}
+
+/* أهداف لمس 44px على الشرائط والأزرار */
+html body:has(.cl-layout) .cl-links a{
+  display:inline-flex !important;align-items:center !important;
+  min-height:44px !important;
+}
+html body:has(.cl-layout) .cl-btn{
+  min-height:46px !important;
+}
+html body:has(.cl-layout) .cl-aside a{
+  display:flex !important;align-items:center !important;
+  min-height:44px !important;
+}
+
+/* ---- hit targets: last sub-44 controls (copy button, explained-page TOC toggle) ---- */
+html body:has(.cl-layout) .cl-copy{min-height:44px!important;padding-top:0!important;padding-bottom:0!important}
+html body:has(.cl-layout) .exp-toc-b{min-height:44px!important}
