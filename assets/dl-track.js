@@ -193,40 +193,68 @@
   }
 
 
-  /* ===== ١.٦) الكتالوج: حيط التصنيفات — سطرين كاملين + «كل التصنيفات» ===== */
+  /* ===== ١.٦) الكتالوج: حيط التصنيفات — تلات صفوف كاملة + «كل التصنيفات» ===== */
   function chips() {
-    var box = document.querySelector('.chips');
-    if (!box) return;
-    var first = box.querySelector('.chip');
-    if (!first || !/^الكل/.test((first.textContent || '').trim())) return;   /* صفحة الكتالوج بس */
+    /* مجموعة الموضوع هي آخر مجموعة فيها شرائح data-th — مش مجموعة النوع */
+    var box = null;
+    [].slice.call(document.querySelectorAll('.chips')).forEach(function (b) {
+      if (b.querySelector('.chip[data-th]')) box = b;
+    });
+    if (!box) return;                                              /* صفحة الكتالوج بس */
     if (box.getAttribute('data-ac-chips')) return;
     box.setAttribute('data-ac-chips', '1');
+    if (!box.id) box.id = 'ac-chips-topic';
+    /* ستايل الزرار (مالوش ستايل في أي ملف CSS) — مرة واحدة */
+    if (!document.getElementById('ac-chips-css')) {
+      var st = document.createElement('style');
+      st.id = 'ac-chips-css';
+      st.textContent = '.ac-chips-more{display:flex;width:100%;margin:8px 0 4px;min-height:44px;padding:0 12px;align-items:center;justify-content:center;gap:6px;background:#fff;border:1px solid #C9A227;border-radius:10px;color:#12263A;font-family:inherit;font-weight:700;font-size:14px;cursor:pointer}.ac-chips-more svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}.ac-chips-more[aria-expanded="true"] svg{transform:rotate(180deg)}';
+      (document.head || document.documentElement).appendChild(st);
+    }
     var all = [].slice.call(box.querySelectorAll('.chip'));
     var n = all.length;
     var btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'ac-chips-more';
     btn.setAttribute('aria-expanded', 'false');
+    btn.setAttribute('aria-controls', box.id);
     btn.innerHTML = '<span>كل التصنيفات (' + n + ')</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
-    box.parentNode.insertBefore(btn, box);
+    box.parentNode.insertBefore(btn, box.nextSibling);              /* الزرار بعد الشرائح */
     var open = false;
-    /* سطرين كاملين بالظبط: بنخفي شيبس الصف التالت ورايح — مفيش قص ولا تلاشي ولا شيب مقطوع */
+    var ROWS = 3;
+    /* الالتفاف بيتفرض على صندوق الموضوع بس وبـ!important عشان يغلب قاعدة السطر الواحد في الصفحة */
+    var WRAP = [['flex-wrap', 'wrap'], ['height', 'auto'], ['max-height', 'none'], ['overflow', 'visible'],
+                ['overflow-x', 'visible'], ['overflow-y', 'visible'], ['-webkit-mask-image', 'none'],
+                ['mask-image', 'none'], ['align-items', 'center'], ['gap', '6px'], ['padding', '2px 0 6px']];
+    var setWrap = function (on) {
+      WRAP.forEach(function (p) {
+        if (on) box.style.setProperty(p[0], p[1], 'important');
+        else box.style.removeProperty(p[0]);
+      });
+      if (on) document.body.setAttribute('data-chips', 'fold');
+      else document.body.removeAttribute('data-chips');
+    };
+    var label = function (k) { btn.querySelector('span').textContent = 'كل التصنيفات (' + k + ')'; };
+    /* تلات صفوف كاملة: بنخفي شيبس الصف الرابع ورايح — مفيش قص ولا تلاشي ولا شيب مقطوع */
     var layout = function () {
       all.forEach(function (c) { c.style.removeProperty('display'); });
-      /* على الديسكتوب مفيش قص ولا زرار: كل التصنيفات ظاهرة (التوفير هناك ٠.٠٥ شاشة مش مستاهل إخفاء ٧ تصنيفات) */
-      if (window.innerWidth > 820) { btn.style.display = 'none'; return; }
+      btn.style.display = 'none';
+      if (window.innerWidth > 820) { setWrap(false); return; }      /* الديسكتوب: كل التصنيفات ظاهرة بلا زرار */
+      setWrap(true);
       if (open) { btn.style.display = ''; return; }
       /* السطور بتتحسب بمجموعة (tolerance ١٠px) لأن الشيب اللي بيلف على سطرين بيرتفع/بينزل شوية */
       var tops = all.map(function (c) { return Math.round(c.getBoundingClientRect().top); }).sort(function (a, b) { return a - b; });
       var rows = [];
       tops.forEach(function (t) { if (!rows.length || t - rows[rows.length - 1] > 10) rows.push(t); });
-      if (rows.length <= 2) { btn.style.display = 'none'; return; }   /* سطرين أو أقل: مفيش زرار */
+      if (rows.length <= ROWS) { setWrap(false); return; }          /* تلات سطور أو أقل: مفيش زرار */
       btn.style.display = '';
-      var cutoff = rows[1] + 10;
+      var cutoff = rows[ROWS - 1] + 10;
+      var hidden = 0;
       all.forEach(function (c) {
-        if (Math.round(c.getBoundingClientRect().top) > cutoff) c.style.display = 'none';
+        if (Math.round(c.getBoundingClientRect().top) > cutoff) { c.style.setProperty('display', 'none', 'important'); hidden++; }
       });
-      return all.length - all.filter(function (c) { return c.style.display === 'none'; }).length;
+      label(hidden);
+      return all.length - hidden;
     };
     btn.addEventListener('click', function () {
       open = btn.getAttribute('aria-expanded') !== 'true';
@@ -234,7 +262,7 @@
       btn.querySelector('span').textContent = open ? 'أقل' : 'كل التصنيفات (' + n + ')';
       layout();
     });
-    /* لو القياس طلع أقل من سطرين كاملين (٣ شيب أو أقل) بسبب إعادة تخطيط، نعيد المحاولة على الفريم اللي بعده */
+    /* لو القياس طلع أقل من تلات سطور كاملة بسبب إعادة تخطيط، نعيد المحاولة على الفريم اللي بعده */
     var run = function (tries) {
       var vis = layout();
       if (tries > 0 && !open && window.innerWidth <= 820 && typeof vis === 'number' && vis < 4 && all.length > 8) {
