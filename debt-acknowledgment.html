@@ -94,7 +94,31 @@ a.thumb,a.thumb.tile,.card a,.cd a,.hero a,.hero p a,p a:not(.cta):not(.btn):not
 
 <style id="b7-pad">@media(max-width:820px){body{padding-bottom:128px!important}}</style><style id="b7-bar">.dlsticky{flex-wrap:wrap}.dlsticky .b7-barfree{order:3;flex:1 0 100%;text-align:center;font-size:12.5px;line-height:1.6;color:#4a4a4a;margin-top:2px}</style><style id="hero-section-contrast">.hero section:not(#contract-fulltext):not(#review-proof) h2,.hero section:not(#contract-fulltext):not(#review-proof) h3,.hero section:not(#contract-fulltext):not(#review-proof) li,.hero section:not(#contract-fulltext):not(#review-proof) li a,.hero section:not(#contract-fulltext):not(#review-proof)> h2{color:#F3E6C8!important}#faq-contract,#faq-contract *{color:#12203A!important}</style>
 <style id="blk-fix">.blk{white-space:nowrap}</style>
-<style id="hdr-compact-css">@media (min-width:821px){.wrap.bar{display:flex!important;align-items:center!important;gap:18px!important;padding:0 16px!important;flex-wrap:nowrap!important}.wrap.bar .logo{flex:0 0 auto}.wrap.bar nav{display:flex!important;flex-wrap:wrap!important;gap:4px 18px!important;padding:0!important;flex:1 1 auto!important;min-width:0!important;justify-content:flex-end}.wrap.bar nav a{margin:0!important;padding:6px 2px!important;font-size:15px!important;white-space:nowrap!important;line-height:1.4!important}}</style></head>
+<style id="hdr-compact-css">@media (min-width:821px){.wrap.bar{display:flex!important;align-items:center!important;gap:18px!important;padding:0 16px!important;flex-wrap:nowrap!important}.wrap.bar .logo{flex:0 0 auto}.wrap.bar nav{display:flex!important;flex-wrap:wrap!important;gap:4px 18px!important;padding:0!important;flex:1 1 auto!important;min-width:0!important;justify-content:flex-end}.wrap.bar nav a{margin:0!important;padding:6px 2px!important;font-size:15px!important;white-space:nowrap!important;line-height:1.4!important}}</style><style id="ct-nav-css">
+@media (max-width:820px){
+details.ac-fold{border:1px solid #E4E0D6;border-radius:10px;background:#fff;margin:10px 0 14px;padding:0 12px}
+details.ac-fold>summary{list-style:none;cursor:pointer;padding:11px 0;font:800 14px/1.3 "IBM Plex Sans Arabic",system-ui,sans-serif;color:#12263A;display:flex;align-items:center;justify-content:space-between;gap:8px}
+details.ac-fold>summary::-webkit-details-marker{display:none}
+details.ac-fold>summary::after{content:"\25BE";font-size:12px;color:#B08D57;transition:transform .18s}
+details.ac-fold[open]>summary::after{transform:rotate(180deg)}
+details.ac-fold[open]>summary{border-bottom:1px solid #EFECE4;margin-bottom:2px}
+ul.clauses a{color:#E6CB84!important;text-decoration:underline!important;text-underline-offset:3px;text-decoration-thickness:1px;text-decoration-color:#D8B95C!important}
+ul.clauses a::after{content:" \2039";color:#B08D57;font-weight:800;text-decoration:none;display:inline-block}
+#ac-tocbar{position:fixed;top:0;left:0;right:0;z-index:9989;display:none;gap:7px;align-items:center;direction:rtl;padding:4px 10px;background:#0F1B2D;border-bottom:1px solid rgba(216,185,92,.35);overflow-x:auto;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;scrollbar-width:none;-ms-overflow-style:none}
+#ac-tocbar::-webkit-scrollbar{display:none;width:0;height:0}
+#ac-tocbar.on{display:flex}
+#ac-tocbar a{flex:0 0 auto;white-space:nowrap;font-weight:700!important;font-size:12px!important;line-height:1!important;font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;color:#F3E6C8!important;text-decoration:none!important;border:1px solid rgba(216,185,92,.45);border-radius:999px;padding:6px 10px!important;display:inline-block}
+#contract-fulltext [id^="clause-"]{scroll-margin-top:52px}
+#ac-tocbar a:active{background:#D8B95C;color:#12263A}
+#ac-tocbar a.ac-up{position:sticky;right:0;z-index:2;background:#0F1B2D;border-color:rgba(216,185,92,.8);font-size:13px!important;padding:6px 11px!important}
+}
+@media (min-width:821px){
+details.ac-fold{border:0;margin:0;padding:0}
+details.ac-fold>summary{display:none}
+#ac-tocbar{display:none!important}
+}
+</style>
+</head>
 <body>
 <header class="top">
  <div class="wrap bar"><button class="menu-btn" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="sitenav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
@@ -135,11 +159,11 @@ a.thumb,a.thumb.tile,.card a,.cd a,.hero a,.hero p a,p a:not(.cta):not(.btn):not
 
 <div id="contract-fulltext" dir="rtl">
 <p><strong>بيانات الإقرار</strong></p>
-<div class="ft-scroll"><table class="ft-table ft-wide" dir="rtl"><caption class="sr-only">إقرار بإثبات دين</caption><thead><tr><th scope="col">الحقل</th><th scope="col">البيان</th></tr></thead><tbody><tr><td>رقم الإقرار</td><td>.............</td></tr><tr><td>.............</td><td>.............</td></tr><tr><td>تاريخ التحرير</td><td>.............</td></tr><tr><td>............./............./............. م</td><td>.............</td></tr><tr><td>مكان التحرير</td><td>.............</td></tr><tr><td>.............</td><td>.............</td></tr><tr><td>مقدار الدين</td><td>.............</td></tr><tr><td>.............</td><td>.............</td></tr><tr><td>العملة</td><td>.............</td></tr><tr><td>.............</td><td>.............</td></tr><tr><td>تاريخ استحقاق آخر قسط</td><td>.............</td></tr><tr><td>............./............./............. م</td><td>.............</td></tr></tbody></table></div>
+<details class="ac-fold" open><summary>بيانات الإقرار</summary><div class="ft-scroll"><table class="ft-table ft-wide" dir="rtl"><caption class="sr-only">إقرار بإثبات دين</caption><thead><tr><th scope="col">الحقل</th><th scope="col">البيان</th></tr></thead><tbody><tr><td>رقم الإقرار</td><td>.............</td></tr><tr><td>.............</td><td>.............</td></tr><tr><td>تاريخ التحرير</td><td>.............</td></tr><tr><td>............./............./............. م</td><td>.............</td></tr><tr><td>مكان التحرير</td><td>.............</td></tr><tr><td>.............</td><td>.............</td></tr><tr><td>مقدار الدين</td><td>.............</td></tr><tr><td>.............</td><td>.............</td></tr><tr><td>العملة</td><td>.............</td></tr><tr><td>.............</td><td>.............</td></tr><tr><td>تاريخ استحقاق آخر قسط</td><td>.............</td></tr><tr><td>............./............./............. م</td><td>.............</td></tr></tbody></table></div></details>
 <p><strong>الطرف الأول (الدائن)</strong></p>
-<div class="ft-scroll"><table class="ft-table ft-wide" dir="rtl"><caption class="sr-only">إقرار بإثبات دين</caption><thead><tr><th scope="col">الحقل</th><th scope="col">البيان</th></tr></thead><tbody><tr><td>الاسم / المنشأة</td><td>.............</td></tr><tr><td>.............</td><td>.............</td></tr><tr><td>رقم الهوية / السجل التجاري</td><td>.............</td></tr><tr><td>.............</td><td>.............</td></tr><tr><td>الصفة</td><td>.............</td></tr><tr><td>الدائن</td><td>.............</td></tr><tr><td>العنوان</td><td>.............</td></tr><tr><td>.............</td><td>.............</td></tr><tr><td>البريد الإلكتروني</td><td>.............</td></tr><tr><td>.............</td><td>.............</td></tr><tr><td>رقم الواتساب</td><td>.............</td></tr><tr><td>.............</td><td>.............</td></tr></tbody></table></div>
+<details class="ac-fold" open><summary>الطرف الأول (الدائن)</summary><div class="ft-scroll"><table class="ft-table ft-wide" dir="rtl"><caption class="sr-only">إقرار بإثبات دين</caption><thead><tr><th scope="col">الحقل</th><th scope="col">البيان</th></tr></thead><tbody><tr><td>الاسم / المنشأة</td><td>.............</td></tr><tr><td>.............</td><td>.............</td></tr><tr><td>رقم الهوية / السجل التجاري</td><td>.............</td></tr><tr><td>.............</td><td>.............</td></tr><tr><td>الصفة</td><td>.............</td></tr><tr><td>الدائن</td><td>.............</td></tr><tr><td>العنوان</td><td>.............</td></tr><tr><td>.............</td><td>.............</td></tr><tr><td>البريد الإلكتروني</td><td>.............</td></tr><tr><td>.............</td><td>.............</td></tr><tr><td>رقم الواتساب</td><td>.............</td></tr><tr><td>.............</td><td>.............</td></tr></tbody></table></div></details>
 <p><strong>الطرف الثاني (المدين)</strong></p>
-<div class="ft-scroll"><table class="ft-table ft-wide" dir="rtl"><caption class="sr-only">إقرار بإثبات دين</caption><thead><tr><th scope="col">الحقل</th><th scope="col">البيان</th></tr></thead><tbody><tr><td>الاسم / المنشأة</td><td>.............</td></tr><tr><td>.............</td><td>.............</td></tr><tr><td>رقم الهوية / السجل التجاري</td><td>.............</td></tr><tr><td>.............</td><td>.............</td></tr><tr><td>الصفة</td><td>.............</td></tr><tr><td>المدين</td><td>.............</td></tr><tr><td>العنوان</td><td>.............</td></tr><tr><td>.............</td><td>.............</td></tr><tr><td>البريد الإلكتروني</td><td>.............</td></tr><tr><td>.............</td><td>.............</td></tr><tr><td>رقم الواتساب</td><td>.............</td></tr><tr><td>.............</td><td>.............</td></tr></tbody></table></div>
+<details class="ac-fold" open><summary>الطرف الثاني (المدين)</summary><div class="ft-scroll"><table class="ft-table ft-wide" dir="rtl"><caption class="sr-only">إقرار بإثبات دين</caption><thead><tr><th scope="col">الحقل</th><th scope="col">البيان</th></tr></thead><tbody><tr><td>الاسم / المنشأة</td><td>.............</td></tr><tr><td>.............</td><td>.............</td></tr><tr><td>رقم الهوية / السجل التجاري</td><td>.............</td></tr><tr><td>.............</td><td>.............</td></tr><tr><td>الصفة</td><td>.............</td></tr><tr><td>المدين</td><td>.............</td></tr><tr><td>العنوان</td><td>.............</td></tr><tr><td>.............</td><td>.............</td></tr><tr><td>البريد الإلكتروني</td><td>.............</td></tr><tr><td>.............</td><td>.............</td></tr><tr><td>رقم الواتساب</td><td>.............</td></tr><tr><td>.............</td><td>.............</td></tr></tbody></table></div></details>
 <div class="art" id="ft-sec-1"><h3 id="clause-1">البند الأول: التمهيد والتعريفات</h3></div>
 <p>١-١ يُعد التمهيد الوارد في هذا البند أساسًا لتفسير الإقرار، ويشمل بيان العلاقة التي نشأ عنها الدين ومقداره ومواعيد سداده. ويُقرأ كل مصطلح بمدلوله المتعارف عليه في هذا النشاط، لا بمدلوله العام خارج سياق العقد.</p>
 <p>١-٢ نشأ الدين المقر به بموجب........ (........) بين الطرفين، وبلغ في تاريخ تحرير هذا الإقرار مبلغ........ (........) لم يُسدد منه إلا مبلغ........ (........)، فيكون الرصيد المستحق مبلغ........ (........).</p>
@@ -285,5 +309,83 @@ a.skip:focus{left:8px!important;width:auto;height:auto;overflow:visible;padding:
 <a class="wafloat" href="https://wa.me/201094475294" aria-label="تواصل واتساب" title="تواصل واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.5 12.4c-.3-.2-1.7-.9-2-1s-.5-.1-.7.2-.8 1-.9 1.2-.3.2-.6.1a7.9 7.9 0 0 1-2.3-1.4 8.6 8.6 0 0 1-1.6-2c-.2-.3 0-.5.1-.6l.5-.6.3-.5v-.5l-.9-2.1c-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4a3.1 3.1 0 0 0-1 2.3 5.4 5.4 0 0 0 1.1 2.9 12 12 0 0 0 4.6 4.1 15 15 0 0 0 1.5.6 3.7 3.7 0 0 0 1.7.1 2.8 2.8 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3z"/></svg></a><script src="/assets/cookie-consent.js?v=85ce20ef" defer></script>
 <script defer src="/assets/dl-track.js?v=56d213f4"></script>
 <script defer src="/assets/ac-ui.js?v=130ecc95"></script>
+<script id="ct-nav-js">
+(function(){
+  var mq=window.matchMedia('(max-width:820px)');
+  var folds=[].slice.call(document.querySelectorAll('details.ac-fold'));
+  function closeOnMobile(){ if(!mq.matches){ folds.forEach(function(d){ d.open=true; }); return; } folds.forEach(function(d){ d.open=false; }); }
+  closeOnMobile();
+  window.addEventListener('resize',function(){ if(!mq.matches){ folds.forEach(function(d){ d.open=true; }); } styleLinks(); });
+
+  var toc=document.querySelector('ul.clauses');
+  var tocLinks=toc?[].slice.call(toc.querySelectorAll('a')):[];
+  function styleLinks(){
+    tocLinks.forEach(function(a){
+      if(mq.matches){
+        a.style.setProperty('color','#E6CB84','important');
+        a.style.setProperty('text-decoration-line','underline','important');
+        a.style.setProperty('text-decoration-color','#D8B95C','important');
+        a.style.setProperty('text-decoration-thickness','1px','important');
+        a.style.setProperty('text-underline-offset','3px','important');
+      } else {
+        ['color','text-decoration-line','text-decoration-color','text-decoration-thickness','text-underline-offset'].forEach(function(k){ a.style.removeProperty(k); });
+      }
+    });
+  }
+  styleLinks();
+  var hdr=document.querySelector('header.top');
+  var bar=null, on=false;
+  function syncToc(){
+    if(!toc||!bar){ return; }
+    var r=toc.getBoundingClientRect();
+    var past=(r.bottom<58);
+    if(past!==on){ on=past; bar.classList.toggle('on',on); }
+    if(on){ var hb=hdr?hdr.getBoundingClientRect().bottom:0; bar.style.top=Math.max(0,Math.round(hb))+'px'; }
+  }
+  if(toc){
+    bar=document.createElement('div');
+    bar.id='ac-tocbar';
+    var up=document.createElement('a');
+    up.className='ac-up'; up.href='#top'; up.setAttribute('aria-label','العودة إلى أعلى الصفحة');
+    up.innerHTML='\u2191 أعلى';
+    [['font-size','13px'],['line-height','1'],['font-weight','700'],['color','#F3E6C8'],
+     ['text-decoration','none'],['padding','6px 11px'],['display','inline-block'],
+     ['flex','0 0 auto'],['white-space','nowrap'],['position','sticky'],['right','0']]
+      .forEach(function(kv){ up.style.setProperty(kv[0],kv[1],'important'); });
+    up.style.setProperty('border','1px solid rgba(216,185,92,.8)');
+    up.style.setProperty('border-radius','999px');
+    up.style.setProperty('background','#0F1B2D');
+    up.addEventListener('click',function(ev){ ev.preventDefault(); window.scrollTo({top:0,behavior:'smooth'}); });
+    bar.appendChild(up);
+    [].slice.call(toc.querySelectorAll('a[href^="#"]')).forEach(function(a){
+      var c=a.cloneNode(true); c.removeAttribute('class');
+      c.style.setProperty('flex','0 0 auto','important');
+      c.style.setProperty('white-space','nowrap','important');
+      c.style.setProperty('display','inline-block','important');
+      c.style.setProperty('font-weight','700','important');
+      c.style.setProperty('font-size','12px','important');
+      c.style.setProperty('line-height','1','important');
+      c.style.setProperty('padding','6px 10px','important');
+      c.style.setProperty('color','#F3E6C8','important');
+      c.style.setProperty('text-decoration','none','important');
+      c.style.setProperty('border','1px solid rgba(216,185,92,.45)');
+      c.style.setProperty('border-radius','999px');
+      bar.appendChild(c);
+    });
+    bar.scrollLeft=0;
+    document.body.appendChild(bar);
+  }
+
+  var raf=0;
+  function tick(){
+    raf=0; syncToc();
+  }
+  function onScroll(){ if(raf){return;} raf=requestAnimationFrame(tick); }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  window.addEventListener('resize',onScroll,{passive:true});
+  window.addEventListener('load',tick);
+  tick();
+})();
+</script>
 </body>
 </html> 
