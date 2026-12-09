@@ -822,3 +822,18 @@ label.favonly input[type="checkbox"]{width:13px!important;height:13px!important;
 .chips[data-sc="start"]{mask-image:linear-gradient(to left,#000 calc(100% - 34px),transparent 100%)!important;-webkit-mask-image:linear-gradient(to left,#000 calc(100% - 34px),transparent 100%)!important}
 .chips[data-sc="end"]{mask-image:linear-gradient(to right,transparent 0,#000 34px)!important;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 34px)!important}
 .chips[data-sc="mid"]{mask-image:linear-gradient(to right,transparent 0,#000 34px,#000 calc(100% - 34px),transparent 100%)!important;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 34px,#000 calc(100% - 34px),transparent 100%)!important}
+
+
+/* h1 category badge must not be copied as part of the contract title */
+h1 .kind{user-select:none!important;-webkit-user-select:none!important;-moz-user-select:none!important}
+
+/* keep the bottom of the page clear of the floating WhatsApp button and the cookie bar */
+html body footer{padding-bottom:112px!important}
+html body:has(.ccbar) footer{padding-bottom:162px!important}
+html{scroll-padding-bottom:120px!important}
+html body:has(.ccbar){scroll-padding-bottom:170px!important}
+@media(min-width:821px){html body footer{padding-bottom:96px!important}html body:has(.ccbar) footer{padding-bottom:146px!important}}
+
+/* legal line under the catalog */
+.cat-legal{margin:18px 0 6px;padding:12px 14px;border:1px solid #E6E1D6;border-radius:10px;background:#FBF8F1;color:#5A5A5A;font-size:12.5px;line-height:1.7;text-align:center}
+.eb-clear{margin:0 0 10px}
