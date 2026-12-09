@@ -147,3 +147,6 @@
 .cl-law blockquote{border-inline-start:0;padding-inline-start:0;border-right:2px solid var(--cl-gold-l);padding-right:12px;text-align:right}
 
 .cl-law-note{background:#FFF7E6;border-right:3px solid #C9A227;border-radius:8px;padding:10px 14px;font-size:14px;line-height:1.9;margin:12px 0 0;color:#4a5262}
+
+/* عنوان العمود فوق كل خانة على الموبايل: mobile-menu.js بيحط data-label على كل td، والقاعدة دي بتعرضه بعد ما رأس الجدول يتخفي */
+@media (max-width:640px){.cl-table td[data-label]::before{content:attr(data-label);display:block;font:600 12.5px/1.6 "Noto Kufi Arabic",sans-serif;color:#8a7a5c;margin-bottom:4px}.cl-table td:first-child::before{content:none;margin:0}}
