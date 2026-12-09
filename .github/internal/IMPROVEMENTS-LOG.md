@@ -638,3 +638,11 @@
 - **الـ`?v=`:** `style2.css` = `fa09ac93` · `brief.js` = `2a077cef` (أول ٨ من sha256 لكل ملف).
 - **`canonical`:** `https://arabiccontracts.com/brief/`.
 - **مهم:** الفوتر بتاع المتجر ما اتلمسش في البوش ده — وكيل تانى بيضيف لينك `/legal/` فيه.
+
+## 63. 2026-12-10 01:03 — `/faq/` اتنقلت من `legal` (قرار المالك)
+
+- **الصفحة:** `/faq/index.html` — محتوى `legal.arabiccontracts.com/faq.html` منقول حرفيًا، على شل المتجر (هيدر/نافبار/فوتر) و`style.css?v=1e8c81ea`.
+- **`canonical`:** `https://arabiccontracts.com/faq/` · JSON-LD `FAQPage` · `<h1>` واحد · صفر لينك داخلى ميت · صفر رقم ظاهر كنص.
+- **مش اتنقلوا:** `about` · `terms` · `contact` · `disclaimer` · `services` · `types` · `articles` · الرئيسية — نسخة المتجر هى المعتمدة (صفر تشابه حرفى، والمتجر أوسع).
+- **`testimonials`:** موقوف لحين قرار المالك (آراء منقولة من خمسات ومستقل بأسماء مختصرة).
+- **الفوتر ما اتلمسش** — وكيل تانى بيضيف لينك `/legal/` فيه.
