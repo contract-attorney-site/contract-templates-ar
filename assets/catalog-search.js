@@ -249,7 +249,7 @@
       list.slice(0,200).forEach(function(r){grid.appendChild(rec2card(r));});
       if(suggested){
         if(dym){
-          dym.textContent='\u0645\u0641\u064a\u0634 \u0646\u062a\u0627\u0626\u062c \u0644\u0640\u00ab'+raw+'\u00bb \u2014 \u0642\u0635\u062f\u0643 \u00ab'+(V[suggested]||suggested)+'\u00bb\u061f';
+          dym.textContent='\u0645\u0641\u064a\u0634 \u0646\u062a\u0627\u0626\u062c \u0644\u0640\u00ab'+raw+'\u00bb. \u0642\u0635\u062f\u0643 \u00ab'+(V[suggested]||suggested)+'\u00bb\u061f';
           dym.hidden=false;
         }
       } else { clearDym(); }
