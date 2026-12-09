@@ -419,5 +419,19 @@
   "title_en": "Travel Agency Services Contract",
   "cat": "services",
   "kind": "contract"
+ },
+ {
+  "order": 61,
+  "slug": "services-agreement",
+  "title_en": "Services Agreement",
+  "cat": "services",
+  "kind": "contract"
+ },
+ {
+  "order": 62,
+  "slug": "property-sale-contract",
+  "title_en": "Property Sale Contract",
+  "cat": "property",
+  "kind": "contract"
  }
 ]

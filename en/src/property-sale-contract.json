@@ -1,0 +1,537 @@
+{
+ "title": "Property Sale Contract",
+ "slug": "property-sale-contract",
+ "lang": "en",
+ "meta_description": "Property sale contract between a seller and a buyer: the property and its description, the price and method of payment, delivery and receipt, transfer of ownership and registration, warranty of title, prior dues, leases in force, inspection, breach and termination, confidentiality and notices.",
+ "note_line": "This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.",
+ "cat": "property",
+ "kind": "contract",
+ "when": "A property sale contract records the sale of a building, a plot or a unit: the price and the instalments, the date of delivery and the date of registration, and the warranty that the property is free of undisclosed rights. The description in the annex and the warranty of title are the two parts that carry the weight.",
+ "mistakes": "The mistake is signing before the title deed and the property description are attached and checked, so the boundaries and the area are left to be argued about later. The second mistake is not writing what is excluded from the sale, or not recording the leases and the dues that were already on the property.",
+ "blocks": [
+  {
+   "h": "Contract Particulars"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Particulars"
+    ],
+    [
+     "Contract No.",
+     "............."
+    ],
+    [
+     "Date of execution",
+     "....../....../......... AD"
+    ],
+    [
+     "Place of execution",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "First Party (Seller)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Particulars"
+    ],
+    [
+     "Name of party / company",
+     "............."
+    ],
+    [
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity / legal representative",
+     "............."
+    ],
+    [
+     "National address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Second Party (Buyer)"
+  },
+  {
+   "table": [
+    [
+     "Field",
+     "Particulars"
+    ],
+    [
+     "Name of party / company",
+     "............."
+    ],
+    [
+     "ID / commercial register No.",
+     "............."
+    ],
+    [
+     "Capacity / legal representative",
+     "............."
+    ],
+    [
+     "National address",
+     "............."
+    ],
+    [
+     "Email",
+     "............."
+    ],
+    [
+     "WhatsApp number",
+     "............."
+    ]
+   ]
+  },
+  {
+   "h": "Annex (1): Property Sale Contract"
+  },
+  {
+   "table": [
+    [
+     "First Party (Seller)",
+     "Second Party (Buyer)"
+    ],
+    [
+     "Name: .............",
+     "Name: ............."
+    ],
+    [
+     "Signature and date: .............",
+     "Signature and date: ............."
+    ]
+   ]
+  },
+  {
+   "h": "Clause 1: Preamble and Its Binding Effect"
+  },
+  {
+   "p": "1.1 The preamble at the head of this Contract forms an integral part of it and completes its provisions, and no clause of it may be construed in a way that conflicts with what is stated in it."
+  },
+  {
+   "p": "1.2 The clauses of this Contract are read one with another as one unit, and each clause is construed in the light of the subject of the Contract and the common intention of the two parties as it appears from the whole of its texts."
+  },
+  {
+   "p": "1.3 The headings in this Contract are for indication and guidance only, and do not restrict the content of the clauses or extend their scope. Each term is read in the sense customary in this activity, not in its general sense outside the context of the Contract."
+  },
+  {
+   "p": "1.4 Any particulars, descriptions, amounts or periods in this Contract left unspecified are completed in writing on signature or in Annex (1), and what is written in a blank is read as part of the Contract."
+  },
+  {
+   "h": "Clause 2: Contract Documents and the Precedence of Their Texts"
+  },
+  {
+   "p": "2.1 This Contract consists of: (a) the body of this Contract; (b) Annex (1) signed by the two parties; (c) the additional annexes and amendments signed by the two parties; (d) the documents agreed in writing to be treated as part of the Contract."
+  },
+  {
+   "p": "2.2 The Contract documents are one unit, each of them is read in the light of the others, and no clause of them is construed in isolation from the rest of the documents. No document that the two parties have not signed or that was not attached to the Contract at the time of signature is given effect."
+  },
+  {
+   "p": "2.3 Where the texts of this body and of the annexes conflict in determining the scope of the obligations, the specifications or the dates, the texts of this body prevail unless the two parties agree otherwise in writing."
+  },
+  {
+   "p": "2.4 This Contract is the entire agreement between the two parties on its subject and replaces all prior negotiations, offers, correspondence or oral or written agreements concerning it."
+  },
+  {
+   "h": "Clause 3: Subject of the Sale"
+  },
+  {
+   "p": "3.1 The First Party sells to the Second Party, and the Second Party buys from the First Party, the property described in this Contract and in Annex (1) with all its appurtenances and benefits and the rights attached to it, at a fixed and final price agreed by the two parties in this Contract."
+  },
+  {
+   "p": "3.2 The sale includes what is stated in Annex (1) by way of area, boundaries, utilities, appurtenances and structures, and whatever is a dependent of the property by its nature."
+  },
+  {
+   "p": "3.3 The sale does not include what the two parties state in writing in Annex (1) as excluded, and the excluded item is defined by its description and its location. Everything stated in the annex forms part of the scope, and no work outside it is performed before it is approved in writing."
+  },
+  {
+   "p": "3.4 The Second Party acknowledges that it has inspected the property and ascertained its condition, its location, its area and the structures in it, and that it has bought it as it stands after the inspection and examination agreed between them."
+  },
+  {
+   "h": "Clause 4: The Property, Its Description and Its Boundaries"
+  },
+  {
+   "p": "4.1 The property is described in Annex (1) by its location, area, boundaries, numbers, title deed and the rights and benefits attached to it. Leniency in applying any provision is not a waiver of it, and it remains in force for every later breach."
+  },
+  {
+   "p": "4.2 The descriptions and areas in Annex (1) and the documents attached to it are the authoritative ones between the two parties, and are read with any description stated in this Contract."
+  },
+  {
+   "p": "4.3 If a difference appears between the area recorded in the title deed and the actual area, the two parties deal with it on the basis of ........ (........), and the difference alone is not a ground for termination."
+  },
+  {
+   "p": "4.4 The First Party undertakes to hand over to the Second Party copies of the title documents and of the documents relating to the property stated in Annex (1) before the date of delivery."
+  },
+  {
+   "h": "Clause 5: Price and Method of Payment"
+  },
+  {
+   "p": "5.1 The agreed price is ........ (........) (only ........ (........) and no other) in the currency ........ (........), and it is a fixed price not open to review because of a change in prices or circumstances after signature."
+  },
+  {
+   "p": "5.2 The price is paid as stated in Annex (1): an instalment on signature of ........ (........), an instalment on delivery of ........ (........), and the balance of ........ (........) on completion of the transfer of ownership."
+  },
+  {
+   "p": "5.3 Payment of each instalment on its date is a material obligation, and no return or interest is due on any part of the price, whatever the reason for the delay."
+  },
+  {
+   "p": "5.4 The First Party issues a written receipt on receiving each instalment, and the bank transfer receipt to the account stated in Annex (1) is a receipt to the extent of the amount transferred."
+  },
+  {
+   "p": "5.5 Each party bears the taxes and fees imposed on it relating to what it receives under this Contract, and the First Party bears what relates to the property up to the date of delivery."
+  },
+  {
+   "p": "5.6 If the Second Party is late in paying any instalment by more than ........ (........) days from its due date, the First Party may notify it in writing of the termination of the Contract unless it pays within ........ (........) days of the notice."
+  },
+  {
+   "h": "Clause 6: Delivery and Receipt"
+  },
+  {
+   "p": "6.1 The First Party delivers the property to the Second Party free of anyone having a right over it, on the date agreed in Annex (1), and in the condition described in it."
+  },
+  {
+   "p": "6.2 On delivery a handover report is drawn up and signed by the two parties stating the condition of the property, the meters, the keys and the documents handed over, and the report completes this Contract."
+  },
+  {
+   "p": "6.3 Delivery of the keys and of the property empty of persons and of things not included in the sale is a condition of the completion of delivery."
+  },
+  {
+   "p": "6.4 If the Second Party refuses to take delivery without a lawful reason, that is recorded in a report and notified in writing, and the property is deemed delivered ........ (........) days after the notice, with its obligation to pay the price remaining."
+  },
+  {
+   "p": "6.5 The First Party bears the expenses and dues of the property up to the date of delivery, and the Second Party bears what falls due after it."
+  },
+  {
+   "h": "Clause 7: Transfer of Ownership and Registration"
+  },
+  {
+   "p": "7.1 The two parties undertake to take the steps needed to register the sale and transfer ownership with the competent authority, and to sign the reports and documents needed for that. That includes the files and sources delivered, and the right remains after the Contract ends."
+  },
+  {
+   "p": "7.2 The First Party undertakes to provide the original title deed and the documents relating to it that the competent authority requires, and to attend in person where that is needed on its part."
+  },
+  {
+   "p": "7.3 The Second Party undertakes to pay the fees and costs arising from the transfer of ownership unless otherwise agreed in writing, and to attend in person where that is needed on its part."
+  },
+  {
+   "p": "7.4 If either party refuses to attend or to sign after being notified twice with ........ (........) days between the two notices, the other party may take what preserves its right, and the refusal is a material breach."
+  },
+  {
+   "p": "7.5 The First Party undertakes to remove any restriction or right of its own that obstructs the transfer of ownership before the date of registration, and to notify the Second Party of any obstacle as soon as it learns of it."
+  },
+  {
+   "h": "Clause 8: Warranty of Title and Freedom of the Property"
+  },
+  {
+   "p": "8.1 The First Party warrants that the property is owned by it in full ownership, that it is not subject to any right of others, and that it is not leased, attached or the subject of a dispute, except what it has disclosed in writing in Annex (1)."
+  },
+  {
+   "p": "8.2 The First Party warrants that the property does not contravene any planning or construction obligation, and that no unlicensed structures have been built on it, except what it has disclosed in writing."
+  },
+  {
+   "p": "8.3 If, after delivery, a right of others in the property or an undisclosed contravention appears, the First Party undertakes to remove it or to indemnify the Second Party for the direct loss proved to have been suffered."
+  },
+  {
+   "p": "8.4 The First Party is not liable for a defect or contravention that the Second Party recorded in Annex (1) before signature, or for a defect that was apparent on inspection."
+  },
+  {
+   "p": "8.5 The warranty of title continues for ........ (........) from the date of delivery, and lapses if the Second Party is silent and does not notify the First Party of the right claimed within ........ (........) days of learning of it."
+  },
+  {
+   "h": "Clause 9: Contraventions, Fees and Prior Dues"
+  },
+  {
+   "p": "9.1 The First Party bears the fees, dues or contraventions established against the property that arose before the date of delivery, and undertakes to pay or settle them."
+  },
+  {
+   "p": "9.2 The Second Party bears the fees, dues and contraventions arising after the date of delivery."
+  },
+  {
+   "p": "9.3 If the First Party refuses to settle a prior due after being notified, the Second Party may pay it and deduct it from any amount remaining of the price, after written notice."
+  },
+  {
+   "h": "Clause 10: Leases and Contracts in Force over the Property"
+  },
+  {
+   "p": "10.1 The First Party acknowledges and sets out in Annex (1) every lease or contract in force over the property, with its term, its rent and its guarantees."
+  },
+  {
+   "p": "10.2 If the property is leased, the rights of the owner and the obligations of the lessor that the First Party has pass to the Second Party from the date of delivery, with what fell due before that retained."
+  },
+  {
+   "p": "10.3 The Second Party undertakes to respect the contracts in force over the property and not to prejudice the rights of the tenants, unless they are terminated by written agreement."
+  },
+  {
+   "h": "Clause 11: Inspection and Reports"
+  },
+  {
+   "p": "11.1 The Second Party may inspect the property technically and structurally before delivery within the period agreed in Annex (1)."
+  },
+  {
+   "p": "11.2 If a material defect not disclosed appears in the report, the Second Party may require it to be repaired or its value deducted from the price, or terminate the Contract if the defect is serious."
+  },
+  {
+   "h": "Clause 12: Obligations of the First Party"
+  },
+  {
+   "p": "12.1 To deliver the property and its documents on the agreed dates and in the condition described in this Contract."
+  },
+  {
+   "p": "12.2 To warrant title and that the property is free of undisclosed rights and contraventions."
+  },
+  {
+   "p": "12.3 To notify the Second Party immediately of any matter affecting the property, its ownership, or the possibility of performing the sale."
+  },
+  {
+   "p": "12.4 Not to dispose of the property, lease it or mortgage it after signature of this Contract and before delivery without written consent."
+  },
+  {
+   "h": "Clause 13: Obligations of the Second Party"
+  },
+  {
+   "p": "13.1 To pay the price on the agreed dates."
+  },
+  {
+   "p": "13.2 To take delivery of the property on the date of delivery and to sign the handover report."
+  },
+  {
+   "p": "13.3 To pay the fees and costs arising from the transfer of ownership unless otherwise agreed."
+  },
+  {
+   "h": "Clause 14: Breach and Termination"
+  },
+  {
+   "p": "14.1 If either party breaches a material obligation and does not remedy it within ........ (........) days of being notified in writing, the other party may terminate the Contract by written notice, preserving its right to indemnity for direct loss."
+  },
+  {
+   "p": "14.2 A material breach includes: failure to pay any instalment on its date after notice, refusal to deliver on the date, and the establishment of an undisclosed right of others in the property."
+  },
+  {
+   "p": "14.3 On termination the amounts paid of the price are returned within ........ (........) days of the termination, with the fixed compensation due to the other party deducted, and each party is restored to its position before the Contract."
+  },
+  {
+   "p": "14.4 Termination does not affect the right of the injured party to claim indemnity for the direct loss proved to have been suffered."
+  },
+  {
+   "p": "14.5 Neither party may withdraw from the Contract because of a change in prices or economic circumstances after signature."
+  },
+  {
+   "p": "14.6 If a party is late in performing on the agreed date, the other party is entitled to a delay penalty of ........ (........) for each day, up to a maximum of ........ (........) of the value of the consideration, without prejudice to the right to terminate and to indemnity."
+  },
+  {
+   "h": "Clause 15: Confidentiality"
+  },
+  {
+   "p": "15.1 Each party undertakes to keep confidential every piece of information, statement, document or business data it learns of because of this Contract, not to disclose it to others and not to use it other than in performing the obligations arising from it, and this obligation continues during the term of the Contract and for ........ (........) after it ends, whatever the reason for the end."
+  },
+  {
+   "p": "15.2 The obligation does not cover information that was public before disclosure, or that became public without any breach by the receiving party, or that reached it from another source entitled to disclose it, or whose disclosure was required by an order of a competent authority, provided the party obliged to disclose notifies the other party in writing before disclosure as far as possible."
+  },
+  {
+   "p": "15.3 Access to confidential information is limited to those of the employees, advisers and contractors of each party who need it, and the party undertakes to bind them to the same obligation, and remains liable for their breach of it."
+  },
+  {
+   "p": "15.4 A party whose Contract has ended undertakes to return to the other party the documents and data of its own that it holds, and to delete the electronic copies it holds, except what it must keep under a professional or regulatory obligation."
+  },
+  {
+   "p": "15.5 The obligation of confidentiality remains in force after the Contract ends for five years, and covers the data of employees and counterparties and any information that has not been made public."
+  },
+  {
+   "h": "Clause 16: Force Majeure"
+  },
+  {
+   "p": "16.1 Force majeure is an external, unforeseen event that cannot be prevented, in which neither party had any part, and that prevents performance of the obligation in whole or in part."
+  },
+  {
+   "p": "16.2 The affected party is not liable for a delay or breach arising from force majeure to the extent it prevented it, and undertakes to notify the other party in writing within ........ (........) days of learning of it, to provide evidence of it, and to do what it can to reduce its effect."
+  },
+  {
+   "p": "16.3 The affected obligations are suspended for as long as the force majeure continues, and the agreed dates are extended by the period of suspension without that being a breach."
+  },
+  {
+   "p": "16.4 If the force majeure continues for more than ........ (........) days, either party may terminate the Contract by written notice without compensation, with what fell due before that remaining due and paid, and with the work performed up to the date of termination settled."
+  },
+  {
+   "h": "Clause 17: Liability and Indemnity"
+  },
+  {
+   "p": "17.1 Indemnity is limited to actual direct loss whose occurrence, cause and amount are proved, and no indemnity is due for indirect loss or loss of profit except to the extent it is proved to be a direct result of the breach."
+  },
+  {
+   "p": "17.2 No clause of this Contract limits liability for fraud, gross fault or deliberate harm, or liability to indemnify the claims of others arising from disclosure of confidential information."
+  },
+  {
+   "p": "17.3 Apart from that, neither party's liability for the total of the claims arising from this Contract exceeds ........ (........) of the value of the consideration agreed in it."
+  },
+  {
+   "p": "17.4 Neither party is liable for a breach arising from an order of a competent authority or from force majeure under the force majeure clause."
+  },
+  {
+   "p": "17.5 The party responsible undertakes to indemnify the other party for the claims brought by others as a result of its breach, and for the costs of defending them, after notifying it of them in writing and enabling it to conduct the defence."
+  },
+  {
+   "h": "Clause 18: Notices and Correspondence"
+  },
+  {
+   "p": "18.1 Each party states at the head of this Contract its name, address, email and WhatsApp number, and these particulars are the chosen domicile for the exchange of correspondence and notices relating to this Contract."
+  },
+  {
+   "p": "18.2 Ordinary correspondence by email or WhatsApp to the particulars recorded in this Contract is valid, and is an approved means of notice, approval, consents and change requests, unless another clause provides that a signed document is required."
+  },
+  {
+   "p": "18.3 Notices relating to termination, cancellation, claims or amendment of the Contract are in a written document by a means that can prove its receipt, and may be exchanged by email with proof of sending and receipt."
+  },
+  {
+   "p": "18.4 A notice is deemed delivered on the date it is sent if sent on a working day, and otherwise on the following working day, and a WhatsApp notice is deemed delivered when the delivery mark appears."
+  },
+  {
+   "p": "18.5 Each party undertakes to notify the other in writing of any change in its particulars within ........ (........) days of the date of the change, and a notice sent to the previous particulars remains valid until the change arrives."
+  },
+  {
+   "h": "Clause 19: Amendment of the Contract"
+  },
+  {
+   "p": "19.1 This Contract may not be amended or completed except by a written document signed by the two parties or their representatives, and no oral amendment or correspondence not issued in the form of a signed amendment is given effect."
+  },
+  {
+   "p": "19.2 Any amendment of the scope of the obligations, the specifications, the dates or the consideration is drawn up in a signed annex stating the scope of the amendment and its effect on the consideration and the dates, and is not binding before signature."
+  },
+  {
+   "p": "19.3 This Contract may not be amended on the basis of the conduct of the two parties, a previous dealing between them, or a custom followed between them."
+  },
+  {
+   "h": "Clause 20: Partial Invalidity"
+  },
+  {
+   "p": "20.1 If a clause of this Contract is void or cannot be performed, the rest remains valid and effective, and the void clause is replaced by another that achieves the intention of the two parties within the limits the rules in force allow."
+  },
+  {
+   "p": "20.2 The invalidity of an annex or of one of its documents does not affect the validity of the rest of the Contract."
+  },
+  {
+   "h": "Clause 21: No Waiver and Transfer of Rights"
+  },
+  {
+   "p": "21.1 A party's overlooking of a right or delay in exercising it is not a waiver of it, and the right is not lost except by a written waiver."
+  },
+  {
+   "p": "21.2 Neither party may transfer this Contract or assign any of the rights or obligations arising from it to others without the prior written consent of the other party."
+  },
+  {
+   "p": "21.3 This Contract does not create between the two parties a partnership, a general agency or an employment relationship, and neither party may bind itself or act on behalf of the other except under a written authorisation."
+  },
+  {
+   "p": "21.4 Neither party may assign the Contract or any right under it to others without the written consent of the other party, and the assignor remains liable for everything arising from the assignment."
+  },
+  {
+   "h": "Clause 22: Language, Copies and Signature"
+  },
+  {
+   "p": "22.1 This Contract is drawn up in Arabic, which is the language authoritative for its construction and performance, and if it is translated into another language the translation is for reference only and is not relied on where they conflict."
+  },
+  {
+   "p": "22.2 This Contract is drawn up in copies, one for each party, all of which are one original, and the signature of the two parties on them is an acknowledgment of what they contain."
+  },
+  {
+   "p": "22.3 This Contract and its annexes may be signed by electronic signature, and a verifiable electronic signature is a substitute for a handwritten signature and has the same effects, and signed copies may be exchanged by email or WhatsApp."
+  },
+  {
+   "p": "22.4 A party's signature on this Contract is its acknowledgment that it has reviewed and accepted all its clauses and annexes, and it may not plead ignorance of any clause after signature."
+  },
+  {
+   "h": "Clause 23: Governing Law and Settlement of Disputes"
+  },
+  {
+   "p": "23.1 This Contract and its construction are governed by the provisions of Egyptian law."
+  },
+  {
+   "p": "23.2 The two parties seek to settle any dispute arising from this Contract amicably within thirty days of one of them informing the other in writing, failing which the competent court has jurisdiction to hear it."
+  },
+  {
+   "h": "Annex (1): Property Sale Contract"
+  },
+  {
+   "p": "Description of the property: the location, the area, the boundaries, the plot and deed numbers, and the rights and benefits attached to it."
+  },
+  {
+   "p": "The structures and appurtenances included in the sale: ............."
+  },
+  {
+   "p": "What is excluded from the sale: ............."
+  },
+  {
+   "p": "The price and the schedule of instalments: ............."
+  },
+  {
+   "p": "The date of delivery and the date of registration: ............."
+  },
+  {
+   "p": "The contracts and leases in force over the property, their terms, their rents and their guarantees: ............."
+  },
+  {
+   "p": "The rights or contraventions disclosed: ............."
+  },
+  {
+   "p": "The documents handed over to the Second Party: ............."
+  },
+  {
+   "h": "Acknowledgment of Signature"
+  },
+  {
+   "p": "First Party (Seller) — Second Party (Buyer). Name: ............. — Name: ............. Signature and date: ............. — Signature and date: ............."
+  },
+  {
+   "p": "23.3 The courts of the Arab Republic of Egypt have jurisdiction to hear any dispute arising from this Contract, and each party retains its right to resort to arbitration if the two agree in writing."
+  },
+  {
+   "p": "23.4 If a clause of this Contract is void or cannot be performed, the remaining clauses remain in force, and the void clause is replaced by what approximates its purpose and accords with the law."
+  }
+ ],
+ "faq": [
+  [
+   "What does the template cover?",
+   "The template contains twenty-three clauses: the preamble, the contract documents and the precedence of their texts, the subject of the sale, the property and its description and boundaries, the price and method of payment, delivery and receipt, the transfer of ownership and registration, the warranty of title and freedom of the property, contraventions and prior dues, the leases in force over the property, inspection and reports, the obligations of the seller, the obligations of the buyer, breach and termination, confidentiality, force majeure, liability and indemnity, notices and correspondence, amendment, partial invalidity, no waiver and transfer of rights, language and copies and signature, and the governing law and settlement of disputes."
+  ],
+  [
+   "What goes in the annex?",
+   "The description of the property, the structures and appurtenances included, what is excluded from the sale, the price and the schedule of instalments, the date of delivery and the date of registration, the leases in force, the rights or contraventions disclosed, and the documents handed over to the buyer."
+  ],
+  [
+   "Can I edit the clauses when I use it?",
+   "Yes, the text is editable, and the edit is your responsibility."
+  ],
+  [
+   "Is this legal advice?",
+   "No. The templates are for guidance and are not legal advice, and they do not replace review by a specialist lawyer where needed."
+  ]
+ ],
+ "related": [
+  {
+   "slug": "residential-lease",
+   "title": "Residential Lease Contract"
+  },
+  {
+   "slug": "vacant-land-lease",
+   "title": "Vacant Land Lease Contract"
+  }
+ ]
+}

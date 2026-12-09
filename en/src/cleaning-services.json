@@ -1,288 +1,127 @@
 {
- "title": "Cleaning Services Contract",
- "slug": "cleaning-services",
- "lang": "en",
- "meta_description": "Cleaning services contract between a client and a service provider: scope of services, fee, schedule, quality, liability and termination.",
- "note_line": "This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.",
- "blocks": [
-  {
-   "p": "This Contract is concluded between:"
-  },
-  {
-   "table": [
-    [
-     "Contract No.: ..............",
-     "Date of Execution: ....../....../........",
-     "Place of Execution: .........."
-    ]
-   ]
-  },
-  {
-   "table": [
-    [
-     "First Party (Client)",
-     "",
-     "",
-     ""
-    ],
-    [
-     "First Party name / Entity",
-     "................",
-     "Identity Document No. / Commercial Registration No.",
-     "................"
-    ],
-    [
-     "Capacity / Authorised Representative",
-     "................",
-     "Registered Address",
-     "................"
-    ],
-    [
-     "Email",
-     "................",
-     "WhatsApp number",
-     "................"
-    ]
-   ]
-  },
-  {
-   "table": [
-    [
-     "Second Party (Service Provider)",
-     "",
-     "",
-     ""
-    ],
-    [
-     "Second Party name / Entity",
-     "................",
-     "Identity Document No. / Commercial Registration No.",
-     "................"
-    ],
-    [
-     "Capacity / Authorised Representative",
-     "................",
-     "Registered Address",
-     "................"
-    ],
-    [
-     "Email",
-     "................",
-     "WhatsApp number",
-     "................"
-    ]
-   ]
-  },
-  {
-   "h": "Recitals"
-  },
-  {
-   "p": "The Client wishes to obtain cleaning services for its site, and the Service Provider carries on this activity, and the Parties have agreed as follows. These Recitals form an integral part of the Contract."
-  },
-  {
-   "p": "The Parties have agreed as follows:"
-  },
-  {
-   "h": "Clause One - Scope of Services and Site"
-  },
-  {
-   "p": "1-1 The Service Provider shall provide the following cleaning services: [daily cleaning, floors, glass, washrooms and waste collection], at [site and area], in accordance with the implementation schedule set out in Schedule No. [..]."
-  },
-  {
-   "h": "Clause Two - Fee and Payment"
-  },
-  {
-   "p": "2-1 The Fee is set at [amount] [monthly], payable within [..] days of the invoice date, without interest or increase for delay. Additional work outside the schedule shall be at a fee agreed in writing before it is carried out."
-  },
-  {
-   "h": "Clause Three - Schedule and Performance"
-  },
-  {
-   "p": "3-1 The Service Provider shall carry out the work on [days and times], shall provide a signed daily work sheet, and shall give the Client written notice [..] hours before any change in the schedule."
-  },
-  {
-   "h": "Clause Four - Labour, Materials and Equipment"
-  },
-  {
-   "p": "4-1 The Service Provider shall provide trained labour, equipment and materials [at its own expense / ..] conforming to the agreed standards, and its workers shall comply with uniform, site and safety rules. The Service Provider shall bear their wages and social insurance, shall be their legal employer before the competent authorities, and shall ensure that their residence permits and work permits are lawful, and the Client shall not be liable for any breach in that respect. If the Client directly instructs a particular worker in a manner that creates subordination, liability shall follow to the extent the law provides."
-  },
-  {
-   "h": "Clause Five - Quality and Remedial Action"
-  },
-  {
-   "p": "5-1 The Client may submit its observations on quality in writing, and the Service Provider shall address them within [..] hours at no charge. If breaches of quality are seriously repeated, the Client may deduct [..]% of the fee for the next cycle after written notice, or terminate the Contract in accordance with Clause 9-1."
-  },
-  {
-   "h": "Clause Six - Damage and Property"
-  },
-  {
-   "p": "6-1 The Service Provider is liable for damage caused by its workers to property or to persons, and shall insure this liability for [..] with an approved insurer, and shall provide evidence of that on request. It is not liable for damage to items of which the Client did not inform it, nor for damage resulting from ordinary use or natural wear."
-  },
-  {
-   "h": "Clause Seven - Obligations of the Client"
-  },
-  {
-   "p": "7-1 The Client shall: enable the Service Provider's workers to access the site at the agreed times, provide water, electricity and a place to keep equipment, inform the Service Provider in writing of sensitive items on the site, and pay the Fee on its due dates."
-  },
-  {
-   "h": "Clause Eight - Obligations of the Service Provider"
-  },
-  {
-   "p": "8-1 The Service Provider shall: perform the services to the agreed quality and times, provide licensed and qualified labour, keep the Client's secrets and property, not use any data or documents it becomes aware of other than for performing the service, comply with the applicable personal data protection law, replace any worker the Client rejects, and comply with safety rules and labour laws."
-  },
-  {
-   "h": "Clause Nine - Term and Termination"
-  },
-  {
-   "p": "9-1 The term of the Contract is [number of months or years], starting on [date], and renews automatically for a similar term unless one Party gives the other written notice [..] days before the expiry date. Either Party may terminate the Contract by written notice [..] days in advance, or immediately on a material breach that is not remedied within [..] days of notice."
-  },
-  {
-   "h": "Clause Ten - Intellectual Property Rights"
-  },
-  {
-   "p": "10-1 The Intellectual Property Rights of each Party in its marks, logos, materials and information remain owned by that Party alone, and this Contract grants the other Party only the right of use required for its performance and for its term. Each Party shall refrain from registering or using what belongs to the other outside this scope. Anything created during performance that is specific to one Party shall vest in that Party unless the Parties agree otherwise in writing."
-  },
-  {
-   "h": "Clause Eleven - Confidentiality"
-  },
-  {
-   "p": "11-1 Each Party shall keep confidential the information it becomes aware of by reason of this Contract, and shall not disclose or use it other than for its performance, except to its advisers bound by confidentiality or to authorities as required by law. This obligation continues for [..] years after the Contract ends."
-  },
-  {
-   "h": "Clause Twelve - Liability and Indemnity"
-  },
-  {
-   "p": "12-1 Each Party is liable for direct loss caused to the other as a result of its breach of its obligations, its fault or its negligence, and shall indemnify the other for it after written notice and proof of loss. Neither Party is liable for indirect loss or lost profits except in cases of fraud or gross negligence. The total indemnity shall not exceed [maximum, if any: ..], and this limit does not apply to anything arising from fraud or gross negligence or to loss caused to persons. The breaching Party shall indemnify the other against any third-party claim arising from its breach. No delay in paying any sum of money shall give rise to interest, an increase on the principal or a fixed penalty for the period of delay, and the right is limited to compensation for proven actual loss in accordance with the Governing Law."
-  },
-  {
-   "h": "Clause Thirteen - Force Majeure"
-  },
-  {
-   "p": "13-1 No Party shall be in breach of its obligation where performance is prevented by an event beyond its control that could not have been foreseen or avoided, such as natural disasters, war and decisions of governmental authorities. That Party shall give the other written notice within [..] days of its occurrence, and performance shall be suspended for the duration of the event without prejudice to amounts already due. If the event lasts more than [..] days, either Party may terminate the Contract by written notice."
-  },
-  {
-   "h": "Clause Fourteen - Severability"
-  },
-  {
-   "p": "14-1 If any clause of this Contract is held void or unenforceable, the remaining clauses shall remain valid and enforceable, and the void clause shall be replaced by a valid clause closest to the Parties' intention."
-  },
-  {
-   "h": "Clause Fifteen - Amendment"
-  },
-  {
-   "p": "15-1 This Contract and any of its Schedules may not be amended except by a written agreement signed by both Parties, and the Schedules form part of it."
-  },
-  {
-   "h": "Clause Sixteen - Order of Precedence"
-  },
-  {
-   "p": "16-1 The provisions of Clause Twenty-One apply to this Contract in all matters for which the preceding clauses make no specific provision, and the specific provision prevails in the event of conflict."
-  },
-  {
-   "h": "Clause Seventeen - Notices"
-  },
-  {
-   "p": "17-1 The Parties acknowledge that the addresses and WhatsApp numbers stated at the head of this Contract are the place of notices between them. Correspondence by email and by the WhatsApp application is valid and produces its effects from the date of sending, and each Party shall notify the other in writing of any change in its details."
-  },
-  {
-   "h": "Clause Eighteen - Governing Law"
-  },
-  {
-   "p": "18-1 This Contract is governed by and construed in accordance with the Governing Law of the State of [..]."
-  },
-  {
-   "h": "Clause Nineteen - Competent Court and Dispute Resolution"
-  },
-  {
-   "p": "19-1 Disputes arising from this Contract shall be settled, and jurisdiction over them determined, in accordance with Clause 21-10 of this Contract."
-  },
-  {
-   "h": "Clause Twenty - Counterparts"
-  },
-  {
-   "p": "20-1 This Contract has been executed in two originals, each Party receiving one copy to act under, and the two originals constitute a single instrument."
-  },
-  {
-   "h": "Clause Twenty-One - General Provisions"
-  },
-  {
-   "p": "21-1 This Contract, including its Schedules and tables, constitutes the entire agreement between the Parties on its subject matter and supersedes all prior negotiations, correspondence or agreements concerning it. No statement, promise or undertaking not contained in this Contract or in a Schedule signed by the Parties shall be relied upon. Where a Schedule conflicts with the body of the Contract, the body prevails as to any matter the Schedule does not expressly amend."
-  },
-  {
-   "p": "21-2 The clauses of this Contract shall be construed together, and where they conflict the meaning that gives effect to the Parties' common intention prevails, and clear wording shall not be departed from on the ground of construction. The headings are for guidance only and shall not be used in construction."
-  },
-  {
-   "p": "21-3 This Contract may not be amended or supplemented except in writing signed by both Parties, and no oral amendment or correspondence not issued in the form of a signed agreement shall be relied upon."
-  },
-  {
-   "p": "21-4 No forbearance by a Party in respect of any of its rights, or delay in exercising them, shall be a waiver of them, and a right is not lost except by written waiver. Neither Party may assign this Contract or transfer any of its rights or obligations arising under it to a third party without the prior written consent of the other Party."
-  },
-  {
-   "p": "21-5 This Contract does not create between the Parties a partnership, a general agency or an employment relationship, and neither Party may bind or act on behalf of the other except under a written power of attorney or authorisation."
-  },
-  {
-   "p": "21-6 If circumstances change materially in a way not anticipated at the time of contracting and performance of the obligation becomes burdensome to the extent of threatening the obligated Party with excessive loss, performance shall continue during the negotiation, and the Parties shall negotiate in good faith to reach a fair amendment that restores the balance between their obligations. This does not prejudice the right of either Party to apply to the Competent Court in accordance with the law."
-  },
-  {
-   "p": "21-7 No return or interest is due on any amount payable under this Contract, whatever the cause of delay in its payment."
-  },
-  {
-   "p": "21-8 If a clause of this Contract is void or cannot be performed, the remainder shall remain valid and enforceable, and the void clause shall be replaced by another clause that achieves the Parties' intention within what the Governing Law permits."
-  },
-  {
-   "p": "21-9 This Contract and its Schedules may be signed by electronic signature, and an electronic signature that satisfies the requirements of the Governing Law is a substitute for a handwritten signature and has the same effect. Electronically signed copies may be exchanged, and electronic records and correspondence shall be admissible as evidence."
-  },
-  {
-   "p": "21-10 The Parties shall seek to settle any dispute arising from this Contract amicably within thirty days of either giving the other written notice; failing that, the Competent Court shall have jurisdiction to hear it in accordance with the rules of territorial and subject-matter jurisdiction established by law, and the Competent Court shall have jurisdiction over disputes falling within its competence under the law."
-  },
-  {
-   "p": "21-11 This Contract is drawn up in Arabic, which is the language that prevails in its construction and performance; if it is translated into another language, the translation is for information only and shall not be relied upon in the event of conflict."
-  },
-  {
-   "table": [
-    [
-     "Client",
-     "Service Provider"
-    ],
-    [
-     "Name: [..]",
-     "Name: [..]"
-    ],
-    [
-     "Capacity: [..]",
-     "Capacity: [..]"
-    ],
-    [
-     "Signature: [..]",
-     "Signature: [..]"
-    ],
-    [
-     "Date: [..]",
-     "Date: [..]"
-    ]
-   ]
-  }
- ],
- "cat": "services",
- "kind": "contract",
- "lede": "A cleaning services contract - the full text is on this page for reading and reference. It is not legal advice.",
- "faq": [
-  [
-   "What does the template cover?",
-   "The template contains 12 clauses: preamble and definitions, scope of work and sites, team and supervision, materials and equipment, schedule and timings, quality and inspection, waste and disposal, safety and risks, consideration and invoicing, damage and liability, breach and termination, and term, correspondence and general provisions."
+  "title": "Cleaning Services Contract",
+  "slug": "cleaning-services",
+  "lang": "en",
+  "meta_description": "Cleaning services contract between a client and a cleaning service provider: sites and scope of works, team and supervision, materials and equipment, schedule, quality and inspection, waste, safety, consideration and invoicing, damage and liability, breach and termination, term and correspondence. Full text, ready to copy and edit, not legal advice.",
+  "note_line": "This is an English translation of the Arabic original. If there is any discrepancy, the Arabic text prevails.",
+  "cat": "services",
+  "kind": "contract",
+  "when": "A cleaning services contract is used where a provider undertakes to clean premises on a daily or periodic basis: offices, buildings, shops, schools or residential common areas. The two parts that prevent most disputes are the scope annex, which fixes the sites and the works, and the inspection standard, which fixes what counts as clean.",
+  "mistakes": "The first mistake is writing the scope as \"cleaning of the premises\" and leaving the sites, the frequency and the works to be settled later. The second is leaving the inspection standard and the deduction for repeated observations unwritten, so a complaint has no measure and no consequence.",
+  "blocks": [
+    {"h": "Contract particulars"},
+    {"table": [
+      ["Field", "Details"],
+      ["Contract No.", "............."],
+      ["Date of execution", "............./............./............. "],
+      ["Place of execution", "............."],
+      ["Sites covered", "............."],
+      ["Service start date", "............./............./............. "],
+      ["Contract term", "............."]
+    ]},
+    {"h": "First Party (Client)"},
+    {"table": [
+      ["Field", "Details"],
+      ["Name / establishment", "............."],
+      ["Commercial register No.", "............."],
+      ["Address", "............."],
+      ["Contact officer", "............."],
+      ["Email", "............."],
+      ["WhatsApp number", "............."]
+    ]},
+    {"h": "Second Party (Cleaning Service Provider)"},
+    {"table": [
+      ["Field", "Details"],
+      ["Name / establishment", "............."],
+      ["Commercial register No.", "............."],
+      ["Address", "............."],
+      ["Authorised representative", "............."],
+      ["Email", "............."],
+      ["WhatsApp number", "............."]
+    ]},
+    {"h": "Clause 1: Preamble and Definitions"},
+    {"p": "1.1 The preamble set out in this Clause is the basis for interpreting the Contract, and covers the sites included, the scope of works, the schedule, the team, the materials and the mutual obligations."},
+    {"p": "1.2 The First Party wishes to secure the cleaning of its premises on an organised periodic basis, and the Second Party undertakes to provide the service on the terms set out in this Contract."},
+    {"p": "1.3 For the purposes of this Contract, \"Site\" means each place listed in the Sites Annex; \"Works\" means the daily and periodic cleaning works set out in the Scope Annex; \"Materials\" means the detergents, disinfectants and supplies used; and \"Inspection\" means the periodic check of the quality of performance against agreed standards."},
+    {"p": "1.4 The Works do not include moving heavy furniture, maintenance works or pest control unless the Scope Annex expressly provides for that."},
+    {"p": "1.5 The annexes and the approved schedules of works are read as part of this Contract, and where they conflict with its text the more recent text prevails on the matter it addresses."},
+    {"h": "Clause 2: Scope of Works and Sites"},
+    {"p": "2.1 The Second Party undertakes to carry out the Works set out in the Scope Annex at each Site, including the daily cleaning of floors, surfaces, glass, sanitary facilities, the kitchen, corridors and entrances."},
+    {"p": "2.2 The periodic Works include deep washing, cleaning of windows and curtains, polishing floors, and cleaning ceilings, fans and air-conditioning vents, at the agreed times."},
+    {"p": "2.3 The Second Party undertakes to clean the waste area and wash the bins, and not to leave any residue in corridors, exits or car parks."},
+    {"p": "2.4 No work outside the Scope Annex is part of the Contract; it is carried out under a written change order stating the description and the consideration."},
+    {"p": "2.5 The Second Party undertakes to carry out emergency cleaning where a pollution or leakage incident occurs, whenever the First Party requests it, charged at the rate agreed in the Annex."},
+    {"h": "Clause 3: Team and Supervision"},
+    {"p": "3.1 The Second Party's workers are its own employees in the employment relationship; it alone bears their entitlements and their insurance, and no employment relationship arises between them and the First Party."},
+    {"p": "3.2 The Second Party undertakes to provide a sufficient number of workers to carry out the Works within the agreed period, and to notify the First Party of any shortfall before it occurs."},
+    {"p": "3.3 The Second Party undertakes to appoint a supervisor responsible for the Sites, and to visit periodically to verify performance and deal with observations."},
+    {"p": "3.4 The Second Party undertakes to train the workers in cleaning methods, the Materials used and safety rules, and to keep a training record available for review."},
+    {"p": "3.5 The First Party may reject any worker who breaches the Site's instructions or shows improper conduct, and the Second Party undertakes to replace him within ............. working days."},
+    {"h": "Clause 4: Materials and Equipment"},
+    {"p": "4.1 The Second Party undertakes to provide the Materials and equipment needed to carry out the Works, and to use approved materials that cause no damage to surfaces or to persons."},
+    {"p": "4.2 The Second Party undertakes to provide a list of the Materials used and their safety data on request, and not to use any prohibited material or one of unknown origin."},
+    {"p": "4.3 Materials are stored in a safe, closed place out of the reach of unauthorised persons, and it is prohibited to fill them into non-original or unlabelled containers."},
+    {"p": "4.4 The Second Party bears the cost of repairing any damage to surfaces, furniture or equipment resulting from the use of unsuitable materials or from negligence."},
+    {"p": "4.5 The Second Party may not use the Site's equipment or facilities for purposes other than the Works, nor use water or electricity beyond need."},
+    {"h": "Clause 5: Schedule and Timing"},
+    {"p": "5.1 The Works are carried out according to the schedule agreed in the Scope Annex, including the days, the hours and the number of times for each area."},
+    {"p": "5.2 The Second Party undertakes to keep to the working times, not to disrupt the flow of work at the Site, and to notify the First Party in advance of any change in the schedule."},
+    {"p": "5.3 If the First Party requires a temporary change in the times, it shall notify the Second Party ............. hours in advance, and the change is carried out without extra consideration where it falls within the same working hours."},
+    {"p": "5.4 The Second Party may not suspend the Works or reduce them because of a dispute over entitlements, and undertakes to continue performance until the matter is settled."},
+    {"p": "5.5 Works not carried out at their time are made good by carrying them out as soon as possible at the Second Party's expense, without extra consideration."},
+    {"h": "Clause 6: Quality and Inspection"},
+    {"p": "6.1 The Second Party undertakes to achieve the agreed level of cleanliness, measured by written standards prepared before performance begins and approved by the two parties."},
+    {"p": "6.2 The First Party may inspect the Site at any time during working hours and record observations in the dedicated inspection log."},
+    {"p": "6.3 The Second Party undertakes to correct any observation within ............. hours of its being recorded, and to inform the First Party of what was done."},
+    {"p": "6.4 If the same observation recurs ............. times in the month, an amount of ............. is deducted from the invoice for each recurrence, and the deduction is not consideration for any other damage."},
+    {"p": "6.5 The Second Party undertakes to submit a monthly report on the Works performed, the observations and the corrective measures."},
+    {"h": "Clause 7: Waste and Disposal"},
+    {"p": "7.1 The Second Party undertakes to collect waste from the designated areas and transport it to the agreed collection point within the Site or to the place designated by the First Party."},
+    {"p": "7.2 Ordinary waste may not be mixed with hazardous or medical waste, and the Second Party undertakes to follow the instructions published in that regard."},
+    {"p": "7.3 The Second Party undertakes to wash and disinfect the bins periodically, and not to leave waste outside the bins or in the corridors."},
+    {"p": "7.4 The cost of final disposal of waste is borne as determined by the Scope Annex, and the Second Party may not dispose of it anywhere other than licensed places."},
+    {"p": "7.5 The Second Party undertakes to notify the First Party of any unusual accumulation or breach in waste management within the same working day."},
+    {"h": "Clause 8: Safety and Risks"},
+    {"p": "8.1 The Second Party undertakes to apply safety rules at work, and to use warning signs when cleaning floors or working at height."},
+    {"p": "8.2 It undertakes to provide protective equipment for the workers, and to prevent the use of chemical materials without ventilation or without protective gloves."},
+    {"p": "8.3 It undertakes to notify the First Party immediately of any accident, injury or damage at the Site, and to prepare a written report on the accident."},
+    {"p": "8.4 The Second Party bears liability for injuries to its workers, and undertakes to maintain insurance covering its liability for labour and for damage to the Site."},
+    {"p": "8.5 The Second Party is not liable for a cleanliness defect arising from use of the Site in a way that prevents the work from being carried out, provided it has notified the First Party in writing in good time."},
+    {"h": "Clause 9: Consideration and Invoicing"},
+    {"p": "9.1 The consideration is calculated on the basis of ............. set out in the Consideration Annex, and includes labour, Materials, equipment and supervision."},
+    {"p": "9.2 The invoice is issued monthly with a statement of the Works performed and any approved additional works, and is paid within ............. days of the date of receipt."},
+    {"p": "9.3 No claim for additional work not approved in writing is accepted, and no expense not documented by a voucher is accepted."},
+    {"p": "9.4 If the First Party objects to an item in the invoice, it shall pay the undisputed part on its due date and settle the disputed item within ............. days."},
+    {"p": "9.5 Prices are reviewed annually by agreement of the two parties, and the amendment does not apply to a period already performed."},
+    {"h": "Clause 10: Damage and Liability"},
+    {"p": "10.1 The Second Party undertakes to indemnify the First Party for direct damage to property resulting from the negligence of workers or the use of unsuitable materials."},
+    {"p": "10.2 The Second Party undertakes to notify the First Party immediately of any damage or loss occurring during the Works, and not to conceal any incident."},
+    {"p": "10.3 Neither party is liable for indirect damage or loss of profit, except in cases of wilful breach or fraud."},
+    {"p": "10.4 The Second Party's total liability may not exceed the value of the consideration paid for the ............. months preceding the incident."},
+    {"p": "10.5 No amount may be deducted from the entitlements of either party as compensation for damage except under a judgment or a written agreement between the two parties."},
+    {"h": "Clause 11: Breach and Termination"},
+    {"p": "11.1 If the Second Party breaches a material obligation, the First Party shall give written notice specifying the breach and the period needed to correct it, being not less than ............. days."},
+    {"p": "11.2 The First Party may terminate the Contract immediately if the Second Party stops performance without excuse, or if its negligence causes material damage to the Site or to its reputation."},
+    {"p": "11.3 On termination the Second Party undertakes to hand over the Site's keys, tools and records, and to prepare a signed handover record."},
+    {"p": "11.4 The Second Party undertakes not to destroy records or disrupt the work before handing the Site over to its successor, and to cooperate in the transfer for ............. days."},
+    {"p": "11.5 The Second Party's confidentiality obligation continues after the end of the Contract for ............. , and applies to everyone who worked for it at the Sites."},
+    {"h": "Clause 12: Term, Correspondence and General Provisions"},
+    {"p": "12.1 The Contract runs from the service start date stated in the Contract particulars and continues for ............. , and is renewed by written agreement ............. days before its expiry."},
+    {"p": "12.2 Correspondence and notices shall be in writing and sent to the addresses stated in the Contract particulars, and correspondence issued from the registered email or WhatsApp number is a valid notice producing its effects."},
+    {"p": "12.3 Force majeure: neither party is liable for delay or breach arising from force majeure beyond its control, provided it proves that, notifies the other party in writing within ............. days and makes efforts to reduce the effect."},
+    {"p": "12.4 Partial invalidity and amendment: if any clause of this Contract is void, the rest of the Contract is not void and the clause is replaced by one that achieves its purpose, and the Contract may not be amended except by a written annex signed by the two parties."},
+    {"p": "12.5 Courts: this Contract and its interpretation are subject to the law determined by the two parties in writing, and the courts of the State of ............. have jurisdiction over any dispute arising from its performance or interpretation, unless the two parties agree in writing to arbitration."},
+    {"p": "12.6 Acknowledgement and copies: the two parties acknowledge that they have read all the clauses of this Contract and understood their content, that signature came after negotiation and consent, and that the Contract was drawn up in two originals, each party holding one to work by."}
   ],
-  [
-   "Is the template ready to use?",
-   "The template is made to be a clear starting point: you fill in the parties' details and change what applies to your case, and it may need changes to fit the facts of the contract."
+  "faq": [
+    ["What does the template cover?", "The template contains twelve clauses: the preamble and definitions, the scope of works and sites, the team and supervision, materials and equipment, the schedule and timing, quality and inspection, waste and disposal, safety and risks, the consideration and invoicing, damage and liability, breach and termination, and the term, correspondence and general provisions."],
+    ["Is the template ready to use?", "The template is made to be a clear starting point: you fill in the parties' details and edit what concerns your case, and it may need adjustment according to the facts of the contract."],
+    ["Can I edit the clauses?", "The full text is on the page, ready to copy and edit."],
+    ["Is this legal advice?", "No. The templates are for guidance and are not legal advice, and they do not replace reviewing a qualified lawyer where needed."],
+    ["Which contract do I need?", "Try the selection guide: the templates are for guidance and are not legal advice."]
   ],
-  [
-   "Can I edit the clauses when I use it?",
-   "Yes, the text of the contract is editable, and the edit is your responsibility."
-  ],
-  [
-   "Is this legal advice?",
-   "No. The templates are for guidance and are not legal advice, and they do not replace review by a specialist lawyer where needed."
+  "related": [
+    {"slug": "services-agreement", "title": "Services Agreement"},
+    {"slug": "accounting-services-contract", "title": "Accounting Services Contract"}
   ]
- ],
- "related": []
 }

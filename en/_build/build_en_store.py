@@ -21,6 +21,9 @@ BASE = 'https://arabiccontracts.com'
 TODAY = datetime.date.today().isoformat()
 
 PLAN = json.load(open(os.path.join(HERE, 'plan.json'), encoding='utf-8'))
+# held back until the Arabic source page is fixed
+EXCLUDE = {'legal-fees-contract'}
+PLAN = [p for p in PLAN if p['slug'] not in EXCLUDE]
 TAX = json.load(open(os.path.join(HERE, 'taxonomy.json'), encoding='utf-8'))
 CHIPS = TAX['chips']
 KINDS = {k['key']: k for k in TAX['kinds']}
@@ -40,7 +43,12 @@ COMMON_HEAD = ('<meta charset="utf-8">'
                '<link rel="stylesheet" href="/fonts.css">'
                '<link rel="stylesheet" href="/assets/mobile-fixes-v2.css?v=cc2cd0c6">')
 
-EN_CSS = '<link rel="stylesheet" href="/en/en.css?v=1">'
+EN_CSS = '<link rel="stylesheet" href="/en/en.css?v=5">'
+
+
+# pages whose Arabic counterpart still carries an older design; the English page uses
+# the same template as the rest of the English store so the store reads as one
+CSS_SOURCE = {'cleaning-services': 'residential-lease.html'}
 
 
 def arabic_css(relpath):
@@ -92,7 +100,6 @@ def header(ar_href):
             '<nav class="nav" id="sitenav">'
             '<a href="/en/catalog.html">Templates</a>'
             '<a href="/en/all-templates.html">A&ndash;Z list</a>'
-            '<a href="/en/#how">How it works</a>'
             '<a href="/en/about/">About</a>'
             '<a class="langsw" href="' + ar_href + '" hreflang="ar" lang="ar">العربية</a>'
             '</nav></div></header>')
@@ -148,8 +155,11 @@ def clause_summary(d, limit=6):
 
 
 def card_desc(d):
-    # short enough for the card, and the title already sits above it
-    return 'Free to read and copy. The full text is on this page.'
+    # short enough for the card, and taken from the template's own clauses
+    names = clause_summary(d, 2)
+    if names:
+        return 'Includes: ' + ', '.join(names) + '.'
+    return 'The full text is on the page, ready to copy and edit with your own details.'
 
 
 def blocks_html(d):
@@ -253,7 +263,7 @@ def product_page(d):
             '<meta property="og:url" content="%s">' % en_url +
             '<meta property="og:locale" content="en_US">' +
             '<meta name="twitter:card" content="summary">' +
-            arabic_css(d['slug'] + '.html') + EN_CSS +
+            arabic_css(CSS_SOURCE.get(d['slug'], d['slug'] + '.html')) + EN_CSS +
             '<script type="application/ld+json">%s</script>' % jsonld +
             '</head><body>')
 
@@ -262,14 +272,17 @@ def product_page(d):
     b.append('<div class="crumbs"><a href="/en/" class="muted">Store</a> <span>/</span> <a href="/en/catalog.html" class="muted">Templates</a> <span>/</span> %s</div>' % esc(title))
     # Arabic pages that use the storefront stylesheet carry a dark hero; mark those pages so
     # en.css can scope the dark band to the intro, as the Arabic page does.
-    hero_cls = 'hero doc-grid hero-dark' if 'href="/style.css' in arabic_css(slug + '.html') else 'hero doc-grid'
+    src_page = CSS_SOURCE.get(slug, slug + '.html')
+    hero_cls = 'hero doc-grid hero-dark' if 'href="/style.css' in arabic_css(src_page) else 'hero doc-grid'
     b.append('<div class="%s"><div class="doc-intro">' % hero_cls)
     b.append('<h1>%s</h1>' % esc(title))
     b.append('<div class="ac-actions" role="group" aria-label="Template tools">'
              '<button type="button" class="ac-btn ac-btn--primary ac-btn--sm" data-copy-text="1">Copy the text</button>'
              '<a class="ac-btn ac-btn--secondary ac-btn--sm" href="%s" target="_blank" rel="noopener">Share on WhatsApp</a>'
              '<button type="button" class="ac-btn ac-btn--secondary ac-btn--sm" data-print="1">Print</button>'
-             '<a class="ac-btn ac-btn--ghost ac-btn--sm" href="/en/catalog.html">Back to the list</a></div>' % esc(wa_share))
+             '<a class="ac-btn ac-btn--secondary ac-btn--sm" href="/en/files/%s.docx" download>Word file</a>'
+             '<a class="ac-btn ac-btn--secondary ac-btn--sm" href="/en/files/%s.pdf" download>PDF file</a>'
+             '<a class="ac-btn ac-btn--secondary ac-btn--sm" href="/en/catalog.html">Back to the list</a></div>' % (esc(wa_share), d['slug'], d['slug']))
     b.append('<span class="kind k-%s">%s</span>' % (kind, esc(kind_label)))
     b.append('<p class="lede">%s</p>' % esc(lede))
     b.append('<p class="b7-free">Free, with no account and no email. The full text is on this page and editable with your own details.</p>')
@@ -307,14 +320,24 @@ def product_page(d):
     return head + '\n'.join(b)
 
 
+CAT_ALIAS = {'business': 'companies', 'construction': 'contracting', 'commercial': 'trade'}
+
+
+def cat_of(d):
+    """Category for a card/chip: the plan is authoritative, older JSON values are aliased."""
+    plan = PLAN_BY_SLUG.get(d['slug'], {})
+    k = plan.get('cat') or d.get('cat') or 'other'
+    return CAT_ALIAS.get(k, k)
+
+
 def card_html(d):
     plan = PLAN_BY_SLUG.get(d['slug'], {})
-    cat_key = d.get('cat') or plan.get('cat', 'other')
+    cat_key = cat_of(d)
     cat_en = next((c['en'] for c in CHIPS if c['key'] == cat_key), 'Other Forms')
     kind = d.get('kind', plan.get('kind', 'contract'))
     kind_en = KINDS.get(kind, KINDS['contract'])['en']
-    return ('<article class="card" data-kind="%s" data-i="%s" data-cat="%s" data-syn="%s" data-s="%s">'
-            '<span class="tag">%s</span><h3>%s</h3><span class="kind k-%s">%s</span><p class="cd">%s</p>'
+    return ('<article class="card" style="text-align:left" data-kind="%s" data-i="%s" data-cat="%s" data-syn="%s" data-s="%s">'
+            '<span class="tag" style="text-align:left">%s</span><h3 style="text-align:left">%s</h3><span class="kind k-%s">%s</span><p class="cd" style="text-align:left">%s</p>'
             '<div class="row"><a class="dlink" href="/en/%s.html">Read the full text &rarr;</a></div></article>'
             % (kind, d['slug'], cat_key, esc(d['title']), esc(card_desc(d)), esc(cat_en), esc(d['title']),
                kind, esc(kind_en), esc(card_desc(d)), d.get('link_slug') or d['slug']))
@@ -323,7 +346,7 @@ def card_html(d):
 def chips_html(items, extra_kind=True):
     counts = {}
     for d in items:
-        k = d.get('cat') or PLAN_BY_SLUG.get(d['slug'], {}).get('cat', 'other')
+        k = cat_of(d)
         counts[k] = counts.get(k, 0) + 1
     out = ['<div class="chips"><button class="chip on" data-c="all">All (%d)</button>' % len(items)]
     if extra_kind:
@@ -339,95 +362,62 @@ def chips_html(items, extra_kind=True):
     return ''.join(out)
 
 
+def arabic_catalog_count():
+    """Items actually listed in the Arabic catalogue: counted from catalog.html, not typed."""
+    p = os.path.join(ROOT, 'catalog.html')
+    if not os.path.exists(p):
+        return 0
+    return len(set(re.findall(r'data-i="([^"]+)"', open(p, encoding='utf-8').read())))
+
+
 def home_page(items):
+    """The English store front, built on the same page the Arabic store uses for its
+    listing (catalog.html): same header, crumbs, search, chips, cards and footer."""
+    n = len(items)
     popular = [PLAN_BY_SLUG[p['slug']] for p in PLAN[:8] if (p.get('page') or p['slug']) in TRANSLATED]
     pop_html = ''.join('<li><a href="/en/%s.html">%s</a></li>' % (p['slug'], esc(p['title_en'])) for p in popular)
-    planned = [p for p in PLAN if (p.get('page') or p['slug']) not in TRANSLATED]
-    planned_html = ''.join('<li>%s</li>' % esc(p['title_en']) for p in planned[:24])
-    n = len(items)
-    jsonld = json.dumps([{
-        "@context": "https://schema.org", "@type": "WebSite", "name": "Arabic Contracts",
-        "url": BASE + "/en/", "inLanguage": "en",
-        "potentialAction": {"@type": "SearchAction", "target": BASE + "/en/catalog.html?q={q}", "query-input": "required name=q"}
-    }, {"@context": "https://schema.org", "@type": "Organization", "name": "Arabic Contracts",
-        "url": BASE + "/en/", "sameAs": ["https://www.contract-attorney.net/"]}], ensure_ascii=False)
-
     head = ('<!doctype html><html lang="en" dir="ltr"><head>' + COMMON_HEAD +
-            '<title>Contract templates you can edit and use today | Arabic Contracts</title>'
+            '<title>Contract templates in English | Arabic Contracts</title>'
             '<meta name="description" content="English contract templates, free, with the full text on every page. Contracts, agreements and forms, drafted and reviewed, ready to edit with your own details.">'
             '<link rel="canonical" href="%s/en/">' % BASE +
             '<link rel="alternate" hreflang="en" href="%s/en/">' % BASE +
             '<link rel="alternate" hreflang="ar" href="%s/">' % BASE +
             '<link rel="alternate" hreflang="x-default" href="%s/">' % BASE +
-            '<meta property="og:title" content="Contract templates you can edit and use today">'
+            '<meta property="og:title" content="Contract templates in English">'
             '<meta property="og:description" content="English contract templates, free, with the full text on every page.">'
             '<meta property="og:type" content="website"><meta property="og:url" content="%s/en/">' % BASE +
             '<meta property="og:locale" content="en_US"><meta name="twitter:card" content="summary">' +
-            arabic_css('index.html') + EN_CSS +
-            '<script type="application/ld+json">%s</script></head><body>' % jsonld)
+            arabic_css('catalog.html') + EN_CSS +
+            '<script type="application/ld+json">%s</script></head><body>' % json.dumps([{
+                "@context": "https://schema.org", "@type": "WebSite", "name": "Arabic Contracts",
+                "url": BASE + "/en/", "inLanguage": "en",
+                "potentialAction": {"@type": "SearchAction", "target": BASE + "/en/catalog.html?q={q}", "query-input": "required name=q"}
+            }, {"@context": "https://schema.org", "@type": "Organization", "name": "Arabic Contracts",
+                "url": BASE + "/en/", "sameAs": ["https://www.contract-attorney.net/"]}], ensure_ascii=False))
 
     b = ['<a class="skip" href="#main">Skip to content</a>', header(BASE + '/')]
-    b.append('<div class="wrap" id="topsearch"><div class="search"><input id="q" type="search" placeholder="Search templates&hellip;" aria-label="Search templates"></div></div>')
-    b.append('<section class="hero2">'
-             '<svg class="scales2" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 8v44"/><path d="M22 56h20"/><path d="M10 16h44"/><circle cx="32" cy="12" r="2.6"/><path d="M10 16l-6.5 17h13z"/><path d="M3.5 33a6.5 6.5 0 0 0 13 0"/><path d="M54 16l-6.5 17h13z"/><path d="M47.5 33a6.5 6.5 0 0 0 13 0"/></svg>'
-             '<p class="kick2">Contract templates store</p><h1>Contract templates you can edit and use today</h1>'
-             '<p class="lead2">Templates written with care and reviewed. The full text of every contract is on its page, ready to edit with your own details.</p>'
-             '<a class="cta2" href="/en/catalog.html">Browse the templates</a>'
-             '<p class="freebanner goldnote">Every contract and form on this site is completely free right now. There is no payment and no checkout.</p>'
-             '<p class="trust2">&#10003; The full text on the contract page, editable with your own details, free and with no account.</p>'
-             '<div class="hchips"><span>New templates</span><span>Free</span><span>Full text on the page</span></div></section>')
-    b.append('<section id="collections" class="egy-forms" style="margin:24px 0;color:#12263A">'
-             '<h2>Two ways into the store</h2><p>Browse by category, or take the alphabetical list of everything available in English.</p>'
-             '<a class="cta2" href="/en/catalog.html">Browse the catalogue &rarr;</a> <a class="cta2" href="/en/all-templates.html">A&ndash;Z list &rarr;</a></section>')
-    b.append(chips_html(items, extra_kind=False))
-    b.append('<p id="homecount" class="catdesc" aria-live="polite"></p>')
-    b.append('<div class="grid" id="grid">%s</div>' % ''.join(card_html(d) for d in items))
-    b.append('<section class="sec2" id="how"><p class="kick">Four steps</p><h2>From the page to a signed contract</h2>'
-             '<ol class="steps2"><li><span class="st2">Choose your template</span><p>Pick the contract that matches the deal you are making.</p></li>'
-             '<li><span class="st2">Read it</span><p>The full text is on the page. No email and no account.</p></li>'
-             '<li><span class="st2">Fill in your details</span><p>Copy the text and replace the blanks with your own terms.</p></li>'
-             '<li><span class="st2">Review before signing</span><p>Check it against the law that applies to you. A template is a starting point, not legal advice.</p></li></ol></section>')
-    b.append('<div class="stats2"><div class="stat2"><b>%d</b><span>templates in English</span></div>'
-             '<div class="stat2"><b>1000</b><span>templates in the Arabic catalogue</span></div>'
-             '<div class="stat2"><b>Full text</b><span>on every template page</span></div>'
-             '<div class="stat2"><b>+20</b><span>years of contract practice</span></div></div>' % n)
-    b.append('<main id="main" class="wrap"><h2 id="catalog">Contract templates available in English</h2>'
+    b.append('<section id="cathead"><div class="wrap"><nav class="crumbs"><a href="/en/">Store</a> <span>/</span> English templates</nav>'
+             '<h1>Contract templates in English <span id="catcount" class="catcount">(%d)</span></h1>' % n +
+             '<p class="catsub">Templates written with care and reviewed. The full text of every contract is on its page, ready to edit with your own details, free and with no account.</p>'
+             '<div class="search"><input id="q" type="search" placeholder="Search templates&hellip;" aria-label="Search templates"></div></div></section>')
+    b.append('<main id="main" class="wrap"><h2 id="catalog">Contracts, agreements and forms available in English</h2>'
              '<nav class="popular" aria-label="Most requested"><h2>Most requested</h2><ul>%s</ul></nav>' % pop_html)
-    if planned_html:
-        b.append('<h2 id="next">Being added next</h2><p>These templates are in the Arabic store and are being translated in daily batches.</p>'
-                 '<ul class="nextlist">%s</ul>' % planned_html)
+    b.append(chips_html(items, extra_kind=True))
+    b.append('<p id="catdesc" class="catdesc" aria-live="polite"></p>')
+    b.append('<div class="grid" id="grid">%s</div>' % ''.join(card_html(d) for d in items))
+    b.append('<p id="shown" class="morenote"></p><p><button class="chip" id="more" type="button" hidden>Show more</button></p>')
     b.append('<h2 id="faq">Questions</h2>'
              '<details><summary>Is the store really free?</summary><p>Yes. Every template is free and there is no payment step anywhere.</p></details>'
-             '<details><summary>Do I need an account?</summary><p>No. There is no sign-up and no email to give. The full text is on each page.</p></details>'
+             '<details><summary>Do I need an account?</summary><p>No. There is no sign-up and no email to give. The full text is on each page, and the Word and PDF files download from the list.</p></details>'
              '<details><summary>Are the templates legal advice?</summary><p>No. They are general templates for guidance. They do not take account of your facts or of the law that applies to you, so read them, change what needs changing and have a lawyer look at the result before you sign.</p></details>'
              '<details><summary>Which law do they assume?</summary><p>None in particular. The governing-law clause is left blank for the parties to fill in, and the dispute clause leaves the deciding body to be named.</p></details>'
-             '<details><summary>Why are there fewer templates in English?</summary><p>The Arabic store has 1000 templates. English versions are added in batches, and the page for each one carries its full text.</p></details></main>')
+             '<details><summary>Why are there fewer templates in English?</summary><p>The Arabic store has %d templates. English versions are added in batches, and the page for each one carries its full text.</p></details>' % arabic_catalog_count())
+    b.append('</main>')
     b.append(footer())
     b.append(SCRIPTS)
-    b.append(HOME_JS)
+    b.append(CATALOG_JS)
     b.append('</body></html>')
     return head + '\n'.join(b)
-
-
-HOME_JS = """<script>(function(){
-var g=document.getElementById('grid');if(!g)return;
-var cards=[].slice.call(g.querySelectorAll('.card'));
-var q=document.getElementById('q'),cnt=document.getElementById('homecount'),
-    chips=[].slice.call(document.querySelectorAll('.chip[data-c]'));
-var cur='all';
-chips.forEach(function(b){var k=b.getAttribute('data-c'),n=0;
-cards.forEach(function(c){if(k==='all'||c.getAttribute('data-cat')===k)n++;});
-var label=(k==='all'?'All':b.textContent.replace(/\\s*\\(\\d+\\)$/,''));
-b.textContent=label+' ('+n+')';});
-function apply(){var term=(q&&q.value||'').trim().toLowerCase(),vis=0;
-cards.forEach(function(c){var ok=(cur==='all'||c.getAttribute('data-cat')===cur);
-if(ok&&term){var hay=((c.getAttribute('data-syn')||'')+' '+(c.getAttribute('data-s')||'')).toLowerCase();ok=hay.indexOf(term)>-1;}
-c.hidden=!ok;if(ok)vis++;});
-if(cnt)cnt.textContent=vis+' template'+(vis===1?'':'s')+(cur==='all'?'':' in this category');}
-chips.forEach(function(b){b.addEventListener('click',function(){
-chips.forEach(function(x){x.classList.remove('on')});b.classList.add('on');cur=b.getAttribute('data-c');apply();});});
-if(q)q.addEventListener('input',apply);
-apply();})();</script>"""
 
 
 def catalog_page(items):
@@ -592,7 +582,16 @@ def main():
     for d in items:
         write(os.path.join(EN, d['slug'] + '.html'), product_page(d))
     write_stubs()
-    write(os.path.join(EN, 'sitemap.xml'), sitemap(items))
+    sm = sitemap(items)
+    write(os.path.join(EN, 'sitemap.xml'), sm)
+    write(os.path.join(ROOT, 'sitemap-en.xml'), sm)
+    robots = os.path.join(ROOT, 'robots.txt')
+    if os.path.exists(robots):
+        r = open(robots, encoding='utf-8').read()
+        if 'sitemap-en.xml' not in r:
+            r = r.rstrip(chr(10)) + chr(10) + 'Sitemap: %s/sitemap-en.xml' % BASE + chr(10)
+            open(robots, 'w', encoding='utf-8').write(r)
+            print('robots.txt += sitemap-en.xml')
     if '--hreflang' in sys.argv:
         patch_hreflang(items)
 
