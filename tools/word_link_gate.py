@@ -182,6 +182,10 @@ def check_page(slug, root=None):
     title = re.search(r'<title[^>]*>(.*?)</title>', html, re.S)
     titlen = norm(re.sub(r'<[^>]+>', ' ', title.group(1))) if title else ''
     pw = words(page_blocks(html))
+    # نفس استثناء العنوان، بس على ناحية الصفحة كمان: لو العنوان مكتوب في أول حاوية العقد
+    # يتشال من الناحيتين — العنوان مش محتوى. مفيش تخفيف للفحص: أي كلمة زيادة أو ناقصة بتفشل.
+    if h1n and ' '.join(pw[:len(h1n.split())]) == h1n:
+        pw = pw[len(h1n.split()):]
 
     for fn, v in links:
         fpath = os.path.join(root, 'files', fn)
