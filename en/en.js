@@ -38,7 +38,13 @@
     + '<button type="button" class="ccb">Accept</button>';
   bar.querySelector('.ccb').addEventListener('click', function () {
     try { localStorage.setItem('cc_ok', '1'); } catch (e) {}
-    bar.remove();
+    bar.remove(); if(ro){try{ro.disconnect();}catch(e){}ro=null;} document.body.style.paddingBottom='';
   });
   document.body.appendChild(bar);
+  var ro=null;
+  function pad(){var h=Math.round(bar.getBoundingClientRect().height);document.body.style.paddingBottom=h>0?h+'px':'';}
+  requestAnimationFrame(pad);
+  if(window.ResizeObserver){try{ro=new ResizeObserver(pad);ro.observe(bar);}catch(e){ro=null;window.addEventListener('resize',pad);}}
+  else{window.addEventListener('resize',pad);}
+
 })();

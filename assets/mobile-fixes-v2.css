@@ -660,3 +660,105 @@ footer .rights{display:none!important}
    collapses to a 36px inline-flex row after the page-level <style> parses (CLS 0.17-0.20
    on contract pages). Same declaration as the inline rule, but present before first paint. */
 @media (max-width:820px){.ac-actions{display:inline-flex!important}}
+
+/* ===== AC fix 2026-12-09 (batch 2) =====
+   A) footer links: min-height 0 -> 24px so they clear the 24x24 target-size criterion at <=860px.
+      min-height has no effect on an inline box, hence display:inline-flex + align-items:center.
+      measured 390px: shortest link 14px -> 25px, links under 24px 9 -> 0, footer height 467 -> 467 (no inflation).
+      measured 1280px: 14px -> 25px, links under 24px 10 -> 0, footer height 255 -> 257.
+   B) hero CTA row: it flipped between one row (40px) and two rows (90px) twice during load
+      (.ac-actions: flex/wrap in this file vs inline-flex/nowrap!important in ac-blocks.css vs 23 page-level
+      inline styles), costing CLS 0.18 + 0.15 on every contract page. One deterministic geometry: 3 + 2,
+      equal widths, min-height reserves the final 90px so any residual flip cannot move the page.
+      measured 1280: 2 rows (3+2), row 90px, each button 206x40, labels single line, no clipping.
+   C) hero grid leak: product-blog.css sets .hero{display:grid;grid-template-columns:1.3fr .7fr} for its
+      article layout, but contract pages load that file too and have no .preview-col, leaving a 369px empty
+      column on ~37% of contract pages (12 of 32 sampled). Version B matches the pages that do not load
+      product-blog.css: content 860px centred at x=210, identical to car-lease. Version A
+      (grid-template-columns:minmax(0,860px)) was rejected: 860 at x=332, asymmetric.
+      The <link> to product-blog.css cannot be removed: it is the only file styling .lede and .clauses.
+      :has() is ignored by browsers older than Chrome 105 / Safari 15.4 / Firefox 121; those keep the empty
+      column and lose nothing else. */
+footer a{display:inline-flex;align-items:center;min-height:24px!important;line-height:1.8!important}
+@media (min-width:821px){
+  .hero .ac-actions{display:flex!important;flex-wrap:wrap!important;gap:10px!important;min-height:90px!important}
+  .hero .ac-actions .ac-btn{flex:0 0 calc(33.333% - 7px)!important;min-width:0!important}
+}
+.hero:not(:has(.preview-col)){display:block!important}
+.hero:not(:has(.preview-col))>div{max-width:860px!important;margin:0 auto!important}
+/* D) mobile footer layout (<=860px). Three defects, one block.
+      1. footer .wrap is a 2-column grid at this width, so every bare text node - the description line
+         and each «·» separator - becomes its own grid item: the description lands beside «المتجر»
+         and the separators are stranded one per row in the opposite column. Bare text nodes cannot be
+         targeted by CSS, so: block flow + font-size:0 on the wrapper hides them, and the description is
+         restored through .fdesc, which the publisher must wrap around that line of text:
+             <span class="fdesc">عقود ونماذج إدارية، نماذج وصياغة العقود</span>
+         Until that span exists the description is simply hidden on phones; nothing else changes.
+      2. The article template's link paragraph (footer .wrap > p:last-child) is styled by style.css with
+         font-size:0 + display:flex, and mobile-fixes-v2 already carried three contradictory rules for the
+         same selector (block, then grid, then flex, all !important) - the last one won, so the separators
+         stayed visible and landed at line ends. One geometry now: block flow, separators at font-size:0,
+         links restored at 13px / 26px tall.
+      3. «الموقع للبيع» is a direct child of <footer> and footer had padding:22px 0 (no inline padding), so
+         it sat flush against the screen edge and looked clipped. Now a centred block; footer gets 16px
+         inline padding. measured: link right edge 390 -> 374.
+      Why the doubled :not(#z): style.css sets
+         html body :not(#z):not(#z):is(p,li,span,a,small,label,...){font-size:17px!important}
+      which outranks every ordinary selector on the site, and the :not() chain has to sit on the target
+      element itself - put on an ancestor it does not match at all (footer is a direct child of body).
+      measured 390: builder 331 -> 216px, contract 467 -> 402px, article 1103 -> 504px, home 543 -> 587px;
+      links under 24px 0 on all four; description visible at 13px wherever the .fdesc span exists. */
+@media (max-width:860px){
+  footer{padding-inline:16px!important}
+  html body footer .wrap:not(#z):not(#z){display:block!important;text-align:center;font-size:0!important}
+  html body footer .wrap > .fdesc:not(#z):not(#z){display:block!important;font-size:13px!important;margin-bottom:6px}
+  html body footer .wrap > a:not(#z):not(#z){display:inline-block!important;font-size:14px!important;min-height:24px!important;line-height:24px!important;margin:2px 6px}
+  html body footer .wrap > p:last-child:not(#z):not(#z){display:block!important;font-size:0!important;text-align:center;gap:0!important}
+  html body footer .wrap > p:last-child:not(#z):not(#z) a{display:inline-block!important;font-size:13px!important;min-height:26px!important;line-height:26px!important;margin:2px 4px}
+  /* sitemap paragraph: an unclassed <p> that is a direct child of <footer> (not inside .wrap).
+     Its «·» separators are bare text nodes at 15px, so the last one on every line dangles at the
+     line end. Same cure as the nav above: zero the paragraph, restore the links. Excludes
+     .legal-note (real disclaimer text) and .rights (already display:none).
+     measured 390: line-end dots favorites 3->0, contract 4->0, home 2->0; disclaimer height unchanged;
+     links under 24px still 0.
+     WARNING: this hides EVERY unclassed <p> that is a direct child of <footer> at <=860px. Any new
+     footer paragraph added later (copyright line, registration number, anything) must either get a
+     class and be added to the :not() chain above, or be placed inside .legal-note - otherwise it
+     disappears on phones with no error and nobody notices.
+     */
+  html body footer > p:not(.legal-note):not(.rights):not(#z):not(#z){font-size:0!important;text-align:center}
+  html body footer > p:not(.legal-note):not(.rights):not(#z):not(#z) > a{display:inline-block!important;font-size:15px!important;min-height:26px!important;line-height:26px!important;margin:2px 6px}
+  footer > a[href="/for-sale.html"]{display:block!important;text-align:center;margin:12px auto 0!important}
+}
+/* F) the cookie bar is a <div>, so style.css's html body :not(#z):not(#z):is(...,div,...){font-size:17px!important}
+   wins over the 13.5px the bar's own script sets (not !important) - the bar grows to 108px on the pages that
+   load style.css and wraps. Two :not(#z) on the element itself gives (2,1,2) against style.css's (2,0,2).
+   measured 390: /en/about/ and /en/contact/ 108px -> 60px; padding, env(safe-area-inset-bottom) and the
+   bar's own layout untouched. The text lives in a <span class="cct">, and span is in style.css's list too,
+   so the span needs the same weight, and the button is a <button> in that list too. Without the span and
+   button the bar stays 65px; with them it lands on 60px (2 lines of 18.75 + 16 padding + 44px button). */
+html body .ccbar:not(#z):not(#z),
+html body .ccbar:not(#z):not(#z) .cct,
+html body .ccbar:not(#z):not(#z) .ccb,
+html body .ccbar:not(#z):not(#z) .cct a{font-size:13.5px!important;line-height:1.5!important}
+@media(max-width:520px){
+ html body .ccbar:not(#z):not(#z),
+ html body .ccbar:not(#z):not(#z) .cct,
+ html body .ccbar:not(#z):not(#z) .ccb,
+ html body .ccbar:not(#z):not(#z) .cct a{font-size:12.5px!important}}
+/* G) footer sitemap paragraph: at <=860px it is one inline line of links of different widths, so it wraps
+   into ragged lines of 3, 2, 2 and 1 items - measured on the home footer. One link per line, 8px apart,
+   aligned to the start edge. The same paragraph exists on contract pages (10 links) and is left alone
+   on article pages, which carry their links inside .wrap instead.
+   measured 390: home 120 -> 264px (4 -> 8 rows), contract 150 -> 332px (5 -> 10 rows), no link wraps
+   to a second line, article footer unchanged. At >=861px the paragraph gets 24px inline padding and a
+   1240px max width: right edge 1280 -> 1236, left edge 134 -> 90, footer height unchanged. */
+@media (max-width:860px){
+  html body footer > p:not(.legal-note):not(.rights):not(#z):not(#z){display:block!important;text-align:start!important}
+  html body footer > p:not(.legal-note):not(.rights):not(#z):not(#z) > a{display:block!important;width:auto!important;margin:0 0 8px!important;text-align:start!important}
+  html body footer > p:not(.legal-note):not(.rights):not(#z):not(#z) > a:last-of-type{margin-bottom:0!important}
+}
+@media (min-width:861px){
+  html body footer > p:not(.legal-note):not(.rights){padding-inline:24px!important;max-width:1240px!important;margin-inline:auto!important}
+}
+/* ===== end AC fix ===== */

@@ -26,6 +26,12 @@
     d.querySelector('.ccb').addEventListener('click',function(){close(true);});
     d.querySelector('.ccx').addEventListener('click',function(){close(false);});
     document.body.appendChild(d);
+    var ro=null,_c=close;
+    close=function(ok){if(ro){try{ro.disconnect();}catch(e){}ro=null;}_c(ok);};
+    requestAnimationFrame(pad);
+    if(window.ResizeObserver){try{ro=new ResizeObserver(pad);ro.observe(d);}catch(e){ro=null;window.addEventListener('resize',pad);}}
+    else{window.addEventListener('resize',pad);}
+
     var sb=document.querySelector('.dlsticky');
     if(sb){ var bh=sb.getBoundingClientRect().height; if(bh>0){ d.style.bottom=Math.round(bh)+'px'; } }
     pad(); window.addEventListener('resize',pad);
