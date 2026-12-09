@@ -64,7 +64,8 @@
     return a;
   }
 
-  function label(){ return curKind?(curKind==='contract'?KCON:KFORM):(curTh||curCat||'\u0643\u0644 \u0627\u0644\u0646\u0645\u0627\u0630\u062c'); }
+  var DISP={'\u0635\u064a\u063a \u0648\u0646\u0645\u0627\u0630\u062c \u0642\u0627\u0646\u0648\u0646\u064a\u0629 \u0645\u0635\u0631\u064a\u0629':'\u0635\u064a\u063a \u0648\u0646\u0645\u0627\u0630\u062c \u0642\u0627\u0646\u0648\u0646\u064a\u0629'};
+  function label(){ return curKind?(curKind==='contract'?KCON:KFORM):(curTh||DISP[curCat]||curCat||'\u0643\u0644 \u0627\u0644\u0646\u0645\u0627\u0630\u062c'); }
   function noun(){ return curKind==='contract'?'\u0639\u0642\u062f\u064b\u0627':(curKind==='form'?'\u0646\u0645\u0648\u0630\u062c\u064b\u0627':'\u0646\u062a\u064a\u062c\u0629'); }
 
   var noneTxtEl=document.getElementById('noneTxt');
