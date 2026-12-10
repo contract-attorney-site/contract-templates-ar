@@ -711,7 +711,7 @@ h2:after{width:116px;height:10px;bottom:-6px;border-radius:0;box-shadow:none;bac
 }
 @media(max-width:640px){
 .hero:not(:has(.cbn-s)){padding:26px 0 30px!important}
-.hero:not(:has(.cbn-s)) .wrap{display:block!important;padding-inline-end:0!important}
+.hero:not(:has(.cbn-s)) .wrap{display:block!important}
 .hero:not(:has(.cbn-s)) h1{font-size:1.6rem!important;margin:0 0 8px!important}
 .hero:not(:has(.cbn-s)) .wrap>p{display:block!important;margin:0 0 12px!important}
 }
