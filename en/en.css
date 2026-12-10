@@ -301,3 +301,9 @@ html[lang="en"] .hero-dark{outline:0!important}
   html[lang="en"] .hero.hero-dark .doc-intro{padding-left:clamp(16px,4vw,56px)!important;padding-right:clamp(16px,4vw,56px)!important}
   html[lang="en"] body .hero.hero-dark.doc-grid > .doc-toc{grid-column:2!important;grid-row:1!important}
 }
+
+/* EN footer disclaimer. Families that do not load style.css inherit the dark body colour and
+   paint the note rgb(18,38,58) on rgb(18,38,58): contrast 1.0, the sentence is invisible.
+   Measured 2026-12-10: /en/accounting-services-contract 1.0 (broken); /en/agency-contract 14.66,
+   / (ar) 11.57, /company-management (ar) 15.79, /about/ (ar) 15.79 - all fine. Arabic untouched. */
+html[lang="en"] footer p.legal-note{color:rgb(209,213,219)!important}
