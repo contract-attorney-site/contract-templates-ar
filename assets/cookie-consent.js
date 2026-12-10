@@ -10,11 +10,17 @@
    +'@media(max-width:420px){.ccbar{font-size:12.5px;padding:6px 10px calc(6px + env(safe-area-inset-bottom))}.ccbar .cct{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}}';
   function build(){
     if(document.querySelector('.ccbar')) return;
+    /* الجملة بتتبنى ككتلة واحدة بلغة الصفحة: الترجمة بعد الحقن بتقطّع الجملة */
+    var EN = document.documentElement.lang === 'en';
+    var T = EN
+      ? {aria:'Cookie consent', text:'We use cookies to improve the experience and for ads. ', link:'Details', ok:'Accept', close:'Close'}
+      : {aria:'موافقة الكوكيز', text:'نستخدم الكوكيز لتحسين التجربة وللإعلانات. ', link:'التفاصيل', ok:'موافق', close:'إغلاق'};
     var st=document.createElement('style'); st.textContent=CSS; document.head.appendChild(st);
     var d=document.createElement('div');
-    d.className='ccbar'; d.setAttribute('role','dialog'); d.setAttribute('aria-label','موافقة الكوكيز');
-    d.innerHTML='<span class="cct">نستخدم الكوكيز لتحسين التجربة وللإعلانات. <a href="/cookies/">التفاصيل</a></span>'
-      +'<button type="button" class="ccb">موافق</button><button type="button" class="ccx" aria-label="إغلاق">×</button>';
+    d.className='ccbar'; d.setAttribute('role','dialog'); d.setAttribute('aria-label',T.aria);
+    d.style.direction = EN ? 'ltr' : 'rtl';
+    d.innerHTML='<span class="cct">'+T.text+'<a href="/cookies/">'+T.link+'</a></span>'
+      +'<button type="button" class="ccb">'+T.ok+'</button><button type="button" class="ccx" aria-label="'+T.close+'">×</button>';
     function pad(){
       var h=Math.round(d.getBoundingClientRect().height);
       if(h>0) document.body.style.setProperty('padding-bottom',h+'px','important');

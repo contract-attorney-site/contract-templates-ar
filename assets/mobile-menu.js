@@ -46,7 +46,7 @@
   document.querySelectorAll('.card .thumb img').forEach(function(img){
     img.addEventListener('error',function(){
       var t=img.closest('.card'); var h=t?t.querySelector('h3'):null;
-      var d=document.createElement('span'); d.className='cover-fallback'; d.textContent=h?h.textContent:'عقد';
+      var d=document.createElement('span'); d.className='cover-fallback'; d.textContent=h?h.textContent:(document.documentElement.lang==='en'?'Contract':'عقد');
       img.replaceWith(d);
     });
   });
@@ -92,6 +92,7 @@ document.querySelectorAll('main table').forEach(function(tb){
   var MOBILE_MAX = 640;
 
   function addLegalLink(f) {
+    if (document.documentElement.lang === 'en') return;   /* مكتبة عربية: مش بنوعد بيها عميل إنجليزى */
     if (f.querySelector('[data-lh-legal]')) return;
     var p = document.createElement('p');
     p.setAttribute('data-lh-legal', '');
