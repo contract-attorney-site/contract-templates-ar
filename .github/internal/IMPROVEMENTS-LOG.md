@@ -837,3 +837,11 @@
 ## 91 — 2026-12-10 — ٥ صفحات إنجليزية (forms8 المولّدة بالمولّد المصحّح)
 - `/en/`: pharmacy-inventory-sheet · weekly-inventory-count · supplier-return-request · simplified-invoice · customer-account-statement (+ docx/pdf) · hreflang على ٥ توائم · سايتماب +5.
 - باقى الـ٣٢ صفحة فى الحزمتين مش byte-identical للريبو: الفرق الوحيد مفتاح `mobile-fixes-v2.css` (الحزمة `a643dd1e` والريبو `6cb9f69c`) + سكربت Cloudflare beacon موجود فى ٢٥ صفحة `/en/` فى الريبو ومش فى الحزم. **مستبدلتهمش.**
+
+## 92 — 2026-12-10 — زر واتساب ٤٠×٤٠ على الموبايل (كل الموقع) + شيل سكربت Cloudflare من الريبو
+- `mobile-fixes-v2.css` (64,358B · `c78f2f84`): جوّه `@media(max-width:600px)` بقى
+  `html body .wafloat.wafloat.wafloat{width/height/min 40px!important; left:14px!important; --wab:24px}` + svg 20px.
+  الأخصية (0,3,2) هى اللى بتغلب القاعدة الأساسية (0,2,2) — من غيرها الزر بيفضل ٦٠×٦٠ (ده اللى كان بيحصل).
+- إعادة المفتاح على ٢٧١٩ صفحة → `c78f2f84`.
+- شيل سطر `static.cloudflareinsights.com/beacon.min.js` من **٢٥** صفحة `/en/` (اتلقط من نسخة لايف واتحفظ فى الريبو).
+  كلاودفلير بتحقنه عند التقديم؛ لو اختفى من اللايف بعد النشر يبقى الـanalytics مش شغال أصلًا.

@@ -1015,3 +1015,15 @@ html body .ac-pager-pos b{margin-inline:5px!important;unicode-bidi:isolate!impor
     line-height: 14px;
   }
 }
+
+/* زر واتساب على الموبايل: ٤٠×٤٠ بدل ٦٠، ومرتفع شوية فوق حرف الصفحة (طلب المالك ١٠ ديسمبر).
+   لازم أخصية (0,3,2) عشان نغلب القاعدة الأساسية html body .wafloat.wafloat (0,2,2) فوق؛
+   و--wab (اللى بيتظبط من قواعد شريط الكوكيز/التحميل) هو اللى بيرفع الزر، فمش بنلمسه هنا.
+   صفحات العقود ليها قاعدة مختلفة (display:none) فى contract-design.css. */
+@media (max-width:600px){
+  html body .wafloat.wafloat.wafloat{
+    width:40px!important;height:40px!important;min-width:40px!important;min-height:40px!important;
+    left:14px!important;
+  }
+  html body .wafloat.wafloat.wafloat svg{width:20px!important;height:20px!important}
+}
