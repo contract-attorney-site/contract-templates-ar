@@ -768,3 +768,11 @@
 ## 81. 2026-12-10 02:14 — `index.html`: ٣ سكربتات defer → async
 
 - **دمج على نسخة الريبو، مش استبدال** (الصفحة اتغيرت كذا مرة النهاردة): `wa-float.js?ac0fc862` · `dl-track.js?7e264cd1` · `ac-ui.js?130ecc95` — **٣ أسطر**، صفر تغيير تانى. الديف مقابل الزيب كان السطور التلاتة بس.
+
+## 82. 2026-12-10 02:20 — حزمة SEO: ٣ صفحات هبوط جديدة + عناوين ٦ صفحات + ربط داخلي + سايت ماب
+
+- **المصدر:** `seo-hub-package-2026-12-10-87486ce9.zip` · README بالأوامر · سكربت `apply_patches.py` **اتشغّل ومااترفعش** (قاعدة: ممنوع `.py` في الريبو).
+- **فحص المفاتيح قبل الدفع:** السبع أصول في الصفحات التلاتة (`ac-blocks c6b7e9dd` · `ac-ui 130ecc95` · `cc-buttons 025bf849` · `cookie-consent 686017b4` · `dl-track 7e264cd1` · `mobile-fixes-v2 6cb9f69c` · `mobile-menu c31aef2b`) **مطابقة للـsha256 الحى وللريبو** — صفر مفتاح غريب.
+- **صفحات جديدة (٣):** `employment-contracts.html` · `lease-contracts.html` · `power-of-attorney.html` — كل واحدة ٣ بلوكات `application/ld+json` (BreadcrumbList + CollectionPage/ItemList + FAQPage)، صفر نص قانونى، صفر إشارة لدولة.
+- **باتشات (`apply_patches.py`):** `--check` الأول → «all anchors matched exactly once» ثم التطبيق. ٩ ملفات: عناوين+أوصاف ٦ صفحات (`services-agreement` · `contracting-contract` · `partnership-contract` · `residential-lease` · `full-time` · `catalog`) + ربط داخلي من `catalog.html` و`which-contract.html` و`index.html` + `sitemap.xml` (+٣ loc → **٢٦٥٠**).
+- **العناوين:** ٩ عناوين جديدة كلها **فريدة** (كل واحد ١× في الموقع)؛ الـ٢٨ عنوان مكرر الموجودين كلهم صفحات قديمة/تحويلات، مفيش جديد منهم.
