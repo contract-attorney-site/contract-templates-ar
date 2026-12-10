@@ -596,7 +596,7 @@ html body:has(#contract-fulltext) .hero .ac-dl--end .ac-btn:not(#p1):not(#p2):fo
   html body:has(#contract-fulltext) .hero > div:has(#contract-fulltext) #contract-fulltext > ul,
   html body:has(#contract-fulltext) .hero > div:has(#contract-fulltext) #contract-fulltext > ol,
   html body:has(#contract-fulltext) .hero > div:has(#contract-fulltext) #contract-fulltext > blockquote{
-    max-width:860px !important;margin-inline:auto !important;
+    max-width:640px !important;margin-inline:auto !important;
   }
   html body:has(#contract-fulltext) .hero > div:has(#contract-fulltext) .ft-scroll{
     max-width:none !important;width:100% !important;overflow-x:auto !important;
