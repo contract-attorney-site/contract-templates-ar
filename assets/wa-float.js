@@ -70,4 +70,25 @@
   }
   upd();
   rest();
+  /* ٤) مبيغطيش عنوان: لو صندوق الزر بيتقاطع مع أى h1/h2 ظاهر على الشاشة، يختفي.
+     (قاعدة المالك: العائم مش فوق أى عنوان فى الشاشة الأولى) */
+  var heads=[], cov=false, raf=0;
+  function collect(){ heads=[].slice.call(document.querySelectorAll('h1,h2')); }
+  function coverCheck(){
+    raf=0;
+    var r=f.getBoundingClientRect();
+    if(!r.width||!r.height){return;}
+    var hit=false;
+    for(var i=0;i<heads.length;i++){
+      var b=heads[i].getBoundingClientRect();
+      if(b.width&&b.height&&b.bottom>0&&b.top<innerHeight&&b.right>r.left&&b.left<r.right&&b.bottom>r.top&&b.top<r.bottom){hit=true;break;}
+    }
+    if(hit!==cov){cov=hit;f.classList.toggle('wa-cover',hit);}
+  }
+  function soon(){ if(!raf) raf=requestAnimationFrame(coverCheck); }
+  collect(); soon();
+  addEventListener('scroll',soon,{passive:true});
+  addEventListener('resize',soon);
+  addEventListener('load',function(){ collect(); soon(); });
+  setTimeout(function(){ collect(); soon(); },900);
 })();
