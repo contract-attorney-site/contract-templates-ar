@@ -317,7 +317,7 @@ footer a:hover{color:#fff}
 header .logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;margin-inline-start:auto;flex:none}
 header .logo i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;border:1px solid #B08D57;color:#D8B877;font-style:normal;font-weight:800;font-size:15px;flex:none}
 header .logo .bn{display:flex;flex-direction:column;line-height:1.25;min-width:0}
-header .logo .bn b{font-family:'Noto Kufi Arabic',Tajawal,sans-serif;font-size:15px;color:#fff;font-weight:800;white-space:nowrap}
+html:lang(ar) header .logo .bn b{font-family:'Noto Kufi Arabic',Tajawal,sans-serif;font-size:15px;color:#fff;font-weight:800;white-space:nowrap}
 header .logo .bn small{font-size:11px;color:#C3CEDA;white-space:nowrap}
 
 header .logo,header .logo b,header .logo .bn b{color:#fff!important}
