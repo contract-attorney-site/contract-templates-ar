@@ -2020,3 +2020,8 @@
 - **`f72-w08-cleaning-services.html`**: كان **٤٠٤**. الاسم الصح `c72-` مش `f72-`، والصفحة النهائية `cleaning-services-contract.html`. الملف الجديد بيحوّل ليها بـcanonical مطلق.
 - **شلت سطر Cloudflare beacon** اللى كان اتسحب مع نسخة `namadhij/index.html` من الحى — الريبو مفيهوش ولا ملف فيه السطر (٠ من ٣,٢٠٨) وكان هيتكرر مع اللى الحافة بتحقنه.
 - **مين نفّذها:** وكيل النشر.
+## 238 — 2026-12-10 · `links-fix`: ٧ لينكات غلط فى صفحتين
+
+- `articles/business-sale-contract-essentials.html` — ٤ لينكات: `../c72-w14-business-sale.html` (stub) ← `../business-sale.html` · و٣ `/catalog.html` ← `/goods-receipt-note.html` و`/settlement-release.html` و`/payment-receipt.html`.
+- `marketing-contract.html` — ٣ أسطر: الوجهة `influencer-marketing-contract.html` ← `marketing-services.html` (تسويق ≠ تسويق مؤثرين) فى `canonical` و`refresh` ولينك «اضغط هنا».
+- **مين نفّذها:** وكيل النشر.
