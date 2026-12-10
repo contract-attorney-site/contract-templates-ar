@@ -1,5 +1,11 @@
 {
  "version": 2,
  "note": "accepted known issues - the gate fails only on a NEW in-scope error. Empty since checker v3.1 cleared the last 13 (article digits normalised, annex refs and template-choice brackets reclassified).",
- "items": []
+ "items": [],
+ "docx_page_mismatch": [
+  "files/hr-documents-followup-register.docx#-"
+ ],
+ "docx_page_mismatch_reason": {
+  "files/hr-documents-followup-register.docx#-": "توليد عقد جديد شغل محتوى مش ميكانيكى، والمراجعة مؤجلة (قرار المالك ١٠ ديسمبر)."
+ }
 }
