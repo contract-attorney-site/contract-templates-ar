@@ -1027,3 +1027,19 @@ html body .ac-pager-pos b{margin-inline:5px!important;unicode-bidi:isolate!impor
   }
   html body .wafloat.wafloat.wafloat svg{width:20px!important;height:20px!important}
 }
+
+/* ===== sticky header on phones (measured: header.top{position:sticky} never engaged at <=640px) =====
+   Cause: style.css sets html,body{overflow-x:hidden!important} inside @media(max-width:640px), which makes
+   body a scroll container, so the sticky header scrolled away with the page. Above 640px the same
+   html/body already resolve to overflow-x:clip and the header does stick (measured at 641/700/820/821/1280).
+   This block brings <=640px in line with the widths that already work. overflow:clip keeps the horizontal
+   containment without creating a scroll container; browsers without clip support keep the hidden fallback. */
+@supports (overflow: clip){
+  @media (max-width:640px){
+    html,body{overflow-x:clip!important}
+  }
+}
+@media (min-width:821px){
+html body .logo .bn b{line-height:19.2px!important}
+html body .logo .bn small{line-height:18px!important}
+}
