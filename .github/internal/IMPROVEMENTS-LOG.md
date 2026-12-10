@@ -1596,3 +1596,24 @@
 - **التحقق:** الـ١٠٦ كلهم بقوا `noindex` (٥٤ `noindex` · ٤٦ `noindex,follow`) ما عدا **٦ صفحات `namadhij/`** لسه `index,follow` — **لسه محتاجة قرار** (canonical بتاعهم على نفسهم، فالـ301 مش منطقى).
 - **جدول الـ301:** `soft-redirects-301.csv` — ١٠٦ سطر، الـ`to` من الـcanonical. **٩ سطور** الـcanonical فيهم بيختلف عن هدف الـmeta (٣ `custom-contract*` canonical=الصفحة الرئيسية والـmeta=/index.html · ٦ `namadhij/*` canonical=نفسهم والـmeta=catalog.html).
 - **مين نفّذها:** وكيل النشر (task agent «مراجعة محتوى — الموارد البشرية»).
+## 185 — 2026-12-10 · `noindex,follow` على ٦ صفحات `namadhij/` + ملخص الجولة
+
+- **الستة:** `namadhij/index.html` · `namadhij/employment/` · `namadhij/resignation/` · `namadhij/contracting/` · `namadhij/partnership/` · `namadhij/rental/` كانوا `index,follow` مع `meta refresh`. الحالة كانت أسوأ حالة: الـ`canonical` على **نفس الصفحة** (بتقول لجوجل «أنا الأصل») وفى نفس الوقت بتحوّل على `/catalog.html`. اتغيّر الـ`robots` لـ`noindex,follow` بس — **الـcanonical والـ`meta refresh` ما اتلمسوش** (قرار المالك).
+- **النتيجة:** الـ**١٠٦** soft redirect كلهم `noindex` دلوقتى (٥٤ `noindex` · ٥٢ `noindex,follow`)، صفر `index,follow`.
+- **جدول الـ301:** `soft-redirects-301.csv` (١٠٦ سطر) **مسجل وجاهز ومش هيتنفذ** — كل الصفحات بقت `noindex` فجوجل هيسقطهم لوحده، والتحويل بقى تحسين مش ضرورة. الـ٩ سطور اللى الـcanonical فيهم مختلف عن الـmeta مسجلين فى مدخل ١٨٤، والستة `namadhij` **مش هيدخلوا جدول Cloudflare** أصلًا (تحويل من صفحة على نفسها مالوش معنى).
+
+### ملخص جولة ١٠ ديسمبر (من مداخل ١٧٨ لـ١٨٥)
+
+| البند | الرقم |
+|---|---|
+| JSON-LD تالف (`explained/`) | **٢٠٢** صفحة — كائنين ملزوقين → مصفوفة واحدة |
+| `Product` من غير `offers` | **٦٧** صفحة |
+| `hreflang` مش متبادل | **٢٦** حالة |
+| صفحات من غير JSON-LD خالص | **٤٠** صفحة (`Organization` + `BreadcrumbList`) |
+| `href` فيه حروف غير ASCII | **٤٤٧٦** لينك `?cat=` + **٦٩٤** لينك حكومى خارجى |
+| soft redirect قابل للفهرسة | **١٠** صفحات → `noindex,follow` (المجموع بقى **١٠٦/١٠٦** noindex) |
+| `mobile-fixes-v2.css` | `83b932b7` → **d8808c5b** (شيل `white-space:nowrap`) |
+| `contract-design.css` + `ac-ui.js` | `31a146ac`→**77b3f4fb** · `06075840`→**61ac8f53** (طباعة الجداول) |
+| قواعد فاحص جديدة | `JSONLD_INVALID` (ERROR) · `PRODUCT_NO_OFFERS` (ERROR) · `HREFLANG_NOT_RECIPROCAL` (WARN) · `UNENCODED_CAT` (WARN→**ERROR** وموسّعة) |
+
+**حالة الفاحص آخر اليوم:** ERROR **٢١٢** (صفر جديد من أول الصبح) · WARN **١٧٥٧** (كانت ٤٠٧٥) · INFO ٦٠٩.
