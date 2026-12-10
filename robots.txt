@@ -4,5 +4,6 @@ Disallow: /templates/
 Disallow: /en/src/
 Disallow: /files/cc-part
 Disallow: /og/
+Disallow: /*.docx
 Disallow: /cdn-cgi/
 Sitemap: https://arabiccontracts.com/sitemap.xml
