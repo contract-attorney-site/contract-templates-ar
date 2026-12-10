@@ -951,3 +951,9 @@
 - **المطبّق (٥٣):** A1 قفل `<div id="contract-fulltext">` (٣) · A5 حذف لابل جدول مكرر · A8/A12 استكمال حقل مقطوع · A13 «اتفق الطرفان»→«اتفق الأطراف» · A14 «يُستخدم»→«تُستخدم» · A15 حذف باراجراف `---` · A16 «أعياب»→«عيوب» · A17 «بأن لي لا شيء»→«بأن ليس لي شيء» · `h2` فاضى.
 - **البوابات بعد التطبيق:** ٠ تغيير فى مفاتيح `?v=` · ٠ فى hreflang · ٠ فى قيمة canonical أو `<title>` أو `<meta description>` · ٠ فى عدد `<h3>` · ٠ سطر غير معلن.
 - **دروس:** (١) حزمة «مصلَّحة» لازم تتحقق بمقارنة ملفاتها بالحزمة السابقة — `forms3` كانت نسخة من `forms2`. (٢) قاعدة الكلمة المكررة بتمسك النص المتصل كمان، مش العناوين بس؛ «بندًا بندًا» توزيع صحيح مش تكرار. (٣) **الرجوع لنص `origin/main` تغيير صحيح** ومش مرفوض لأنه «مش مختلف عن الريبو».
+
+## 110 — 2026-12-10 — pkg-canonical: ٢ canonical + السايتماب ٢٧٨٥→٢٧٨٣
+- `hr-personnel-file-completion.html`: canonical بقى `hr-employee-file-completion.html` (الصفحة الأساس).
+- `hr-candidate-benefits-statement.html`: canonical بقى `hr-offer-benefits-statement.html`.
+- `sitemap.xml`: اتشال `<url>` بتاع `hr-personnel-file-completion` و`hr-candidate-benefits-statement`، والعدد **٢٧٨٥ → ٢٧٨٣**، ومفيش أى `<loc>` تانى اتغير.
+- **الفحص:** الملفين مطابقين للـHEAD بالبايت بعد إرجاع قيمة canonical القديمة — يعنى التغيير سطر واحد لكل ملف، و`<title>` و`<meta description>` و`og:url` ونص الوثيقة كلهم زى ما هم. الصفحتين الأساس (`hr-employee-file-completion` · `hr-offer-benefits-statement`) موجودين على الريبو.
