@@ -122,6 +122,10 @@ def checks(url, h, kind=None):
             add('WARN', 'CURRENCY_' + tag, '%d ذكر لعملة %s' % (c, tag))
     if SAUDI_LAW.search(t):
         add('WARN', 'SAUDI_LAW_MENTION', 'ذكر لنظام سعودى فى المتن')
+    # ٤.٥) توكنات قوالب مش مستبدلة (?v=__MM__ وأخواتها) — عيب كاش بستنج + سكربتات ناقصة
+    ph = sorted(set(re.findall(r'\?v=(__[A-Za-z0-9_]+__)', h)))
+    if ph:
+        add('ERROR', 'UNFILLED_ASSET_TOKEN', 'توكنات ?v= مش مستبدلة: ' + ','.join(ph))
     # ٥) ملفات التحميل
     if is_product:
         if not re.search(r'/files/%s\.docx' % re.escape(slug), h):
