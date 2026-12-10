@@ -33,3 +33,29 @@ document.addEventListener('click',function(e){
 window.ACFav={list:read,remove:function(s){write(read().filter(function(x){return x!==s}));sync();},toggle:toggle,sync:sync};
 if(document.readyState!=='loading')sync();else document.addEventListener('DOMContentLoaded',sync);
 })();
+
+/* The inline page script only turns #ac-tocbar on while the clause index straddles the header line
+   (r.top<hb && r.bottom>hb). header.top scrolls away, so hb goes negative and the bar almost never
+   appears on a phone. Re-sync after it: show the bar once the index has scrolled above the visible
+   top line (header bottom, or 0 when the header is gone), and keep it on to the end of the page. */
+(function(){
+  var toc=document.querySelector('ul.clauses');
+  if(!toc) return;
+  var bar=document.getElementById('ac-tocbar');
+  if(!bar) return;
+  var hdr=document.querySelector('header.top');
+  var raf=0;
+  function apply(){
+    raf=0;
+    var line=0;
+    if(hdr){ var hb=hdr.getBoundingClientRect().bottom; if(hb>0) line=Math.round(hb); }
+    var show=toc.getBoundingClientRect().bottom<line;
+    if(bar.classList.contains('on')!==show) bar.classList.toggle('on',show);
+    if(show) bar.style.top=line+'px';
+  }
+  function onScroll(){ if(raf) return; raf=requestAnimationFrame(apply); }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  window.addEventListener('resize',onScroll,{passive:true});
+  window.addEventListener('load',onScroll);
+  onScroll();
+})();
