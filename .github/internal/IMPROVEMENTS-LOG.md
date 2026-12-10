@@ -881,3 +881,11 @@
 ## 99 — 2026-12-10 — ٨ صفحات إنجليزية (forms10)
 - `/en/`: event-supplies-lease · lease-application · leased-unit-handover-report · rent-payment-acknowledgment · shelf-space-lease · unit-vacate-handover-report · villa-lease · warehouse-lease (+ docx/pdf).
 - مفاتيح الأصول فى الحزمة **صح** (`c7daa1f7` / `c31aef2b` / `ac0fc862`) — المولّد اتصحح فعلًا. hreflang على ٨ توائم + سايتماب.
+
+## 100 — 2026-12-10 — حزمة `rebuilt-from-main` (١٢٨ صفحة) — ١٢٧ مطبقة، `catalog.html` مرفوضة
+- المنتج: sales/companies reviewer (`agent-01M9ENVBZFR53R12C2RQ2GG5C6`)، مبنية على `origin/main` عند `9356ea17` مع فلتر المفاتيح والـhreflang.
+- **تحقق قبل التطبيق:** (١) `sha_head_before` لكل صفحة = sha الملف الحالى فى الريبو → **١٢٨/١٢٨** مبنية على الهيد الحالى.
+  (٢) عدد الـhunks = عدد «change block(s)» فى الـmanifest → **مطابق على ١٢٨/١٢٨**. (٣) `sha_after` مطابق للملفات → ٠ اختلاف.
+  (٤) مفيش صفحة بتغيّر مجموعة `?v=` ولا عدد سطور hreflang → **٠ من ١٢٧**.
+- **`catalog.html` مرفوضة**: الحزمة بترجّع بلوك «أقسام مختارة» اللى شلته فى `92bf6b8b91`. مسيبتها زى ما هى على الحى.
+- الناتج: **+541/−655 سطر** على ١٢٧ صفحة. ده بديل كل حزم المنتج ده (headings, cleanup2, strayh2, b12, fix2, split, b13-b19, b20, mobile-app-development, b02-b11).
