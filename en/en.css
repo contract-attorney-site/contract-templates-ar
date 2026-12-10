@@ -307,3 +307,16 @@ html[lang="en"] .hero-dark{outline:0!important}
    Measured 2026-12-10: /en/accounting-services-contract 1.0 (broken); /en/agency-contract 14.66,
    / (ar) 11.57, /company-management (ar) 15.79, /about/ (ar) 15.79 - all fine. Arabic untouched. */
 html[lang="en"] footer p.legal-note{color:rgb(209,213,219)!important}
+
+/* EN contrast fix. Line 240 of this file sets
+     html[lang="en"] .hero-dark .doc-body p, .doc-body li, .doc-body td, .doc-body th,
+     .doc-toc a, .doc-toc li {color:inherit}
+   and .hero-dark sets color:#fff, so all of that text painted white on the cream page
+   (#f7f5f0) - contrast 1.09:1, unreadable. Measured 2026-12-10 on the live site:
+   /en/agency-contract 1.09, /en/angel-investor 1.09; the Arabic twin
+   /partnership-capital-contribution-schedule is 7.56 (its sections sit outside the hero).
+   Fixing the container, not each element type, so p, li, td, th all inherit the dark
+   colour from .doc-body and .doc-toc. The hero heading keeps color:#fff on the dark
+   card (17.06:1, measured from pixels) and is not touched. Arabic untouched. */
+html[lang="en"] .hero-dark .doc-body{color:#12263A!important}
+html[lang="en"] .hero-dark .doc-toc{color:#12263A!important}
