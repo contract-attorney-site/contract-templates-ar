@@ -1,24 +1,103 @@
-file | sha_before(live) | sha_after | bytes
-catalog.html | f55b3661 | 8c514a53 | 144851
-catalog-2.html | 35f57235 | 9c35c2da | 142041
-catalog-3.html | 6d2bbbdc | fff7e424 | 143246
-catalog-4.html | 192a415c | 1c84930a | 152824
-catalog-5.html | 0097eb39 | d6b52f87 | 157350
-catalog-6.html | 9af7d186 | d0091f45 | 158453
-catalog-7.html | 1b76a5bf | 90272397 | 160820
-catalog-8.html | 85509618 | 95858cc7 | 159445
-catalog-9.html | caacef4d | 421396f5 | 153435
-catalog-10.html | b699ad53 | 4dd8a04d | 158544
-catalog-11.html | 2889e301 | a30b5fd7 | 168402
-catalog-12.html | dcf43d04 | b5193a41 | 158364
-catalog-13.html | 8cb19c29 | 0e0dc79d | 141076
-catalog-14.html | 72a249a9 | 30bff483 | 143285
-catalog-15.html | 4e929724 | 4b7a05fa | 147287
-catalog-16.html | f6a27eae | 8efa8f06 | 146629
-catalog-17.html | fcbe280a | 6e450791 | 147753
-catalog-18.html | fe50553d | 97517e15 | 151892
-catalog-19.html | e76f2df1 | 1bb5a12d | 152752
-catalog-20.html | NEW | ce3db4de | 150143
-catalog-21.html | NEW | 2fc40465 | 91512
-sitemap.xml | 9e887e58 | 1bef69ea | 290800
-catalog-index.json | 3ccd118a | 83deaaef | 494878
+# file	new_url	bytes	sha256_12
+tpl-lawyer-fees.html	https://arabiccontracts.com/agreement-fixing-lawyer-fees.html	665	8086b2d0ab65
+tpl-lawyer-fees/index.html	https://arabiccontracts.com/agreement-fixing-lawyer-fees.html	665	8086b2d0ab65
+brokerage-contract.html	https://arabiccontracts.com/real-estate-brokerage.html	630	9719f32f2afe
+brokerage-contract/index.html	https://arabiccontracts.com/real-estate-brokerage.html	630	9719f32f2afe
+c63-c23-employee-mutual-termination.html	https://arabiccontracts.com/hr-termination-mutual-agreement.html	680	981689622927
+c63-c23-employee-mutual-termination/index.html	https://arabiccontracts.com/hr-termination-mutual-agreement.html	680	981689622927
+tpl-partition.html	https://arabiccontracts.com/partition-contract.html	615	ebf1894bc51c
+tpl-partition/index.html	https://arabiccontracts.com/partition-contract.html	615	ebf1894bc51c
+re-brokerage-contract.html	https://arabiccontracts.com/real-estate-brokerage.html	630	9719f32f2afe
+re-brokerage-contract/index.html	https://arabiccontracts.com/real-estate-brokerage.html	630	9719f32f2afe
+re-lease-termination-nonpayment.html	https://arabiccontracts.com/tenant-lease-termination-notice.html	680	40532d34ee05
+re-lease-termination-nonpayment/index.html	https://arabiccontracts.com/tenant-lease-termination-notice.html	680	40532d34ee05
+tpl-training.html	https://arabiccontracts.com/training-development.html	625	f58810c5ede4
+tpl-training/index.html	https://arabiccontracts.com/training-development.html	625	f58810c5ede4
+tpl-general-partnership.html	https://arabiccontracts.com/partnership-contract.html	625	849a45b23ccf
+tpl-general-partnership/index.html	https://arabiccontracts.com/partnership-contract.html	625	849a45b23ccf
+eq-rental-cars.html	https://arabiccontracts.com/car-rental-contract.html	620	2fdbafe61269
+eq-rental-cars/index.html	https://arabiccontracts.com/car-rental-contract.html	620	2fdbafe61269
+tpl-equipment-sale-retention.html	https://arabiccontracts.com/sale-with-retained-title.html	645	5f5b17abffa0
+tpl-equipment-sale-retention/index.html	https://arabiccontracts.com/sale-with-retained-title.html	645	5f5b17abffa0
+c72-w17-guarantee-suretyship.html	https://arabiccontracts.com/personal-guarantee.html	615	de0a09548c4a
+c72-w17-guarantee-suretyship/index.html	https://arabiccontracts.com/personal-guarantee.html	615	de0a09548c4a
+f63-h13-inventory-count-report.html	https://arabiccontracts.com/weekly-inventory-count.html	635	cc330e8a2796
+f63-h13-inventory-count-report/index.html	https://arabiccontracts.com/weekly-inventory-count.html	635	cc330e8a2796
+f63-h09-government-financial-claim-letter.html	https://arabiccontracts.com/contractor-claim-letter.html	640	0615086dce9c
+f63-h09-government-financial-claim-letter/index.html	https://arabiccontracts.com/contractor-claim-letter.html	640	0615086dce9c
+eq-rental-receipt-acknowledgement.html	https://arabiccontracts.com/asset-receipt-acknowledgment.html	665	b2a6cfa719ca
+eq-rental-receipt-acknowledgement/index.html	https://arabiccontracts.com/asset-receipt-acknowledgment.html	665	b2a6cfa719ca
+tpl-freight-transport.html	https://arabiccontracts.com/freight-logistics.html	610	3e0e0e51c246
+tpl-freight-transport/index.html	https://arabiccontracts.com/freight-logistics.html	610	3e0e0e51c246
+tpl-event-sponsorship.html	https://arabiccontracts.com/sponsorship-contract.html	625	52a86b068217
+tpl-event-sponsorship/index.html	https://arabiccontracts.com/sponsorship-contract.html	625	52a86b068217
+tpl-payment-delay-notice.html	https://arabiccontracts.com/overdue-payment-notice.html	635	d820e80567d6
+tpl-payment-delay-notice/index.html	https://arabiccontracts.com/overdue-payment-notice.html	635	d820e80567d6
+c72-w16-debt-acknowledgement.html	https://arabiccontracts.com/egy-notary-debt-acknowledgment.html	675	fd5c36eb878b
+c72-w16-debt-acknowledgement/index.html	https://arabiccontracts.com/egy-notary-debt-acknowledgment.html	675	fd5c36eb878b
+tpl-easement.html	https://arabiccontracts.com/contract-establishing-easement.html	675	699b55fafd6e
+tpl-easement/index.html	https://arabiccontracts.com/contract-establishing-easement.html	675	699b55fafd6e
+c72-w20-event-organizing.html	https://arabiccontracts.com/event-management.html	605	1afce1afe41f
+c72-w20-event-organizing/index.html	https://arabiccontracts.com/event-management.html	605	1afce1afe41f
+tpl-advance-receipt.html	https://arabiccontracts.com/payment-receipt.html	600	f40fc021ce83
+tpl-advance-receipt/index.html	https://arabiccontracts.com/payment-receipt.html	600	f40fc021ce83
+tpl-brokerage-buyer.html	https://arabiccontracts.com/brokerage-with-promise-to-buy.html	670	fc8d4d3364e4
+tpl-brokerage-buyer/index.html	https://arabiccontracts.com/brokerage-with-promise-to-buy.html	670	fc8d4d3364e4
+l64-resignation-relocation.html	https://arabiccontracts.com/resignation-request.html	620	4ef30efa7e2d
+l64-resignation-relocation/index.html	https://arabiccontracts.com/resignation-request.html	620	4ef30efa7e2d
+re-eviction-notice.html	https://arabiccontracts.com/tenant-vacate-notice.html	625	3ff3766dead1
+re-eviction-notice/index.html	https://arabiccontracts.com/tenant-vacate-notice.html	625	3ff3766dead1
+l64-resignation-during-probation.html	https://arabiccontracts.com/resignation-request.html	620	4ef30efa7e2d
+l64-resignation-during-probation/index.html	https://arabiccontracts.com/resignation-request.html	620	4ef30efa7e2d
+eq-rental-devices.html	https://arabiccontracts.com/equipment-rental-contract.html	650	91cab645a0b1
+eq-rental-devices/index.html	https://arabiccontracts.com/equipment-rental-contract.html	650	91cab645a0b1
+l64-resignation-accept-reply.html	https://arabiccontracts.com/resignation-acceptance.html	635	8e81227238ac
+l64-resignation-accept-reply/index.html	https://arabiccontracts.com/resignation-acceptance.html	635	8e81227238ac
+m66-m08-custom-contract-request-form.html	https://arabiccontracts.com/contract-copy-request.html	630	5631fb7facbb
+m66-m08-custom-contract-request-form/index.html	https://arabiccontracts.com/contract-copy-request.html	630	5631fb7facbb
+eq-rental-duration-auto-renewal-acknowledgement.html	https://arabiccontracts.com/lease-renewal-request.html	630	052a9b02a58a
+eq-rental-duration-auto-renewal-acknowledgement/index.html	https://arabiccontracts.com/lease-renewal-request.html	630	052a9b02a58a
+tpl-distribution.html	https://arabiccontracts.com/distribution-agreement.html	635	ac7d9b23f9ab
+tpl-distribution/index.html	https://arabiccontracts.com/distribution-agreement.html	635	ac7d9b23f9ab
+freelance-scope.html	https://arabiccontracts.com/free-work.html	570	ca2083234f1d
+freelance-scope/index.html	https://arabiccontracts.com/free-work.html	570	ca2083234f1d
+tpl-assignment.html	https://arabiccontracts.com/egy-notary-right-waiver-declaration.html	700	f5ad3c37f1f0
+tpl-assignment/index.html	https://arabiccontracts.com/egy-notary-right-waiver-declaration.html	700	f5ad3c37f1f0
+c63-c22-employment-extension-project.html	https://arabiccontracts.com/hr-contract-renewal-agreement.html	670	587e1cc853b1
+c63-c22-employment-extension-project/index.html	https://arabiccontracts.com/hr-contract-renewal-agreement.html	670	587e1cc853b1
+c72-w09-goods-transport.html	https://arabiccontracts.com/freight-logistics.html	610	3e0e0e51c246
+c72-w09-goods-transport/index.html	https://arabiccontracts.com/freight-logistics.html	610	3e0e0e51c246
+tpl-special-agency.html	https://arabiccontracts.com/agency-contract.html	600	0a13b34c3339
+tpl-special-agency/index.html	https://arabiccontracts.com/agency-contract.html	600	0a13b34c3339
+f63-h15-payment-voucher.html	https://arabiccontracts.com/disbursement-memo.html	610	8442749fe9b4
+f63-h15-payment-voucher/index.html	https://arabiccontracts.com/disbursement-memo.html	610	8442749fe9b4
+tpl-llc.html	https://arabiccontracts.com/company-incorporation.html	630	a73e6d879095
+tpl-llc/index.html	https://arabiccontracts.com/company-incorporation.html	630	a73e6d879095
+c63-c24-fixed-term-service-end-letter.html	https://arabiccontracts.com/hr-termination-fixed-term-expiry.html	685	055e435ff925
+c63-c24-fixed-term-service-end-letter/index.html	https://arabiccontracts.com/hr-termination-fixed-term-expiry.html	685	055e435ff925
+tpl-sla.html	https://arabiccontracts.com/sla-agreement.html	590	83f5ba7b98a3
+tpl-sla/index.html	https://arabiccontracts.com/sla-agreement.html	590	83f5ba7b98a3
+f63-h02-probation-failure-letter.html	https://arabiccontracts.com/hr-termination-probation-failure.html	685	d83812ac803b
+f63-h02-probation-failure-letter/index.html	https://arabiccontracts.com/hr-termination-probation-failure.html	685	d83812ac803b
+f63-h03-employee-guidance-letter.html	https://arabiccontracts.com/hr-reporting-for-duty-letter.html	665	9e3d151eb4a7
+f63-h03-employee-guidance-letter/index.html	https://arabiccontracts.com/hr-reporting-for-duty-letter.html	665	9e3d151eb4a7
+l64-resignation-better-offer.html	https://arabiccontracts.com/resignation-request.html	620	4ef30efa7e2d
+l64-resignation-better-offer/index.html	https://arabiccontracts.com/resignation-request.html	620	4ef30efa7e2d
+unilateral-nda-agreement.html	https://arabiccontracts.com/confidentiality-acknowledgment.html	675	5d5c9bca33c5
+unilateral-nda-agreement/index.html	https://arabiccontracts.com/confidentiality-acknowledgment.html	675	5d5c9bca33c5
+l64-resignation-work-conditions.html	https://arabiccontracts.com/resignation-request.html	620	4ef30efa7e2d
+l64-resignation-work-conditions/index.html	https://arabiccontracts.com/resignation-request.html	620	4ef30efa7e2d
+m66-m02-advertising-photography-contract.html	https://arabiccontracts.com/photography-video-contract.html	655	2ef57d026266
+m66-m02-advertising-photography-contract/index.html	https://arabiccontracts.com/photography-video-contract.html	655	2ef57d026266
+f63-h06-dismissal-after-absence-warning.html	https://arabiccontracts.com/hr-termination-absence.html	635	7b291e6b62dc
+f63-h06-dismissal-after-absence-warning/index.html	https://arabiccontracts.com/hr-termination-absence.html	635	7b291e6b62dc
+f72-w50-payment-reminder.html	https://arabiccontracts.com/overdue-payment-notice.html	635	d820e80567d6
+f72-w50-payment-reminder/index.html	https://arabiccontracts.com/overdue-payment-notice.html	635	d820e80567d6
+tpl-lease-signage.html	https://arabiccontracts.com/billboard-roof-lease.html	625	bc1675a5791a
+tpl-lease-signage/index.html	https://arabiccontracts.com/billboard-roof-lease.html	625	bc1675a5791a
+tpl-contracting-works.html	https://arabiccontracts.com/contracting-contract.html	625	0c07e18ccdab
+tpl-contracting-works/index.html	https://arabiccontracts.com/contracting-contract.html	625	0c07e18ccdab
+f63-h14-probation-performance-evaluation.html	https://arabiccontracts.com/probation-evaluation.html	625	a1d0023df9b7
+f63-h14-probation-performance-evaluation/index.html	https://arabiccontracts.com/probation-evaluation.html	625	a1d0023df9b7
+tpl-supply.html	https://arabiccontracts.com/supply-agreement.html	605	5b4d69666759
+tpl-supply/index.html	https://arabiccontracts.com/supply-agreement.html	605	5b4d69666759
