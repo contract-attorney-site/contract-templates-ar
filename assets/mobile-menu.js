@@ -77,7 +77,7 @@ document.querySelectorAll('main table').forEach(function(tb){
       if((cell.colSpan||1)>1){ continue; }
       if(!cell.textContent.replace(/\u00a0/g,'').trim()){ cell.setAttribute('data-empty','1'); continue; }
       if(twoCol){ cell.setAttribute('data-label',''); if(c===0){ cell.setAttribute('data-rowhead','1'); cell.style.fontWeight='700'; } continue; }
-      cell.setAttribute('data-label', head[c]||'');
+      cell.setAttribute('data-label', (head[c]||'').replace(/[.\u00b7_\u2026]{2,}/g,' ').replace(/\s+/g,' ').replace(/[\s\/\-\u2013\u2014,]+$/,'').trim());
     }
   }
 });
