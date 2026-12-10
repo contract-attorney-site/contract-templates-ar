@@ -256,3 +256,8 @@ header.top .bar{height:auto;min-height:80px}
   html body a.logo span.bn small:not(#p1){font-size:12px!important}
 }
 /* ===== END PATCH ===== */
+
+/* منطقة لمس ٤٤px لمربع «المفضلة فقط» على الرئيسية (2026-12-10):
+   اللابل ١٣٢×٣٩.٢ — التوسيع بـ::after من غير أى إزاحة فى التخطيط. المربع نفسه ما اتغيّرش. */
+label.favonly{position:relative}
+label.favonly::after{content:"";position:absolute;top:-3px;right:0;bottom:-3px;left:0}

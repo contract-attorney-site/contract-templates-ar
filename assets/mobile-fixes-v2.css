@@ -658,7 +658,7 @@ footer .rights{display:none!important}
 @media(max-width:640px){
   header .wa-head,header.top .wa-head{width:34px!important;height:34px!important;min-width:34px!important;position:relative}
   header .wa-head svg,header.top .wa-head svg{width:18px!important;height:18px!important}
-  header .wa-head::after,header.top .wa-head::after{content:"";position:absolute;top:-5px;right:-5px;bottom:-5px;left:-5px;border-radius:50%}
+  header .wa-head::after,header.top .wa-head::after{content:""!important;position:absolute!important;top:-5px!important;right:-5px!important;bottom:-5px!important;left:-5px!important;border-radius:50%}
 }
 
 /* first-paint rule: without this the actions row renders as a 270px flex column and then
