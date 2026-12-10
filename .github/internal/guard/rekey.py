@@ -3,7 +3,10 @@
 file hash (first 8 hex of sha256).
 
 Why: a stale key means a returning visitor keeps the old JS/CSS from their own
-browser cache under that URL, so a fixed script never reaches them.
+browser cache under that URL, so a fixed script never reaches them. The same
+applies to downloadable files: a docx/pdf link with no ?v= at all means a
+visitor who downloaded the old version can keep getting it from cache after the
+file is replaced.
 
 Run it as the LAST step after any change to an asset.
 
@@ -15,6 +18,8 @@ import hashlib, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..', '..'))
 REF = re.compile(r'="([^"]*?)\?v=([0-9a-f]{6,40})([^"]*)"')
+# local downloadable files (docx/pdf) that carry NO ?v= at all
+BARE = re.compile(r'="([^"]*?\.(?:docx|pdf))(#[^"]*)?"', re.I)
 HASHES = {}
 
 
@@ -82,6 +87,25 @@ def main():
             return '="%s?v=%s%s"' % (ref, new, tail)
 
         out = REF.sub(sub, src)
+
+        def sub_bare(m):
+            nonlocal total_refs, stale_refs, changed, page_had_stale
+            ref, frag = m.group(1), m.group(2) or ''
+            rel = resolve(page_dir, ref)
+            if rel is None:
+                return m.group(0)
+            new = digest(rel)
+            if new is None:
+                return m.group(0)
+            total_refs += 1
+            stale_refs += 1
+            page_had_stale = True
+            changed = True
+            stale_assets[rel] = stale_assets.get(rel, 0) + 1
+            details.append((os.path.relpath(page, ROOT).replace(os.sep, '/'), rel, 'none', new))
+            return '="%s?v=%s%s"' % (ref, new, frag)
+
+        out = BARE.sub(sub_bare, out)
         if total_refs or True:
             pass
         relpage = os.path.relpath(page, ROOT).replace(os.sep, '/')
