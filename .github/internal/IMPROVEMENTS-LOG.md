@@ -1330,3 +1330,13 @@
 - **ملاحظة على فحص التكرار:** الفحص الصح هو `en/<slug>.` — الـslug نفسه موجود أصلًا كصفحة عربية فى الجذر (`murabaha.html` …) وكـ`explained/<slug>.html` وكـ`files/<slug>.docx`. **`grep` على الـslug المجرد بيدى ٢–٣ دايمًا، وده مش تكرار — الفحص الصح على مسار `en/` = صفر.**
 - **الحراس:** `guard_en_dlbar` = `pages=222 · with-file-link-without-track=0` · `guard_en_sitemap` = `222=222` على الملفين · `rekey --check` = صفر.
 - **مين نفّذها:** وكيل النشر (task agent «مراجعة محتوى — الموارد البشرية»).
+
+---
+
+## 157 — 2026-12-10 · تحويلين لعنوانين اتنقلوا (hotel · technical-changes)
+
+- **الوسيلة: HTML meta refresh مش 301** — الاستضافة GitHub Pages ساكنة، ومفيش تحكم فى Page Rules/Bulk Redirects من هنا. كل صفحة فيها `canonical` للهدف + `meta refresh` + `noindex,follow` + لينك ظاهر للزائر لو التحويل ما اشتغلش.
+- **`/hotel.html` → `/hotel-management.html`** · **`/con-technical-changes-disclaimer.html` → `/technical-changes-disclaimer.html`** — الهدفين اتأكدوا **٢٠٠ لايف** قبل الإنشاء.
+- **الـ١١ PDF: صفر تحويل.** الاسم مش مطابق: القديم `/files/en/<name>-en.pdf` والموجود `/en/files/<name>.pdf` — فرق حرف واحد كفاية إن التحويل يبقى غلط. الوحيد المطابق بالحرف `social-media-management.pdf` — وسايب برضه لحد ما المالك يقول (تحويل ملف مش صفحة محتاج قرار).
+- **`signage-supply-install-contract` و`pest-control-disinfection-contract`: مالمسوش** — مفيش هدف موجود، ويفضلوا ٤٠٤ لحد قرار المالك (بناء صفحة = محتوى جديد).
+- **مين نفّذها:** وكيل النشر (task agent «مراجعة محتوى — الموارد البشرية»).
