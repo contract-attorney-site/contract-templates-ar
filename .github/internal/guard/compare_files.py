@@ -30,12 +30,24 @@ def norm(s):
 
 def page_text(path):
     h = open(path, encoding='utf-8', errors='ignore').read()
+    m = re.search(r'<h1[^>]*>(.*?)</h1>', h, re.S)
+    page_h1 = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', m.group(1)))).strip() if m else ''
+    globals()['_H1'] = page_h1
     i = h.find('id="contract-fulltext"')
     if i < 0:
         return None, None
     j = h.find('</main>', i)
     body = h[i:j]
     return norm(html.unescape(re.sub(r'<[^>]+>', ' ', body))), body
+
+
+TITLE = re.compile(r'^\s*نموذج\s')
+
+
+def is_title(p, page_h1):
+    if page_h1 and p.strip() == page_h1.strip():
+        return True
+    return bool(TITLE.match(p)) and not re.match(r'^[٠-٩0-9]{1,2}\s*[-–]', p.strip())
 
 
 def docx_paras(path):
@@ -67,7 +79,10 @@ def main():
         P, body = page_text(pg)
         if P is None:
             continue
+        h1 = globals().get('_H1', '')
         for p in docx_paras(os.path.join(ROOT, f)):
+            if is_title(p, h1):
+                continue
             n = norm(p)
             if len(n) > 25 and n not in P:
                 mismatches.append('%s#%s' % (f, clause_id(p)))
