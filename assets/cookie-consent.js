@@ -19,7 +19,7 @@
     var d=document.createElement('div');
     d.className='ccbar'; d.setAttribute('role','dialog'); d.setAttribute('aria-label',T.aria);
     d.style.direction = EN ? 'ltr' : 'rtl';
-    d.innerHTML='<span class="cct">'+T.text+'<a href="/cookies/">'+T.link+'</a></span>'
+    d.innerHTML='<span class="cct">'+T.text+'<a href="'+(EN?'/en/cookies/':'/cookies/')+'">'+T.link+'</a></span>'
       +'<button type="button" class="ccb">'+T.ok+'</button><button type="button" class="ccx" aria-label="'+T.close+'">×</button>';
     /* ac-ccbar-h: sole owner of --ccbar-h. No padding-bottom here: CSS sums. */
     function pad(){
