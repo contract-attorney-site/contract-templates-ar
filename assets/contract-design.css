@@ -350,3 +350,9 @@ html body:has(#contract-fulltext) ul.clauses li::after{
 /* D2 (mobile): at <=600px the seo-more block gets background:#07162f!important, and .ac-link #826536 on it is 3.32:1.
    brand light gold = 9.46:1. scoped to the same breakpoint so the desktop/cream case keeps #826536 (4.99:1). */
 @media (max-width:600px){.seo-more a.ac-link,.seo-more a.ac-link:visited{color:#D8B95C}}
+
+/* D3 (mobile): the fixed clause tocbar (#ac-tocbar, top:56px) covered the heading after a TOC jump:
+   the inline rule had scroll-margin-top:52px while the bar bottom is 92-109px. Measured max bar height = 53px.
+   One constant in one var: change --ac-tocbar-h if the bar height changes. */
+:root{--ac-tocbar-h:53px}
+#contract-fulltext [id^="clause-"]{scroll-margin-top:calc(56px + var(--ac-tocbar-h) + 8px)!important}
