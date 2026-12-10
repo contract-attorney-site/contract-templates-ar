@@ -1911,3 +1911,9 @@
 - **مستثنى:** `general-release.html` (٤٠٤ على الحافة) · `c63-c13-security-systems-supply-install.html` (وكيل السيو بيبعتها بالعنوان).
 - **الفاحص:** ERROR **٠** · `stale_refs=0`.
 - **مين نفّذها:** وكيل النشر.
+## 223 — 2026-12-10 · c63-c13: hreflang + عنوان ووصف
+
+- **الصفحة:** `c63-c13-security-systems-supply-install.html` — إضافة `hreflang` (`ar` + `x-default`)، وتصحيح `<title>` والوصف و`og/twitter title` و`og:description`، وتوحيد «وفقاً».
+- **التحقق:** `sha_before` مطابق للحى (`817893fc`)، والـdiff +٧/−٥.
+- **الفاحص:** ERROR **٠** · `stale_refs=0`.
+- **مين نفّذها:** وكيل النشر.
