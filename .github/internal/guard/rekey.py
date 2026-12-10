@@ -18,6 +18,11 @@ import hashlib, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..', '..'))
 REF = re.compile(r'="([^"]*?)\?v=([0-9a-f]{6,40})([^"]*)"')
+# assets that MUST always carry a ?v=: a known asset loaded with no key at all is
+# a defect, not a page that is out of scope
+KNOWN = {'style.css', 'en.css', 'mobile-fixes-v2.css', 'cookie-consent.js',
+         'dl-track.js', 'contract-design.css', 'home-ds.css', 'ac-blocks.css'}
+BARE_ASSET = re.compile(r'="([^"]*?\.(?:css|js))(#[^"]*)?"', re.I)
 # local downloadable files (docx/pdf) that carry NO ?v= at all
 BARE = re.compile(r'="([^"]*?\.(?:docx|pdf))(#[^"]*)?"', re.I)
 HASHES = {}
@@ -106,6 +111,27 @@ def main():
             return '="%s?v=%s%s"' % (ref, new, frag)
 
         out = BARE.sub(sub_bare, out)
+
+        def sub_asset(m):
+            nonlocal total_refs, stale_refs, changed, page_had_stale
+            ref, frag = m.group(1), m.group(2) or ''
+            if os.path.basename(ref) not in KNOWN:
+                return m.group(0)
+            rel = resolve(page_dir, ref)
+            if rel is None:
+                return m.group(0)
+            new = digest(rel)
+            if new is None:
+                return m.group(0)
+            total_refs += 1
+            stale_refs += 1
+            page_had_stale = True
+            changed = True
+            stale_assets[rel] = stale_assets.get(rel, 0) + 1
+            details.append((os.path.relpath(page, ROOT).replace(os.sep, '/'), rel, 'no-key', new))
+            return '="%s?v=%s%s"' % (ref, new, frag)
+
+        out = BARE_ASSET.sub(sub_asset, out)
         if total_refs or True:
             pass
         relpage = os.path.relpath(page, ROOT).replace(os.sep, '/')
@@ -134,7 +160,7 @@ def main():
         if len(details) > 40:
             print('  ... and %d more stale refs' % (len(details) - 40))
         if pages_stale:
-            print('FAIL: %d page(s) carry an old key' % pages_stale)
+            print('FAIL: %d page(s) carry an old key or load a known asset with no key' % pages_stale)
             return 1
         print('OK: every ?v= matches its file')
     return 0
