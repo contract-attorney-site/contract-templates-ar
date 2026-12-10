@@ -19,7 +19,7 @@
 
   function norm(s){return (s||'').replace(/[\u0623\u0625\u0622]/g,'\u0627')
     .replace(/\u0649/g,'\u064A').replace(/\u0629/g,'\u0647')
-    .replace(/[\u064B-\u0652]/g,'').toLowerCase();}
+    .replace(/[\u064B-\u0652]/g,'').replace(/\u0640/g,'').toLowerCase();}
 
   function paintChips(){
     if(!idx) return;
@@ -200,6 +200,85 @@
   }
 
   function clearDym(){ if(dym){ dym.textContent=''; dym.hidden=true; } }
+  var BUILD_VERBS=/^(اعمل|أعمل|ابنى|ابني|صيغة|صيغه|جهز|جهّز|حضر|حضّر)(\s|$)/;
+  function wantsBuild(t){
+    var s=norm(t||'').replace(/\s+/g,' ').trim();
+    if(!s) return false;
+    if(BUILD_VERBS.test(s)) return true;
+    if(/^(عايز|عاوز|محتاج|مطلوب)\s+عقد/.test(s)) return true;
+    if(/^(اكتب|اكتبلى|اكتبلي)\s*(لى|لي)?\s*عقد/.test(s)) return true;
+    return false;
+  }
+  function acChrome(on){
+    var st=document.getElementById('ac-searching-style');
+    if(!st){
+      st=document.createElement('style'); st.id='ac-searching-style';
+      st.textContent='@media (max-width:700px){'+
+        'body.ac-searching h2#catalog{display:none}'+
+        'body.ac-searching main>nav.hubnav:not(.ac-builders){display:none}'+
+        'body.ac-searching p.catsub{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}'+
+        'body.ac-searching p.catdesc{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}'+
+        '}';
+      (document.head||document.documentElement).appendChild(st);
+    }
+    var cs=document.querySelectorAll('div.chips'), i, j;
+    for(i=0;i<cs.length;i++){
+      var c=cs[i];
+      if(c.getAttribute('data-acbase')===null) c.setAttribute('data-acbase', c.getAttribute('style')||'');
+      if(on){
+        c.style.setProperty('display','flex','important');
+        c.style.setProperty('flex-wrap','nowrap','important');
+        c.style.setProperty('overflow-x','auto','important');
+        c.style.setProperty('overflow-y','hidden','important');
+        c.style.setProperty('max-height','none','important');
+        c.style.setProperty('padding','2px 0 6px','important');
+        for(j=0;j<c.children.length;j++) c.children[j].style.setProperty('flex','0 0 auto','important');
+      } else {
+        c.setAttribute('style', c.getAttribute('data-acbase'));
+        for(j=0;j<c.children.length;j++) c.children[j].style.removeProperty('flex');
+      }
+    }
+    if(document.body){
+      if(on){ if(!document.body.classList.contains('ac-searching')) document.body.classList.add('ac-searching'); }
+      else { document.body.classList.remove('ac-searching'); }
+    }
+  }
+  function acSync(filtering, raw, term, list){
+    acChrome(!!(raw && raw.trim()));
+    var nav=document.querySelector('.ac-builders');
+    if(nav){
+      if(nav.getAttribute('data-acbase')===null) nav.setAttribute('data-acbase', nav.getAttribute('style')||'');
+      nav.setAttribute('style', nav.getAttribute('data-acbase'));
+      var h=nav.querySelector('h2'), u=nav.querySelector('ul');
+      if(h){ if(h.getAttribute('data-acbase')===null) h.setAttribute('data-acbase', h.getAttribute('style')||''); h.setAttribute('style', h.getAttribute('data-acbase')); }
+      if(u){ if(u.getAttribute('data-acbase')===null) u.setAttribute('data-acbase', u.getAttribute('style')||''); u.setAttribute('style', u.getAttribute('data-acbase')); }
+      if(filtering && term){
+        if(wantsBuild(raw)){
+          nav.style.display='flex'; nav.style.alignItems='center'; nav.style.gap='14px';
+          nav.style.overflowX=(window.matchMedia&&window.matchMedia('(max-width:700px)').matches)?'auto':'visible';
+          nav.style.padding='9px 12px'; nav.style.margin='6px 0 4px'; nav.style.whiteSpace='nowrap';
+          if(h){ h.style.margin='0'; h.style.flex='0 0 auto'; }
+          if(u){ u.style.flexWrap='nowrap'; u.style.overflow='visible'; u.style.gap='0 16px'; }
+        } else { nav.style.display='none'; }
+      }
+    }
+    var z=document.getElementById('ac-zero');
+    var empty=!!(filtering && raw && list && list.length===0);
+    if(empty){
+      if(!z){
+        z=document.createElement('div'); z.id='ac-zero';
+        z.setAttribute('style','margin:12px 0;padding:12px 14px;border:1px solid #DEDAD0;border-radius:10px;background:#FBF9F4;color:#0f1c33;font-size:15px;line-height:1.7');
+        var s=document.createElement('span');
+        var a1=document.createElement('a'); a1.href='which-contract.html'; a1.textContent='\u0623\u0649 \u0639\u0642\u062F \u0623\u062D\u062A\u0627\u062C\u061F'; a1.setAttribute('style','color:#826536;font-weight:700');
+        var a2=document.createElement('a'); a2.href='catalog.html'; a2.textContent='\u0634\u0648\u0641 \u0627\u0644\u0643\u062A\u0627\u0644\u0648\u062C \u0643\u0627\u0645\u0644'; a2.setAttribute('style','color:#826536;font-weight:700');
+        z.appendChild(s); z.appendChild(a1); z.appendChild(document.createTextNode(' \u00B7 ')); z.appendChild(a2);
+        var srch=document.querySelector('.search');
+        if(srch && srch.parentNode){ srch.parentNode.insertBefore(z, srch.nextSibling); }
+      }
+      z.firstChild.textContent='\u0645\u0641\u064A\u0634 \u0646\u062A\u0627\u0626\u062C \u0644\u0640\u00AB'+raw+'\u00BB. \u062C\u0631\u0651\u0628 \u0643\u0644\u0645\u0629 \u0623\u0642\u0635\u0631\u060C \u0623\u0648 ';
+      z.hidden=false;
+    } else if(z){ z.hidden=true; }
+  }
 
   function fillEmpty(){
     var qv=(q&&q.value||'').trim();
@@ -242,6 +321,7 @@
     var filtering=(term.length>0)||(curTh!=='')||(curKind!=='')||(curCat!=='')||(curTh2!=='');
     pagers.forEach(function(n){ n.style.display = filtering ? 'none' : ''; });
     var list, relaxed=false, suggested='';
+    acSync(filtering, raw, term, null);
     if(!filtering){
       list=base.slice();
       if(!sameOrder(grid,list)){ grid.replaceChildren.apply(grid,list); }
@@ -271,11 +351,12 @@
       grid.replaceChildren(frag);
       if(suggested){
         if(dym){
-          dym.textContent='\u0645\u0641\u064a\u0634 \u0646\u062a\u0627\u0626\u062c \u0644\u0640\u00ab'+raw+'\u00bb. \u0642\u0635\u062f\u0643 \u00ab'+(V[suggested]||suggested)+'\u00bb\u061f';
+          dym.textContent='\u062F\u0649 '+list.length+' \u0646\u062A\u064A\u062C\u0629 \u0642\u0631\u064A\u0628\u0629 \u0645\u0646 \u00AB'+(V[suggested]||suggested)+'\u00BB.';
           dym.hidden=false;
         }
       } else { clearDym(); }
     }
+    acSync(filtering, raw, term, list);
     if(desc){
       if(filtering){
         desc.textContent=label()+' \u2014 '+list.length+' '+noun()+(relaxed?' (\u0623\u0642\u0631\u0628 \u0646\u062a\u0627\u0626\u062c)':'');
