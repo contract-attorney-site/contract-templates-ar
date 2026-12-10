@@ -16,7 +16,7 @@
 | ARTICLE_NO_IN_BODY | ERROR | رقم مادة فى متن عقد (المسموح بلا تحقق: **٢٣ · ٢٤ · ٢٥ · ٥٣**) |
 | CURRENCY_SAR / CURRENCY_EGP | WARN | ذكر عملة — للمراجعة الآلية للاتساق |
 | SAUDI_LAW_MENTION | WARN | ذكر نظام المعاملات المدنية / هيئة العقار / مرسوم ملكى |
-| UNENCODED_CAT | WARN | `?cat=` فيه عربى غير مُرمَّز |
+| UNENCODED_CAT | ERROR | أى `href` فيه حروف غير ASCII غير مُرمَّزة — الكرولر بياخد شكل مختلف عن المتصفح (الرابط الخام بيرجّع صفحة خطأ ٢٤٦ بايت بدل الملف) |
 | NO_PDF · NO_CANONICAL · LONG_TITLE · THIN_NO_NOINDEX | WARN | ميتاداتا |
 | CROSS_CANONICAL | INFO | canonical بيشاور على صفحة تانية |
 | JSONLD_INVALID | ERROR | بلوك `application/ld+json` مبيتحللش JSON صالح (كائنين ملزوقين فى نفس البلوك = جوجل بيقرا البلوك كله فاشل) |

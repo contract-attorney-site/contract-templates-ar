@@ -160,8 +160,8 @@ def checks(url, h, kind=None):
         if base and cpath and base != cpath:
             add('INFO', 'CROSS_CANONICAL', 'canonical → ' + cpath)
     # ٧) لينكات
-    if re.search(r'\?cat=[^"\'&]*[\u0600-\u06FF ]', h):
-        add('WARN', 'UNENCODED_CAT', 'رابط ?cat= فيه عربى غير مُرمَّز')
+    if re.search(r'href="[^"]*\?[^"]*[^\x00-\x7f]', h):
+        add('ERROR', 'UNENCODED_CAT', 'رابط فيه حروف غير ASCII غير مُرمَّزة')
     if re.search(r'href="(?:https?://arabiccontracts\.com)?/index\.html"', h):
         add('WARN', 'LINK_TO_INDEX_HTML', 'لينك لـ /index.html')
     # ٨) صفحة فاضية لازم noindex
