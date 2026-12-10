@@ -1177,3 +1177,16 @@ html body a.pk-opt > span > small{display:block!important;text-decoration:none!i
 
 /* العلامة الوحيدة = الأيقونة: نشيل نقطة <li> (marker حقيقى، مش &bull; فى الـHTML) */
 html body ul.pk-list > li{list-style:none!important}
+/* ac-bottom-stack: single source of truth for the page bottom.
+   --ccbar-h : owned by cookie-consent.js (cookie bar height, 0 when dismissed)
+   --dlbar-h : owned by dl-track.js (#ac-dlbar height, 0 when hidden)
+   --wab     : floating WhatsApp button offset
+   Both max() floors are real, not leftovers:
+     18px = the float resting offset when no bar is on screen
+     96px = the float is 40-56px tall, so the last content line must clear it
+   The 12px is the only free value: breathing room, not an element measurement. */
+:root{--ccbar-h:0px;--dlbar-h:0px}
+body{padding-bottom:max(96px, calc(var(--ccbar-h) + var(--dlbar-h) + 12px))!important}
+@media (max-width:820px){
+  html body:has(.ccbar) .wafloat.wafloat{--wab:max(18px, calc(var(--ccbar-h) + 6px))!important}
+}

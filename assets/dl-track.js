@@ -319,3 +319,24 @@
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',strip);else strip();
   setTimeout(strip,400);
 }catch(e){}})();
+
+/* ac-dlbar-h: sole owner of --dlbar-h. No padding-bottom here: CSS sums. */
+(function(){
+  function sync(){
+    var e=document.getElementById('ac-dlbar'), h=0;
+    if(e){ var c=getComputedStyle(e);
+      if(c.display!=='none'&&c.visibility!=='hidden'){ h=Math.round(e.getBoundingClientRect().height); } }
+    document.documentElement.style.setProperty('--dlbar-h',(h>0?h:0)+'px');
+  }
+  function watch(){
+    var e=document.getElementById('ac-dlbar');
+    if(e){
+      if('ResizeObserver' in window){ try{new ResizeObserver(sync).observe(e);}catch(x){} }
+      if('MutationObserver' in window){ try{new MutationObserver(sync).observe(e,{attributes:true,attributeFilter:['class','style','hidden']});}catch(x){} }
+    }
+    sync();
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',watch);else watch();
+  window.addEventListener('resize',sync,{passive:true});
+  var n=0,t=setInterval(function(){watch();if(++n>10)clearInterval(t);},300);
+})();

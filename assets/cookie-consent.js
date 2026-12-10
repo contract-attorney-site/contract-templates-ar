@@ -21,13 +21,14 @@
     d.style.direction = EN ? 'ltr' : 'rtl';
     d.innerHTML='<span class="cct">'+T.text+'<a href="/cookies/">'+T.link+'</a></span>'
       +'<button type="button" class="ccb">'+T.ok+'</button><button type="button" class="ccx" aria-label="'+T.close+'">×</button>';
+    /* ac-ccbar-h: sole owner of --ccbar-h. No padding-bottom here: CSS sums. */
     function pad(){
       var h=Math.round(d.getBoundingClientRect().height);
-      if(h>0) document.body.style.setProperty('padding-bottom',h+'px','important');
+      document.documentElement.style.setProperty('--ccbar-h',(h>0?h:0)+'px');
     }
     function close(ok){
       try{ localStorage.setItem(ok?'cc_ok':'cc_dismissed','1'); }catch(e){}
-      d.remove(); document.body.style.paddingBottom='';
+      d.remove(); document.documentElement.style.setProperty('--ccbar-h','0px');
     }
     d.querySelector('.ccb').addEventListener('click',function(){close(true);});
     d.querySelector('.ccx').addEventListener('click',function(){close(false);});
