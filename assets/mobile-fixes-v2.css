@@ -806,11 +806,11 @@ html body:has(.ccbar) .wafloat.wafloat{--wab:66px}
 
 
 /* cookie accept button: hit area 38 */
-html body .ccbar .ccb{min-height:38px!important;height:38px!important;padding-block:0!important;box-sizing:border-box!important}
+html body .ccbar .ccb{min-height:44px!important;height:44px!important;padding-block:0!important;box-sizing:border-box!important}
 /* touch-targets 24x24 (WCAG 2.2 AA) — cookie close, favorites checkbox, sort select */
-html body .ccbar .ccx{width:38px!important;min-width:38px!important;height:38px!important;min-height:38px!important;padding:0!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;font-size:20px!important;line-height:1!important;box-sizing:border-box!important}
+html body .ccbar .ccx{width:44px!important;min-width:44px!important;height:44px!important;min-height:44px!important;padding:0!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;font-size:20px!important;line-height:1!important;box-sizing:border-box!important}
 label.favonly{display:inline-flex!important;align-items:center!important;gap:4px!important;position:relative!important;padding:6px 2px!important;margin:-6px -2px!important;cursor:pointer!important}
-label.favonly input[type="checkbox"]{width:13px!important;height:13px!important;margin:0!important;flex:0 0 auto!important}
+label.favonly input[type="checkbox"]{width:20px!important;height:20px!important;margin:0!important;flex:0 0 auto!important}
 #sort{min-height:38px!important;height:38px!important;box-sizing:border-box!important;padding-block:4px!important}
 
 
