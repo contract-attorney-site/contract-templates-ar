@@ -273,11 +273,11 @@ html body:has(#contract-fulltext) ul.clauses a::after{
 /* ==== عمود القراءة على صفحات النماذج اللي مش جوه هيرو (9/12) ====
    commercial-lease وproperty-management كان النص بعرض 1074px = 121.6 حرف في السطر،
    لأن قاعدة .hero p{max-width:640px} في style.css مش بتوصل لهم (مفيش .hero في المسار).
-   دلوقتي النص 70 حرف متمركز، والجداول بعرضها زي ما هي. */
+   دلوقتي النص 640px ثابت متمركز، والجداول بعرضها زي ما هي. */
 html body:has(#contract-fulltext) #contract-fulltext > p,
 html body:has(#contract-fulltext) #contract-fulltext > h3,
 html body:has(#contract-fulltext) #contract-fulltext > ul{
-  max-width:70ch !important;
+  max-width:640px !important;
   margin-inline:auto !important;
 }
 
