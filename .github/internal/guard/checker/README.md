@@ -20,6 +20,8 @@
 | NO_PDF · NO_CANONICAL · LONG_TITLE · THIN_NO_NOINDEX | WARN | ميتاداتا |
 | CROSS_CANONICAL | INFO | canonical بيشاور على صفحة تانية |
 | JSONLD_INVALID | ERROR | بلوك `application/ld+json` مبيتحللش JSON صالح (كائنين ملزوقين فى نفس البلوك = جوجل بيقرا البلوك كله فاشل) |
+| PRODUCT_NO_OFFERS | ERROR | بند `Product` من غير `offers` — مش صالح عند جوجل (يا `offers`، يا نوع تانى) |
+| HREFLANG_NOT_RECIPROCAL | WARN | `hreflang` بيشاور على صفحة مش بتشاور عليه هى كمان — جوجل بيتجاهل الزوج |
 | EXTERNAL_SPOF | WARN | `href` خارجى متكرر على **٥٠ صفحة أو أكتر** — مصدر واحد بيحمل صفحات كتير = نقطة فشل واحدة (مش بيوقف دفع) |
 | DL_STALE_V | ERROR | لينك تحميل `?v=<sha8>` قيمته **مش** sha256[:8] للملف على الديسك — الملف اتغيّر والكاش هيخدم النسخة القديمة |
 

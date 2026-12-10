@@ -244,6 +244,82 @@ def jsonld_checks(root):
                                  'msg': 'بلوك %d: %s' % (i, str(e)[:60]), 'url': rel})
     return rows
 
+
+# ---------- Product من غير offers (ERROR) + hreflang مش متبادل (WARN) ----------
+def _html_pages(root):
+    for r, _, fs in os.walk(root):
+        if '/.git' in r: continue
+        for f in fs:
+            if not f.endswith('.html'): continue
+            p = os.path.join(r, f)
+            rel = os.path.relpath(p, root).replace(os.sep, '/')
+            try:
+                h = open(p, encoding='utf-8', errors='replace').read()
+            except Exception:
+                continue
+            if re.search(r'http-equiv="refresh"', h) and 'noindex' in h: continue
+            yield rel, h
+
+
+def _nodes(block):
+    import json as _json
+    try:
+        o = _json.loads(block.strip())
+    except Exception:
+        return []
+    return o if isinstance(o, list) else [o]
+
+
+def product_offers_check(root):
+    """Product من غير offers مش صالح عند جوجل — يا إما offers، يا إما نوع تانى."""
+    rows = []
+    for rel, h in _html_pages(root):
+        if 'Product' not in h: continue
+        for b in LD_BLOCK.findall(h):
+            for x in _nodes(b):
+                if isinstance(x, dict) and x.get('@type') == 'Product' and 'offers' not in x:
+                    rows.append({'level': 'ERROR', 'code': 'PRODUCT_NO_OFFERS',
+                                 'msg': 'Product من غير offers: %s' % str(x.get('name'))[:40], 'url': rel})
+    return rows
+
+
+HL = re.compile(r'<link\b[^>]*>', re.I)
+
+def _hreflangs(h):
+    out = {}
+    for tag in HL.findall(h):
+        if 'hreflang' not in tag: continue
+        l = re.search(r'hreflang="([^"]+)"', tag); u = re.search(r'href="([^"]+)"', tag)
+        if l and u: out.setdefault(l.group(1), u.group(1))
+    return out
+
+def _rel(u):
+    u = re.sub(r'^https?://arabiccontracts\.com', '', u)
+    u = u.lstrip('/')
+    if u == '' or u.endswith('/'): u += 'index.html'
+    return u
+
+def hreflang_check(root):
+    """hreflang لازم يكون متبادل: لو A بتقول B هى نسخة اللغة L، لازم B تقول A هى نسخة لغتها."""
+    m = {}; langof = {}
+    for rel, h in _html_pages(root):
+        lm = re.search(r'<html[^>]*\blang="([^"]+)"', h)
+        langof[rel] = (lm.group(1) if lm else '?')[:2]
+        d = _hreflangs(h)
+        if d: m[rel] = {k: _rel(v) for k, v in d.items()}
+    rows = []
+    for f, d in m.items():
+        L = langof.get(f, '?')
+        for lang, t in d.items():
+            if lang == 'x-default' or t == f or lang == L: continue
+            if not os.path.exists(os.path.join(root, t)):
+                rows.append({'level': 'WARN', 'code': 'HREFLANG_NOT_RECIPROCAL',
+                             'msg': '%s → %s (الملف مش موجود)' % (lang, t), 'url': f}); continue
+            if m.get(t, {}).get(L) != f:
+                rows.append({'level': 'WARN', 'code': 'HREFLANG_NOT_RECIPROCAL',
+                             'msg': '%s → %s والرجوع بيشاور على %s' % (lang, t, m.get(t, {}).get(L)), 'url': f})
+    return rows
+
 # ---------- مصدر خارجى واحد بيحمل صفحات كتير = نقطة فشل واحدة (WARN) ----------
 EXT_A = re.compile(r'<a\s[^>]*href="(https?://[^"]+)"', re.I)
 
@@ -284,6 +360,8 @@ def main():
         rows += dl_hash_checks(a.dir)
         rows += external_spof(a.dir)
         rows += jsonld_checks(a.dir)
+        rows += product_offers_check(a.dir)
+        rows += hreflang_check(a.dir)
     elif a.urls:
         for u in [l.strip() for l in open(a.urls) if l.strip()]:
             try:

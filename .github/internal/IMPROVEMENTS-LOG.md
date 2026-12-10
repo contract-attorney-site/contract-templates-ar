@@ -1557,3 +1557,20 @@
 - **القاعدة الجديدة:** `JSONLD_INVALID` **ERROR** — أى بلوك `application/ld+json` مبيتحللش. اتجرّبت على صفحتين مصنوعتين: الملزوقة اتلقطت، والمصفوفة عدّت.
 - **مفيش مولّد فى الريبو** بيطلّع البلوك ده (الـ`.py` الوحيدين `en/build_all_templates.py` و`en/build_sitemaps.py`)، فالحماية من التكرار هى القاعدة مش إصلاح مولّد.
 - **مين نفّذها:** وكيل النشر (task agent «مراجعة محتوى — الموارد البشرية»).
+## 180 — 2026-12-10 · `Product` من غير `offers` (٦٧ صفحة) + `hreflang` مش متبادل (٢٦ حالة)
+
+- **`Product` من غير `offers`:** **٦٧** صفحة كان فيها بند `Product` (name/description/image/brand) بدون `offers` — وده مش صالح عند جوجل، فالمنتج كله بيضيع. اتضاف نفس الشكل المستخدم فى الـ٢٩٨ التانية: `offers` بـ`price:"0"` و`priceCurrency:"USD"` و`availability:InStock` و`url` = **canonical الصفحة نفسها**. النتيجة: **٣٦٥** بند `Product` على الشجرة، كلهم بـ`offers`، صفر من غير.
+- **`hreflang` مش متبادل:** **٢٦** حالة:
+  - **١٩** صفحة (catalog-2…catalog-19 + jobs.html) كانت بتعلن `en → /en/catalog.html` (وjobs `→ /en/`) والصفحة التانية بترجع على `catalog.html` مش عليها. مفيش نسخة إنجليزية للترقيم (`en/catalog.html` صفحة واحدة ٩٤ بطاقة بدون pagination) وjobs.html مفيهاش نسخة إنجليزية أصلًا → **اتشال الـ`en`** وخليت `ar` و`x-default` **بيشاوروا على الصفحة نفسها**.
+  - **٧** صفحات عربية (car-rental-contract · legal-fees-contract · material-substitution-request · partnership-capital-contribution-schedule · settlement-agreement · shift-swap-request · shop-partnership-contract) كانت نسخهم الإنجليزية بتشاور عليهم ومفيش رد → **اتضاف `en`** على الصفحة العربية.
+- **القياس بعد الإصلاح:** صفر حالة غير متبادلة على الشجرة (٧٨٤ صفحة فيها hreflang).
+- **قواعد جديدة:** `PRODUCT_NO_OFFERS` (**ERROR**) و`HREFLANG_NOT_RECIPROCAL` (**WARN** — جوجل بيتجاهل الزوج، مش بيعاقب). اتجرّبت على صفحات مصنوعة: المنتج من غير offers اتلقط، والزوج غير المتبادل اتلقط، ولما بقى متبادل عدّى.
+- **مين نفّذها:** وكيل النشر (task agent «مراجعة محتوى — الموارد البشرية»).
+
+## 181 — 2026-12-10 · `Organization` + `BreadcrumbList` على ٤٠ صفحة مفيهاش JSON-LD
+
+- **الصفحات:** about · contact · cookies · privacy · refund · terms · disclaimer · deadlines · favorites · ١١ صفحة builder · ٨ صفحات `encyclopedia/work/` + فهرسها · ٧ صفحات إنجليزية (`en/about` · `en/catalog` · `en/contact` · `en/cookies` · `en/privacy` · `en/refund` · `en/terms`).
+- **المحتوى:** بلوك `Organization` واحد بنفس كيان الموقع الموجود (`عقود ونماذج إدارية` + `sameAs`)، وبلوك `BreadcrumbList` من المتجر للصفحة. أسماء الفتات من `<h1>` الصفحة نفسها، والرابط من `canonical`، وصفحات `encyclopedia/work/*` ليها فتة وسطى على فهرس القسم (`/encyclopedia/work/`) لأن ده المسار الحقيقى.
+- **مستثنى عن قصد:** `404.html` (noindex) · `googled47c16d407e5e39e.html` (ملف تحقق ملكية، بايتاته ما تتلمسش) · `en/all-templates.html` (**مش ملفى** — بتاع وكيل التطوير).
+- **النتيجة:** ٣٠٠٧ صفحة فيها JSON-LD صالح، صفر بلوك تالف، و٣ صفحات بس من غير JSON-LD (التلاتة المستثنيين).
+- **مين نفّذها:** وكيل النشر (task agent «مراجعة محتوى — الموارد البشرية»).
