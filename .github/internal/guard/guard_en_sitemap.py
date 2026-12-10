@@ -15,9 +15,13 @@ cannot see:
   2. no <loc> whose page declares a canonical pointing at a different URL — a page
      that has been consolidated must leave the sitemap, or the sitemap keeps
      advertising a page the page itself disowns;
-  3. no duplicate <loc>.
-Rule 2 is the one that matters: after a consolidation the page count is still
-right, so only the URL check catches it.
+  3. no duplicate <loc>;
+  4. no <loc> whose page carries <meta name="robots" content="noindex">. A page
+     that has been consolidated or retired is often noindexed rather than
+     deleted, and a sitemap that keeps submitting it asks Google to index a page
+     that refuses to be indexed.
+Rules 2 and 4 are the ones that matter: after a consolidation the page count is
+still right, so only the URL checks catch it.
 
   python3 .github/internal/guard/guard_en_sitemap.py          # exit 1 on any gap
   python3 .github/internal/guard/guard_en_sitemap.py --list   # just print the gaps
@@ -29,6 +33,7 @@ ROOT = os.path.abspath(os.path.join(HERE, '..', '..', '..'))
 SITEMAPS = ['sitemap-en.xml', 'en/sitemap.xml']
 ROOT_SITEMAP = 'sitemap.xml'
 BASE = 'https://arabiccontracts.com/'
+NOINDEX = re.compile(r'<meta[^>]+name=["\']robots["\'][^>]*noindex', re.I)
 
 
 def norm(url):
@@ -76,7 +81,7 @@ def canonical_of(path):
 
 
 def check_root():
-    """Three rules on the root sitemap: 200-able, canonical agrees, no duplicates."""
+    """Four rules on the root sitemap: 200-able, canonical agrees, no duplicates, not noindex."""
     p = os.path.join(ROOT, ROOT_SITEMAP)
     if not os.path.exists(p):
         print('FAIL: missing sitemap ' + ROOT_SITEMAP)
@@ -88,24 +93,28 @@ def check_root():
         if u in seen:
             dups.append(u)
         seen.add(u)
-    nofile, mismatch = [], []
+    nofile, mismatch, blocked = [], [], []
     for u in sorted(seen):
         f = loc_to_file(u)
         if f is None or not os.path.exists(f):
             nofile.append(u)
             continue
+        if NOINDEX.search(open(f, encoding='utf-8', errors='ignore').read(8000)):
+            blocked.append(u)
         c = canonical_of(f)
         if c and c != u:
             mismatch.append('%s -> %s' % (u, c))
-    print('%s: locs=%d unique=%d duplicate=%d no_file=%d canonical_elsewhere=%d'
-          % (ROOT_SITEMAP, len(locs), len(seen), len(dups), len(nofile), len(mismatch)))
+    print('%s: locs=%d unique=%d duplicate=%d no_file=%d canonical_elsewhere=%d noindex=%d'
+          % (ROOT_SITEMAP, len(locs), len(seen), len(dups), len(nofile), len(mismatch), len(blocked)))
     for u in dups:
         print('  DUPLICATE ' + u)
     for u in nofile:
         print('  NO-FILE   ' + u)
     for u in mismatch:
         print('  CANONICAL ' + u)
-    return len(dups) + len(nofile) + len(mismatch)
+    for u in blocked:
+        print('  NOINDEX   ' + u)
+    return len(dups) + len(nofile) + len(mismatch) + len(blocked)
 
 
 def main():
