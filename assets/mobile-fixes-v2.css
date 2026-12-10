@@ -1232,5 +1232,4 @@ html[lang="ar"] a[href="/which-contract.html"]{display:inline-block;padding-bloc
 /* شريط الكوكيز مش بيغطى المحتوى: الصفحة بتحجز مساحة بقدر ارتفاع الشريط طول ما هو ظاهر.
    --ccbar-h بيتحط من cookie-consent.js وبيرجع 0px بعد الموافقة، فالمساحة بتتشال فورًا.
    الأزرار فضلت 44px (حد اللمس) — الحل مساحة مش تصغير. */
-html body:has(.ccbar){padding-bottom:var(--ccbar-h,0px)}
 html body:has(.ccbar) footer{margin-bottom:0}
