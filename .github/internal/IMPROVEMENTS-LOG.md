@@ -1917,3 +1917,10 @@
 - **التحقق:** `sha_before` مطابق للحى (`817893fc`)، والـdiff +٧/−٥.
 - **الفاحص:** ERROR **٠** · `stale_refs=0`.
 - **مين نفّذها:** وكيل النشر.
+## 224 — 2026-12-10 · `_config.yml`: `gen` → `gen/` (٥ صفحات `general-*` كانت مستثناة من النشر)
+
+- **العيب:** `exclude: - gen` كان بيستثنى **كل ملف اسمه بيبدأ بـ`gen`**، لأن Jekyll بيطابق بالبادئة مش بالمجلد. النتيجة: `general-release.html` · `general-power-of-attorney.html` · `general-poa.html` · `general-official-power-of-attorney.html` · `general-leave-request.html` كلهم **٤٠٤ على الحافة** رغم إنهم فى `main` وسليمين.
+- **الدليل:** الـ404 جاية من GitHub Pages (`x-github-request-id`) مش Cloudflare · الملفات ملهاش front matter ولا Liquid ولا تعارض مسارات · صفحات نفس الكوميت اللى ضاف `general-power-of-attorney` بترجّع ٢٠٠ · كل `general-*` بترجّع ٤٠٤ وكل صفحة تانية ٢٠٠.
+- **الإصلاح:** `gen` → **`gen/`**. مجلد `gen/` يفضل مستثنى زى ما هو، والـ`general-*` يتحرّروا.
+- **الأثر:** ٥ صفحات بترجع + ٥٧ لينك على `general-release` و٥ على `general-power-of-attorney` بيسيبوا الـ404.
+- **مين نفّذها:** وكيل النشر.
