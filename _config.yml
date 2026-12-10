@@ -1,0 +1,12 @@
+# GitHub Pages: ملفات مش المفروض تتنشر على الموقع
+# (الملفات نفسها بتفضل فى الريبو — الاستثناء من النشر بس)
+exclude:
+  - gen
+  - SOURCE-DEFECTS.md
+  - hreflang-manifest.csv
+  - hreflang-manifest.json
+  - .gitignore
+  - .noop
+  - .github
+  - tools
+  - docs
