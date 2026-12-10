@@ -1,0 +1,8 @@
+{
+  "gate": "contract-attorney-bot <bot@arabiccontracts.com>",
+  "allowed": [
+    "contract-attorney-bot <bot@arabiccontracts.com>",
+    "site-bot <site-bot@users.noreply.github.com>"
+  ],
+  "note": "Only the gate identity may author a commit on main. site-bot is the identity the repo's own one-shot workflows (site-clean, site-fix2/3, t1cnt, wa-float) commit with. Any other author or committer is an ERROR: a hand-made commit, a second tool, or a drifting local git config."
+}

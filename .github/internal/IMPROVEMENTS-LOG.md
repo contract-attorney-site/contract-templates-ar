@@ -2146,3 +2146,13 @@
 - **الأثر المقيس:** ٢٥٥ صفحة (٢٣١ إنجليزى + ٢٤ عربى) بترجع متماثلة عند ≤٦٠٠px (٣٤/٣٤)، وصفر تغيير فوق ٦٤٠px، وصفر تغيير فى ١,٣٣١ صفحة عندها `contract-design.css` (قاعدتها بتكسب أصلاً).
 - **`?v=`:** `style.css` ← `dab5cb33` فى ٢,١٣٩ صفحة.
 - **مين نفّذها:** وكيل النشر.
+## 258 — 2026-12-10 · الفاحص بقى يفشل على أى ERROR + حارس هوية الكوميت
+
+- **العيب الأول:** `checker/gate.py` كان بيفشل على الـERROR **الجديد** بس، وأى ERROR مكتوب فى `known-issues.json` كان بيعدّى. البوابة كانت فاضية من معناها.
+- **العيب التانى:** مفيش حاجة بتمنع كوميت بهوية تانية. كوميت `5438db61` (١٦:١٣) اتعمل بهوية `contract-attorney-site <site@arabiccontracts.com>` مش هوية البوابة، والـPAT نفسه هو حساب `contract-attorney-site` فـGitHub بيعرض `author.login = NONE` لكل الكوميتات — سطر الـgit author هو الفرق الوحيد.
+- **اللى اتعمل:**
+  - `checker/gate.py`: بيفشل على **أى** ERROR داخل النطاق. `known-issues.json` بقى بيلوّن السطر (NEW/KNOWN) ومابيعفّيش حد. الملف فاضى (٠ بند) فالسلوك النهاردة زى قبل كده، بس البوابة اتقفلت.
+  - `guard/guard_commit_identity.py` + `guard/commit-identity.json`: كل كوميت فى مدى الدفع لازم يكون author وcommitter بتاع البوابة (`contract-attorney-bot <bot@arabiccontracts.com>`) أو `site-bot` بتاع الـworkflows القديمة. أى هوية تانية → ERROR. كوميتات الميرج بتتخطى.
+  - `.github/workflows/guard.yml` **مكتوب وجاهز بس مش مرفوع**: الـPAT مالوش `workflow` scope، وGitHub رفض الدفع (`refusing to allow a Personal Access Token to create or update workflow`). محتاج صلاحية من صاحب الحساب.
+- **الفاحص:** ERROR **٠** · in scope ٠ · known ٠ · new ٠.
+- **مين نفّذها:** وكيل النشر.

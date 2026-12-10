@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
-"""Pre-push gate: fail on a NEW error only.
+"""Pre-push gate: fail on ANY in-scope error.
 
-Runs check.py over the checkout and compares its ERROR rows with
-known-issues.json (accepted, tracked defects). An ERROR whose (code, url)
-pair is not in that file stops the push; a known one is reported and ignored.
+Runs check.py over the checkout. Every ERROR row that is in scope stops the
+push, whether or not it is listed in known-issues.json: that file no longer
+excuses an error, it only labels one as a tracked defect so the report can
+separate a regression from a known one. An allowlist that silently passes a
+known ERROR empties the gate of its meaning.
 
   python3 .github/internal/guard/checker/gate.py [--dir .]
 """
@@ -52,14 +54,18 @@ def main():
             new.append((r['code'], url))
     inscope = [r for r in rows
                if not out_of_scope(r['url'].replace('https://arabiccontracts.com/', ''), a.dir)]
+    known_hit = [r for r in inscope if (r['code'], r['url'].replace('https://arabiccontracts.com/', '')) in known]
     print('ERROR rows=%d  in scope=%d  known=%d  new=%d'
-          % (len(rows), len(inscope), len(inscope) - len(new), len(new)))
+          % (len(rows), len(inscope), len(known_hit), len(new)))
     for c, u in sorted(set(new)):
-        print('NEW %-22s %s' % (c, u))
-    if new:
-        print('\nFAIL: new errors above. Fix them or add them to known-issues.json deliberately.')
+        print('NEW   %-20s %s' % (c, u))
+    for c, u in sorted(set((r['code'], r['url'].replace('https://arabiccontracts.com/', '')) for r in known_hit)):
+        print('KNOWN %-20s %s' % (c, u))
+    if inscope:
+        print('\nFAIL: %d in-scope error(s). known-issues.json no longer excuses an ERROR; '
+              'fix the defect or delete the rule deliberately.' % len(set((r['code'], r['url']) for r in inscope)))
         sys.exit(1)
-    print('OK: no new error beyond known-issues.json')
+    print('OK: no in-scope error')
 
 
 if __name__ == '__main__':
