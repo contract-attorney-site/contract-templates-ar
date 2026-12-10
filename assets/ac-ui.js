@@ -225,9 +225,9 @@ if(document.readyState!=='loading')sync();else document.addEventListener('DOMCon
       var hcEl = document.getElementById('homecount');
       if (hcEl) {
         var hcTxt = hcEl.textContent || '';
-        var nAr = toAr(n);
-        if (hcTxt && hcTxt.indexOf(nAr) === -1) {
-          hcEl.textContent = hcTxt.replace(/[0-9\u0660-\u0669][0-9\u0660-\u0669,]*/, nAr);
+        var nAscii = String(n);
+        if (hcTxt && hcTxt.indexOf(nAscii) === -1) {
+          hcEl.textContent = hcTxt.replace(/[0-9\u0660-\u0669][0-9\u0660-\u0669,]*/, nAscii);
         }
       }
       var html = '<b>' + toAr(n) + '</b><span>نموذج مجاني — تحميل فورى بدون تسجيل</span>';
