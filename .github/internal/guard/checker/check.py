@@ -215,6 +215,30 @@ def dl_hash_checks(root):
                                  'url': rel})
     return rows
 
+
+# ---------- مصدر خارجى واحد بيحمل صفحات كتير = نقطة فشل واحدة (WARN) ----------
+EXT_A = re.compile(r'<a\s[^>]*href="(https?://[^"]+)"', re.I)
+
+def external_spof(root, limit=50):
+    """أى href خارجى متكرر على limit صفحة أو أكتر → WARN (مش ERROR، مش بيوقف دفع)."""
+    pages = {}
+    for r, _, fs in os.walk(root):
+        if '/.git' in r: continue
+        for f in fs:
+            if not f.endswith('.html'): continue
+            p = os.path.join(r, f)
+            rel = os.path.relpath(p, root).replace(os.sep, '/')
+            try:
+                h = open(p, encoding='utf-8', errors='replace').read()
+            except Exception:
+                continue
+            for u in set(EXT_A.findall(h)):
+                if 'arabiccontracts.com' in u: continue
+                pages.setdefault(u, set()).add(rel)
+    return [{'level': 'WARN', 'code': 'EXTERNAL_SPOF',
+             'msg': '%d صفحة بتشاور على نفس المصدر الخارجى' % len(v), 'url': u}
+            for u, v in sorted(pages.items(), key=lambda x: -len(x[1])) if len(v) >= limit]
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--dir'); ap.add_argument('--urls'); ap.add_argument('--base', default='https://arabiccontracts.com/')
@@ -230,6 +254,7 @@ def main():
                     rel = os.path.relpath(p, a.dir).replace(os.sep, '/')
                     rows += checks(a.base + rel, open(p, encoding='utf-8', errors='replace').read())
         rows += dl_hash_checks(a.dir)
+        rows += external_spof(a.dir)
     elif a.urls:
         for u in [l.strip() for l in open(a.urls) if l.strip()]:
             try:
