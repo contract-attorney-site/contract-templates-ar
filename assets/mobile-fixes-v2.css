@@ -798,8 +798,8 @@ html.floats-scrolling .wafloat.wafloat{
 }
 /* مبيغطيش عنوان: wa-float.js بيحط .wa-cover لما صندوق الزر يتقاطع مع أى h1/h2 ظاهر.
    لازم تخصيص (٠،٣،٢) وبعد بلوك «ظاهر دائمًا» فوق عشان تكسبه. */
-html body .wafloat.wafloat.wa-cover{
-  opacity:0!important;visibility:hidden!important;pointer-events:none!important;transform:translateY(10px)!important;
+html body .wafloat.wafloat.wa-cover:not(#zz):not(#zy):not(#zx){
+  display:none!important;opacity:0!important;visibility:hidden!important;pointer-events:none!important;
 }
 html body .wafloat.wafloat:hover,html body .wafloat.wafloat:focus-visible{background:#1EBE5D!important;transform:scale(1.06)!important}
 html body .wafloat.wafloat::before{content:none!important;display:none!important}
