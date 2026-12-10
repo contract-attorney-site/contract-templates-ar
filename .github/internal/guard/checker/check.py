@@ -122,6 +122,19 @@ def checks(url, h, kind=None):
             add('WARN', 'CURRENCY_' + tag, '%d ذكر لعملة %s' % (c, tag))
     if SAUDI_LAW.search(t):
         add('WARN', 'SAUDI_LAW_MENTION', 'ذكر لنظام سعودى فى المتن')
+    # ٤.٤) لينك مقلوب: الستايل فى النص والنص فى الستايل (عيب related-contracts)
+    for am in re.finditer(r'<a\s([^>]*?)>([^<]*)</a>', h):
+        attrs, txt = am.group(1), am.group(2)
+        sm = re.search(r'style="([^"]*)"', attrs)
+        sv = sm.group(1) if sm else None
+        bad = False
+        if '!important' in txt or 'style=' in txt or re.search(r'#[0-9a-fA-F]{6}', txt):
+            bad = True
+        elif sv is not None and sv.strip() and ':' not in sv:
+            bad = True
+        if bad:
+            add('ERROR', 'ANCHOR_TEXT_IS_CSS', 'لينك نصه ستايل: ' + (txt[:40] or sv or '')[:40])
+            break
     # ٤.٥) توكنات قوالب مش مستبدلة (?v=__MM__ وأخواتها) — عيب كاش بستنج + سكربتات ناقصة
     ph = sorted(set(re.findall(r'\?v=(__[A-Za-z0-9_]+__)', h)))
     if ph:
