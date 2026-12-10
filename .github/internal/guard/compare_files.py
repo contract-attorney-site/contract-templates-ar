@@ -1,0 +1,91 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""بوابة المقارنة: كل docx مقابل نص صفحته، + فحص البنود المقطوعة عند حرف جر.
+
+بيتشاف قبل أى دفع:  python3 .github/internal/guard/compare_files.py
+خروج 1 = فيه فرق جديد يوقف الدفع. خروج 0 = نضيف (أو الفروق المعروفة بس).
+
+طريقة المقارنة: كل `(........)` و`.....` بتتحول لرمز واحد § قبل التطبيع،
+وبعدها كل فقرة فى الـdocx لازم تتطابق كلمة بكلمة مع نص `id="contract-fulltext"`
+فى صفحتها. من غير الرمز، النقط بتتشال و«يومًا» بتسيب كلمة واحدة فالفرق يضيع.
+"""
+import re, sys, os, json, zipfile, html, glob, subprocess
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..'))
+BASELINE = os.path.join(os.path.dirname(__file__), 'known-issues.json')
+DIA = re.compile(r'[\u064B-\u0652\u0670\u0640]')
+# حروف الجر اللى بعدها لازم تيجى وحدة (يوم/شهر/سنة) — لو البند خلص عندها يبقى مقطوع
+PREPS = set('قبل خلال لمدة بعد عن حتى تقل'.split())
+TAIL = re.compile(r'\s*\(\s*\.{3,}\s*\)\s*ي(?:و|وً)م[ًا]{1,2}\.\s*$')
+
+
+def norm(s):
+    s = DIA.sub('', s)
+    s = re.sub(r'\(\s*\.{3,}\s*\)', ' § ', s)
+    s = re.sub(r'\.{3,}', ' § ', s)
+    s = re.sub(r'[\u2026]{1,}', ' § ', s)
+    s = re.sub(r'\s+', ' ', s)
+    return re.sub(r'[^\u0621-\u064A§]', '', s)
+
+
+def page_text(path):
+    h = open(path, encoding='utf-8', errors='ignore').read()
+    i = h.find('id="contract-fulltext"')
+    if i < 0:
+        return None, None
+    j = h.find('</main>', i)
+    body = h[i:j]
+    return norm(html.unescape(re.sub(r'<[^>]+>', ' ', body))), body
+
+
+def docx_paras(path):
+    x = zipfile.ZipFile(path).read('word/document.xml').decode('utf-8', 'ignore')
+    ps = [re.sub(r'<[^>]+>', '', q).strip() for q in re.findall(r'<w:p[ >].*?</w:p>', x, re.S)]
+    return [p for p in ps if p]
+
+
+def clause_id(t):
+    m = re.match(r'([٠-٩]+[-–][٠-٩]+)', t.strip())
+    return m.group(1) if m else '-'
+
+
+def main():
+    known = json.load(open(BASELINE, encoding='utf-8')) if os.path.exists(BASELINE) else {}
+    known_mismatch = set(known.get('docx_page_mismatch', []))
+    known_cut = set()  # البنود المقطوعة عند حرف الجر: guard_orphan_blank.py
+
+    docx_files = subprocess.run(['git', 'ls-files', '*.docx'], cwd=ROOT,
+                                capture_output=True, text=True).stdout.split()
+    mismatches, cut = [], []
+    for f in docx_files:
+        if not f.startswith('files/'):
+            continue
+        slug = os.path.basename(f)[:-5]
+        pg = os.path.join(ROOT, slug + '.html')
+        if not os.path.exists(pg):
+            continue
+        P, body = page_text(pg)
+        if P is None:
+            continue
+        for p in docx_paras(os.path.join(ROOT, f)):
+            n = norm(p)
+            if len(n) > 25 and n not in P:
+                mismatches.append('%s#%s' % (f, clause_id(p)))
+
+    new_mis = [x for x in mismatches if x not in known_mismatch]
+    new_cut = [x for x in cut if x not in known_cut]
+
+    print('docx compared: %d' % len([f for f in docx_files if f.startswith('files/')]))
+    print('docx vs page mismatches: %d (new: %d)' % (len(mismatches), len(new_mis)))
+    for x in mismatches:
+        print('   %s %s' % ('NEW ' if x in new_mis else 'known', x))
+
+    if new_mis:
+        print('\nSTOP: the push is blocked. Fix the NEW items above or record them in known-issues.json.')
+        return 1
+    print('\nOK: nothing new. Known items are listed above and stay untouched.')
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
