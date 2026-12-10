@@ -1108,7 +1108,7 @@ p:has(#vc){opacity:1!important;color:#EADFC4!important}
   header.top .logo{max-width:calc(100% - 110px)!important;min-width:0!important;overflow:visible!important}
   header.top .logo .bn{min-width:0!important}
   header.top .logo .bn b{font-size:1rem!important;line-height:1.3!important;display:block!important}
-  header.top .logo .bn small{font-size:.7rem!important;line-height:1.35!important;display:block!important;margin-top:2px!important;white-space:nowrap!important;color:#e9d9b4!important}
+  header.top .logo .bn small{font-size:.7rem!important;line-height:1.35!important;margin-top:2px!important;white-space:nowrap!important;color:#e9d9b4!important}
   header.top nav{width:100%!important;box-sizing:border-box!important;padding-inline:14px!important}
 }
 
