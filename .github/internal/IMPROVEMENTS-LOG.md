@@ -964,3 +964,7 @@
 - **no-op (٣):** `hr-course-report` · `hr-secondment-assignment` · `hr-secondment-report` — ملفاتهم فى الحزمة مطابقة للـHEAD بالبايت (إصلاح الـ`<div id="contract-fulltext">` كان نزل فى `56c32477d3`).
 - **البوابات:** ٠ تغيير فى مفاتيح `?v=` · ٠ فى hreflang · ٠ فى قيمة canonical أو `<title>` أو `<meta description>` أو `og:url` · ٠ فى عدد `<h3>`.
 - **للأمام:** `cf-final-handover` · `cf-interim-payment-certificate` · `f72-w40-vehicle-log` موجودين كمان فى `batch26` بنفس الحذف — بعد الكوميت ده هيطابقوا الريبو، فلازم يتشالوا من `batch26`.
+
+## 112 — 2026-12-10 — batch23: هاء فارسية U+06D5 → هاء عربية فى صفحتين
+- `hr-secondment-assignment` و`hr-secondment-assignment-statement`: «مزاياە» → «مزاياها» فى `<li>` واحد لكل صفحة، ومفيش أى تغيير تانى (٠ تغيير فى `?v=` أو hreflang أو canonical أو `<title>` أو الوصف).
+- الصفحة الأولى كانت لسه محتاجة إصلاح الـ`<div id="contract-fulltext">` كمان، بس ده نزل قبلها فى `56c32477d3`، فالباقى كان سطر الكلمة بس — مطابق لتوقّع الأب.
