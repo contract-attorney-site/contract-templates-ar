@@ -815,3 +815,8 @@
 - إعادة مفتاح `mobile-fixes-v2.css` → `a643dd1e` على 2686 صفحة.
 - `mobile-menu.js` رجع للمفتاح الصح `c31aef2b` في الـ٨ صفحات الجديدة (المولّد بيطلع مفتاح قديم).
 - hreflang (ar/en/x-default) على ٨ صفحات عربية + ٨ مداخل سايتماب (2669).
+
+## 88 — 2026-12-10 02:44 — ١٢ صفحة إنجليزية (forms4/5/6)
+- `/en/`: card-receipt-acknowledgment · document-receipt-acknowledgment · pet-custody-acknowledgment · cash-handover-form · shift-handover-form · documents-return-undertaking · document-collection-authorization · internal-delegation-form · purchase-order · invoice-credit-note · custody-inventory-sheet · purchase-request (+ docx/pdf).
+- مفاتيح: `mobile-fixes-v2.css` → `a643dd1e` · `mobile-menu.js` → `c31aef2b` (المولّد بيطلع 29a01eb7 قديم).
+- hreflang على ١٢ صفحة عربية + ١٢ مدخل سايتماب (2681).
