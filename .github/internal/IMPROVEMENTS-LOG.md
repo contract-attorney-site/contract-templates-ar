@@ -2031,3 +2031,9 @@
 - **٥ صفحات** (`general-power-of-attorney` · `mou-between-companies` · `saudi-employment-contract` · `services-provision-contract` · `settlement-agreement`): العدّاد `ac-count` من أرقام هندية لغربية (`٢٠ بند` → `20 بند`) مع نص السؤال وJSON-LD.
 - **صفر تغيير فى نص العقد** — ٢٧ إضافة / ٣١ حذف كلهم فى القايمة والعدّاد.
 - **مين نفّذها:** وكيل النشر.
+## 240 — 2026-12-10 · ٥ صفحات `namadhij/*` الـcanonical كان بيشاور على نفسها
+
+- `namadhij/employment` · `namadhij/resignation` · `namadhij/contracting` · `namadhij/partnership` · `namadhij/rental`: الـ`refresh` كان رايح `/catalog.html` صح، بس الـ`canonical` و`og:url` كانوا على نفس المسار — نفس عيب `namadhij/index.html` اللى اتصلح قبلهم. بقوا `https://arabiccontracts.com/catalog.html`.
+- **فحص الموقع كله:** صفحة فيها `refresh` لصفحة تانية و`canonical` على نفسها = **٥، وبس**. صفر بعد الإصلاح.
+- **الدرس:** فلتر «صفحة تحويل» اللى بيستثنى `canonical = نفسها` بيخفى بالظبط العيب ده. الفحص الصح بيبدأ من وجود `refresh` لمسار مختلف، وبعدين يقارن الـcanonical.
+- **مين نفّذها:** وكيل النشر.
