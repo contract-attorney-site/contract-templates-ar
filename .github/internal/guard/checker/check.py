@@ -169,6 +169,52 @@ def checks(url, h, kind=None):
         add('WARN', 'THIN_NO_NOINDEX', 'نص %d كلمة بدون noindex' % words)
     return out
 
+
+# ---------- لينك تحميل بـ?v= لازم يساوى هاش الملف ----------
+DL = re.compile(r'href="(?:[^"]*?/)?((?:en/)?files/[^"?]+)\?v=([0-9a-f]{8})"')
+
+def dl_hash_checks(root):
+    """كل لينك تحميل ?v=<sha8> لازم يطابق sha256[:8] للملف على الديسك."""
+    import hashlib
+    cache = {}
+    rows = []
+    for r, _, fs in os.walk(root):
+        if '/.git' in r: continue
+        for f in fs:
+            p = os.path.join(r, f)
+            try:
+                cache[os.path.relpath(p, root).replace(os.sep, '/')] = hashlib.sha256(open(p, 'rb').read()).hexdigest()[:8]
+            except Exception:
+                pass
+    seen = set()
+    for r, _, fs in os.walk(root):
+        if '/.git' in r: continue
+        for f in fs:
+            if not f.endswith('.html'): continue
+            p = os.path.join(r, f)
+            rel = os.path.relpath(p, root).replace(os.sep, '/')
+            try:
+                h = open(p, encoding='utf-8', errors='replace').read()
+            except Exception:
+                continue
+            for m in DL.finditer(h):
+                name, v = m.group(1), m.group(2)
+                if name not in cache:
+                    try:
+                        from urllib.parse import unquote
+                        name = unquote(name)
+                    except Exception:
+                        pass
+                if name not in cache: continue
+                if cache[name] != v:
+                    key = (rel, name)
+                    if key in seen: continue
+                    seen.add(key)
+                    rows.append({'level': 'ERROR', 'code': 'DL_STALE_V',
+                                 'msg': '%s?v=%s (الملف %s)' % (name, v, cache[name]),
+                                 'url': rel})
+    return rows
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--dir'); ap.add_argument('--urls'); ap.add_argument('--base', default='https://arabiccontracts.com/')
@@ -183,6 +229,7 @@ def main():
                     p = os.path.join(root, f)
                     rel = os.path.relpath(p, a.dir).replace(os.sep, '/')
                     rows += checks(a.base + rel, open(p, encoding='utf-8', errors='replace').read())
+        rows += dl_hash_checks(a.dir)
     elif a.urls:
         for u in [l.strip() for l in open(a.urls) if l.strip()]:
             try:
