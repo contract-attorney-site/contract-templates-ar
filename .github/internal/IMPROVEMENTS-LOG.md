@@ -785,3 +785,17 @@
 - **ملاحظة الصيغة:** المادتان ٥١ و٥٣ مذكورتان بصيغتهما المعدَّلة بالمرسوم الملكي (م/٤٤) بتاريخ ١٤٤٦/٢/٨هـ، ومكتوب ده في الصفحة نفسها.
 - **الروابط:** ٢٩ رابط داخلى كلهم ٢٠٠ · ١٠ نماذج عقود عمل · ٥ روابط أقسام · ٣ بلوكات JSON-LD (BreadcrumbList + CollectionPage/ItemList + FAQPage بخمسة أسئلة).
 - **sitemap:** +١ loc · **ورابط داخلى جديد من `employment-contracts.html`** إلى الصفحة.
+
+## 84. 2026-12-10 02:28 — صفحة «صيغة عقد إيجار سكني» بمراجع إيجار الرسمية
+
+- **ملف جديد:** `saudi-residential-lease.html` — صفحة تجميع لا نص عقد.
+- **المرجع:** صفحتا «عقد إيجار السكني» و«عقد إيجار الموحد» على `ejar.sa` + نموذج العقد الموحد PDF. الاقتباسات من التزامات المستأجر (دفع الأجرة · الاستخدام السكني · التعديل بموافقة خطية · الضمان · فواتير الخدمات) والتزامات المؤجر (الصيانة الدورية · سلامة المبنى · الأجزاء المشتركة · سريان العقد عند انتقال الملكية) وقاعدة الفسخ (تأخر ١٥/٣٠ يومًا بعد مهلة السداد).
+- **٣ بلوكات JSON-LD** (BreadcrumbList + CollectionPage/ItemList + FAQPage بخمسة أسئلة) · ١٠ نماذج إيجار · sitemap +١.
+
+## 85. 2026-12-10 02:28 — ٥ صفحات إنجليزية + ٦ ملفات Word/PDF + hreflang على ٥ صفحات عربية
+
+- **صفحات `/en/`:** `contracting-contract` · `debt-assignment` · `special-power-of-attorney-to-sell-property` · `power-of-attorney-to-manage-farm` · `special-power-of-attorney-for-vehicle`.
+- **مفتاح قديم اتصلّح:** الخمس صفحات كانت جاية بـ`mobile-menu.js?v=29a01eb7` → `c31aef2b` قبل الدفع (قاعدة: أى مفتاح مش مطابق للهاش الحى = رفض).
+- **`en/files/`:** ٦ ملفات (`contracting-contract` · `debt-assignment` · `special-power-of-attorney-to-sell-property` — docx+pdf) فوق الملفات الموجودة.
+- **hreflang:** ٣ أسطر (ar/en/x-default) بعد سطر canonical مباشرةً في ٥ صفحات عربية — head بس، صفر لمس نص.
+- **sitemap:** +٥ مسارات `/en/` +صفحة الإيجار السعودية → **٢٦٥٧ loc**.
