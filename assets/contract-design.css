@@ -349,10 +349,12 @@ html body:has(#contract-fulltext) ul.clauses li::after{
 @media (min-width:821px){#ac-tocbar{display:none}}
 /* D2 (mobile): at <=600px the seo-more block gets background:#07162f!important, and .ac-link #826536 on it is 3.32:1.
    brand light gold = 9.46:1. scoped to the same breakpoint so the desktop/cream case keeps #826536 (4.99:1). */
-/* P1: اللون حسب الأب، مش أرضية ثابتة. الأرضية الثابتة عملت مستطيل كريمى على البلوك الغامق (f8d8658d19).
-   فاتح: #826536 على #F7F5F0 = 4.99 · غامق: #D8B95C على #07162f = 9.46 وعلى #12263A = 8.07. */
-@media (max-width:600px){.seo-more a.ac-link,.seo-more a.ac-link:visited{background:transparent;color:#826536;padding:0;border-radius:0}
-body>p:last-of-type .seo-more a.ac-link,body>p:last-of-type .seo-more a.ac-link:visited{color:#D8B95C}}
+/* P1: الغامق اللى `.seo-more` كان واقف عليه أثر جانبى من `body>p:last-of-type` (خلفية #07162f + padding 10px 64px + خط 12px)،
+   مش تصميم: صفر كلاس غامق مقصود فى الـmarkup، و١٦٥ صفحة واقعة تحته بالغلط. فالأثر بيتشال عن `.seo-more` بس، واللون واحد: #826536 على #F7F5F0 = 4.99.
+   الأساس سلكتور عادى من غير :has (يشتغل على أى متصفح)، و:has زيادة للحالة المتداخلة بس. */
+body>p.seo-more:last-of-type{background:transparent!important;color:inherit!important;padding:0 16px!important;margin:26px auto 4px!important;font-size:15px!important;line-height:1.9!important;text-align:start!important}
+body>p:last-of-type:has(.seo-more){background:transparent!important;color:inherit!important;padding:0 16px!important;font-size:15px!important;text-align:start!important}
+@media (max-width:600px){.seo-more a.ac-link,.seo-more a.ac-link:visited{background:transparent;color:#826536;padding:0;border-radius:0}}
 
 /* D3 (mobile): the fixed clause tocbar (#ac-tocbar, top:56px) covered the heading after a TOC jump:
    the inline rule had scroll-margin-top:52px while the bar bottom is 92-109px. Measured max bar height = 53px.
