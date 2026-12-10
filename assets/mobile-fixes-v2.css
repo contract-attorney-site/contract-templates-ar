@@ -1195,3 +1195,14 @@ body{padding-bottom:max(96px, calc(var(--ccbar-h) + var(--dlbar-h) + 12px))!impo
    تحط فى آخر /assets/mobile-fixes-v2.css. مقيس على 45/45 صفحة، عرض 1280. */
 html:lang(en) body{font-family:"Inter","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif!important}
 html:lang(en) h1,html:lang(en) h2,html:lang(en) h3,html:lang(en) h4,html:lang(en) .price b,html:lang(en) .sticky-bar b{font-family:"Source Serif 4",Georgia,"Times New Roman",serif!important}
+
+/* إصلاحات الرئيسية العربية — مقيسة على اللايف 2026-12-10، عرض 390 و1280.
+   تحط فى آخر /assets/mobile-fixes-v2.css (الملف اللى الصفحة بتحمّله أصلًا). */
+
+/* 1) صفحات العقود ذات .ac-dl: العنوان الفرعى "مجانًا · بدون تسجيل" كان بيتكسر سطرين
+      فزرار التحميل يطلع 82px عند 390 و112px عند 1280 بدل 58px. */
+html[lang="ar"] .ac-dl .ac-btn span{white-space:nowrap!important}
+
+/* 2) لينك "أي عقد أحتاج؟ دليل يربط حالتك…" فى الهيرو: مساحة اللمس كانت 15px بس.
+      بقت 40px، وصفر سكرول أفقى. */
+html[lang="ar"] a[href="/which-contract.html"]{display:inline-block;padding-block:.6rem;padding-inline:.25rem;line-height:1.4}
