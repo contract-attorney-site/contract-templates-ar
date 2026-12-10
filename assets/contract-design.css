@@ -639,3 +639,19 @@ html body:has(#contract-fulltext) .hero .ac-dl--end .ac-btn:not(#p1):not(#p2):fo
   html body #contract-fulltext:not(#p1):not(#p2):not(#p3) h3:not(#p1){
     break-after:avoid!important;page-break-after:avoid!important}
 }
+
+/* ===== ١٠) موبايل: شريط التحميل الثابت يختفي لما كتلة آخر الصفحة تبقى فى الشاشة =====
+   ليه: على الموبايل dl-track.js بيحقن #ac-dlbar ثابت تحت، وبيظهر فى نفس وقت زراير
+   كتلة النهاية، فيبقى صفّين أزرار تحميل فى نفس الشاشة. الحل نفس حل الديسكتوب بالظبط:
+   opacity مش display — مفيش reflow، وارتفاع الشريط مايتغيّرش، فقيمة --dlbar-h (مالكها
+   dl-track.js) وpadding الصفحة يفضلوا زى ما هما، ومفيش قفزة.
+   المدى max-width:820px هو نفس مدى ظهور الشريط فى ab.css؛ فوق 820 الشريط display:none
+   أصلاً، ومسار الديسكتوب (min-width:980px) مالوش أى علاقة بالسمة دى. */
+@media (max-width:820px){
+  html[data-end-inview-m] body #ac-dlbar:not(#p1):not(#p2):not(#p3){
+    opacity:0 !important;
+    visibility:hidden !important;
+    pointer-events:none !important;
+    transition:opacity .18s ease, visibility 0s linear .18s !important;
+  }
+}

@@ -134,3 +134,37 @@ if(document.readyState!=='loading')sync();else document.addEventListener('DOMCon
     sync();
   } catch (e) { /* مفيش أى أثر على الصفحة */ }
 })();
+
+/* ===== 2026-12-10 — موبايل: إخفاء شريط التحميل الثابت #ac-dlbar لما كتلة آخر الصفحة تدخل الشاشة =====
+   نفس منطق الديسكتوب، بس بسمة مستقلة (data-end-inview-m) عشان مسار الديسكتوب يفضل
+   بايت-بايت زى ما هو ومايحصلش تعارض على نفس السمة.
+   الشريط بيتحقن من dl-track.js، فمفيش اعتماد عليه هنا: الإخفاء كله بـCSS على
+   html[data-end-inview-m] #ac-dlbar. الشريط ظاهر لحد 820px بس، فالسمة بتتحط فى نفس المدى.
+   لو .ac-dl--end مش موجود فى الصفحة بيخرج بهدوء. */
+(function () {
+  'use strict';
+  try {
+    var end = document.querySelector('.ac-dl--end');
+    if (!end || !('IntersectionObserver' in window) || !window.matchMedia) return;
+    var mq = window.matchMedia('(max-width:820px)');
+    var io = null;
+    function onEntries(entries) {
+      var vis = entries[0] && entries[0].isIntersecting;
+      if (vis) document.documentElement.setAttribute('data-end-inview-m', '');
+      else document.documentElement.removeAttribute('data-end-inview-m');
+    }
+    function start() {
+      if (io) return;
+      io = new IntersectionObserver(onEntries, { threshold: 0 });
+      io.observe(end);
+    }
+    function stop() {
+      if (io) { io.disconnect(); io = null; }
+      document.documentElement.removeAttribute('data-end-inview-m');
+    }
+    function sync() { if (mq.matches) start(); else stop(); }
+    if (mq.addEventListener) mq.addEventListener('change', sync);
+    else if (mq.addListener) mq.addListener(sync);
+    sync();
+  } catch (e) { /* مفيش أى أثر على الصفحة */ }
+})();
