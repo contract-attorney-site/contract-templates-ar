@@ -509,3 +509,49 @@ body:has(#grid) .chips a.chip-all{display:inline-flex!important;align-items:cent
 @media (min-width:861px){
   body:has(#grid) .hero2 .scales2{width:280px!important;height:280px!important}
 }
+/* ===== v12 (rebased on live home-ds.css 81949bc4) ===== */
+/* 1) زرار واتساب العائم (موبايل فقط): ظاهر افتراضياً، والسكربت هو اللى بيضيف .wa-off قبل scroll 200 */
+body:has(#grid) .wafloat{transition:opacity .18s ease}
+@media (max-width:560px){body:has(#grid) .wafloat.wa-off{opacity:0!important;visibility:hidden!important;pointer-events:none!important}}
+/* 3) «المفضلة» أيقونة ٤٤×٤٤ فى ركن الكارت، بدون إطار ولا نص */
+body:has(#grid) #grid .card{position:relative!important}
+body:has(#grid) #grid .card .row .fav-btn{position:absolute!important;top:2px!important;inset-inline-end:2px!important;inset-inline-start:auto!important;left:2px!important;right:auto!important;width:44px!important;min-width:44px!important;height:44px!important;min-height:44px!important;padding:0!important;border:0!important;background:transparent!important;box-shadow:none!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;border-radius:50%!important;z-index:2!important}
+body:has(#grid) #grid .card .row .fav-btn .fav-txt{position:absolute!important;width:1px!important;height:1px!important;margin:-1px!important;padding:0!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important;border:0!important}
+body:has(#grid) #grid .card .row .fav-btn .fav-ic{font-size:22px!important;line-height:1!important;color:#B08D57!important}
+body:has(#grid) #grid .card .row .fav-btn[aria-pressed="true"]{background:rgba(176,141,87,.16)!important}
+body:has(#grid) #grid .card .row .dlink{flex:1 1 auto!important}
+
+/* ===== v12 ===== */
+/* 7) إخفاء سكرول بار صف الشرائح (الكروم + فايرفوكس) */
+body:has(#grid) .chips{scrollbar-width:none!important;-ms-overflow-style:none!important}
+body:has(#grid) .chips::-webkit-scrollbar{display:none!important;width:0!important;height:0!important}
+/* 5) دلالة تمرير: تدرّج على الحرف + سهم (خارج حاوية السكرول) */
+body:has(#grid) .chips-wrap{position:relative}
+body:has(#grid) .chips-more{position:absolute;top:0;bottom:0;width:40px;display:none;align-items:center;pointer-events:none;font-size:20px;line-height:1;font-weight:900;color:#8a6d3f}
+body:has(#grid) .chips-more::before{content:""}
+body:has(#grid) .chips-more-l{left:0;justify-content:flex-start;padding-inline-start:5px;background:linear-gradient(90deg,#f7f5f0 0%,rgba(247,245,240,.94) 40%,rgba(247,245,240,0) 100%)}
+body:has(#grid) .chips-more-r{right:0;justify-content:flex-end;padding-inline-end:5px;background:linear-gradient(270deg,#f7f5f0 0%,rgba(247,245,240,.94) 40%,rgba(247,245,240,0) 100%)}
+body:has(#grid) .chips-more-l::after{content:"";width:13px;height:13px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238a6d3f' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 6l-6 6 6 6'/%3E%3C/svg%3E") center/contain no-repeat}
+body:has(#grid) .chips-more-r::after{content:"";width:13px;height:13px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238a6d3f' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6l6 6-6 6'/%3E%3C/svg%3E") center/contain no-repeat}
+body:has(#grid) .chips-wrap:has(.chips[data-sc="start"]) .chips-more-l,
+body:has(#grid) .chips-wrap:has(.chips[data-sc="mid"]) .chips-more-l,
+body:has(#grid) .chips-wrap:has(.chips[data-sc="end"]) .chips-more-r,
+body:has(#grid) .chips-wrap:has(.chips[data-sc="mid"]) .chips-more-r{display:flex}
+/* 4) زر التفاصيل: حشو داخلى ١٤px + حواف زى الكارت */
+body:has(#grid) #grid .card .row{padding-inline:14px!important}
+body:has(#grid) #grid .card .row .dlink{padding-inline:14px!important;border-radius:12px!important}
+/* 6) القلب أغمق درجة */
+body:has(#grid) #grid .card .row .fav-btn .fav-ic{color:#8a6d3f!important}
+/* 3) كارت الكوكيز: فى التدفق بعد أول صف كروت (اختيار أ) — صفر تقاطع */
+html{--ccbar-h:0px!important}
+body:has(#grid) #grid > .ccbar{position:static!important;inset:auto!important;bottom:auto!important;left:auto!important;right:auto!important;z-index:auto!important;grid-row:2;grid-column:1/-1;width:auto!important;max-width:none!important;margin:10px 0 2px!important;padding:12px 14px!important;display:flex!important;flex-wrap:wrap!important;align-items:center!important;justify-content:center!important;gap:10px 12px!important;background:#F5F1EA!important;color:#12263A!important;border:1px solid rgba(18,38,58,.14)!important;border-radius:10px!important;box-shadow:none!important;font-size:13.5px!important;line-height:1.65!important;direction:rtl}
+body:has(#grid) #grid > .ccbar .cct{flex:0 1 auto!important;max-width:min(100%,62ch)!important;min-width:0!important;white-space:normal!important;overflow:visible!important;text-overflow:clip!important;color:#12263A!important}
+body:has(#grid) #grid > .ccbar a{color:#7A5A24!important;text-decoration:underline}
+body:has(#grid) #grid > .ccbar .ccb{flex:0 0 auto!important;min-height:44px!important;padding:0 18px!important;border-radius:10px!important;background:#B08D57!important;color:#12263A!important;font-weight:700!important;font-size:13.5px!important;border:0!important}
+body:has(#grid) #grid > .ccbar .ccx{flex:0 0 auto!important;min-height:44px!important;min-width:44px!important;color:#12263A!important;background:transparent!important;border:1px solid rgba(18,38,58,.18)!important;border-radius:10px!important;font-size:20px!important}
+
+/* 8) لينك «شوف كل النماذج (1224)» تحت الشبكة: هدف لمس 44px */
+html body:has(#grid):has(#grid):has(#grid) .allmodels a.cta2{min-height:44px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;padding-block:0!important;box-sizing:border-box!important}
+
+/* 9) الفوتر: هدف 44px للينك التفاصيل بنفسه (سطر ٣٢٩ رجع 30px فمش بنعتمد عليه) */
+body:has(#grid) #grid .card .row .dlink{min-height:44px!important;display:flex!important;align-items:center!important;justify-content:center!important}
