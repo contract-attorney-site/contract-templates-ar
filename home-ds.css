@@ -240,3 +240,19 @@ body:not([data-catalog-page]) .ad-slot:not(:has(ins[data-ad-status])){
 /* header height follows its content so a wrapped nav stays on the navy background (readability fix 2026-12-10) */
 header.top{height:auto;min-height:80px}
 header.top .bar{height:auto;min-height:80px}
+
+/* ===== ARABICCONTRACTS TYPE PATCH (batch 3a) — catalog + home =====
+   Loaded by catalog.html and index. The :not(#pN) chains are a specificity
+   guard only; they match nothing and exist so an !important rule in another
+   stylesheet cannot outrank these. */
+@media screen{
+  html body .card span.tag:not(#p1):not(#p2):not(#p3),
+  html body .card span.kind:not(#p1):not(#p2):not(#p3){
+    font-size:12px!important;line-height:1.5!important}
+  html body nav.hubnav h2:not(#p1):not(#p2):not(#p3){
+    font-size:17px!important;line-height:1.4!important}
+  html body .lh-banner h2:not(#p1):not(#p2):not(#p3){
+    font-size:20px!important;line-height:1.4!important}
+  html body a.logo span.bn small:not(#p1){font-size:12px!important}
+}
+/* ===== END PATCH ===== */

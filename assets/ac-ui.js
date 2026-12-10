@@ -85,3 +85,20 @@ if(document.readyState!=='loading')sync();else document.addEventListener('DOMCon
     if(b) openAll();
   },true);
 })();
+
+/* ===== ARABICCONTRACTS batch 3c =====
+   #related-h ("عقود ذات صلة") carries an inline style with
+   font-size:15px!important, which no stylesheet can override, so the related
+   contracts heading renders smaller than the h3s beneath it. Lift it to h2
+   level here. */
+(function () {
+  function fix() {
+    var h = document.getElementById('related-h');
+    if (!h) return;
+    h.style.setProperty('font-size', '24px', 'important');
+    h.style.setProperty('line-height', '1.4', 'important');
+  }
+  if (document.readyState !== 'loading') fix();
+  else document.addEventListener('DOMContentLoaded', fix);
+  window.addEventListener('beforeprint', fix);
+})();

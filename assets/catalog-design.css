@@ -133,3 +133,12 @@ html body[data-catalog-page] .ac-pager-btn::after{inset:-2px 0!important}
   html body[data-catalog-page] .hubnav ul{flex-wrap:nowrap!important;overflow-x:auto!important;-webkit-overflow-scrolling:touch;gap:14px!important}
   html body[data-catalog-page] .hubnav ul li{flex:0 0 auto!important;white-space:nowrap}
 }
+
+/* ===== ARABICCONTRACTS TYPE PATCH (batch 3b) — catalog page title =====
+   catalog.html sets its h1 to 24px while section h2 headings are 28px, so
+   the document title renders smaller than the sections under it. */
+@media screen{
+  html body section#cathead h1:not(#p1):not(#p2):not(#p3){
+    font-size:30px!important;line-height:1.3!important}
+}
+/* ===== END PATCH ===== */
