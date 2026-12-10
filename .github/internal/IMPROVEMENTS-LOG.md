@@ -1308,3 +1308,15 @@
 - **الرقم:** `(1131)` × **٤** → `(1136)` — شيب «الكل» · `شوف كل النماذج` (`.libcount`) ×٢ · `<summary>كل النماذج`. صفر `1131` باقى فى الملف. المصدر `catalog-index.json` = ١١٣٦ مُدخل.
 - **`all-templates.html` مالمسوش** (تصحيحات متضاربة، بانتظار قرار المالك).
 - **مين نفّذها:** وكيل النشر (task agent «مراجعة محتوى — الموارد البشرية»).
+
+---
+
+## 155 — 2026-12-10 · صفحتين إنجليزى جداد + ٢١٣ فى الخرائط + إرجاع ٤ لينكات + بوابة الخرائط
+
+- **`en/software-development.html`** (45986 · md5 `93726e1b`) و**`en/agricultural-land-lease.html`** (39543 · md5 `8eab6ce6`) + الـdocx/pdf فى `en/files/`. md5 الزيب `8d9628071e48c35007f6cf2714839e34` مطابق.
+- **`hreflang`:** نفس نمط الـ٢١١ بالحرف (`en` / `ar` / `x-default`) — اتأكد بمقارنة التاجز مع `en/data-migration-services.html` قبل النسخ.
+- **الخرائط:** `sitemap-en.xml` و`en/sitemap.xml` **٢١١ → ٢١٣**.
+- **بوابة جديدة `.github/internal/guard/guard_en_sitemap.py`:** بتقارن شجرة `/en/` بالخريطتين (بعد تطبيع `index.html` → مجلد) — **FAIL** لو صفحة برّه الخريطة أو مُدخل بلا صفحة. **دى اللى بتمنع «الصفحة اللى مش فى الخريطة» مع الـ٩٣٠ الجايين.**
+- **٤ لينكات رجعوا:** `/en/software-development.html` من `data-migration-services` · `document-archiving-services` · `software-testing-services`، و`/en/agricultural-land-lease.html` من `farm-management` — بالرجوع لنسخة `9f3e6ae497^` وإعادة شيل الميتين الباقيين (`livestock` · `irrigation`) من `farm-management` بس.
+- **الحراس:** `guard_en_dlbar` = `pages=213 · with-file-link-without-track=0` · `guard_en_sitemap` = `213 = 213` على الخريطتين · `rekey --check` = صفر.
+- **مين نفّذها:** وكيل النشر (task agent «مراجعة محتوى — الموارد البشرية»).
