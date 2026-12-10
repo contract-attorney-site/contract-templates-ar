@@ -230,7 +230,7 @@ if(document.readyState!=='loading')sync();else document.addEventListener('DOMCon
           hcEl.textContent = hcTxt.replace(/[0-9\u0660-\u0669][0-9\u0660-\u0669,]*/, nAscii);
         }
       }
-      var html = '<b>' + toAr(n) + '</b><span>نموذج مجاني — تحميل فورى بدون تسجيل</span>';
+      var html = '<b>' + String(n) + '</b><span>نموذج مجاني — تحميل فورى بدون تسجيل</span>';
       if (box.innerHTML !== html) box.innerHTML = html;
     }
     paintCount(); setTimeout(paintCount, 1200); setTimeout(paintCount, 2500);

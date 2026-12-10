@@ -434,3 +434,21 @@ body:has(#grid) #latest .nx-tag{font-size:.6rem!important;padding:1px 6px!import
 body:has(#grid) #latest .nx-t{font-size:.88rem!important;line-height:1.35!important;margin:2px 0 0!important}
 body:has(#grid) #latest h2{font-size:1.05rem!important;margin:0 0 4px!important}
 body:has(#grid) #latest .nx-sub{font-size:.75rem!important;line-height:1.5!important;margin:0 0 8px!important}
+
+/* ===== v4: kind pill + one rail for count/fav/grid ===== */
+body:has(#grid){--acgx:16px}
+@media (max-width:860px){body:has(#grid){--acgx:12px}}
+body:has(#grid) #grid{padding-inline:var(--acgx)!important}
+body:has(#grid) #grid .card span.kind{
+  display:inline-flex!important;align-self:flex-start!important;justify-content:center!important;align-items:center!important;
+  width:auto!important;max-width:max-content!important;height:auto!important;
+  padding:0 10px!important;border-radius:999px!important;line-height:1.7!important;
+  background:#0a234c!important;color:#fff!important;font-size:11px!important;font-weight:700!important;
+  margin:0 0 6px!important;white-space:nowrap!important}
+body:has(#grid) #homecount{padding-inline:var(--acgx)!important;margin:6px 0 0!important}
+body:has(#grid) label.favonly{margin-inline-start:var(--acgx)!important;margin-inline-end:0!important}
+
+/* v4b: at <=340px one column so card titles are never clipped */
+@media (max-width:340px){
+  body:has(#grid) #grid{grid-template-columns:1fr!important}
+}
