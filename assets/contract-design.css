@@ -436,3 +436,17 @@ html body:has(#contract-fulltext) ul.clauses li::after{
   html body .ac-dl #ac-herocta small:not(#p1):not(#p2):not(#p3){font-size:12px!important;line-height:1.4!important}
 }
 /* ===== END PATCH ===== */
+
+/* ===== ARABICCONTRACTS TABLET TABLE FIX (batch 4a) =====
+   The page carries an inline <style> setting
+   `.ft-scroll table.ft-table.ft-wide{min-width:720px}`, and mobile-fixes-v2.css
+   cancels it only inside @media (max-width:640px). So the whole 641-1023px band
+   keeps a 720px floor. Measured overflow inside the card before this rule:
+   +148px at 700, +80px at 768, +48px at 800, +154px at 1000, 0 at 900.
+   table-layout is deliberately NOT set here: the page keeps its own
+   table-layout so the columns keep following the content. */
+@media (min-width:641px){
+  html body .ft-scroll table.ft-table.ft-wide:not(#p1):not(#p2){
+    min-width:0!important;width:100%!important}
+}
+/* ===== END PATCH ===== */

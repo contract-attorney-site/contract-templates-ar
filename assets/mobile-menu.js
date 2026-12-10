@@ -167,3 +167,27 @@ document.querySelectorAll('main table').forEach(function(tb){
     run();
   }
 })();
+
+/* ===== ARABICCONTRACTS page-title landmark fix (batch 4b) =====
+   The skip link is static markup (<a class="skip" href="#main">) and the h1
+   sits outside <main>, so "skip to content" jumps past the page title and the
+   main landmark has no accessible name. Fix at runtime instead of editing the
+   template on every page. No-op when a page has no h1 or no #main. */
+(function () {
+  function fix() {
+    var h1 = document.querySelector('h1');
+    if (!h1) return;
+    if (!h1.id) h1.id = 'page-title';
+    var links = document.querySelectorAll('a.skip, a.skip-link, a[href="#main"]');
+    for (var i = 0; i < links.length; i++) {
+      if (links[i].getAttribute('href') === '#main') links[i].setAttribute('href', '#' + h1.id);
+    }
+    var m = document.getElementById('main');
+    if (m && !m.getAttribute('aria-label') && !m.getAttribute('aria-labelledby')) {
+      m.setAttribute('aria-labelledby', h1.id);
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fix);
+  else fix();
+  window.addEventListener('load', fix);
+})();
