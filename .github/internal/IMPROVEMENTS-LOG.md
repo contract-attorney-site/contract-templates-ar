@@ -1958,3 +1958,12 @@
 - **قبل الدفع:** اتحقق `d8cc4b184c` و`35e0eb9960` على الحافة (`hr-renewal` و`catalog.html` **IDENTICAL** بايت-بايت، البادج `k-contract`/«عقد»).
 - **الفاحص:** ERROR **٠** · `stale_refs=0`.
 - **مين نفّذها:** وكيل النشر.
+## 230 — 2026-12-10 · الرئيسية v9 + `ac-ui.js` v7 + `word-titles-3`
+
+- **`index.html`:** ١٨٧٬٥٣٨ بايت. الأربعة أرقام الثابتة بقت **١٢٢٤** (صفر `1136`). بلوك `#all-models` والـchips والكروت اتعاد بناؤهم، والـ`#more` لسه بيحمّل ١٢ → ٢٤.
+- **`home-ds.css`:** 7be71ab8 → **9f271807** (٢٧٬٠٤٧ → **٤٢٬٢٢٠** بايت). **صفر `<!doctype` جوه الملف** (كان عيب فى نسخة سابقة).
+- **`ac-ui.js`:** de48237e → **1ebbef30** (٨٬٦٧٥ → **١٢٬٢٩٦** بايت). **إثبات append-only:** أول ٨٬٦٧٥ بايت sha = `de48237e9ef0d935` = الملف الحى السابق بالحرف. الإضافة بتبدأ بـ`if (!grid) return;` فبترجع فورًا على أى صفحة مفيهاش `#grid` — شريط التحميل مش ملموس.
+- **`word-titles-3`:** `maintenance-contract` · `cleaning-services-contract` · `property-sale-contract` — ٦ أسطر لكل صفحة (title · description · og/twitter). صفر لمس فى المتن.
+- **الريكى:** ٢٣٥٥ لـ`ac-ui.js` و٢٦ لـ`home-ds.css` → `stale_refs=0`.
+- **الفاحص:** ERROR **٠** · WARN ١٦٠٢ · INFO ٦١٣ · `guard_braces` · `guard_dupe_h1` · `guard_lang_attr` كلهم OK.
+- **مين نفّذها:** وكيل النشر.

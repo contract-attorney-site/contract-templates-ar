@@ -177,3 +177,79 @@ if(document.readyState!=='loading')sync();else document.addEventListener('DOMCon
     sync();
   } catch (e) { /* مفيش أى أثر على الصفحة */ }
 })();
+(function () {
+  'use strict';
+  try {
+    var grid = document.getElementById('grid');
+    if (!grid) return;
+    var chips = document.querySelector('.chips');
+    function unwrap() {
+      if (!chips) return;
+      chips.style.setProperty('flex-wrap', 'nowrap', 'important');
+      chips.style.setProperty('overflow-x', 'auto', 'important');
+      chips.style.setProperty('overflow-y', 'hidden', 'important');
+      for (var i = 0; i < chips.children.length; i++) {
+        var c = chips.children[i];
+        if (c.classList && c.classList.contains('ac-chips-more')) { c.style.setProperty('display', 'none', 'important'); continue; }
+        c.style.removeProperty('display');
+        c.style.setProperty('flex', '0 0 auto', 'important');
+        c.style.setProperty('white-space', 'nowrap', 'important');
+      }
+    }
+    unwrap(); setTimeout(unwrap, 250); setTimeout(unwrap, 800); setTimeout(unwrap, 1600);
+    window.addEventListener('resize', function () { setTimeout(unwrap, 320); }, { passive: true });
+    var arD = ['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
+    function toAr(s) { return String(s).replace(/[0-9]/g, function (d) { return arD[+d]; }); }
+    function total() {
+      var chip = document.querySelector('.chips .chip[data-c="\u0627\u0644\u0643\u0644"]') || document.querySelector('.chips .chip');
+      var mc = chip && /([0-9\u0660-\u0669][0-9\u0660-\u0669,]*)/.exec(chip.textContent || '');
+      if (mc) return mc[1].replace(/[,]/g, '');
+      var hc = document.getElementById('homecount');
+      var m = hc && /([0-9\u0660-\u0669][0-9\u0660-\u0669,٬]*)/.exec(hc.textContent || '');
+      if (m) return m[1].replace(/[,٬]/g, '');
+      var sh = document.getElementById('shown');
+      var m2 = sh && /من\s*([0-9\u0660-\u0669][0-9\u0660-\u0669,٬]*)/.exec(sh.textContent || '');
+      return m2 ? m2[1].replace(/[,٬]/g, '') : null;
+    }
+    var hero = document.querySelector('.hero2');
+    function paintCount() {
+      var n = total();
+      if (!hero || !n) return;
+      var box = hero.querySelector('.ac-count');
+      if (!box) {
+        box = document.createElement('p');
+        box.className = 'ac-count';
+        var h1 = hero.querySelector('h1');
+        if (h1 && h1.parentNode) h1.parentNode.insertBefore(box, h1.nextSibling); else hero.appendChild(box);
+      }
+      var hcEl = document.getElementById('homecount');
+      if (hcEl) {
+        var hcTxt = hcEl.textContent || '';
+        var nAr = toAr(n);
+        if (hcTxt && hcTxt.indexOf(nAr) === -1) {
+          hcEl.textContent = hcTxt.replace(/[0-9\u0660-\u0669][0-9\u0660-\u0669,]*/, nAr);
+        }
+      }
+      var html = '<b>' + toAr(n) + '</b><span>نموذج مجاني — تحميل فورى بدون تسجيل</span>';
+      if (box.innerHTML !== html) box.innerHTML = html;
+    }
+    paintCount(); setTimeout(paintCount, 1200); setTimeout(paintCount, 2500);
+    var CAP = 240;
+    function cap() {
+      var more = document.getElementById('more');
+      if (!more) return;
+      if (grid.children.length >= CAP && !more.hidden) {
+        more.hidden = true;
+        more.style.setProperty('display', 'none', 'important');
+        if (!document.getElementById('ac-catlink')) {
+          var a = document.createElement('a');
+          a.id = 'ac-catlink'; a.href = '/catalog.html';
+          a.textContent = 'تصفح الكل — كل النماذج ←';
+          more.parentNode.insertBefore(a, more.nextSibling);
+        }
+      }
+    }
+    if ('MutationObserver' in window) { try { new MutationObserver(cap).observe(grid, { childList: true }); } catch (e) {} }
+    cap();
+  } catch (e) {}
+})();
