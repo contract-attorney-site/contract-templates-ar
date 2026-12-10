@@ -734,3 +734,11 @@
 - **اللي اتحفظ:** بلوك فهرس البنود من ٧٣ زي ما هو · واتضاف ٥٩٠ حرف: `@media(min-width:821px){#ac-tocbar{display:none}}` + `@media(max-width:600px){.seo-more a.ac-link{color:#D8B95C}}` بكومنتاتهم.
 - **re-key:** `?v=24bab88e` → `?v=a61d400a` · **١٢٣١ مرجع في ١٢٣١ ملف** · متبقّى بالمفتاح القديم: صفر.
 - **ملاحظة تزامن:** البوش الأول اترفض (`fetch first`) — وكيل تانى دفع `512bd08953` و`8f7aec6031` (نقل legal + إصلاح srcset). اتعمل reset على `8f7aec6031` وإعادة تطبيق التغيير فوقه؛ ملف الـCSS والسجل ما اتلمسوش في دفعهم.
+
+## 76. 2026-12-10 02:05 — عناوين مختلفة لـ١١ صفحة كانت عناوينها مكررة (تغيير سطور العنوان بس)
+
+- **المصدر:** `titles-dedup-98caba39-1a0a95d5.zip` (١١ ملف HTML مسحوبة من اللايف). **مفيش استبدال صفحات** — اتاخدت قيم العنوان بس واتطبقت على سطورها في ملفات الريبو.
+- **الحجم:** **١١ ملف · ١٥ سطر** (١١ `<title>` + ٤ سطور JSON-LD فيها `headline` و`name` بتاع العنصر التالت في `BreadcrumbList`).
+- **الأزواج اللي اتفصلت:** `car-lease` / `car-rental-contract` · `cleaning-services` / `cleaning-services-contract` · `free-work` / `freelance-contract` · `good-loan` / `qard-hasan-contract` · `bank-transfer-request` · `c62-09-sublease` · `sublease-contract`.
+- **صفر لمس:** نص الصفحة · H1 · الأصول · مفاتيح `?v=` (الملفات دي عليها `contract-design.css?v=a61d400a` زي باقي الموقع — الزيب كان فيه `24bab88e` فمااتنقلش).
+- **ملاحظة:** `og:title` و`twitter:title` في الزيب زي ما هم في الريبو (مكررين بين الأزواج) — ماتلمسوش.
