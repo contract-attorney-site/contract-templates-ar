@@ -2025,3 +2025,9 @@
 - `articles/business-sale-contract-essentials.html` — ٤ لينكات: `../c72-w14-business-sale.html` (stub) ← `../business-sale.html` · و٣ `/catalog.html` ← `/goods-receipt-note.html` و`/settlement-release.html` و`/payment-receipt.html`.
 - `marketing-contract.html` — ٣ أسطر: الوجهة `influencer-marketing-contract.html` ← `marketing-services.html` (تسويق ≠ تسويق مؤثرين) فى `canonical` و`refresh` ولينك «اضغط هنا».
 - **مين نفّذها:** وكيل النشر.
+## 239 — 2026-12-10 · A11: قايمة «أقسام النموذج» ناقصة فى ١٢ صفحة + عدّاد غربى فى ٥
+
+- **١٢ صفحة**: قايمة `ul.clauses` كانت أقل من المتن (`bid-opening-minutes` و`customer-account-statement` و`goods-damage-notice` و`invoice-credit-note` و`pharmacy-inventory-sheet` و`quotation-comparison` و`rent-payment-acknowledgment` و`simplified-invoice` و`supplier-return-request` و`vehicle-periodic-maintenance` و`weekly-inventory-count` ٤→٦ أو ٥→٧ · و`resignation-acceptance` **٣→١٢**). الأقسام اتطابقت مع عناوين المتن الحقيقية والأنكورات بقت `#clause-N` زى المتن.
+- **٥ صفحات** (`general-power-of-attorney` · `mou-between-companies` · `saudi-employment-contract` · `services-provision-contract` · `settlement-agreement`): العدّاد `ac-count` من أرقام هندية لغربية (`٢٠ بند` → `20 بند`) مع نص السؤال وJSON-LD.
+- **صفر تغيير فى نص العقد** — ٢٧ إضافة / ٣١ حذف كلهم فى القايمة والعدّاد.
+- **مين نفّذها:** وكيل النشر.
