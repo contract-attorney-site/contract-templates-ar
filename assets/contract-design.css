@@ -345,3 +345,10 @@ html body:has(#contract-fulltext) ul.clauses li::after{
   line-height:1.45 !important;margin-block-start:4px !important;
   margin-inline-start:6px !important;text-decoration:none !important;
 }
+
+/* D1 (desktop): #ac-tocbar rules live inside @media(max-width:820px) in each contract page's inline <style>,
+   so at >=821px the bar renders as a static 107px strip whose 16 links are #F3E6C8 on #F7F5F0 (1.14:1). */
+@media (min-width:821px){#ac-tocbar{display:none}}
+/* D2 (mobile): at <=600px the seo-more block gets background:#07162f!important, and .ac-link #826536 on it is 3.32:1.
+   brand light gold = 9.46:1. scoped to the same breakpoint so the desktop/cream case keeps #826536 (4.99:1). */
+@media (max-width:600px){.seo-more a.ac-link,.seo-more a.ac-link:visited{color:#D8B95C}}
