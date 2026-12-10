@@ -25,12 +25,21 @@
 
 body{
   font-size:16px;
-  line-height:1.7;
 }
 html:lang(ar) body{font-family:Tajawal,"Noto Kufi Arabic",system-ui,-apple-system,sans-serif}
-h1{font-size:clamp(24px,6vw,34px);line-height:1.35}
-h2{font-size:clamp(20px,5vw,28px);line-height:1.4}
 h3{font-size:18px}
+
+/* ===== batch 5: التايبوجرافى — h1/h2 و line-height للموبايل بس =====
+   القيم دى كانت global فكانت بتغلب ملفات التصميم من 768px وطالع:
+   h1 كان 34px ثابت مقابل clamp(1.875rem,4vw,3rem) = 30.72/40.96/48px،
+   وh2 كان 28px مقابل clamp(1.5rem,2.5vw,1.875rem) = 24/25.6/30px.
+   اتحصرت فى <=767px: المحمول زى ما هو بالحرف، ومن 768 لفوق التصميم بيسطر.
+   قياس: 390 → h1 24px قبل وبعد · 768 → 30.72px · 1280 → 48px. */
+@media (max-width:767px){
+  body{line-height:1.7}
+  h1{font-size:clamp(24px,6vw,34px);line-height:1.35}
+  h2{font-size:clamp(20px,5vw,28px);line-height:1.4}
+}
 
 /* --------------------------------------------------------------------------
    1) هيدر الجوال: 56px + زر قائمة 44×44 + لوحة تنقل بارتفاع 48px لكل بند
