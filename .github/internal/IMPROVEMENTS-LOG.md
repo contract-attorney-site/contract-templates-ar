@@ -1675,3 +1675,15 @@
 - **بعد النشر:** `/templates/shell.html` و`/templates/catalog_shell.html` بيرجعوا **٤٠٤**. سطر `Disallow: /templates/` اتساب فى robots.txt كحزام أمان لو رجعوا.
 - **مكشوف لسه ومحتاج قرار (مش من شغلى):** `gen/part00` (حِمل المولّد، ٢٤٠٠١ بايت، بيرجع ٢٠٠) · `SOURCE-DEFECTS.md` (١٥٬٨٧٨ بايت، ٢٠٠) · `hreflang-manifest.csv` (٦٬٩٧٥، ٢٠٠) · `.gitignore` (٣٣، ٢٠٠). `.github/` نفسه **٤٠٤** (مش بيتنشر).
 - **مين نفّذها:** وكيل النشر.
+## 193 — 2026-12-10 · الفاحص: صفر إيجابيات كاذبة (ERROR ٢١٢ → ٠)
+
+- **الباتش:** `check.py` بقى يفرّق بين **صفحة محتوى** و**صفحة تحويل/قالب**:
+  - `is_nonpage()`: يتخطى `templates/` وملفات تحقق Search Console (`google*.html`).
+  - `is_redirect_stub()`: صفحة أقل من ١ كيلو، أو فيها `meta refresh`، أو `canonical` على مسار تانى ونصها أقل من ٦٠ كلمة.
+  - **المنتج بقى بالمسار مش بالاسم الأساسى:** `explained/manpower-recruitment.html` كان بيتحسب المنتج `manpower-recruitment` فيطلع `THIN_CONTRACT` كدب. دلوقتى المنتج لازم يكون فى الجذر.
+- **قبل (على الشجرة بعد شيل `templates/`):** ERROR **٢١٠** · WARN ١٧٥٧ · INFO ٦٠٩. **بعد:** ERROR **٠** · WARN **١٦٠٢** · INFO **٦١٢**.
+- **الأخطاء اللى راحت — كلها كانت كاذبة:** `NO_DOCX` ١٤٠ (صفحات تحويل مالهاش ملف Word) · `NO_H1` ٦٠ (صفحة تحويل مفيهاش عنوان) · `THIN_CONTRACT` ٩ (مقالات `/explained/` اتحسبت منتجات) · `NO_TITLE` ١. ومعاها WARN: `NO_PDF` ١٤٠ → ٠.
+- **مفيش عيب حقيقى اتخفى:** ١٠٩ صفحة اتخطّت، كلها صفحات تحويل فعلاً (٥٨٥–٢٣٩٣ بايت، `meta refresh`، `canonical` على صفحة تانية، `noindex,follow`، ومش فى السايت ماب). القوالب اللى اتخطّت: ١ (`templates/` كان اتشال فى الكوميت اللى قبله).
+- **الحدود اللى لازم تتقال:** ٥ صفحات noindex حقيقية (`partner` · `freelance` · `services` · `tpl-digital-marketing` · `broker`) بتتخطى دلوقتى من فحص JSON-LD واللينكات الخارجية، لأنها cross-canonical. مقبول لأنها noindex، بس التغطية عليهم وقفت.
+- **CI:** مفيش workflow بيشغّل `check.py` (صفر إشارة فى `.github/workflows/`) — فالباتش مش بيأثر على أى بناء. الفاحص بيتشغّل بالإيد.
+- **مين نفّذها:** وكيل النشر.

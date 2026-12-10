@@ -21,6 +21,36 @@ def load_products():
         return set()
 PRODUCTS = load_products()
 
+# ---------- صفحات مش محتوى: قوالب بناء وملفات تحقق — تتخطى ----------
+SKIP_PREFIXES = ('templates/',)
+STUB_MAX_BYTES = 1024
+
+def is_nonpage(rel):
+    """ملف مش صفحة موقع: قالب بناء أو ملف تحقق Search Console."""
+    if rel.endswith('.html') and rel.startswith(SKIP_PREFIXES):
+        return True
+    if rel.endswith('.html') and os.path.basename(rel).startswith('google'):
+        return True
+    return False
+
+def _canon(h):
+    can = re.findall(r'rel="canonical"[^>]*href="([^"]+)"', h) or re.findall(r'href="([^"]+)"[^>]*rel="canonical"', h)
+    return can[0] if can else None
+
+def is_redirect_stub(h, rel):
+    """صفحة تحويل مش صفحة محتوى: meta refresh، أو أقل من ١ كيلو، أو canonical على مسار تانى ونصها أقل من ٦٠ كلمة."""
+    if len(h.encode('utf-8', 'replace')) < STUB_MAX_BYTES:
+        return True
+    if re.search(r'http-equiv=["\']refresh', h, re.I):
+        return True
+    can = _canon(h)
+    if can:
+        own = re.sub(r'^https?://[^/]+/', '', rel).lstrip('/')
+        c = re.sub(r'^https?://[^/]+/', '', can).lstrip('/')
+        if own and c and c != own and len(text_of(h).split()) < 60:
+            return True
+    return False
+
 # ---------- قواعد ----------
 ARTICLE_IN_BODY = re.compile(r'الماد[ةه]\s*[\(\[]?\s*(\d{1,3})')
 ARTICLE_ALLOWED = {'53', '23', '24', '25'}   # 53 = Saudi labour law; 23-25 = Egyptian civil code, cited legitimately
@@ -89,8 +119,12 @@ def checks(url, h, kind=None):
     if guard:
         add('INFO', 'SOURCE_GUARD', 'صفحة منقولة حرفيًا (%s) — قواعد النص متوقفة' % ' · '.join(guard))
         TEXT_RULES = False
-    slug = re.sub(r'\.html?$', '', url.split('?')[0].rstrip('/').split('/')[-1])
-    is_product = slug in PRODUCTS
+    # المنتج = مسار الصفحة نفسه، مش اسمها الأساسى:
+    # explained/manpower-recruitment.html مش المنتج manpower-recruitment
+    _p = re.sub(r'^https?://[^/]+/', '', url.split('?')[0]).strip('/')
+    _p = re.sub(r'(^|/)index\.html?$', '', _p)
+    slug = re.sub(r'\.html?$', '', _p)
+    is_product = ('/' not in slug) and slug in PRODUCTS
     # ١) نص العقد
     if is_product and words < 150:
         add('ERROR', 'THIN_CONTRACT', 'صفحة منتج بنص %d كلمة بس' % words)
@@ -230,10 +264,12 @@ def jsonld_checks(root):
             if not f.endswith('.html'): continue
             p = os.path.join(r, f)
             rel = os.path.relpath(p, root).replace(os.sep, '/')
+            if is_nonpage(rel): continue
             try:
                 h = open(p, encoding='utf-8', errors='replace').read()
             except Exception:
                 continue
+            if is_redirect_stub(h, rel): continue
             if 'application/ld+json' not in h: continue
             if re.search(r'http-equiv="refresh"', h) and 'noindex' in h: continue
             for i, b in enumerate(LD_BLOCK.findall(h), 1):
@@ -253,10 +289,12 @@ def _html_pages(root):
             if not f.endswith('.html'): continue
             p = os.path.join(r, f)
             rel = os.path.relpath(p, root).replace(os.sep, '/')
+            if is_nonpage(rel): continue
             try:
                 h = open(p, encoding='utf-8', errors='replace').read()
             except Exception:
                 continue
+            if is_redirect_stub(h, rel): continue
             if re.search(r'http-equiv="refresh"', h) and 'noindex' in h: continue
             yield rel, h
 
@@ -332,10 +370,12 @@ def external_spof(root, limit=50):
             if not f.endswith('.html'): continue
             p = os.path.join(r, f)
             rel = os.path.relpath(p, root).replace(os.sep, '/')
+            if is_nonpage(rel): continue
             try:
                 h = open(p, encoding='utf-8', errors='replace').read()
             except Exception:
                 continue
+            if is_redirect_stub(h, rel): continue
             for u in set(EXT_A.findall(h)):
                 if 'arabiccontracts.com' in u: continue
                 pages.setdefault(u, set()).add(rel)
@@ -356,7 +396,16 @@ def main():
                 if f.endswith('.html'):
                     p = os.path.join(root, f)
                     rel = os.path.relpath(p, a.dir).replace(os.sep, '/')
-                    rows += checks(a.base + rel, open(p, encoding='utf-8', errors='replace').read())
+                    if is_nonpage(rel):
+                        rows.append({'level': 'INFO', 'code': 'NONPAGE_SKIPPED',
+                                     'msg': 'قالب بناء/ملف تحقق — متخطى', 'url': a.base + rel})
+                        continue
+                    h = open(p, encoding='utf-8', errors='replace').read()
+                    if is_redirect_stub(h, rel):
+                        rows.append({'level': 'INFO', 'code': 'REDIRECT_STUB_SKIPPED',
+                                     'msg': 'صفحة تحويل — متخطاة', 'url': a.base + rel})
+                        continue
+                    rows += checks(a.base + rel, h)
         rows += dl_hash_checks(a.dir)
         rows += external_spof(a.dir)
         rows += jsonld_checks(a.dir)
