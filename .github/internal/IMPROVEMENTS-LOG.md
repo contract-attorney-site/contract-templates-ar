@@ -808,3 +808,10 @@
 - **`en/files/`:** ١٢ ملف (docx+pdf لكل صفحة).
 - **hreflang:** ٣ أسطر في ٤ صفحات عربية جديدة (الاتنين التانيين كان فيهم hreflang من البوش اللي قبله).
 - **sitemap:** +٤ مسارات → **٢٦٦١ loc**.
+
+## 87 — 2026-12-10 02:38 — ٨ صفحات إنجليزية + إصلاح زر واتساب على الموبايل
+- صفحات `/en/` جديدة: data-accuracy-acknowledgment · payment-receipt · handover-form · written-undertaking · authorization-letter · vehicle-receipt-form · cash-trust-receipt · fuel-consumption-form (+ ملفاتها).
+- `assets/mobile-fixes-v2.css`: 63982B · `a643dd1e` — عند `max-width:600px` الزر بقى 40×40 و`bottom:70px` فوق شريط الكوكيز، و`body{padding-bottom:64px}` عشان ما يغطّيش سطر نص.
+- إعادة مفتاح `mobile-fixes-v2.css` → `a643dd1e` على 2686 صفحة.
+- `mobile-menu.js` رجع للمفتاح الصح `c31aef2b` في الـ٨ صفحات الجديدة (المولّد بيطلع مفتاح قديم).
+- hreflang (ar/en/x-default) على ٨ صفحات عربية + ٨ مداخل سايتماب (2669).
