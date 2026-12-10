@@ -142,3 +142,14 @@ html body[data-catalog-page] .ac-pager-btn::after{inset:-2px 0!important}
     font-size:30px!important;line-height:1.3!important}
 }
 /* ===== END PATCH ===== */
+/* ==== patch v5 · catalog card at <=560px: keep the "desc" area in the template ====
+   السبب: قالب الموبايل فى catalog-design.css بيحط 3 مناطق (title/kind، tag، act)
+   وبيسيب "desc"، و.p.cd لسه شايل grid-area:desc → بيتحط أوتوماتيك فى أعمدة ضمنية
+   (3 و4) بتاخد العرض كله، فينهار عمود العنوان minmax(0,1fr) لـ0px.
+   الحل: نرجّع desc كمنطقة كاملة العرض فى صف لوحده. مفيش أى تغيير على الديسكتوب. */
+@media (max-width:560px){
+  html body[data-catalog-page] #grid .card{
+    grid-template-columns:minmax(0,1fr) auto!important;
+    grid-template-areas:"title kind" "tag tag" "desc desc" "act act"!important;
+  }
+}

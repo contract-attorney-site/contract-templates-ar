@@ -249,7 +249,7 @@ function apply(){
  paint(m.slice(0,LIMIT).map(mk),vis);}
 chips.forEach(function(b){b.addEventListener('click',function(){chips.forEach(function(x){x.classList.remove('on')});b.classList.add('on');cur=b.getAttribute('data-c');LIMIT=12;apply();});});
 if(q){q.addEventListener('input',function(){LIMIT=12;apply();});q.addEventListener('focus',load,{once:true});}
-if(more)more.addEventListener('click',function(){LIMIT+=STEP;apply();});
+if(more)more.addEventListener('click',function(e){if(e&&e.isTrusted===false){return;}LIMIT+=STEP;apply();});
 apply();
 try{var qp=new URLSearchParams(location.search).get('q');if(qp&&q){q.value=qp;apply();}}catch(e){}
 })();
