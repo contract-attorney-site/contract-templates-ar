@@ -216,6 +216,34 @@ def dl_hash_checks(root):
     return rows
 
 
+
+# ---------- JSON-LD لازم يتحلل JSON صالح (ERROR) ----------
+LD_BLOCK = re.compile(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', re.S)
+
+def jsonld_checks(root):
+    """كل بلوك application/ld+json لازم يعدى json.loads — كائنين ملزوقين = البلوك كله ضايع عند جوجل."""
+    import json as _json
+    rows = []
+    for r, _, fs in os.walk(root):
+        if '/.git' in r: continue
+        for f in fs:
+            if not f.endswith('.html'): continue
+            p = os.path.join(r, f)
+            rel = os.path.relpath(p, root).replace(os.sep, '/')
+            try:
+                h = open(p, encoding='utf-8', errors='replace').read()
+            except Exception:
+                continue
+            if 'application/ld+json' not in h: continue
+            if re.search(r'http-equiv="refresh"', h) and 'noindex' in h: continue
+            for i, b in enumerate(LD_BLOCK.findall(h), 1):
+                try:
+                    _json.loads(b.strip())
+                except Exception as e:
+                    rows.append({'level': 'ERROR', 'code': 'JSONLD_INVALID',
+                                 'msg': 'بلوك %d: %s' % (i, str(e)[:60]), 'url': rel})
+    return rows
+
 # ---------- مصدر خارجى واحد بيحمل صفحات كتير = نقطة فشل واحدة (WARN) ----------
 EXT_A = re.compile(r'<a\s[^>]*href="(https?://[^"]+)"', re.I)
 
@@ -255,6 +283,7 @@ def main():
                     rows += checks(a.base + rel, open(p, encoding='utf-8', errors='replace').read())
         rows += dl_hash_checks(a.dir)
         rows += external_spof(a.dir)
+        rows += jsonld_checks(a.dir)
     elif a.urls:
         for u in [l.strip() for l in open(a.urls) if l.strip()]:
             try:
