@@ -957,3 +957,10 @@
 - `hr-candidate-benefits-statement.html`: canonical بقى `hr-offer-benefits-statement.html`.
 - `sitemap.xml`: اتشال `<url>` بتاع `hr-personnel-file-completion` و`hr-candidate-benefits-statement`، والعدد **٢٧٨٥ → ٢٧٨٣**، ومفيش أى `<loc>` تانى اتغير.
 - **الفحص:** الملفين مطابقين للـHEAD بالبايت بعد إرجاع قيمة canonical القديمة — يعنى التغيير سطر واحد لكل ملف، و`<title>` و`<meta description>` و`og:url` ونص الوثيقة كلهم زى ما هم. الصفحتين الأساس (`hr-employee-file-completion` · `hr-offer-benefits-statement`) موجودين على الريبو.
+
+## 111 — 2026-12-10 — batch22: ١٨ صفحة، حذف `<h2>` مكرر جوه `#contract-fulltext`
+- الحزمة `batch22-pages-4b067580` (٢١ صف). `sha_origin_main_before` مطابق لـ`git show 2bd94cb4:<path>` على **٢١/٢١**، ومطابق للـHEAD على ١٨/٢١ — والـ٣ الباقيين اتصلحوا قبلها.
+- **المطبّق (١٨):** عنوان الصفحة كان مطبوع مرتين — سطر `<h2>…</h2>` واقف لوحده وبعده سطر بيبدأ بنفس الـ`<h2>` بالحرف وبيكمّل بجدول `ft-scroll`. اتشال السطر الواقف، والبايت المتطابق اتأكد لكل صفحة.
+- **no-op (٣):** `hr-course-report` · `hr-secondment-assignment` · `hr-secondment-report` — ملفاتهم فى الحزمة مطابقة للـHEAD بالبايت (إصلاح الـ`<div id="contract-fulltext">` كان نزل فى `56c32477d3`).
+- **البوابات:** ٠ تغيير فى مفاتيح `?v=` · ٠ فى hreflang · ٠ فى قيمة canonical أو `<title>` أو `<meta description>` أو `og:url` · ٠ فى عدد `<h3>`.
+- **للأمام:** `cf-final-handover` · `cf-interim-payment-certificate` · `f72-w40-vehicle-log` موجودين كمان فى `batch26` بنفس الحذف — بعد الكوميت ده هيطابقوا الريبو، فلازم يتشالوا من `batch26`.
