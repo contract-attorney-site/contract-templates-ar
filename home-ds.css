@@ -326,7 +326,7 @@ body:has(#grid) #ac-catlink{display:flex;align-items:center;justify-content:cent
   body:has(#grid) #grid .cd{display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;overflow:hidden!important;padding:2px 12px 0!important;font-size:11px!important;line-height:1.4!important}
   body:has(#grid) #grid .card h3{padding:6px 12px 0!important;font-size:14.5px!important;line-height:1.25!important}
   body:has(#grid) #grid .card .row{padding:4px 12px 8px!important;gap:4px!important;min-height:0!important}
-  body:has(#grid) #grid .card .row > *{min-height:44px!important;padding:3px 6px!important;font-size:.72rem!important;line-height:1.2!important}
+  body:has(#grid) #grid .card .row > *{min-height:30px!important;padding:3px 6px!important;font-size:.72rem!important;line-height:1.2!important}
   body:has(#grid) #grid .card .kind{padding:0 12px!important;font-size:11px!important;line-height:1.4!important}
 }
 
