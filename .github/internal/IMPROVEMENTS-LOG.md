@@ -1046,3 +1046,8 @@
 - **مفاتيح الأصول:** اتأكدت بالـsha256 الحى للملف نفسه مش بكلام البانى. لقيت مفتاحين قديمين واتصلحوا: زيب forms9 كان شايل `mobile-menu.js?v=45c6b3e7` والحي `c31aef2b`؛ زيب batch11 كان شايل `mobile-fixes-v2.css?v=ecd098a9` والحي `19491740`. باقى الـ٣١ مرجع (fonts.css · en.css · en.js · en-ui.js · wa-float.js · style.css · product-blog.css و٤٢ ملف docx/pdf) مطابقين للـsha256 بتاعهم.
 - **سايتماب:** الـ`sitemap.xml` جوه الزيبين **قديم** (١١٦ loc مقابل ٢٧٨٣ حى) فمرفوضش يتطبق؛ بدله اتضاف الـ٢١ رابط على الحي: **٢٧٨٣ → ٢٨٠٤**.
 - **بوابات:** `git status` فاضي قبل الشغل · صفر ملفات `.py`/سكربتات · صفر عربى زايد (الـ٧ حروف العربية فى كل صفحة هى لينك «العربية» الموجود أصلاً فى كل صفحة إنجليزية حية) · صفر `<details>` فاضية فى الـ٢١ · canonical وhreflang (en/ar/x-default) موجودين على كل صفحة.
+
+## 126 — 2026-12-10 — إضافة `?v=` على روابط الـdocx والـPDF فى الـ٩ صفحات من `en-forms9`
+- **العيب:** الـ٩ صفحات (`billboard-roof-lease` · `chalet-lease` · `food-truck-lease` · `rent-increase-notice` · `stable-unit-lease` · `tenant-lease-termination-notice` · `unit-key-receipt-acknowledgment` · `unit-viewing-report` · `yacht-charter`) كانت بتوصل لملفاتها بـ`href="/en/files/<slug>.docx"` **من غير مفتاح `?v=`**، خلافًا لقاعدة «`?v=` = أول ٨ حروف من sha256 الملف، دايمًا». الـ١٢ صفحة التانية كانت سليمة.
+- **الإصلاح:** ١٨ لينك (٩ docx + ٩ pdf) خدوا `?v=` محسوب من sha256 الملف نفسه. **صفر تغيير فى أى نص أو أى مرجع تانى.**
+- **الإثبات:** فحص الـ٤٢ مرجع فى الـ٢١ صفحة = كلهم مطابقين لـsha256 ملفاتهم.
