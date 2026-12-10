@@ -65,9 +65,11 @@ def load_baseline():
     import json, os
     p = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'known-issues.json')
     if not os.path.exists(p):
-        return set()
+        return set(), set()
     d = json.load(open(p, encoding='utf-8'))
-    return set((x['page'], x['text']) for x in d.get('cut_clause', []))
+    awaiting = set((x['page'], x['text']) for x in d.get('cut_clause', []))
+    accepted = set((x['page'], x['text']) for x in d.get('accepted_placeholders', []))
+    return awaiting, accepted
 
 
 def main():
@@ -75,7 +77,7 @@ def main():
         print('usage: guard_orphan_blank.py <site-root>', file=sys.stderr)
         return 2
     root = sys.argv[1]
-    base = load_baseline()
+    awaiting, accepted = load_baseline()
     hits = 0
     new = 0
     for dirpath, _, files in os.walk(root):
@@ -86,7 +88,9 @@ def main():
             rel = os.path.relpath(p, root)
             for t in check_file(p):
                 hits += 1
-                if (rel, t) in base:
+                if (rel, t) in accepted:
+                    print('ACCEPTED (blank also in the Word file)  %s :: %s' % (rel, t))
+                elif (rel, t) in awaiting:
                     print('KNOWN/awaiting owner  %s :: %s' % (rel, t))
                 else:
                     new += 1
