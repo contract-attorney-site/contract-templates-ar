@@ -1320,3 +1320,13 @@
 - **٤ لينكات رجعوا:** `/en/software-development.html` من `data-migration-services` · `document-archiving-services` · `software-testing-services`، و`/en/agricultural-land-lease.html` من `farm-management` — بالرجوع لنسخة `9f3e6ae497^` وإعادة شيل الميتين الباقيين (`livestock` · `irrigation`) من `farm-management` بس.
 - **الحراس:** `guard_en_dlbar` = `pages=213 · with-file-link-without-track=0` · `guard_en_sitemap` = `213 = 213` على الخريطتين · `rekey --check` = صفر.
 - **مين نفّذها:** وكيل النشر (task agent «مراجعة محتوى — الموارد البشرية»).
+
+---
+
+## 156 — 2026-12-10 · ٩ صفحات إنجليزية جديدة (شركات وتجارة) + الخرائط ٢٢٢
+
+- **٩ صفحات:** trademark-assignment · franchise-disclosure · seed-round-agreement · murabaha · mutual-termination · angel-investor · safe-agreement · term-sheet · toll-manufacturing، مع ١٨ ملف docx/pdf فى `en/files/`. md5 الزيب `0bb4032fb89e2ccb961fa5213c0c9c4d` مطابق.
+- **الخرائط:** `sitemap-en.xml` و`en/sitemap.xml` **٢١٣ → ٢٢٢** (md5 `7fda7496` على الاتنين).
+- **ملاحظة على فحص التكرار:** الفحص الصح هو `en/<slug>.` — الـslug نفسه موجود أصلًا كصفحة عربية فى الجذر (`murabaha.html` …) وكـ`explained/<slug>.html` وكـ`files/<slug>.docx`. **`grep` على الـslug المجرد بيدى ٢–٣ دايمًا، وده مش تكرار — الفحص الصح على مسار `en/` = صفر.**
+- **الحراس:** `guard_en_dlbar` = `pages=222 · with-file-link-without-track=0` · `guard_en_sitemap` = `222=222` على الملفين · `rekey --check` = صفر.
+- **مين نفّذها:** وكيل النشر (task agent «مراجعة محتوى — الموارد البشرية»).
