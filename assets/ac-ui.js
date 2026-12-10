@@ -59,3 +59,29 @@ if(document.readyState!=='loading')sync();else document.addEventListener('DOMCon
   window.addEventListener('load',onScroll);
   onScroll();
 })();
+
+/* A closed <details> renders only its summary, so the printed contract came out without the
+   contract-data and parties tables that sit inside the folds. Open every closed fold for the
+   print, then close back exactly the ones we opened (a fold the reader opened stays open). */
+(function(){
+  var opened=null;
+  function openAll(){
+    if(opened) return;
+    var ds=document.querySelectorAll('details:not([open])');
+    if(!ds.length) return;
+    opened=[];
+    for(var i=0;i<ds.length;i++){opened.push(ds[i]);ds[i].open=true;}
+  }
+  function restore(){
+    if(!opened) return;
+    for(var i=0;i<opened.length;i++)opened[i].open=false;
+    opened=null;
+  }
+  window.addEventListener('beforeprint',openAll);
+  window.addEventListener('afterprint',restore);
+  /* the page's own print button calls window.print() straight away, so open the folds before it */
+  document.addEventListener('click',function(e){
+    var b=e.target.closest&&e.target.closest('[data-print]');
+    if(b) openAll();
+  },true);
+})();

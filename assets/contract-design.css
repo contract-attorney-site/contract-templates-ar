@@ -356,3 +356,13 @@ html body:has(#contract-fulltext) ul.clauses li::after{
    One constant in one var: change --ac-tocbar-h if the bar height changes. */
 :root{--ac-tocbar-h:53px}
 #contract-fulltext [id^="clause-"]{scroll-margin-top:calc(56px + var(--ac-tocbar-h) + 8px)!important}
+
+/* Print: the site-wide print sheet (mobile-fixes-v2.css) hides every <details>, which took the
+   contract-data and parties tables out of the printed contract. Show the folds again with their
+   heading and content so the printed page carries the same tables as the screen. */
+@media print{
+  #contract-fulltext details.ac-fold{display:block!important}
+  #contract-fulltext details.ac-fold>summary{display:block!important}
+  #contract-fulltext details.ac-fold>summary::after{content:""!important}
+  #contract-fulltext details.ac-fold>*:not(summary){display:block!important}
+}
