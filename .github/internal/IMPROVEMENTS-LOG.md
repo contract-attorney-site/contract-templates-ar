@@ -897,3 +897,10 @@
 - أرقام البنود اللاتينية → عربية على `real-estate-valuation` (٦٤) و`residential-complex-management` (٦١) = **١٢٥**.
 - `roof-utilization-contract`: عنوان الملحق اتفصل من جسم البند (`</p><p>`).
 - فحص بعد التطبيق: ٠ تغيير فى `?v=`، ٠ تغيير فى سطور hreflang. الناتج **+193/−193** على ١٩ صفحة.
+
+## 102 — 2026-12-10 — `batch2-laneA`: ٢٢٩ صفحة + ٢٩٦ ملف docx/pdf
+- الحزمة (`batch2-laneA-fbf46626`) جاية بمفاتيح أصول قديمة على ٢٣٣ صفحة، **و٤ صفحات بتحذف بلوك hreflang** → رفضتهم على مستوى الصفحة (`salary-receipt-acknowledgment`, `card-receipt-acknowledgment`, `work-rules-acknowledgment`, `handover-form`).
+- التطبيق: إعادة ربط مفاتيح CSS/JS بمفاتيح الحى (٠ أصل مجهول)، ثم إعادة مفتاح docx/pdf = أول ٨ حروف من sha256 للملف الجديد، والمفاتيح محسوبة من الملفات نفسها مش من الحزمة.
+- ٢٩٦ ملف docx/pdf كلهم اتولدوا من جديد (كلهم مختلفين عن الحى) وكلهم مرتبطين بالصفحات المطبقة.
+- الـmanifest (٣٦٤ صف): `ui-text` ٨٦ (شيل `<p class="ft-hint">` من ٨٢ صفحة + ٤ المرفوضة)، `heading-digits` ٩١، `leftover` ٥٧، `markup` ٥٣، `heading-separator` ٣ صفحات (٤١ فاصل ◆).
+- الناتج: **+1481/−1566** على ٢٢٩ صفحة HTML + ٢٩٦ ملف ثنائي.
