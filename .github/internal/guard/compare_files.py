@@ -17,6 +17,8 @@ DIA = re.compile(r'[\u064B-\u0652\u0670\u0640]')
 # حروف الجر اللى بعدها لازم تيجى وحدة (يوم/شهر/سنة) — لو البند خلص عندها يبقى مقطوع
 PREPS = set('قبل خلال لمدة بعد عن حتى تقل'.split())
 TAIL = re.compile(r'\s*\(\s*\.{3,}\s*\)\s*ي(?:و|وً)م[ًا]{1,2}\.\s*$')
+# النسخة التانية من نفس العيب: ذيل « (........).» بنقطة بدل كلمة «يومًا».
+TAIL_DOT = re.compile(r'\s*\(\s*\.{3,}\s*\)\s*\.\s*$')
 
 
 def norm(s):
@@ -68,7 +70,7 @@ def main():
 
     docx_files = subprocess.run(['git', 'ls-files', '*.docx'], cwd=ROOT,
                                 capture_output=True, text=True).stdout.split()
-    mismatches, cut = [], []
+    mismatches, cut, taildot = [], [], []
     for f in docx_files:
         if not f.startswith('files/'):
             continue
@@ -86,6 +88,14 @@ def main():
             n = norm(p)
             if len(n) > 25 and n not in P:
                 mismatches.append('%s#%s' % (f, clause_id(p)))
+            if TAIL_DOT.search(p) and n not in P:
+                base = TAIL_DOT.sub('', p)
+                if len(norm(base)) > 25 and norm(base) in P:
+                    taildot.append('%s#%s' % (f, clause_id(p)))
+
+    print('extra "(........)." tails (the page lacks them): %d' % len(taildot))
+    for x in taildot:
+        print('   TAIL-DOT %s' % x)
 
     new_mis = [x for x in mismatches if x not in known_mismatch]
     new_cut = [x for x in cut if x not in known_cut]
@@ -95,7 +105,7 @@ def main():
     for x in mismatches:
         print('   %s %s' % ('NEW ' if x in new_mis else 'known', x))
 
-    if new_mis:
+    if new_mis or taildot:
         print('\nSTOP: the push is blocked. Fix the NEW items above or record them in known-issues.json.')
         return 1
     print('\nOK: nothing new. Known items are listed above and stay untouched.')
