@@ -833,3 +833,7 @@
 - التعديل فى مكانه الأصلى `contract-design.css` (18,407B · `0bbfa35f`) واتشال البلوك المكرر من `mobile-fixes-v2.css` (رجع لأصله `6cb9f69c`).
 - إعادة مفاتيح: `mobile-fixes-v2.css` رجع `6cb9f69c` على 2714 صفحة · `contract-design.css` على 1231 صفحة.
 - متأكد فى المتصفح بالحقن: `display:none` و`rect 0×0` عند ٣٩٠، والهيدر لسه sticky وأيقونته ظاهرة.
+
+## 91 — 2026-12-10 — ٥ صفحات إنجليزية (forms8 المولّدة بالمولّد المصحّح)
+- `/en/`: pharmacy-inventory-sheet · weekly-inventory-count · supplier-return-request · simplified-invoice · customer-account-statement (+ docx/pdf) · hreflang على ٥ توائم · سايتماب +5.
+- باقى الـ٣٢ صفحة فى الحزمتين مش byte-identical للريبو: الفرق الوحيد مفتاح `mobile-fixes-v2.css` (الحزمة `a643dd1e` والريبو `6cb9f69c`) + سكربت Cloudflare beacon موجود فى ٢٥ صفحة `/en/` فى الريبو ومش فى الحزم. **مستبدلتهمش.**
