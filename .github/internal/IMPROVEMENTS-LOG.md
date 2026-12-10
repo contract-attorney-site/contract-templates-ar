@@ -1821,3 +1821,12 @@
 - **الريكى:** ٧ صفحات → `stale_refs=0`. مفيش تداخل مع laneA (صفحات مختلفة تمامًا).
 - **الفاحص:** ERROR **٠** · WARN ١٦٠٢ · INFO ٦١٣.
 - **مين نفّذها:** وكيل النشر.
+## 210 — 2026-12-10 · pkg-repair: ٧ صفحات + ١٠ ملفات (docx/pdf) + ريكى ملفات الكتالوج
+
+- **الصفحات:** `annual-leave-balance-statement` (ترقيم البنود ٥-x → ٣-x) · `monthly-absence-report` (٤-x → ٣-x) · `employee-goals-form` (شيل رقم البند الناقص) · `penalty-appeal` · `work-exit-permit` («وفق لائحة تنظيم العمل،» ← «.») · `hr-resignation-acceptance` و`resignation-acceptance` (ريكى ملفات بس).
+- **الملفات العشرة:** النسخ الجديدة من `annual-leave-balance-statement` و`employee-goals-form` و`monthly-absence-report` و`penalty-appeal` و`work-exit-permit` (docx + pdf). كل واحد اتغيّر فعلاً.
+- **ريكى الملفات:** ٥ روابط `.docx` فى `catalog.html` و`catalog-13/14/15.html` كانت لسه على الهاش القديم — اتحدّثت لهاش الملف الجديد. فحص آلي: **٦٠٦٠** رابط ملف (docx/pdf) على الموقع، **صفر** مخالف.
+- **الريكى:** ٧ صفحات للـCSS/JS → `stale_refs=0`.
+- **التحقق قبل الدفع:** الفرق عن الحى = سطرين لكل صفحة (الإصلاح + الريكى)، ومطابق للفرق عن `5438db616`.
+- **الفاحص:** ERROR **٠** · WARN ١٦٠٢ · INFO ٦١٣.
+- **مين نفّذها:** وكيل النشر.
