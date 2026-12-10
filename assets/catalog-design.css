@@ -153,3 +153,6 @@ html body[data-catalog-page] .ac-pager-btn::after{inset:-2px 0!important}
     grid-template-areas:"title kind" "tag tag" "desc desc" "act act"!important;
   }
 }
+
+/* P1: كروت الكتالوج بخلفية #12263A — #826536 عليها = 2.83 (فشل). #D8B95C = 8.07. */
+#grid a.ac-link,#grid a.ac-link:visited,.popular a.ac-link,.popular a.ac-link:visited{color:#D8B95C}
