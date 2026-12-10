@@ -968,3 +968,8 @@
 ## 112 — 2026-12-10 — batch23: هاء فارسية U+06D5 → هاء عربية فى صفحتين
 - `hr-secondment-assignment` و`hr-secondment-assignment-statement`: «مزاياە» → «مزاياها» فى `<li>` واحد لكل صفحة، ومفيش أى تغيير تانى (٠ تغيير فى `?v=` أو hreflang أو canonical أو `<title>` أو الوصف).
 - الصفحة الأولى كانت لسه محتاجة إصلاح الـ`<div id="contract-fulltext">` كمان، بس ده نزل قبلها فى `56c32477d3`، فالباقى كان سطر الكلمة بس — مطابق لتوقّع الأب.
+
+## 113 — 2026-12-10 — batch26: تصحيح ترقيم البنود الفرعية فى ٥ صفحات
+- `visitors-log` · `vehicle-movement-log` · `meeting-decisions-follow-up-register` · `security-patrol-log` · `office-supplies-issue-log`: قائمة «ضوابط الاستخدام» كانت مرقّمة تحت رقم غلط (١-١…١-٥ · ٢-١… · ٤-١… · ٥-١… · ٦-١…) والقسم اسمه `<h3>٣. ضوابط الاستخدام</h3>`، فبقت **٣-١…٣-٥**. ٥ سطور لكل صفحة، مفيش كلمة اتغيرت.
+- **no-op (٣):** `cf-final-handover` · `cf-interim-payment-certificate` · `f72-w40-vehicle-log` — ملفاتهم مطابقة للريبو بعد `c9f91282d9` (نفس حذف الـ`<h2>` المكرر)، اتشالوا من الحزمة.
+- **البوابات:** ٠ تغيير فى `?v=` · hreflang · canonical · `<title>` · الوصف · عدد العناوين.
