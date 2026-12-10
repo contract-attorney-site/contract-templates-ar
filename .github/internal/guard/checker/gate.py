@@ -18,8 +18,17 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT_OF_SCOPE = ('explained/', 'templates/', 'googled')
 
 
-def out_of_scope(url):
-    return url.startswith(OUT_OF_SCOPE)
+def out_of_scope(url, root):
+    if url.startswith(OUT_OF_SCOPE):
+        return True
+    # a meta-refresh stub is a redirect, not a page: no h1, no docx, no text
+    path = os.path.join(root, url)
+    if os.path.exists(path):
+        with open(path, encoding='utf-8', errors='replace') as fh:
+            head = fh.read(2000).lower()
+        if 'http-equiv="refresh"' in head:
+            return True
+    return False
 
 
 def main():
@@ -37,12 +46,12 @@ def main():
     new = []
     for r in rows:
         url = r['url'].replace('https://arabiccontracts.com/', '')
-        if out_of_scope(url):
+        if out_of_scope(url, a.dir):
             continue
         if (r['code'], url) not in known:
             new.append((r['code'], url))
     inscope = [r for r in rows
-               if not out_of_scope(r['url'].replace('https://arabiccontracts.com/', ''))]
+               if not out_of_scope(r['url'].replace('https://arabiccontracts.com/', ''), a.dir)]
     print('ERROR rows=%d  in scope=%d  known=%d  new=%d'
           % (len(rows), len(inscope), len(inscope) - len(new), len(new)))
     for c, u in sorted(set(new)):

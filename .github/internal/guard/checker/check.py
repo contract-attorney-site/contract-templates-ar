@@ -23,7 +23,12 @@ PRODUCTS = load_products()
 
 # ---------- قواعد ----------
 ARTICLE_IN_BODY = re.compile(r'الماد[ةه]\s*[\(\[]?\s*(\d{1,3})')
-ARTICLE_ALLOWED = {'53'}
+ARTICLE_ALLOWED = {'53', '23', '24', '25'}   # 53 = Saudi labour law; 23-25 = Egyptian civil code, cited legitimately
+AR_DIGITS = str.maketrans('٠١٢٣٤٥٦٧٨٩', '0123456789')
+
+
+def norm_digits(x):
+    return x.translate(AR_DIGITS)
 # ملاحظة: نقاط التعبئة (..... / ..../..../....م) دى **صح** فى عقود عربية، مش عيب.
 # فمفيش قاعدة عليها. الفراغ الحقيقى = قالب لم يُملأ.
 PLACEHOLDER = [
@@ -92,14 +97,22 @@ def checks(url, h, kind=None):
     if not re.search(r'<h1', h, re.I):
         add('ERROR', 'NO_H1', 'مفيش <h1>')
     # ٢) فراغات (بتتوقف لو الصفحة منقولة حرفيًا)
+    t_ph = re.sub(r'(ملحق|Annex)\s*\[[٠-٩0-9]{1,3}\]', r'\1', t) if TEXT_RULES else t
     for pat, name in (PLACEHOLDER if TEXT_RULES else []):
-        n = len(re.findall(pat, t))
+        hits = re.findall(pat, t_ph)
+        if name == 'brackets':
+            hard = [x for x in hits if not re.fullmatch(r'[.\s/\-]*|[A-Za-z][A-Za-z /\-]{0,39}', x[1:-1])]
+            soft = len(hits) - len(hard)
+            if soft:
+                add('WARN', 'BLANK_BRACKETS_CHOICE', '%d قوس اختيار/نقاط (مش فراغ)' % soft)
+            hits = hard
+        n = len(hits)
         if n:
             add('ERROR' if name in ('brackets', 'mustache', 'kadha', 'put-here', 'write-here', 'lorem') else 'WARN', 'BLANK_' + name.upper(), '%d موضع فراغ (%s)' % (n, name))
     # ٣) أرقام مواد جوه المتن
     if is_product and TEXT_RULES:
-        nums = {m.group(1) for m in ARTICLE_IN_BODY.finditer(t)}
-        bad = {n for n in nums if n not in ARTICLE_ALLOWED and not n.isascii()}
+        nums = {norm_digits(m.group(1)) for m in ARTICLE_IN_BODY.finditer(t)}
+        bad = {n for n in nums if n not in ARTICLE_ALLOWED}
         if bad:
             add('ERROR', 'ARTICLE_NO_IN_BODY', 'أرقام مواد فى المتن: ' + ','.join(sorted(bad)))
     # ٤) عملة/نظام
