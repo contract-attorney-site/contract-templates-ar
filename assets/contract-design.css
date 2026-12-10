@@ -366,3 +366,73 @@ html body:has(#contract-fulltext) ul.clauses li::after{
   #contract-fulltext details.ac-fold>summary::after{content:""!important}
   #contract-fulltext details.ac-fold>*:not(summary){display:block!important}
 }
+
+/* ===== ARABICCONTRACTS PRINT + TYPE PATCH (batch 2) =====
+   cc-buttons.css is the last stylesheet on every page (style.css,
+   mobile-fixes-v2, ac-blocks, contract-design, cc-buttons), so at equal
+   specificity these rules win the cascade. The :not(#pN) chains are a
+   specificity guard only: they match nothing; they exist so a site-wide
+   !important rule in an earlier stylesheet cannot outrank a print rule. */
+
+@media print{
+  @page{size:A4;margin:14mm 12mm}
+
+  /* 1. site chrome never reaches paper.
+     #ac-dlbar and its .ac-dl-* children are injected at runtime by
+     dl-track.js (fixed download bar + WhatsApp button), so they are not
+     in the markup and no stylesheet targets them. */
+  html body .ac-actions:not(#p1):not(#p2):not(#p3),
+  html body .ac-dl:not(#p1):not(#p2):not(#p3),
+  html body .dlsticky:not(#p1):not(#p2):not(#p3),
+  html body .dlwrap:not(#p1):not(#p2):not(#p3),
+  html body .wafloat:not(#p1):not(#p2):not(#p3),
+  html body .ccbar:not(#p1):not(#p2):not(#p3),
+  html body .crumbs:not(#p1):not(#p2):not(#p3),
+  html body .ac-tocbar:not(#p1):not(#p2):not(#p3),
+  html body #ac-dlbar:not(#p1):not(#p2):not(#p3),
+  html body .ac-dl-main:not(#p1),
+  html body .ac-dl-alt:not(#p1),
+  html body .ac-dl-wa:not(#p1),
+  html body .ac-dl-x:not(#p1){
+    display:none!important;visibility:hidden!important;height:0!important;
+    margin:0!important;padding:0!important;border:0!important}
+
+  /* 1b. folded blocks print open even when the page script closed them
+     at a narrow viewport (it closes below 820px; A4 content is ~703px) */
+  html body details.ac-fold:not(#p1) > *:not(summary){
+    display:block!important;content-visibility:visible!important}
+  html body details.ac-fold:not(#p1)::details-content{
+    content-visibility:visible!important;display:block!important;height:auto!important}
+
+  /* 2. contract tables print at full page width, no scroll box */
+  html body .ft-scroll:not(#p1):not(#p2){
+    overflow:visible!important;overflow-x:visible!important;overflow-y:visible!important;
+    width:auto!important;max-width:100%!important;scrollbar-width:none!important}
+  html body .ft-table:not(#p1):not(#p2){
+    width:100%!important;max-width:100%!important;min-width:0!important;
+    table-layout:fixed!important}
+  html body .ft-table td:not(#p1):not(#p2),
+  html body .ft-table th:not(#p1):not(#p2){
+    overflow-wrap:anywhere!important;word-break:break-word!important;
+    white-space:normal!important}
+
+  /* 3. no row or header sliced across a page break */
+  html body .ft-table thead:not(#p1){display:table-header-group!important}
+  html body .ft-table tr:not(#p1),
+  html body .ft-table td:not(#p1),
+  html body .ft-table th:not(#p1){
+    break-inside:avoid-page!important;break-inside:avoid!important;
+    page-break-inside:avoid!important;min-height:0!important}
+  html body .ft-table tbody:not(#p1){break-inside:auto!important}
+  html body .ft-table td:not(#p1),
+  html body .ft-table th:not(#p1){orphans:2!important;widows:2!important}
+  html body .ft-table caption:not(#p1){break-after:avoid!important}
+}
+
+@media screen{
+  /* 4. type scale: 12px floor, h2 > h3 > body, paragraph gap >= line-height */
+  html body #contract-fulltext h3:not(#p1):not(#p2):not(#p3){font-size:23px!important;line-height:1.6!important}
+  html body #contract-fulltext p:not(#p1){margin-block:0 32px!important}
+  html body .ac-dl #ac-herocta small:not(#p1):not(#p2):not(#p3){font-size:12px!important;line-height:1.4!important}
+}
+/* ===== END PATCH ===== */
