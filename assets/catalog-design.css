@@ -122,3 +122,14 @@ html body[data-catalog-page] .sortbar .favonly input[type=checkbox]{width:24px!i
 /* --- ثبات زر الترقيم: cc-buttons بيخليه ٤٠ + ::after ٤٤، فنثبته من أول رسم --- */
 html body[data-catalog-page] .ac-pager-btn{min-height:40px!important;height:auto!important}
 html body[data-catalog-page] .ac-pager-btn::after{inset:-2px 0!important}
+
+/* --- موبايل: ضغط صفوف التصفح قبل الكروت + أهداف لمس ٤٤px ---
+   على ٣٩٠px كان .hubnav (الأكثر طلبًا + أقسام مختارة) = ٣٤٠px قبل أول كارت،
+   ولينكات .ac-bbar ارتفاعها ١٤px. الاتنين بقوا صف واحد بيتزحلق أفقيًا.
+   قياس ٣٩٠px قبل/بعد: أول كارت ١٢٣٧ → ١٠٢٠px · أهداف < ٤٤px: ٦٥ → ٥٨ · عرض الصفحة ثابت ٣٩٠ (مفيش سكرول أفقي). */
+@media (max-width:820px){
+  html body[data-catalog-page] .ac-bbar{white-space:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:4px}
+  html body[data-catalog-page] .ac-bbar a{display:inline-block;padding:15px 8px;line-height:1;min-height:44px}
+  html body[data-catalog-page] .hubnav ul{flex-wrap:nowrap!important;overflow-x:auto!important;-webkit-overflow-scrolling:touch;gap:14px!important}
+  html body[data-catalog-page] .hubnav ul li{flex:0 0 auto!important;white-space:nowrap}
+}

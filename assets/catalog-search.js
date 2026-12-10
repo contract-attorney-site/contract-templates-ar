@@ -95,11 +95,20 @@
   function hitTitle(r,term){ return (norm(r.t)+' '+norm(r.y||'')).indexOf(term)>-1; }
   function doSearch(t){
     var term=norm(t||'');
-    return idx.filter(function(r){
-      if(!keep(r)) return false;
-      if(!term) return true;
-      return hitTitle(r,term)||norm(r.d).indexOf(term)>-1;
+    if(!term){ return idx.filter(function(r){ return keep(r); }); }
+    var out=[];
+    idx.forEach(function(r,i){
+      if(!keep(r)) return;
+      var nt=norm(r.t), ny=norm(r.y||''), nd=norm(r.d||'');
+      var sc=0;
+      if(nt===term||ny===term) sc=100;
+      else if(nt.indexOf(term)===0||ny.indexOf(term)===0) sc=80;
+      else if(nt.indexOf(term)>-1||ny.indexOf(term)>-1) sc=60;
+      else if(nd.indexOf(term)>-1) sc=10;
+      if(sc) out.push({r:r,sc:sc,i:i});
     });
+    out.sort(function(a,b){ return (b.sc-a.sc)||(a.i-b.i); });
+    return out.map(function(o){ return o.r; });
   }
 
   function rankRelaxed(term){
