@@ -249,17 +249,15 @@ html body:has(#contract-fulltext) details > p{
 }
 
 /* ---------- 10) زر واتساب العائم على الموبايل ---------- */
-/* موضعه الأصلي محسوب في mobile-fixes-v2.css (مرفوع 124px فوق شريط الكوكيز) فبنسبه،
-   بنصغّره بس شوية عشان ياخد مساحة أقل فوق المحتوى. */
-@media (max-width:820px){
-  html body:has(#contract-fulltext) a.wafloat{
-    width:48px !important;height:48px !important;
-    min-width:48px !important;min-height:48px !important;
-  }
-  html body:has(#contract-fulltext) a.wafloat svg{
-    width:26px !important;height:26px !important;
-  }
+@media (max-width:600px){
+  /* الهيدر sticky (56px، top:0) وفيه أيقونة واتساب wa.me/201094475294 على صفحات العقود،
+     فالزر العائم بيتخفى على الموبايل: أيقونة واحدة، ومفيش سطر نص بيتغطى.
+     الـ:not() الزيادة مش زينة — mobile-fixes-v2.css فيه
+     html body:has(#contract-fulltext):has(.ccbar) .wafloat:not(#z):not(#z){display:flex!important}
+     وده أخصّ من أى سيليكتور عادى، فمن غيره الزر بيفضل ظاهر. مقيس: display=none على ٣٩٠. */
+  html body:has(#contract-fulltext) a.wafloat:not(#z):not(#y):not(#x):not(#w){display:none !important}
 }
+
 
 /* ==== إصلاح ٩/١٢: فهرس البنود كان غير مرئي على الهيرو الغامق ====
    الحبر كان مثبّت نيفي #12263A بـ-webkit-text-fill-color، وعلى الصفحات اللي

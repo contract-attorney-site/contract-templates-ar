@@ -1015,12 +1015,3 @@ html body .ac-pager-pos b{margin-inline:5px!important;unicode-bidi:isolate!impor
     line-height: 14px;
   }
 }
-
-/* زر واتساب العائم على الموبايل: أصغر ومرتفع فوق شريط الكوكيز.
-   لازم :not(#zz) عشان نغلب html body:has(#contract-fulltext) a.wafloat{width:48px!important}
-   فى contract-design.css (بيتحمّل بعدنا). مقيس على الحى: 40x40 · bottom 70 · left 14. */
-@media (max-width:600px){
-  html body:has(#contract-fulltext) a.wafloat:not(#zz){width:40px!important;min-width:40px!important;height:40px!important;min-height:40px!important;bottom:70px!important;left:14px!important;box-shadow:0 6px 14px rgba(0,0,0,.24)!important}
-  html body:has(#contract-fulltext) a.wafloat:not(#zz) svg{width:20px!important;height:20px!important}
-  html body:has(#contract-fulltext) main.wrap{padding-bottom:64px!important}
-}
