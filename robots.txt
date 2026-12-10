@@ -5,4 +5,3 @@ Disallow: /en/src/
 Disallow: /files/cc-part
 Disallow: /og/
 Sitemap: https://arabiccontracts.com/sitemap.xml
-Sitemap: https://arabiccontracts.com/sitemap-en.xml
