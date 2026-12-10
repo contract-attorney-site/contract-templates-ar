@@ -36,7 +36,7 @@
 
   function fetchIndex(){
     if(idx||loading) return; loading=true;
-    fetch('/catalog-index.json?v=d8b74dd5',{credentials:'same-origin'})
+    fetch('/catalog-index.json?v=3ccd118a',{credentials:'same-origin'})
       .then(function(r){return r.json();})
       .then(function(d){
         idx=d.map(function(a){return {s:a[0],t:a[1],c:a[2],k:a[3],d:a[4],
