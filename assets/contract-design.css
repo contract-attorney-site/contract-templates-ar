@@ -646,12 +646,17 @@ html body:has(#contract-fulltext) .hero .ac-dl--end .ac-btn:not(#p1):not(#p2):fo
    opacity مش display — مفيش reflow، وارتفاع الشريط مايتغيّرش، فقيمة --dlbar-h (مالكها
    dl-track.js) وpadding الصفحة يفضلوا زى ما هما، ومفيش قفزة.
    المدى max-width:820px هو نفس مدى ظهور الشريط فى ab.css؛ فوق 820 الشريط display:none
-   أصلاً، ومسار الديسكتوب (min-width:980px) مالوش أى علاقة بالسمة دى. */
+   أصلاً، ومسار الديسكتوب (min-width:980px) مالوش أى علاقة بالسمة دى.
+   مفيش visibility:hidden هنا بالعمد: dl-track.js بيقيس ارتفاع الشريط بـ
+   getComputedStyle (display/visibility) ويكتبه فى --dlbar-h، وbody padding-bottom =
+   max(96px, var(--ccbar-h) + var(--dlbar-h) + 12px). لما visibility:hidden كانت موجودة
+   القياس بقى 0px، فالبادينج عند 320px نزل من 144px لـ96px وارتفاع الصفحة نقص 48px.
+   بـopacity بس، القياس بيفضل صح ومفيش أى تغيير فى الليّاوت. اللمس بيتقفل بـpointer-events،
+   والتاب أوردر بيتقفل بـinert من ac-ui.js. */
 @media (max-width:820px){
   html[data-end-inview-m] body #ac-dlbar:not(#p1):not(#p2):not(#p3){
     opacity:0 !important;
-    visibility:hidden !important;
     pointer-events:none !important;
-    transition:opacity .18s ease, visibility 0s linear .18s !important;
+    transition:opacity .18s ease, transform .2s ease !important;
   }
 }

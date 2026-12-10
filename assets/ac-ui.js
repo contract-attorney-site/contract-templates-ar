@@ -140,6 +140,8 @@ if(document.readyState!=='loading')sync();else document.addEventListener('DOMCon
    بايت-بايت زى ما هو ومايحصلش تعارض على نفس السمة.
    الشريط بيتحقن من dl-track.js، فمفيش اعتماد عليه هنا: الإخفاء كله بـCSS على
    html[data-end-inview-m] #ac-dlbar. الشريط ظاهر لحد 820px بس، فالسمة بتتحط فى نفس المدى.
+   اللمس بيتقفل من CSS (pointer-events) والتاب أوردر بيتقفل من هنا بـinert على الشريط
+   نفسه — inert مش بيأثر على الليّاوت ولا على قياس ارتفاع الشريط فى dl-track.js.
    لو .ac-dl--end مش موجود فى الصفحة بيخرج بهدوء. */
 (function () {
   'use strict';
@@ -148,10 +150,16 @@ if(document.readyState!=='loading')sync();else document.addEventListener('DOMCon
     if (!end || !('IntersectionObserver' in window) || !window.matchMedia) return;
     var mq = window.matchMedia('(max-width:820px)');
     var io = null;
+    function setInert(on) {
+      var bar = document.getElementById('ac-dlbar');
+      if (!bar || !('inert' in HTMLElement.prototype)) return;
+      try { bar.inert = !!on; } catch (e) {}
+    }
     function onEntries(entries) {
       var vis = entries[0] && entries[0].isIntersecting;
       if (vis) document.documentElement.setAttribute('data-end-inview-m', '');
       else document.documentElement.removeAttribute('data-end-inview-m');
+      setInert(vis);
     }
     function start() {
       if (io) return;
@@ -161,6 +169,7 @@ if(document.readyState!=='loading')sync();else document.addEventListener('DOMCon
     function stop() {
       if (io) { io.disconnect(); io = null; }
       document.documentElement.removeAttribute('data-end-inview-m');
+      setInert(false);
     }
     function sync() { if (mq.matches) start(); else stop(); }
     if (mq.addEventListener) mq.addEventListener('change', sync);
