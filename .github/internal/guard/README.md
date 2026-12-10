@@ -5,10 +5,12 @@
 ```
 python3 .github/internal/guard/guard_orphan_blank.py .
 python3 .github/internal/guard/compare_files.py
+python3 .github/internal/guard/guard_hero_css.py
 ```
 
 - `guard_orphan_blank.py` — بند مقطوع عند حرف جر من غير وحدته (`قبل........` · `خلال........` · `بمدة لا تقل عن........`). بيفشل على **الجديد** بس؛ الـ٩ المعروفين تحذير لحد ما المالك يقرر.
 - `compare_files.py` — كل docx مقابل نص صفحته بطريقة الرمز (كل `(........)` و`.....` بتتحول لـ`§` قبل التطبيع).
+- `guard_hero_css.py` — بيفشل لو أى صفحة فيها `.hero.doc-grid` ومش بتحمّل `/en/en.css`. إصلاح الهيرو (`hero-dark`) جوّه `en.css`، وبيكسب بالترتيب + `body` فى السلكتور. صفحة بتنسخ الهيرو من غير الشيت بترجع ٢٠٠ وشكلها مكسور فوق ٩٨٠px، فمفيش رقم بيبان فيه العيب. الفجوة صفر ومحروس عليها.
 - `known-issues.json` — الأساس. `cut_clause` = ال٩. `accepted_placeholders` = فراغات تعبئة مشروعة بسبب مكتوب. `docx_page_mismatch` = فروق نصية مسجّلة كدين للتصفية.
 
 ## قواعد اتكسرت قبل كده — متكسرهاش تانى
