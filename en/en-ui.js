@@ -4,6 +4,8 @@
   var MAP = {
     'تحميل العقد ملف Word': 'Download the contract - Word file',
     'تحميل العقد PDF': 'Download the contract - PDF',
+    'إغلاق شريط التحميل': 'Close the download bar',
+    'كل التصنيفات': 'All categories',
     'تحميل العقد': 'Download the contract',
     'تحميل Word': 'Download Word',
     'مجانًا · بدون تسجيل': 'Free · no registration',
@@ -16,9 +18,12 @@
     'القائمة': 'Menu',
     'في المفضلة': 'In favourites',
     'المفضلة': 'Favourites',
+    'أقل': 'Less',
     'تم النسخ ✓': 'Copied ✓'
   };
-  var KEYS = Object.keys(MAP);
+  /* الأطول الأول: «إغلاق شريط التحميل» لازم تتترجم قبل «إغلاق»،
+     وإلا «إغلاق» بتاخد مكانها وتسيب «شريط التحميل» عربى فى الـaria-label. */
+  var KEYS = Object.keys(MAP).sort(function (a, b) { return b.length - a.length; });
   function fix(node) {
     if (!node || !node.nodeValue) return;
     var t = node.nodeValue, out = t;
