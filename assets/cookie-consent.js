@@ -7,14 +7,14 @@
    +'.ccbar .ccx{flex:0 0 auto;background:transparent;border:0;color:#fff;font-size:20px;line-height:1;padding:2px 6px;cursor:pointer}'
    +'.ccbar button{min-height:34px!important;width:auto!important;margin:0!important}'
    +'.ccbar button:focus-visible{outline:2px solid #fff;outline-offset:2px}'
-   +'@media(max-width:420px){.ccbar{font-size:12.5px;padding:6px 10px calc(6px + env(safe-area-inset-bottom))}.ccbar .cct{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}}';
+   +'@media(max-width:420px){.ccbar{font-size:12.5px;padding:4px 8px calc(4px + env(safe-area-inset-bottom));gap:5px}.ccbar .cct{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ccbar .ccb{padding:4px 12px}.ccbar .ccx{font-size:18px;padding:0 4px}}';
   function build(){
     if(document.querySelector('.ccbar')) return;
     /* الجملة بتتبنى ككتلة واحدة بلغة الصفحة: الترجمة بعد الحقن بتقطّع الجملة */
     var EN = document.documentElement.lang === 'en';
     var T = EN
       ? {aria:'Cookie consent', text:'We use cookies to improve the experience and for ads. ', link:'Details', ok:'Accept', close:'Close'}
-      : {aria:'موافقة الكوكيز', text:'نستخدم الكوكيز لتحسين التجربة وللإعلانات. ', link:'التفاصيل', ok:'موافق', close:'إغلاق'};
+      : {aria:'موافقة الكوكيز', text:'نستخدم الكوكيز للتحسين والإعلانات. ', link:'التفاصيل', ok:'موافق', close:'إغلاق'};
     var st=document.createElement('style'); st.textContent=CSS; document.head.appendChild(st);
     var d=document.createElement('div');
     d.className='ccbar'; d.setAttribute('role','dialog'); d.setAttribute('aria-label',T.aria);
