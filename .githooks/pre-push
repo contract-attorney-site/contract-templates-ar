@@ -1,0 +1,43 @@
+#!/bin/sh
+# Pre-push gate for main. Mirrors .github/workflows/guard.yml.
+# Install once per clone:  git config core.hooksPath .githooks
+# Any check that exits non-zero stops the push: nothing reaches main unchecked.
+set -u
+cd "$(git rev-parse --show-toplevel)" || exit 1
+fail=0
+say() { printf '%-22s %s\n' "$1" "$2"; }
+
+range=""
+if git rev-parse --verify -q refs/remotes/origin/main >/dev/null 2>&1; then
+  range="refs/remotes/origin/main..HEAD"
+fi
+
+check() {
+  name=$1; shift
+  out=$("$@" 2>&1); rc=$?
+  if [ $rc -eq 0 ]; then say "$name" "OK"; else say "$name" "FAIL"; printf '%s\n' "$out" | tail -15; fail=1; fi
+}
+
+if [ -n "$range" ]; then
+  check identity  python3 .github/internal/guard/guard_commit_identity.py --range "$range"
+else
+  check identity  python3 .github/internal/guard/guard_commit_identity.py
+fi
+check gate        python3 .github/internal/guard/checker/gate.py --dir .
+check braces      python3 .github/internal/guard/guard_braces.py
+check dupe_h1     python3 .github/internal/guard/guard_dupe_h1.py
+check en_dlbar    python3 .github/internal/guard/guard_en_dlbar.py
+check en_sitemap  python3 .github/internal/guard/guard_en_sitemap.py
+check hero_css    python3 .github/internal/guard/guard_hero_css.py
+check lang_attr   python3 .github/internal/guard/guard_lang_attr.py
+check meta_qual   python3 .github/internal/guard/guard_meta_quality.py
+check orphan      python3 .github/internal/guard/guard_orphan_blank.py .
+check rekey       python3 .github/internal/guard/rekey.py --check
+
+if [ $fail -ne 0 ]; then
+  echo
+  echo "PUSH BLOCKED: fix the failures above. Nothing was sent."
+  exit 1
+fi
+echo
+echo "gate: all checks passed"

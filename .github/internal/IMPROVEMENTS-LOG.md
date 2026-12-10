@@ -2156,3 +2156,14 @@
   - `.github/workflows/guard.yml` **مكتوب وجاهز بس مش مرفوع**: الـPAT مالوش `workflow` scope، وGitHub رفض الدفع (`refusing to allow a Personal Access Token to create or update workflow`). محتاج صلاحية من صاحب الحساب.
 - **الفاحص:** ERROR **٠** · in scope ٠ · known ٠ · new ٠.
 - **مين نفّذها:** وكيل النشر.
+## 259 — 2026-12-10 · بوابة محلية تحكم فعلاً: `.githooks/pre-push` + `tools/push.sh`
+
+- **القاعدة الجديدة (أمر المالك):** هوية واحدة للكتابة على `main` — `contract-attorney-bot <bot@arabiccontracts.com>`. مفيش تغيير تانى، ومفيش كوميت بهوية تانية.
+- **المشكلة:** الفحص كله كان بيعتمد على انتباه الوكيل. والـworkflow (`.github/workflows/guard.yml`) جاهز بس مش مرفوع: الـPAT مالوش `workflow` scope، وGitHub رفض الدفع.
+- **اللى اتعمل:**
+  - `.githooks/pre-push`: بيشغّل هوية الكوميت + `checker/gate.py` + الـ٨ حرّاس + `rekey.py --check`، وأى واحد يرجع غير صفر بيوقف الدفع. التركيب مرة واحدة لكل كلون: `git config core.hooksPath .githooks`.
+  - `tools/push.sh`: بيمشّى نفس السلسلة قبل `git push` — للحالة اللى الهوك مش متظبّط فيها. مفيش توكن أو سر جواه؛ أى وسيط بيتبعت لـ`git push` زى ما هو.
+  - `guard.yml` سايبه جاهز لحد ما المالك يضيف الـscope أو يلصقه بنفسه.
+- **الاختبار:** كوميت تجربة فيه ERROR مقصود → الدفع اتمنع محليًا و`origin/main` ماتغيّرش؛ بعدها التجربة اتمسحت. (التفاصيل فى تقرير الوكيل.)
+- **الفاحص:** ERROR **٠** · in scope ٠ · known ٠ · new ٠.
+- **مين نفّذها:** وكيل النشر.
