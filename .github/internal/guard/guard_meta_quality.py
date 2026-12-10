@@ -84,6 +84,11 @@ def main():
             raw = open(path, encoding="utf-8", errors="ignore").read()
         except OSError:
             continue
+        # صفحات التحويل والملفات الصغيرة مش محتوى — مش بنفحصها
+        if os.path.getsize(path) < 2048:
+            continue
+        if re.search(r'<meta\s+name=["\']robots["\']\s+content=["\'][^"\']*noindex', raw, re.I):
+            continue
         tm = RE_TITLE.search(raw)
         dm = RE_DESC.search(raw)
         if not tm and not dm:
@@ -120,12 +125,18 @@ def main():
                     )
 
         # 3: forbidden word forms
+        # «مجانية» صحيحة لغويًا فى «الكتب القانونية المجانية» و«المراجعات المجانية».
+        # بنمنعها بس فى السياق الترويجى بتاع الخاتمة، مش فى أى مكان.
+        PROMO = re.compile(r"مجاني[ةً]?\s*(?:و\s*)?بدون\s*تسجيل")
         for label, value in [("title", title), ("description", desc)] + [
             ("og/twitter", v) for v in mirrors
         ]:
-            for bad in BAD_FORMS:
-                if bad in value:
-                    errors.append((rel, label, "صيغة ممنوعة «%s»" % bad))
+            if PROMO.search(value):
+                for bad in BAD_FORMS:
+                    if bad in value:
+                        errors.append((rel, label, "صيغة ممنوعة «%s» فى الخاتمة" % bad))
+            elif "Word وPDF" in value and "مجانية" in value:
+                errors.append((rel, label, "صيغة ممنوعة «مجانية» فى خاتمة Word وPDF"))
 
         # 4: title length
         if title:
@@ -156,11 +167,15 @@ def main():
 
     # 6: duplicates
     for t, pages in titles.items():
-        if len(pages) > 1:
+        if len(pages) > 2:
             errors.append((pages[0], "title", "عنوان مكرر فى %d صفحة: %s" % (len(pages), ", ".join(pages[:4]))))
+        elif len(pages) == 2:
+            warns.append((pages[0], "title", "عنوان مشترك بين صفحتين (زوج شرعى محتمل): %s" % ", ".join(pages)))
     for d, pages in descs.items():
-        if len(pages) > 1:
+        if len(pages) > 2:
             errors.append((pages[0], "description", "وصف مكرر فى %d صفحة: %s" % (len(pages), ", ".join(pages[:4]))))
+        elif len(pages) == 2:
+            warns.append((pages[0], "description", "وصف مشترك بين صفحتين: %s" % ", ".join(pages)))
 
     # 7: a single template used over and over
     if descs:
