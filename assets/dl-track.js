@@ -171,7 +171,8 @@
       var mq820 = window.matchMedia('(max-width:820px)');
       var applyFs = function () {
         [].slice.call(actions.children).forEach(function (el) {
-          if (mq820.matches) el.style.setProperty('font-size', '0', 'important');
+          var ico = el.querySelector('svg');
+          if (mq820.matches && ico) { var iw = ico.getBoundingClientRect().width; if (iw >= 10 && iw <= 48) el.style.setProperty('font-size', '0', 'important'); }
           else el.style.removeProperty('font-size');
         });
       };

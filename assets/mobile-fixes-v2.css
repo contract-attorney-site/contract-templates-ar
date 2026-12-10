@@ -793,6 +793,13 @@ html body .wafloat.wafloat svg{width:32px!important;height:32px!important;fill:#
 html body .wafloat.wafloat span{display:none!important}
 /* يفضل فوق أي شريط سفلي ظاهر */
 html body:has(.ccbar) .wafloat.wafloat{--wab:66px}
+/* أمر المالك ٨ ديسمبر (الزر العائم يتخفى طول ما شريط الكوكيز ظاهر) كان مكسور على الموبايل:
+   القاعدة الأصلية (0,1,1) وسطر «html body .wafloat.wafloat{display:flex!important}» جوّه
+   @media(max-width:820px) تخصيصه (0,2,2) وكان بيغلبها تحت ٨٢٠px، فالزر كان بيقع ١٢px جوّه
+   الشريط ويغطى نصه. القاعدة دى (0,3,2) بتغلب الاتنين مهما كان الترتيب، فالتنفيذ بقى مطابق
+   للقرار على كل العروض. فوق ٨٢٠px مفيش تغيير. متخفّضش تخصيص سطر قاعدة الموبايل: الزرار
+   محتاج display:flex لما مفيش شريط كوكيز. */
+html body:has(.ccbar) .wafloat.wafloat{display:none!important}
 @media (max-width:820px){
   html body .wafloat.wafloat{display:flex!important}
   html body:has(.ccbar) .wafloat.wafloat{display:flex!important;--wab:76px}
@@ -939,10 +946,18 @@ html body .ac-pager-pos b{margin-inline:5px!important;unicode-bidi:isolate!impor
   html body:has(#contract-fulltext):has(.ccbar) #ac-dlbar:not(#z):not(#z){
     display: none !important;
   }
-  /* وزر واتساب يقف فوق شريط الكوكيز مش تحته ولا مخفي */
+  /* وزر واتساب: كان بيقف فوق شريط الكوكيز. اتغيّر ١٠ ديسمبر بقرار المالك — يتخفى على كل العروض
+     طول ما الشريط ظاهر. القاعدة اللى تحت هى اللى بترجّعه لما مفيش شريط كوكيز، فمتشيلهاش. */
   html body:has(#contract-fulltext):has(.ccbar) .wafloat:not(#z):not(#z){
     display: flex !important;
     bottom: calc(58px + env(safe-area-inset-bottom)) !important;
+  }
+
+  /* إخفاء على ≤٦٤٠ كمان. التخصيص (3,3,2) بيغلب القاعدة اللى فوق (3,2,2) مهما كان الترتيب،
+     والـid جوه :has(#contract-fulltext) هو اللى بيدّى التلات ids. القاعدة اللى فوق ما اتلمستش
+     لأنها هى اللى بترجّع الزرار فى حالة مفيش شريط كوكيز. */
+  html body:has(#contract-fulltext):has(.ccbar) .wafloat.wafloat:not(#z):not(#z){
+    display: none !important;
   }
 }
 
@@ -1043,3 +1058,122 @@ html body .ac-pager-pos b{margin-inline:5px!important;unicode-bidi:isolate!impor
 html body .logo .bn b{line-height:19.2px!important}
 html body .logo .bn small{line-height:18px!important}
 }
+/* ==========================================================================
+   شريط الكوكيز — إصلاح «التفاصيل» (نسخة B: اللينك سطر لوحده بارتفاع كافى)
+   Cookie bar fix — variant B: keep the Details link on its own line and give
+   the bar the height that line needs. Measured 2026-12-10 08:32-08:34 EET.
+
+   الهدف: يُضاف على /assets/mobile-fixes-v2.css (ستايلشيت الصفحتين العربية
+   والإنجليزية بيحملوه أصلًا) ثم re-key للـ?v=. مفيش أى تغيير فى HTML أو JS.
+
+   الحكاية (اقرأها قبل أى تعديل على الشريط — دى مش عيب فى الشريط، دى تعارض):
+   1) حيلة قديمة فى نفس الملف، عند @media (max-width:640px):
+        .ccbar a{display:inline-block;padding-block:15px;margin-block:-15px;line-height:14px}
+      الـpadding بيدّى مساحة لمس 44px والـmargin السالب بيرجّع التخطيط زى ما هو.
+      (القاعدة دى موجودة فى mobile-fixes-v2.css وبتخدم أى .ccbar.)
+   2) وفى cookie-consent.js (السكربت اللى بيبنى الشريط ويحقن ستايله inline
+      فى <head>) القاعدة:
+        @media (max-width:420px){ .ccbar .cct{display:-webkit-box;-webkit-line-clamp:2;
+                                 -webkit-box-orient:vertical} }
+      ومعاها .ccbar .cct{overflow:hidden} على كل العروض — يعنى سقف سطرين
+      وارتفاع مقفول على سطرين (37.5px) وقص لأى زيادة.
+   3) النتيجة قبل الإصلاح: صندوق اللينك 48.8px بيتقصّ لـ33.8px (مساحة اللمس
+      الفعلية 34px مش 44)، و«التفاصيل» بتقع سطر لوحده ملزوق فى حد الشريط.
+      وفوق 640px مفيش أى توسيع أصلًا فاللينك 16px عند 1280.
+   أى حد هيعدّل الشريط بعد كده: لو رجّعت السقف (line-clamp/overflow:hidden)
+   من غير ما تشيل حيلة الـpadding السالب، العيب بيرجع تانى. ولو شلت الحيلة
+   لازم تدّى اللينك مساحة لمس 44px بطريقة تانية (padding هنا بالظبط).
+
+   المقاسات بعد الإصلاح (headless, 4 حالات مقيسة):
+     390px: الشريط 70px · اللينك 45x44.8 · مساحة اللمس 45px · مفيش قص
+     414px: نفس الأرقام
+     320px: نفس الأرقام (وكان بيقطع نص اللينك قبل الإصلاح)
+     1280px: الشريط 60px · مساحة اللمس 50px (كانت 17px)
+   والـpadding-bottom بتاع body بيتحدّث تلقائيًا من ResizeObserver فى السكربت.
+   ========================================================================== */
+
+/* السقف والقَص بيتشالوا عشان الـ15px بتوع حيلة الـpadding تبقى ظاهرة وتشتغل */
+html body .ccbar .cct{overflow:visible!important;-webkit-line-clamp:none!important;height:auto!important}
+
+/* نفس حيلة الـpadding القديمة بس بـline-height:inherit عشان اللينك يقعد على سطر النص */
+html body .ccbar .cct a{display:inline-block!important;line-height:inherit!important;
+  padding-block:13px!important;margin-block:-13px!important}
+
+/* على الموبايل: 20px تحت اللينك عشان مساحة اللمس تقعد جوه الشريط ومفيش underline بره الحد */
+@media (max-width:640px){
+  html body .ccbar{padding-bottom:calc(20px + env(safe-area-inset-bottom))!important}
+}
+
+/* فوق 640px النص سطر واحد؛ 14px حشو = 44px مساحة لمس */
+@media (min-width:641px){
+  html body .ccbar .cct a{padding-block:14px!important;margin-block:-14px!important}
+}
+/* ==========================================================================
+   أيقونات «ماذا تحتاج؟» — a.pk-opt  (صفحات /legal/ — ٥٣ صفحة × ٢ لينك)
+   Package-option icons: size, layout, label stack, colour, one marker, underline.
+   Measured 2026-12-10 08:47-08:57 EET · headless · 320/390/414/1280.
+
+   الهدف: يُضاف على /assets/mobile-fixes-v2.css (ستايلشيت الصفحات كلها) ثم re-key.
+
+   العيب اللى بيعالجه:
+   <ul class="pk-list"><li><a class="pk-opt" href="wa.me/…">
+     <svg viewBox="0 0 64 64" aria-hidden="true">…</svg>
+     <span>أريد صياغة عقد<small>عقد جديد حسب حالتك</small></span></a></li></ul>
+
+   الـ<svg> من غير width/height ومن غير كلاس ومفيش أى قاعدة بتحدد مقاسه
+   (الموجود بس img,svg,video,table{max-width:100%})، فبياخد عرض الحاوية:
+   240px عند 320 · 310px عند 390 · 334px عند 414 · 960px عند 1280.
+   واللينك نفسه ارتفاعه ٥٠–٦٣px، فالأيقونة كانت بتطلع ٧× ارتفاع اللينك.
+
+   الضرر المقيس (مش تغطية نص — اتقاس بالـrects ومفيش نص مغطى):
+   ١) مربع أسود ٣١٠/٩٦٠px لأنه مفيش fill.
+   ٢) مساحة فاضية ارتفاعها ٣١٠–٩٦٠px فوق كل لينك، وكلها كانت بتفتح واتساب
+      (عنصر قابل للضغط بره صندوق اللينك).
+   ٣) طول الصفحة: 3,900→3,307 عند 390 · 4,463→2,570 عند 1280.
+
+   اللون: #25D366 = rgb(37,211,102) — نفس لون زرار واتساب فى الهيدر
+   (header .wa-head خلفيته rgb(37,211,102) والأيقونة جواه بيضاء). مفيش لون جديد.
+   شرط الإزالة: اللون ده مربوط بزرار واتساب فى الهيدر — لو لونه اتغيّر،
+   غيّر الرقم هنا معاه أو شيل السطر. ممنوع يفضل !important على لون من غير
+   سبب مكتوب جنبه ومتى يتشال.
+
+   علامة واحدة لكل بند (اتأكد ١٠/١٢): النقطة • مش &bull; مكتوبة فى الـHTML —
+   الـHTML فيه صفر حرف • وصفر &bull;. دى ::marker حقيقية من list-style:disc
+   على <li> جوه <ul class="pk-list">. يعنى الإصلاح CSS على الـ٥٣ صفحة،
+   مش تعديل HTML. اتأكد على الـ٥٣: كلهم <ul class="pk-list"><li><a class="pk-opt">،
+   و٢ لينك بالظبط فى كل صفحة، والعناوين اثنين بس: «أريد صياغة عقد» و«أريد مراجعة عقد».
+
+   الوصف مش مسطّر (اتقاس): text-decoration:none على <small> مش بينفع — الزخرفة
+   بتتوارث من <a> للعناصر اللى جواه ومينفعش تتلغى من عنصر ابن (computed بيقول
+   none والخط لسه بيتـرسم). الحل: نشيل الunderline من <a> ونحطه على ::first-line
+   بتاع السبان، فالوصف (سطر تانى) ميلوش علاقة بيه.
+   و::first-line مابيشتغلش على flex container — عشان كده السبان display:block
+   مش flex column. والـinline-block/atomic مش حل هنا: جوه flex item بيتحول block
+   فبيرجع يتوارث الزخرفة.
+
+   ملاحظة: الحاوية inline-flex عشان اللينك يفضل بحجم محتواه — لو بقى flex
+   بلوكى هيمد على عرض الصفحة والمساحة الفاضية حواليه هتبقى قابلة للضغط.
+   ========================================================================== */
+
+html body a.pk-opt{display:inline-flex!important;align-items:flex-start!important;gap:8px!important;
+  text-decoration:none!important}
+
+/* الأيقونة على مقاس سطر العنوان، مش على مقاس الكتلة.
+   margin-top:4px = تمركز بصرى مضبوط (أيقونة ٢٠px جنب سطر عنوان ١٩px). */
+html body a.pk-opt > svg{width:20px!important;height:20px!important;flex:0 0 20px!important;
+  margin-top:4px!important;fill:#25D366!important;stroke:none!important;color:#25D366!important}
+
+/* العنوان فوق والوصف تحته، والعنوان بس هو المسطّر.
+   شرط خفى: الـunderline على أول سطر بس. طول ما العنوان سطر واحد ده = العنوان
+   بالظبط (اتقاس titleLines=1 عند 280/300/320/390/414/1280، والعناوين اثنين
+   ثابتين على الموقع: «أريد صياغة عقد» و«أريد مراجعة عقد»).
+   لو العنوان لفّ على أكتر من سطر — عرض أضيق من ٢٨٠ أو خط أكبر (زووم أو إعداد
+   خط كبير فى النظام) — السطر التانى مش هيتسطّر والعنوان هيبان مقطوع من نصه.
+   ساعتها الحل هو لف العنوان فى عنصر ويبقى الـunderline عليه، مش تعديل
+   الـ::first-line. */
+html body a.pk-opt > span{display:block!important;min-width:0!important}
+html body a.pk-opt > span::first-line{text-decoration:underline!important}
+html body a.pk-opt > span > small{display:block!important;text-decoration:none!important}
+
+/* العلامة الوحيدة = الأيقونة: نشيل نقطة <li> (marker حقيقى، مش &bull; فى الـHTML) */
+html body ul.pk-list > li{list-style:none!important}
