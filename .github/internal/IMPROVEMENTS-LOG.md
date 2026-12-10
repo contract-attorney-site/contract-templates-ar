@@ -877,3 +877,7 @@
 ## 98 — 2026-12-10 — `ac-ui.js` الجديد + إعادة المفتاح
 - `assets/ac-ui.js`: 2,074B (`130ecc95`) → **3,253B (`06075840`)** من حزمة `acui-tocbar-1dda45ae`.
 - إعادة المفتاح على **٢٢٦٠** صفحة → `ac-ui.js?v=06075840` (قرار الأب: تغيير المفتاح هو الطريق الوحيد بعد كاش Cloudflare لكل URL).
+
+## 99 — 2026-12-10 — ٨ صفحات إنجليزية (forms10)
+- `/en/`: event-supplies-lease · lease-application · leased-unit-handover-report · rent-payment-acknowledgment · shelf-space-lease · unit-vacate-handover-report · villa-lease · warehouse-lease (+ docx/pdf).
+- مفاتيح الأصول فى الحزمة **صح** (`c7daa1f7` / `c31aef2b` / `ac0fc862`) — المولّد اتصحح فعلًا. hreflang على ٨ توائم + سايتماب.
