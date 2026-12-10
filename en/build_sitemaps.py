@@ -40,6 +40,7 @@ TODAY = datetime.date.today().isoformat()
 CANON = re.compile(r'<link[^>]+rel=["\']canonical["\'][^>]*>', re.I)
 HREF = re.compile(r'href=["\']([^"\']+)["\']', re.I)
 REFRESH = re.compile(r'http-equiv=["\']?refresh', re.I)
+NOINDEX = re.compile(r'<meta[^>]+name=["\']robots["\'][^>]*noindex', re.I)
 ALT = re.compile(r'<link[^>]+hreflang=["\']([^"\']+)["\'][^>]*>', re.I)
 LOC = re.compile(r'<loc>\s*([^<\s]+)\s*</loc>')
 
@@ -60,6 +61,8 @@ def skip_reason(path):
         return 'unreadable'
     if REFRESH.search(head):
         return 'redirect-stub'
+    if NOINDEX.search(head):
+        return 'noindex'
     m = CANON.search(head)
     if m:
         h = HREF.search(m.group(0))
@@ -70,14 +73,23 @@ def skip_reason(path):
     return None
 
 
-def walk_html(sub):
+SKIP_DIRS = {'.git', 'node_modules', 'assets', 'files', 'og', 'src'}
+SKIP_PREFIX = ('en/src/',)
+
+
+def walk_all():
+    """Every HTML page on the site, not just /en/: the sitemap covers the whole tree."""
     out = {}
-    for base, dirs, files in os.walk(os.path.join(ROOT, sub)):
-        dirs[:] = [d for d in dirs if not d.startswith('.')]
+    for base, dirs, files in os.walk(ROOT):
+        dirs[:] = [d for d in dirs if not d.startswith('.') and d not in SKIP_DIRS]
         for n in files:
-            if n.endswith('.html'):
-                p = os.path.join(base, n)
-                out[page_url(os.path.relpath(p, ROOT))] = skip_reason(p)
+            if not n.endswith('.html'):
+                continue
+            p = os.path.join(base, n)
+            rel = os.path.relpath(p, ROOT).replace(os.sep, '/')
+            if rel.startswith(SKIP_PREFIX):
+                continue
+            out[page_url(rel)] = skip_reason(p)
     return out
 
 
@@ -168,7 +180,7 @@ def write_en_sitemaps(en_urls):
 
 
 def sync():
-    pages = walk_html('en')
+    pages = walk_all()
     wanted = sorted(u for u, why in pages.items() if why is None)
     locs = set(root_locs())
     missing = [u for u in wanted if u not in locs]
@@ -178,9 +190,18 @@ def sync():
                           for u in missing)
         raw = raw.replace('</urlset>', block + '\n</urlset>', 1)
         open(ROOT_SITEMAP, 'w', encoding='utf-8').write(raw)
-        print('sitemap.xml: added %d /en/ page(s)' % len(missing))
+        print('sitemap.xml: added %d page(s)' % len(missing))
     else:
-        print('sitemap.xml: already lists every /en/ page')
+        print('sitemap.xml: already lists every page')
+
+    stale = sorted(set(root_locs()) - set(wanted))
+    if stale:
+        raw = open(ROOT_SITEMAP, encoding='utf-8').read()
+        for u in stale:
+            raw = re.sub(r'[ \t]*<url>(?:(?!</url>).)*?<loc>\s*%s\s*</loc>.*?</url>\s*\n?'
+                         % re.escape(u), '', raw, flags=re.S)
+            print('sitemap.xml: dropped %s (no longer a live indexable page)' % u)
+        open(ROOT_SITEMAP, 'w', encoding='utf-8').write(raw)
 
     en_urls = [u for u in root_locs() if u.startswith(BASE + 'en/')]
     n = write_en_sitemaps(en_urls)
@@ -202,7 +223,7 @@ def sync():
 
 
 def check():
-    pages = walk_html('en')
+    pages = walk_all()
     wanted = {u for u, why in pages.items() if why is None}
     locs = root_locs()
     locs_set = set(locs)
@@ -211,9 +232,9 @@ def check():
     bad = 0
     print('sitemap.xml: locs=%d  /en/=%d  unique=%d  duplicates=%d'
           % (len(locs), len(en_root), len(locs_set), len(locs) - len(locs_set)))
-    print('en tree: %d pages, %d sitemap-eligible, %d excluded (stub / canonical elsewhere)'
+    print('tree: %d pages, %d sitemap-eligible, %d excluded (stub / noindex / canonical elsewhere)'
           % (len(pages), len(wanted), len(pages) - len(wanted)))
-    print('missing /en/ from sitemap.xml: %d' % len(missing))
+    print('missing from sitemap.xml: %d' % len(missing))
     for m in missing[:20]:
         print('  MISSING ' + m)
     bad += len(missing)
