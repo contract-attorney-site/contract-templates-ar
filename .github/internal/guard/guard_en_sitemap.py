@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""guard_en_sitemap.py — every /en/ page must be in sitemap-en.xml, and vice versa
+"""guard_en_sitemap.py — sitemap <-> tree, and no sitemap entry that contradicts its own canonical
 
 Why: a page that exists but is not in the sitemap is invisible to search engines
 and nothing on the page looks wrong. The reverse (a sitemap entry with no page)
@@ -9,14 +9,25 @@ tree with the sitemap, not a list of either.
 
 URLs are normalised: /en/x/index.html and /en/x/ are the same page.
 
+The root sitemap.xml is checked too, with three rules that a page-count comparison
+cannot see:
+  1. every <loc> resolves to a file in the tree (a 404 for a crawler otherwise);
+  2. no <loc> whose page declares a canonical pointing at a different URL — a page
+     that has been consolidated must leave the sitemap, or the sitemap keeps
+     advertising a page the page itself disowns;
+  3. no duplicate <loc>.
+Rule 2 is the one that matters: after a consolidation the page count is still
+right, so only the URL check catches it.
+
   python3 .github/internal/guard/guard_en_sitemap.py          # exit 1 on any gap
   python3 .github/internal/guard/guard_en_sitemap.py --list   # just print the gaps
 """
-import os, re, sys
+import html, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..', '..'))
 SITEMAPS = ['sitemap-en.xml', 'en/sitemap.xml']
+ROOT_SITEMAP = 'sitemap.xml'
 BASE = 'https://arabiccontracts.com/'
 
 
@@ -38,6 +49,65 @@ def pages():
     return out
 
 
+def loc_to_file(url):
+    """Map a loc back to the file that serves it, or None when it is outside the site."""
+    if not url.startswith(BASE):
+        return None
+    rel = url[len(BASE):]
+    if rel == '' or rel.endswith('/'):
+        rel += 'index.html'
+    return os.path.join(ROOT, rel)
+
+
+CANON = re.compile(r'<link[^>]+rel=["\']canonical["\'][^>]*>', re.I)
+HREF = re.compile(r'href=["\']([^"\']+)["\']', re.I)
+
+
+def canonical_of(path):
+    try:
+        h = open(path, encoding='utf-8', errors='ignore').read()
+    except OSError:
+        return None
+    m = CANON.search(h)
+    if not m:
+        return None
+    h2 = HREF.search(m.group(0))
+    return norm(html.unescape(h2.group(1))) if h2 else None
+
+
+def check_root():
+    """Three rules on the root sitemap: 200-able, canonical agrees, no duplicates."""
+    p = os.path.join(ROOT, ROOT_SITEMAP)
+    if not os.path.exists(p):
+        print('FAIL: missing sitemap ' + ROOT_SITEMAP)
+        return 1
+    raw = re.findall(r'<loc>\s*([^<\s]+)\s*</loc>', open(p, encoding='utf-8').read())
+    locs = [norm(x) for x in raw]
+    seen, dups = set(), []
+    for u in locs:
+        if u in seen:
+            dups.append(u)
+        seen.add(u)
+    nofile, mismatch = [], []
+    for u in sorted(seen):
+        f = loc_to_file(u)
+        if f is None or not os.path.exists(f):
+            nofile.append(u)
+            continue
+        c = canonical_of(f)
+        if c and c != u:
+            mismatch.append('%s -> %s' % (u, c))
+    print('%s: locs=%d unique=%d duplicate=%d no_file=%d canonical_elsewhere=%d'
+          % (ROOT_SITEMAP, len(locs), len(seen), len(dups), len(nofile), len(mismatch)))
+    for u in dups:
+        print('  DUPLICATE ' + u)
+    for u in nofile:
+        print('  NO-FILE   ' + u)
+    for u in mismatch:
+        print('  CANONICAL ' + u)
+    return len(dups) + len(nofile) + len(mismatch)
+
+
 def main():
     live = pages()
     bad = 0
@@ -57,12 +127,14 @@ def main():
         for m in extra:
             print('  NO-PAGE ' + m)
         bad += len(missing) + len(extra)
+    bad += check_root()
     if '--list' in sys.argv:
         return 0
     if bad:
         print('FAIL: %d gap(s) between /en/ pages and the sitemaps' % bad)
         return 1
-    print('OK: every /en/ page is in both sitemaps, and every sitemap entry has a page')
+    print('OK: every /en/ page is in both sitemaps, every sitemap entry has a page, '
+          'and the root sitemap has no 404, no duplicate and no page that disowns its own URL')
     return 0
 
 
