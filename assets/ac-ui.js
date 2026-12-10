@@ -102,3 +102,35 @@ if(document.readyState!=='loading')sync();else document.addEventListener('DOMCon
   else document.addEventListener('DOMContentLoaded', fix);
   window.addEventListener('beforeprint', fix);
 })();
+
+/* ===== 2026-12-10 — إخفاء شريط التحميل الثابت لما كتلة آخر الصفحة تدخل الشاشة =====
+   عشان مايبقاش فيه صفّين أزرار Word/PDF متطابقين فى نفس الشاشة.
+   opacity مش display: مفيش reflow ولا قفزة. لو .ac-dl--end مش موجود بيخرج بهدوء.
+   CSS المرافق: html[data-end-inview] ... .ac-dl:not(.ac-dl--end){opacity:0} */
+(function () {
+  'use strict';
+  try {
+    var end = document.querySelector('.ac-dl--end');
+    if (!end || !('IntersectionObserver' in window) || !window.matchMedia) return;
+    var mq = window.matchMedia('(min-width:980px)');
+    var io = null;
+    function onEntries(entries) {
+      var vis = entries[0] && entries[0].isIntersecting;
+      if (vis) document.documentElement.setAttribute('data-end-inview', '');
+      else document.documentElement.removeAttribute('data-end-inview');
+    }
+    function start() {
+      if (io) return;
+      io = new IntersectionObserver(onEntries, { threshold: 0 });
+      io.observe(end);
+    }
+    function stop() {
+      if (io) { io.disconnect(); io = null; }
+      document.documentElement.removeAttribute('data-end-inview');
+    }
+    function sync() { if (mq.matches) start(); else stop(); }
+    if (mq.addEventListener) mq.addEventListener('change', sync);
+    else if (mq.addListener) mq.addListener(sync);
+    sync();
+  } catch (e) { /* مفيش أى أثر على الصفحة */ }
+})();

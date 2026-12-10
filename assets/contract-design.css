@@ -536,3 +536,72 @@ html body:has(#contract-fulltext) .hero .ac-dl--end .ac-btn:not(#p1):not(#p2):fo
     margin:4px 0 0 !important;
   }
 }
+
+/* ==========================================================================
+   9) عائلة الجريد عند ≥980px: عمود واحد + شريط تحميل ثابت  [بديل (ب)]
+   العمود ٣٠٠px بيتشال خالص. المحتوى عمود واحد، نص العقد بعرض مقروء ٨٦٠px،
+   الجداول بعرضها الكامل، وشريط التحميل ثابت تحت الهيدر.
+   ملاحظة: sticky جوه جريد بصفوف تلقائية بيفخّم الصف الأول (اتقاس: p.lede نزل
+   من 80 لـ775)، فالحاوية بقت flex column — sticky جوه flex بيمشى على طول
+   الحاوية كلها من غير ما يلمس ترتيب حاجة.
+   السلكتور محصور على .hero > div:has(#contract-fulltext) — عائلة القائمة
+   والمعاينة حاوية النص عندها مش جوه .hero، فمابتتلمسش.
+   ========================================================================== */
+@media (min-width:980px){
+  /* sticky بيتعطّل جوه أى أب فيه overflow:hidden — و.hero كان كده */
+  html body:has(#contract-fulltext) .hero:has(#contract-fulltext){overflow:clip !important}
+  html body:has(#contract-fulltext) .hero > div:has(#contract-fulltext){
+    display:flex !important;
+    flex-direction:column !important;
+    align-items:stretch !important;
+    gap:14px !important;
+  }
+  html body:has(#contract-fulltext) .hero .ac-dl:not(.ac-dl--end){
+    position:sticky !important;
+    top:98px !important;
+    z-index:4 !important;
+    display:flex !important;
+    flex-direction:row !important;
+    flex-wrap:wrap !important;
+    justify-content:center !important;
+    align-items:stretch !important;
+    gap:10px !important;
+    padding:8px !important;
+    background:#12263A !important;
+    border-radius:12px !important;
+    box-shadow:0 6px 18px rgba(7,22,47,.35) !important;
+    transition:opacity .18s ease !important;
+  }
+  /* لما كتلة آخر الصفحة تبان، الشريط الثابت يختفى (الزرار موجود تحت أصلاً).
+     opacity مش display — مفيش reflow ولا قفزة. endbar-fade.js بيحط الأتريبيوت. */
+  html[data-end-inview] body:has(#contract-fulltext) .hero .ac-dl:not(.ac-dl--end){
+    opacity:0 !important;
+    pointer-events:none !important;
+  }
+  html body:has(#contract-fulltext) .hero .ac-dl:not(.ac-dl--end) .ac-btn{
+    flex:0 1 260px !important;min-width:200px !important;
+  }
+  /* كتلة تحميل تانية فوق النص فى بعض القوالب — تتنقل لآخر الصفحة بدل ما تختفى،
+     عشان كل صفحة تخلص بزرار تحميل. الحاوية flex column فـ order بيشتغل. */
+  html body:has(#contract-fulltext) .hero > div:has(#contract-fulltext) > .ac-dl--end{
+    order:50 !important;
+  }
+  html body:has(#contract-fulltext) .hero > div:has(#contract-fulltext) > .b7-dl2{
+    order:49 !important;
+  }
+  html body:has(#contract-fulltext) .hero > div:has(#contract-fulltext) #contract-fulltext > p,
+  html body:has(#contract-fulltext) .hero > div:has(#contract-fulltext) #contract-fulltext > h2,
+  html body:has(#contract-fulltext) .hero > div:has(#contract-fulltext) #contract-fulltext > h3,
+  html body:has(#contract-fulltext) .hero > div:has(#contract-fulltext) #contract-fulltext > h4,
+  html body:has(#contract-fulltext) .hero > div:has(#contract-fulltext) #contract-fulltext > ul,
+  html body:has(#contract-fulltext) .hero > div:has(#contract-fulltext) #contract-fulltext > ol,
+  html body:has(#contract-fulltext) .hero > div:has(#contract-fulltext) #contract-fulltext > blockquote{
+    max-width:860px !important;margin-inline:auto !important;
+  }
+  html body:has(#contract-fulltext) .hero > div:has(#contract-fulltext) .ft-scroll{
+    max-width:none !important;width:100% !important;overflow-x:auto !important;
+  }
+  html body:has(#contract-fulltext) .hero > div:has(#contract-fulltext) table.ft-table{
+    max-width:none !important;width:100% !important;
+  }
+}
