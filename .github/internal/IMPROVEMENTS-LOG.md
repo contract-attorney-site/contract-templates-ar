@@ -1924,3 +1924,10 @@
 - **الإصلاح:** `gen` → **`gen/`**. مجلد `gen/` يفضل مستثنى زى ما هو، والـ`general-*` يتحرّروا.
 - **الأثر:** ٥ صفحات بترجع + ٥٧ لينك على `general-release` و٥ على `general-power-of-attorney` بيسيبوا الـ404.
 - **مين نفّذها:** وكيل النشر.
+## 225 — 2026-12-10 · seo-final (٩٨ صفحة عنوان/وصف) + poa-intros (٣ صفحات H1/مقدمة)
+
+- **`seo-final`:** ٩٨ صفحة، ٥ أسطر مستبدلة لكل ملف (`<title>` · الوصف · `og:title` · `og:description` · `twitter`). صفر سطر مضاف أو محذوف.
+- **`poa-intros`:** ٣ صفحات توكيلات (`general-power-of-attorney` · `general-official-power-of-attorney` · `general-poa`) — H1 ومقدمة بس، صفر لمس فى أى بند.
+- **التحقق قبل الدفع:** ٩٨/٩٨ و٣/٣ `sha_before` مطابق للحى.
+- **الفاحص:** ERROR **٠** · `stale_refs=0`.
+- **مين نفّذها:** وكيل النشر.
