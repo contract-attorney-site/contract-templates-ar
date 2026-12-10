@@ -799,3 +799,12 @@
 - **`en/files/`:** ٦ ملفات (`contracting-contract` · `debt-assignment` · `special-power-of-attorney-to-sell-property` — docx+pdf) فوق الملفات الموجودة.
 - **hreflang:** ٣ أسطر (ar/en/x-default) بعد سطر canonical مباشرةً في ٥ صفحات عربية — head بس، صفر لمس نص.
 - **sitemap:** +٥ مسارات `/en/` +صفحة الإيجار السعودية → **٢٦٥٧ loc**.
+
+## 86. 2026-12-10 02:33 — ٦ صفحات إنجليزية (٤ نماذج إيصالات + نسخة محدَّثة لصفحتين) + ملفاتها + hreflang
+
+- **صفحات جديدة:** `en/safety-tools-receipt` · `en/salary-receipt-acknowledgment` · `en/custody-receipt` · `en/work-rules-acknowledgment`.
+- **استبدال محدَّث:** `en/power-of-attorney-to-manage-farm` و`en/special-power-of-attorney-for-vehicle` من `en-next2-with-files` (بيلغي `en-next2-pages` السابق).
+- **مفتاح قديم اتصلّح:** الست صفحات كانت بـ`mobile-menu.js?v=29a01eb7` → `c31aef2b`.
+- **`en/files/`:** ١٢ ملف (docx+pdf لكل صفحة).
+- **hreflang:** ٣ أسطر في ٤ صفحات عربية جديدة (الاتنين التانيين كان فيهم hreflang من البوش اللي قبله).
+- **sitemap:** +٤ مسارات → **٢٦٦١ loc**.
