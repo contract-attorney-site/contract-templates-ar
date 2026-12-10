@@ -1589,3 +1589,10 @@
 - **الريكى:** **١٣٣١** صفحة لـ`contract-design.css` و**٢٣٥٤** لـ`ac-ui.js` — الشجرة كلها، مش قايمة الـCSV (١٥١٥ سطر)؛ القايمة كانت أقل من الواقع فاتعمل الريكى بالقياس. صفر `?v=` قديم.
 - **البوابات:** braces OK · dupe_h1 OK · orphan_blank 0 · hero_css OK · lang_attr OK · الفاحص ERROR ٢١٢ (زي ما هو) · WARN ١٧٥٧.
 - **مين نفّذها:** وكيل النشر (task agent «مراجعة محتوى — الموارد البشرية»).
+## 184 — 2026-12-10 · `noindex,follow` على ٤ صفحات soft redirect كانت `index,follow`
+
+- **العيب:** **٤** صفحات من الـ١٠٦ soft redirect كانت `<meta name="robots" content="index,follow">` مع `meta refresh`: `partner.html` (٢٨٬٨٣٢ بايت) · `freelance.html` (٢٦٬٢٣٧) · `services.html` (٢٥٬٨٤٠) · `tpl-digital-marketing.html` (٢٥٬٢٨٥). محتوى قديم كامل قابل للفهرسة + soft redirect = نسخة مكررة بتنافس الصفحة الصح.
+- **الإصلاح:** `noindex,follow` بس — نفس شكل الـ١٠٢ التانيين. مفيش تحويل ومفيش حذف ومفيش لمس للنص.
+- **التحقق:** الـ١٠٦ كلهم بقوا `noindex` (٥٤ `noindex` · ٤٦ `noindex,follow`) ما عدا **٦ صفحات `namadhij/`** لسه `index,follow` — **لسه محتاجة قرار** (canonical بتاعهم على نفسهم، فالـ301 مش منطقى).
+- **جدول الـ301:** `soft-redirects-301.csv` — ١٠٦ سطر، الـ`to` من الـcanonical. **٩ سطور** الـcanonical فيهم بيختلف عن هدف الـmeta (٣ `custom-contract*` canonical=الصفحة الرئيسية والـmeta=/index.html · ٦ `namadhij/*` canonical=نفسهم والـmeta=catalog.html).
+- **مين نفّذها:** وكيل النشر (task agent «مراجعة محتوى — الموارد البشرية»).
