@@ -1,0 +1,178 @@
+#!/usr/bin/env python3
+"""فاحص arabiccontracts.com — قواعد تمنع تكرار أخطاء النماذج.
+الاستخدام:
+  python3 check.py --dir /path/to/checkout      # على شيك أوت قبل الدفع
+  python3 check.py --urls urls.txt              # على لينكات لايف (سطر لكل رابط)
+  python3 check.py --dir . --csv out.csv --json out.json
+بيمرجّع exit 1 لو فيه خطأ مستوى ERROR.
+"""
+import argparse, os, re, sys, json, csv, urllib.request, html
+
+CACHE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'catalog-index.json')
+def load_products():
+    """مجموعة الـslug بتاعة صفحات المنتج من catalog-index.json (١١٣٦)."""
+    try:
+        if not os.path.exists(CACHE):
+            r = urllib.request.urlopen(urllib.request.Request('https://arabiccontracts.com/catalog-index.json', headers={'User-Agent':'Mozilla/5.0'}), timeout=30)
+            open(CACHE,'wb').write(r.read())
+        idx = json.load(open(CACHE, encoding='utf-8'))
+        return {i[0] for i in idx}
+    except Exception:
+        return set()
+PRODUCTS = load_products()
+
+# ---------- قواعد ----------
+ARTICLE_IN_BODY = re.compile(r'الماد[ةه]\s*[\(\[]?\s*(\d{1,3})')
+ARTICLE_ALLOWED = {'53'}
+# ملاحظة: نقاط التعبئة (..... / ..../..../....م) دى **صح** فى عقود عربية، مش عيب.
+# فمفيش قاعدة عليها. الفراغ الحقيقى = قالب لم يُملأ.
+PLACEHOLDER = [
+    (r'\[[^\]]{0,40}\]', 'brackets'),
+    (r'\{[^}]{0,40}\}', 'mustache'),
+    (r'كذا\s+كذا', 'kadha'),
+    (r'ضع\s+هنا', 'put-here'),
+    (r'اكتب\s+هنا', 'write-here'),
+    (r'\bXXX+\b', 'xxx'),
+    (r'\bTBD\b', 'tbd'),
+    (r'\bLorem\s+ipsum\b', 'lorem'),
+]
+CURRENCY = [('SAR', re.compile(r'ريال|ر\.\s?س(?![أ-ي])|SAR\b')), ('EGP', re.compile(r'جنيه|ج\.\s?م(?![أ-ي])|EGP\b'))]
+SAUDI_LAW = re.compile(r'نظام\s+المعاملات\s+المدنية|هيئة\s+العقار|المرسوم\s+الملكي|م\/\s?١٩١')
+
+def text_of(h):
+    h = re.sub(r'<(script|style|nav|footer|header)[^>]*>.*?</\1>', ' ', h, flags=re.S|re.I)
+    m = re.search(r'<main[^>]*>(.*?)</main>', h, re.S|re.I)
+    body = m.group(1) if m else h
+    body = re.sub(r'<[^>]+>', ' ', body)
+    return re.sub(r'[ \t\u00a0]+', ' ', html.unescape(body))
+
+# حارس المصدر: صفحة منقولة حرفيًا. لازم دقيق — «هوامش الربح» مش بلوك حواشى،
+# و«دون اختصار أو تغيير» مش تعهد نقل.
+GUARD_PATTERNS = [
+    (r'هوامش', 'بلوك حواشى'),
+    (r'الحواشى', 'بلوك حواشى'),
+    (r'دون\s+اختصار[^.]{0,30}(?:إعادة|صياغة|كما\s+ورد|نقل)', 'تعهد نقل حرفى'),
+    (r'(?:منقول|نُقل|نقل)\s+(?:حرفيًا|حرفيا|دون\s+تصرف)', 'تعهد نقل حرفى'),
+]
+FOOTNOTE_MARK = re.compile(r'\(\s*[٠-٩0-9]{1,3}\s*\)')
+def source_guard(t):
+    tags = []
+    has_fn = len(FOOTNOTE_MARK.findall(t)) >= 3
+    for pat, tag in GUARD_PATTERNS:
+        if re.search(pat, t):
+            if tag == 'بلوك حواشى' and not has_fn:
+                continue
+            if tag not in tags:
+                tags.append(tag)
+    return tags
+
+def get(u):
+    r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), timeout=30)
+    return r.status, r.read().decode('utf-8', 'replace')
+
+def checks(url, h, kind=None):
+    out = []
+    def add(level, code, msg):
+        out.append({'level': level, 'code': code, 'msg': msg, 'url': url})
+    if not h.strip():
+        add('ERROR', 'EMPTY_FILE', 'ملف فاضي')
+        return out
+    t = text_of(h)
+    words = len(t.split())
+    guard = source_guard(t)
+    TEXT_RULES = True
+    if guard:
+        add('INFO', 'SOURCE_GUARD', 'صفحة منقولة حرفيًا (%s) — قواعد النص متوقفة' % ' · '.join(guard))
+        TEXT_RULES = False
+    slug = re.sub(r'\.html?$', '', url.split('?')[0].rstrip('/').split('/')[-1])
+    is_product = slug in PRODUCTS
+    # ١) نص العقد
+    if is_product and words < 150:
+        add('ERROR', 'THIN_CONTRACT', 'صفحة منتج بنص %d كلمة بس' % words)
+    if not re.search(r'<h1', h, re.I):
+        add('ERROR', 'NO_H1', 'مفيش <h1>')
+    # ٢) فراغات (بتتوقف لو الصفحة منقولة حرفيًا)
+    for pat, name in (PLACEHOLDER if TEXT_RULES else []):
+        n = len(re.findall(pat, t))
+        if n:
+            add('ERROR' if name in ('brackets', 'mustache', 'kadha', 'put-here', 'write-here', 'lorem') else 'WARN', 'BLANK_' + name.upper(), '%d موضع فراغ (%s)' % (n, name))
+    # ٣) أرقام مواد جوه المتن
+    if is_product and TEXT_RULES:
+        nums = {m.group(1) for m in ARTICLE_IN_BODY.finditer(t)}
+        bad = {n for n in nums if n not in ARTICLE_ALLOWED and not n.isascii()}
+        if bad:
+            add('ERROR', 'ARTICLE_NO_IN_BODY', 'أرقام مواد فى المتن: ' + ','.join(sorted(bad)))
+    # ٤) عملة/نظام
+    for tag, rx in CURRENCY:
+        c = len(rx.findall(t))
+        if c:
+            add('WARN', 'CURRENCY_' + tag, '%d ذكر لعملة %s' % (c, tag))
+    if SAUDI_LAW.search(t):
+        add('WARN', 'SAUDI_LAW_MENTION', 'ذكر لنظام سعودى فى المتن')
+    # ٥) ملفات التحميل
+    if is_product:
+        if not re.search(r'/files/%s\.docx' % re.escape(slug), h):
+            add('ERROR', 'NO_DOCX', 'مفيش /files/%s.docx' % slug)
+        if not re.search(r'/files/%s\.pdf' % re.escape(slug), h):
+            add('WARN', 'NO_PDF', 'مفيش /files/%s.pdf' % slug)
+    # ٦) ميتاداتا
+    titles = re.findall(r'<title[^>]*>(.*?)</title>', h, re.S|re.I)
+    if not titles:
+        add('ERROR', 'NO_TITLE', 'مفيش <title>')
+    elif len(titles[0].strip()) > 75:
+        add('WARN', 'LONG_TITLE', 'العنوان %d حرف' % len(titles[0].strip()))
+    can = re.findall(r'rel="canonical"[^>]*href="([^"]+)"', h) or re.findall(r'href="([^"]+)"[^>]*rel="canonical"', h)
+    if not can:
+        add('WARN', 'NO_CANONICAL', 'مفيش canonical')
+    elif url.startswith('http'):
+        base = re.sub(r'^https?://[^/]+', '', url.split('?')[0]).lstrip('/')
+        cpath = can[0].replace('https://arabiccontracts.com/', '').lstrip('/')
+        if base and cpath and base != cpath:
+            add('INFO', 'CROSS_CANONICAL', 'canonical → ' + cpath)
+    # ٧) لينكات
+    if re.search(r'\?cat=[^"\'&]*[\u0600-\u06FF ]', h):
+        add('WARN', 'UNENCODED_CAT', 'رابط ?cat= فيه عربى غير مُرمَّز')
+    if re.search(r'href="(?:https?://arabiccontracts\.com)?/index\.html"', h):
+        add('WARN', 'LINK_TO_INDEX_HTML', 'لينك لـ /index.html')
+    # ٨) صفحة فاضية لازم noindex
+    if words < 60 and 'noindex' not in h:
+        add('WARN', 'THIN_NO_NOINDEX', 'نص %d كلمة بدون noindex' % words)
+    return out
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--dir'); ap.add_argument('--urls'); ap.add_argument('--base', default='https://arabiccontracts.com/')
+    ap.add_argument('--csv'); ap.add_argument('--json')
+    a = ap.parse_args()
+    rows = []
+    if a.dir:
+        for root, _, files in os.walk(a.dir):
+            if '/.git' in root: continue
+            for f in files:
+                if f.endswith('.html'):
+                    p = os.path.join(root, f)
+                    rel = os.path.relpath(p, a.dir).replace(os.sep, '/')
+                    rows += checks(a.base + rel, open(p, encoding='utf-8', errors='replace').read())
+    elif a.urls:
+        for u in [l.strip() for l in open(a.urls) if l.strip()]:
+            try:
+                st, h = get(u)
+                rows += checks(u, h)
+            except Exception as e:
+                rows.append({'level': 'ERROR', 'code': 'FETCH_FAIL', 'msg': str(e)[:80], 'url': u})
+    else:
+        ap.error('لازم --dir أو --urls')
+    err = [r for r in rows if r['level'] == 'ERROR']
+    warn = [r for r in rows if r['level'] == 'WARN']
+    for r in rows[:40]:
+        print('%-5s %-20s %s' % (r['level'], r['code'], r['url'][-60:]))
+    print('\nERROR %d · WARN %d · INFO %d' % (len(err), len(warn), len(rows) - len(err) - len(warn)))
+    if a.csv:
+        with open(a.csv, 'w', newline='', encoding='utf-8') as f:
+            w = csv.DictWriter(f, fieldnames=['level', 'code', 'msg', 'url']); w.writeheader(); w.writerows(rows)
+    if a.json:
+        json.dump(rows, open(a.json, 'w'), ensure_ascii=False, indent=1)
+    sys.exit(1 if err else 0)
+
+if __name__ == '__main__':
+    main()

@@ -1,0 +1,294 @@
+{
+ "version": 1,
+ "note": "accepted known issues - gate fails only on a NEW error",
+ "items": [
+  {
+   "code": "NO_H1",
+   "url": "con-technical-changes-disclaimer.html"
+  },
+  {
+   "code": "ARTICLE_NO_IN_BODY",
+   "url": "egy-credit-offloading-guide.html"
+  },
+  {
+   "code": "ARTICLE_NO_IN_BODY",
+   "url": "egy-financial-lease-assignment-contract.html"
+  },
+  {
+   "code": "ARTICLE_NO_IN_BODY",
+   "url": "egy-fra-assignment-approval-request.html"
+  },
+  {
+   "code": "ARTICLE_NO_IN_BODY",
+   "url": "egy-lessee-assignment-notice.html"
+  },
+  {
+   "code": "ARTICLE_NO_IN_BODY",
+   "url": "egy-lessee-lessor-change-request.html"
+  },
+  {
+   "code": "ARTICLE_NO_IN_BODY",
+   "url": "egy-lessor-assignment-rights-contract.html"
+  },
+  {
+   "code": "ARTICLE_NO_IN_BODY",
+   "url": "egy-new-lessor-assignment-request.html"
+  },
+  {
+   "code": "ARTICLE_NO_IN_BODY",
+   "url": "egy-sale-contract-assignment-lessor.html"
+  },
+  {
+   "code": "BLANK_BRACKETS",
+   "url": "fixed-term-employment-contract-egypt.html"
+  },
+  {
+   "code": "ARTICLE_NO_IN_BODY",
+   "url": "full-time.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "hotel.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "sla.html"
+  },
+  {
+   "code": "ARTICLE_NO_IN_BODY",
+   "url": "saudi-employment-contract.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "saudi-employment-contracts.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "disclaimer.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "founders.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "arbitration-agreement.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "c72-w02-used-car-sale.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "c72-w03-commercial-agency.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "c72-w07-maintenance-contract.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "c72-w13-sales-rep-commission.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "car-workshop-contract.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "commercial-lease-contract.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "con-architectural-design.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "construction-contract.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "eq-rental-damage-loss-declaration.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "eq-rental-equipment.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "eq-rental-handover-form.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "event-management-contract.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "f63-h18-salary-adjustment-request.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "founders-partnership-agreement.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "government-liaison-contract.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "inv-inv-term-sheet.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "it-services-contract.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "legal-services-contract.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "manpower-supply-contract.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "marketing-contract.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "property-mgmt-contract.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "re-key-handover-minutes.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "re-lease-apartment.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "re-lease-furnished.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "re-lease-land.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "re-lease-renewal-notice.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "re-lease-termination-mutual.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "re-offplan-sale-contract.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "re-rent-increase-notice.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "settlement-contract.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "software-licence-contract.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "supply-contract.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "temporary-work-contract.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "tpl-accounting-services.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "tpl-apartment-sale.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "tpl-car-sale-retention.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "tpl-commission-agency.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "tpl-inheritance-share-sale.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "tpl-installment-sale.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "tpl-joint-venture.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "tpl-lease-commercial.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "tpl-lease-residential.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "tpl-promise-sale.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "tpl-shared-share-sale.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "tpl-shop-sale.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "tpl-usufruct-land.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "tpl-usufruct-movable.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "vehicle-lease-contract.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "contract-templates-en/index.html"
+  },
+  {
+   "code": "BLANK_BRACKETS",
+   "url": "en/legal-fees-contract.html"
+  },
+  {
+   "code": "BLANK_BRACKETS",
+   "url": "en/fixed-term-employment-contract-egypt.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "guides-hub/index.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "legal-library/index.html"
+  },
+  {
+   "code": "NO_H1",
+   "url": "sa/index.html"
+  }
+ ]
+}
