@@ -320,3 +320,18 @@ html[lang="en"] footer p.legal-note{color:rgb(209,213,219)!important}
    card (17.06:1, measured from pixels) and is not touched. Arabic untouched. */
 html[lang="en"] .hero-dark .doc-body{color:#12263A!important}
 html[lang="en"] .hero-dark .doc-toc{color:#12263A!important}
+
+/* ===== EN reading column (batch 7): 640px measure centred, tables full width, TOC sticky ===== */
+@media (min-width:980px){
+  html[lang="en"] body .hero.hero-dark.doc-grid{grid-template-columns:minmax(0,1fr) 300px!important}
+  html[lang="en"] body .hero.doc-grid{grid-template-columns:minmax(0,1fr) 300px!important}
+  html[lang="en"] #contract-fulltext{max-width:868px!important;margin-left:auto!important;margin-right:auto!important}
+  html[lang="en"] #contract-fulltext p,
+  html[lang="en"] #contract-fulltext li,
+  html[lang="en"] #contract-fulltext h2,
+  html[lang="en"] #contract-fulltext h3,
+  html[lang="en"] #contract-fulltext h4{max-width:640px!important;margin-left:auto!important;margin-right:auto!important}
+  html[lang="en"] #contract-fulltext .ft-scroll{width:100%!important;max-width:100%!important}
+  html[lang="en"] #contract-fulltext table.ft-table{width:100%!important;min-width:0!important}
+  html[lang="en"],html[lang="en"] body{overflow-x:clip!important}
+}
