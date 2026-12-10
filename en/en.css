@@ -288,3 +288,16 @@ html[lang="en"] .hero-dark{outline:0!important}
 .ad-slot:has(ins[data-ad-status="unfilled"]){display:none!important}
 .ad-slot:not(:has(ins[data-ad-status])){min-height:0!important;height:0!important;overflow:hidden!important}
 @supports not selector(:has(*)){.ad-slot{display:block!important}}
+
+/* ---- 2026-12-10 hero-dark layout fix (batch-1 EN pages) ----
+   .hero-dark .doc-intro carries padding tuned for a full-bleed 1200 hero while
+   mobile-fixes-v2.css caps .hero > div at 860px, leaving 100px of content.
+   Nothing in this family set display:grid on .hero.doc-grid, so the declared
+   grid-template-columns never engaged. Scoped to the dark hero above 980px so
+   the 82 plain pages and the Arabic pages are untouched. */
+@media (min-width:980px){
+  html[lang="en"] body .hero.hero-dark.doc-grid{display:grid!important;grid-template-columns:minmax(0,1.55fr) minmax(270px,.85fr)!important;column-gap:32px!important;align-items:start!important}
+  html[lang="en"] body .hero.hero-dark.doc-grid > div{max-width:none!important;margin:0!important;min-width:0!important}
+  html[lang="en"] .hero.hero-dark .doc-intro{padding-left:clamp(16px,4vw,56px)!important;padding-right:clamp(16px,4vw,56px)!important}
+  html[lang="en"] body .hero.hero-dark.doc-grid > .doc-toc{grid-column:2!important;grid-row:1!important}
+}
