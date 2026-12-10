@@ -820,3 +820,9 @@
 - `/en/`: card-receipt-acknowledgment · document-receipt-acknowledgment · pet-custody-acknowledgment · cash-handover-form · shift-handover-form · documents-return-undertaking · document-collection-authorization · internal-delegation-form · purchase-order · invoice-credit-note · custody-inventory-sheet · purchase-request (+ docx/pdf).
 - مفاتيح: `mobile-fixes-v2.css` → `a643dd1e` · `mobile-menu.js` → `c31aef2b` (المولّد بيطلع 29a01eb7 قديم).
 - hreflang على ١٢ صفحة عربية + ١٢ مدخل سايتماب (2681).
+
+## 89 — 2026-12-10 02:49 — ٨ صفحات إنجليزية (forms7) + إصلاح السايتماب لصفحات /en/ + hreflang الفهرس
+- `/en/`: request-for-quotation · quotation · invoice · goods-receipt-note · quotation-comparison · goods-damage-notice · cargo-handling · food-supply (+ docx/pdf) · hreflang على ٨ توائم.
+- **السايتماب كان فيه ٢٩ صفحة /en/ بس من ١٣٤ صفحة حية** — أضفت ١٠٤ صفحة + `/en/` نفسها (المجموع 2786). صفر منها noindex.
+- `en/index.html`: hreflang en كان بيشاور على `/en/index.html` بينما canonical `/en/` → اتوحّد.
+- مفتاح `mobile-fixes-v2.css` في الـ٨ صفحات الجديدة كان `6cb9f69c` القديم → `a643dd1e`.
