@@ -999,3 +999,9 @@
 - **شرط المطابقة:** الـ`<h2>` لازم يطابق نص الـ`<h1>` بالحرف بعد شيل `<span class="kind …">` (شارة «نموذج»). أي صفحة ما طابقتش ما اتلمستش.
 - **`attendance-sheet.html` مستثناة:** الـ`<h2>` فيها مرة واحدة أصلاً (مش مكرر)، فما اتلمستش. باقي القائمة ٦١ من ٦٢.
 - **البوابات:** حذف سطر واحد بس، فمفيش أي مساس بـ`?v=` · hreflang · canonical · `<title>` · الوصف · `og:url` · ids · `href="#…"`.
+
+## 118 — 2026-12-10 — سطر «النسخة المرتبطة» بين الأزواج المتشابهة (١٢ صفحة HR)
+- **٦ أزواج** من صفحات الموارد البشرية المتشابهة، كل صفحة بتاخد سطر واحد يربطها بتوأمها: `experience-certificate` ↔ `hr-service-certificate` · `hr-educational-assistance-request` ↔ `hr-educational-grant-request` · `hr-employee-id-cards-register` ↔ `hr-staff-cards-register` · `hr-employee-number-allocation` ↔ `hr-employee-number-assignment` · `hr-handbook-amendment-proposal` ↔ `hr-handbook-amendment-suggestions` · `hr-internal-memo-form` ↔ `hr-internal-memo`.
+- السطر: `<p class="pair-note" style="…">` قبل `<div class="hero">` مباشرة، والستايل كله inline فمش معتمد على أي CSS جديد.
+- **الإثبات:** `git diff --numstat` = **١٢ إضافة · ٠ حذف** على ١٢ ملف، وسطر واحد بس لكل صفحة. الروابط متبادلة وكل هدف موجود.
+- **فرق عن الحزمة الأصلية:** الحزمة كانت كمان شايلة `<div class="hero">` من غير المسافة اللي فى أول السطر. **الفرق ده ما اتطبقش** — اتساب سطر الـHEAD زى ما هو، فالتغيير بقى إضافة سطر واحد بس.
