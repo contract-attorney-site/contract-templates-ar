@@ -801,9 +801,13 @@ html.floats-scrolling .wafloat.wafloat{
   opacity:1!important;visibility:visible!important;pointer-events:auto!important;transform:none!important;
 }
 /* مبيغطيش عنوان: wa-float.js بيحط .wa-cover لما صندوق الزر يتقاطع مع أى h1/h2 ظاهر.
-   لازم تخصيص (٠،٣،٢) وبعد بلوك «ظاهر دائمًا» فوق عشان تكسبه. */
+   لازم تخصيص (٠،٣،٢) وبعد بلوك «ظاهر دائمًا» فوق عشان تكسبه.
+   (١١ ديسمبر ٢٠٢٦) كان فيه display:none هنا — وده كان بيعمل قفل دائم: coverCheck بتبدأ
+   بـ getBoundingClientRect وبترجع بدرى لو الصندوق ٠×٠، فبمجرد ما الكلاس يتزبط الصندوق
+   بيختفى من الـlayout والكلاس عمره ما بيتشال تانى لحد الـreload. الحل: نسيب الصندوق
+   مقيس (visibility:hidden بيحفظ الـlayout) ونخفيه بصرياً + نمنع اللمس. */
 html body .wafloat.wafloat.wa-cover:not(#zz):not(#zy):not(#zx){
-  display:none!important;opacity:0!important;visibility:hidden!important;pointer-events:none!important;
+  opacity:0!important;visibility:hidden!important;pointer-events:none!important;
 }
 html body .wafloat.wafloat:hover,html body .wafloat.wafloat:focus-visible{background:#1EBE5D!important;transform:scale(1.06)!important}
 html body .wafloat.wafloat::before{content:none!important;display:none!important}
