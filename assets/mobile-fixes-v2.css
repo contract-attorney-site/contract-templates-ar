@@ -346,7 +346,7 @@ pre,code{overflow-x:auto;max-width:100%}
     padding:1px 4px!important;border:0!important;background:none!important;border-radius:0!important;
     text-decoration:underline!important;text-underline-offset:3px;color:#f1e3bd!important}
   footer .wrap>p:last-child a+a::before{content:"\00b7";text-decoration:none;margin-inline-end:8px;color:rgba(241,227,189,.45)}
-  footer a{min-height:0!important;line-height:1.8!important}
+  footer a{min-height:34px!important;line-height:1.8!important}
   body>p:last-of-type{font-size:12px!important;color:#6b7280!important;text-align:center!important;margin:10px 0 0!important;padding:0 12px;line-height:1.6}
   .totop{bottom:66px!important}
 }
@@ -688,7 +688,7 @@ footer .rights{display:none!important}
       The <link> to product-blog.css cannot be removed: it is the only file styling .lede and .clauses.
       :has() is ignored by browsers older than Chrome 105 / Safari 15.4 / Firefox 121; those keep the empty
       column and lose nothing else. */
-footer a{display:inline-flex;align-items:center;min-height:24px!important;line-height:1.8!important}
+footer a{display:inline-flex;align-items:center;min-height:34px!important;line-height:1.8!important}
 @media (min-width:821px){
   .hero .ac-actions{display:flex!important;flex-wrap:wrap!important;gap:10px!important;min-height:90px!important}
   .hero .ac-actions .ac-btn{flex:0 0 calc(33.333% - 7px)!important;min-width:0!important}
@@ -721,9 +721,9 @@ footer a{display:inline-flex;align-items:center;min-height:24px!important;line-h
   footer{padding-inline:16px!important}
   html body footer .wrap:not(#z):not(#z){display:block!important;text-align:center;font-size:0!important}
   html body footer .wrap > .fdesc:not(#z):not(#z){display:block!important;font-size:13px!important;margin-bottom:6px}
-  html body footer .wrap > a:not(#z):not(#z){display:inline-block!important;font-size:14px!important;min-height:24px!important;line-height:24px!important;margin:2px 6px}
+  html body footer .wrap > a:not(#z):not(#z){display:inline-block!important;font-size:14px!important;min-height:34px!important;line-height:34px!important;margin:2px 6px}
   html body footer .wrap > p:last-child:not(#z):not(#z){display:block!important;font-size:0!important;text-align:center;gap:0!important}
-  html body footer .wrap > p:last-child:not(#z):not(#z) a{display:inline-block!important;font-size:13px!important;min-height:26px!important;line-height:26px!important;margin:2px 4px}
+  html body footer .wrap > p:last-child:not(#z):not(#z) a{display:inline-block!important;font-size:13px!important;min-height:34px!important;line-height:34px!important;margin:2px 4px}
   /* sitemap paragraph: an unclassed <p> that is a direct child of <footer> (not inside .wrap).
      Its «·» separators are bare text nodes at 15px, so the last one on every line dangles at the
      line end. Same cure as the nav above: zero the paragraph, restore the links. Excludes
@@ -736,7 +736,7 @@ footer a{display:inline-flex;align-items:center;min-height:24px!important;line-h
      disappears on phones with no error and nobody notices.
      */
   html body footer > p:not(.legal-note):not(.rights):not(#z):not(#z){font-size:0!important;text-align:center}
-  html body footer > p:not(.legal-note):not(.rights):not(#z):not(#z) > a{display:inline-block!important;font-size:15px!important;min-height:26px!important;line-height:26px!important;margin:2px 6px}
+  html body footer > p:not(.legal-note):not(.rights):not(#z):not(#z) > a{display:inline-block!important;font-size:15px!important;min-height:34px!important;line-height:34px!important;margin:2px 6px}
 }
 /* F) the cookie bar is a <div>, so style.css's html body :not(#z):not(#z):is(...,div,...){font-size:17px!important}
    wins over the 13.5px the bar's own script sets (not !important) - the bar grows to 108px on the pages that

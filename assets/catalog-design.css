@@ -158,3 +158,10 @@ html body[data-catalog-page] .ac-pager-btn::after{inset:-2px 0!important}
    `body > p[style]{background:var(--navy)}`، واللون من `ac-blocks.css` (`.ac-link{color:#826536}`) = 2.83 (فشل).
    الإصلاح هنا مش فى `ac-blocks.css` ولا `contract-design.css` (الصفحة دى مش بتحمّله). #D8B95C على #12263A = 8.07. */
 html body[data-catalog-page]>p[style] a.ac-link,html body[data-catalog-page]>p[style] a.ac-link:visited{color:#D8B95C}
+
+/* --- v17: صندوق .ac-bbar على الموبايل — التفاف بدل السكرول الأفقى ---
+   كان عند ≤٨٢٠: white-space:nowrap + overflow-x:auto، فالمحتوى ٩٩٦px جوه صندوق ٣٥٦px
+   = ٦٤٠px مخفية وسكرول بار native ظاهر. ≤٧٠٠ بقى بيلفّ سطور كاملة. */
+@media (max-width:700px){
+  html body[data-catalog-page] .ac-bbar{white-space:normal!important;overflow-x:visible!important;-webkit-overflow-scrolling:auto!important;padding-bottom:0!important}
+}
