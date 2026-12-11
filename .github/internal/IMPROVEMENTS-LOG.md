@@ -2681,3 +2681,9 @@
 - **الإصلاح:** `namadhij/powers-of-attorney` · `requests-certificates` · `wages-leave` اتملّوا أقسام محتوى حقيقية · `general-release.html` بقى **`noindex,follow`** (تاج واحد) واتشال من الـ`sitemap` (**٢٬٩٨٢ → ٢٬٩٨١**) مع `lastmod` والـ`baseline.json`.
 - **٦ ملفات · صفر ملفات جديدة · `git apply --check` نضيف · البوابة عدّت.**
 - **مين نفّذها:** وكيل النشر.
+## 325 — 2026-12-11 · round5: قائمة النماذج الكاملة فى ٥ صفحات تصنيف (كانت نهايات مسدودة)
+
+- **العيب (من الفاحص المستقل):** ٥ صفحات تصنيف قديمة (`rental` · `employment` · `partnership` · `contracting` · `resignation`) **مفيهاش ولا لينك نموذج** — نهايات مسدودة ومفهرسة.
+- **الإصلاح:** القائمة الكاملة اتضافت بعد النص التحريرى القديم (اللى ما اتغيّرش): **rental ١٥٩ · employment ١١٨ · partnership ٨٨ · contracting ٦١ · resignation ٣٩**.
+- **٥ ملفات · sitemap زي ما هو (٢٬٩٨١) · `--check` نضيف · البوابة عدّت.**
+- **مين نفّذها:** وكيل النشر.
