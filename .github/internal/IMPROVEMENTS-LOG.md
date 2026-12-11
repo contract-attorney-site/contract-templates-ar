@@ -2410,3 +2410,11 @@
 - **الريكى:** `wa-float.js` → **`539ae9aa`** · ٢٦٠٥ صفحة اتحدّثت · `stale_refs=0` (تحقق `--check`).
 - **صفر CSS جديد · صفر تعديل نص صفحة · صفر ملف أصغر من HEAD.**
 - **مين نفّذها:** وكيل النشر.
+## 287 — 2026-12-11 · `property-mgmt-contract.html`: قشرة تحويل بتوجّه للنوع الغلط
+
+- **العيب:** القشرة كانت بتوجّه لـ`/company-mgmt-contract.html` (عقد إدارة **شركة**) بدل `/property-management-contract.html` (إدارة **عقار**) — canonical + `meta refresh` + لينك اليد، التلاتة على العنوان الغلط. زائر «إدارة عقار» كان بيوصل لصفحة نوع تانى.
+- **الإصلاح:** التلاتة اتظبطوا على `/property-management-contract.html` (٣ أسطر، صفر تغيير فى أى حاجة تانية).
+- **sha_before** `375b32c0ab87ebf7a0e360df41405d7cb67800f53147ed4fe076c930c69ce83d` → **sha_after** `b24ebdbf3dd189131cc27b53f867f0f7318bcced49ecd0abfdee7bebebb3c7b8` (مطابق للمانيفست).
+- **الفحص:** `/property-management-contract.html` موجود (٧٢٬٦٥٧ بايت) · **صفر قشرة تحويل تانية بتوجّه لـ`company-mgmt-contract.html`** (الصفحة نفسها محتوى حقيقى ٤٣٬٨٣١ بايت، مش قشرة) · باقى المراجع فى `index.html`/`catalog-3.html`/`sitemap.xml` بتشاور على الصفحة الحقيقية ومالهاش علاقة بالقشرة.
+- **صفر CSS جديد · صفر rekey** (القشرة مفيهاش أى `?v=`).
+- **مين نفّذها:** وكيل النشر.
