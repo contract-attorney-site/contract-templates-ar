@@ -7,3 +7,4 @@ Disallow: /og/
 Disallow: /*.docx
 Disallow: /cdn-cgi/
 Sitemap: https://arabiccontracts.com/sitemap.xml
+Sitemap: https://arabiccontracts.com/books/coloring/sitemap-coloring.xml

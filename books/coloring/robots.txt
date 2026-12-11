@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /books/coloring/
+Sitemap: https://arabiccontracts.com/books/coloring/sitemap-coloring.xml
