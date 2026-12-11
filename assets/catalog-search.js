@@ -396,6 +396,7 @@
   }); });
   /* ---- end patch ---- */
 
+  var v30Ready=false; setTimeout(function(){ v30Ready=true; },1500);
   function apply(){
     var raw=(q&&q.value||'').trim();
     var term=norm(raw);
@@ -431,6 +432,11 @@
         }
       }
       setList(list,raw,filtering);
+      /* v30: لو الزائر فلتر والنتائج تحت الطية، ودّيه لها (مش على التحميل الأول) */
+      try{ if(v30Ready && filtering && grid && grid.getBoundingClientRect().top > window.innerHeight*0.6){
+        var v30rm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        grid.scrollIntoView({behavior: v30rm?'auto':'smooth', block:'start'});
+      } }catch(e){}
       if(suggested){
         if(dym){
           dym.textContent='\u062F\u0649 '+list.length+' \u0646\u062A\u064A\u062C\u0629 \u0642\u0631\u064A\u0628\u0629 \u0645\u0646 \u00AB'+(V[suggested]||suggested)+'\u00BB.';
