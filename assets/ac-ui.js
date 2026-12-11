@@ -185,9 +185,7 @@ if(document.readyState!=='loading')sync();else document.addEventListener('DOMCon
     var chips = document.querySelector('.chips');
     function unwrap() {
       if (!chips) return;
-      chips.style.setProperty('flex-wrap', 'nowrap', 'important');
-      chips.style.setProperty('overflow-x', 'auto', 'important');
-      chips.style.setProperty('overflow-y', 'hidden', 'important');
+      /* v25: تخطيط الشيبس ملك الـCSS — السكربت ما بيكتبش flex-wrap ولا overflow ولا height */
       for (var i = 0; i < chips.children.length; i++) {
         var c = chips.children[i];
         if (c.classList && c.classList.contains('ac-chips-more')) { c.style.setProperty('display', 'none', 'important'); continue; }

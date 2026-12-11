@@ -165,3 +165,15 @@ html body[data-catalog-page]>p[style] a.ac-link,html body[data-catalog-page]>p[s
 @media (max-width:700px){
   html body[data-catalog-page] .ac-bbar{white-space:normal!important;overflow-x:visible!important;-webkit-overflow-scrolling:auto!important;padding-bottom:0!important}
 }
+
+/* v25 — صف الشيبس: تخطيط واحد ساكن ملك الـCSS. أربع سكربتات كانت بتتنافس على نفس الصف
+   (ac-ui.js nowrap · catalog-search.js wrap ×٢ · dl-track.js wrap + طى) فالصف كان بيروح
+   ٤٨ → ١٠٢ → ٥٢px بعد أول رسم. الحالة النهائية اللى المستخدم بيشوفها هى الملتفّة، فبقت هى الحالة الأولى. */
+@media (max-width:820px){
+html body[data-catalog-page] .chips{display:flex!important;flex-wrap:wrap!important;height:auto!important;max-height:none!important;overflow:visible!important;overflow-x:visible!important;overflow-y:visible!important;-webkit-mask-image:none!important;mask-image:none!important;align-items:center!important;gap:6px!important;padding:2px 0 6px!important}
+html body[data-catalog-page] .chips>.chip{flex:0 0 auto!important;white-space:nowrap!important}
+}
+@media (min-width:821px){
+html body[data-catalog-page] .chips{max-height:none!important;flex-wrap:wrap!important;height:auto!important;overflow:visible!important}
+html body[data-catalog-page] .chips>.chip{flex:0 0 auto!important;white-space:nowrap!important}
+}

@@ -231,29 +231,9 @@
         '}';
       (document.head||document.documentElement).appendChild(st);
     }
-    var cs=document.querySelectorAll('div.chips'), i, j;
-    var mob=(window.matchMedia&&window.matchMedia('(max-width:700px)').matches);
+    var cs=document.querySelectorAll('div.chips'), i;
     for(i=0;i<cs.length;i++){
-      var c=cs[i];
-      if(c.getAttribute('data-acbase')===null) c.setAttribute('data-acbase', c.getAttribute('style')||'');
-      if(mob){
-        c.style.setProperty('flex-wrap','wrap','important');
-        c.style.setProperty('overflow','visible','important');
-        c.style.setProperty('height','auto','important');
-        c.style.setProperty('max-height','none','important');
-        for(j=0;j<c.children.length;j++) c.children[j].style.setProperty('flex','0 0 auto','important');
-      } else if(on){
-        c.style.setProperty('display','flex','important');
-        c.style.setProperty('flex-wrap','nowrap','important');
-        c.style.setProperty('overflow-x','auto','important');
-        c.style.setProperty('overflow-y','hidden','important');
-        c.style.setProperty('max-height','none','important');
-        c.style.setProperty('padding','2px 0 6px','important');
-        for(j=0;j<c.children.length;j++) c.children[j].style.setProperty('flex','0 0 auto','important');
-      } else {
-        c.setAttribute('style', c.getAttribute('data-acbase'));
-        for(j=0;j<c.children.length;j++) c.children[j].style.removeProperty('flex');
-      }
+      if(cs[i].getAttribute('data-acbase')===null) cs[i].setAttribute('data-acbase', cs[i].getAttribute('style')||'');
     }
     if(document.body){
       if(on){ if(!document.body.classList.contains('ac-searching')) document.body.classList.add('ac-searching'); }
@@ -591,12 +571,7 @@
     if(chipsBusy) return;
     if(!(window.matchMedia&&window.matchMedia('(max-width:700px)').matches)) return;
     chipsBusy=true;
-    [].slice.call(document.querySelectorAll('div.chips')).forEach(function(c){
-      c.style.setProperty('flex-wrap','wrap','important');
-      c.style.setProperty('overflow','visible','important');
-      c.style.setProperty('height','auto','important');
-      c.style.setProperty('max-height','none','important');
-    });
+    /* v25: التخطيط ملك الـCSS — السكربت ما بيكتبش flex-wrap/height/max-height على .chips */
     chipsBusy=false;
   }
   function watchChips(){
