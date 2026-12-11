@@ -584,13 +584,8 @@
   setTimeout(enforceFold, 2200);
   setTimeout(function(){ applyMobileChips(); liftFilters(); watchChips(); }, 60);
   setTimeout(applyMobileChips, 400);
-  (function(){
-    var st=document.createElement('style'); st.id='ac-multi-style';
-    st.textContent='@media (max-width:700px){html body[data-catalog-page] div.chips{flex-wrap:wrap!important;height:auto!important;max-height:none!important;overflow:visible!important;-webkit-mask-image:none!important;mask-image:none!important;gap:6px!important}}'+
-      'button#acClear{display:none;margin:6px 0 10px;border:1px solid #D9D5C9;background:#fff;color:#12263A;font-weight:700;border-radius:999px;min-height:38px;padding:0 14px;font-size:13px;cursor:pointer}'+
-      'button#acClear:hover{background:#F6F3EC}';
-    (document.head||document.documentElement).appendChild(st);
-  })();
+  /* v26: اتشال بلوك ac-multi-style — كان بيحقن html body[data-catalog-page] div.chips{height:auto!important}
+     بوزن (0,2,3) بيغلب أى قاعدة فى catalog-design.css. التخطيط بقى ملك الـCSS الساكن. */
   function applyParams(){
     if(!P) return;
     selK={}; selT={}; selH={}; curCat=''; curTh=''; curKind=''; curTh2='';
