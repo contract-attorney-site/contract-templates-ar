@@ -70,10 +70,11 @@
   }
   upd();
   rest();
-  /* ٤) مبيغطيش عنوان: لو صندوق الزر بيتقاطع مع أى h1/h2 ظاهر على الشاشة، يختفي.
-     (قاعدة المالك: العائم مش فوق أى عنوان فى الشاشة الأولى) */
+  /* ٤) مبيغطيش عنوان ولا عنصر تفاعلى: لو صندوق الزر بيتقاطع مع أى h1/h2 ظاهر على الشاشة،
+     أو مع أى a/button/[role=button] (زى زرار «استكشف التفاصيل» فى الكارت)، يختفي.
+     (قاعدة المالك: العائم مش فوق أى عنوان، ولا فوق أى عنصر المستخدم بيدوس عليه) */
   var heads=[], cov=false, raf=0;
-  function collect(){ heads=[].slice.call(document.querySelectorAll('h1,h2')); }
+  function collect(){ heads=[].slice.call(document.querySelectorAll('h1,h2,a,button,[role=button]')); }
   var coverTry=0;
   function coverCheck(){
     raf=0;
@@ -84,7 +85,9 @@
     coverTry=0;
     var hit=false;
     for(var i=0;i<heads.length;i++){
-      var b=heads[i].getBoundingClientRect();
+      var el=heads[i];
+      if(el===f||f.contains(el))continue;
+      var b=el.getBoundingClientRect();
       if(b.width&&b.height&&b.bottom>0&&b.top<innerHeight&&b.right>r.left&&b.left<r.right&&b.bottom>r.top&&b.top<r.bottom){hit=true;break;}
     }
     if(hit!==cov){cov=hit;f.classList.toggle('wa-cover',hit);}
