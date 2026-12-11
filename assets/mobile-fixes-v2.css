@@ -1254,3 +1254,9 @@ html body .ccbar .ccb:not(#z):not(#z){background:#12263A!important;color:#fff!im
   html body footer{padding-bottom:76px!important}
   html body:has(.ccbar) footer{padding-bottom:76px!important}
 }
+
+/* nm-touch-44: أهداف لمس ٤٤px على الموبايل — padding بس، بدون تغيير display ولا min-height على <a> */
+@media (max-width:700px){
+  footer .lh-links a{padding-block:11px}
+  .share.wrap>button{padding-block:10px}
+}
