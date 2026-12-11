@@ -1,0 +1,14 @@
+{
+  "updated": "2026-12-11",
+  "note": "ترتيب الكروت فى الكتالوج. غيّر الترتيب هنا — السكربت بيقراه، مفيش حزمة مطلوبة.",
+  "order": [
+    "residential-lease",
+    "full-time",
+    "property-sale-contract",
+    "general-power-of-attorney",
+    "services-provision-contract",
+    "company-management",
+    "free-work",
+    "legal-fees-contract"
+  ]
+}
