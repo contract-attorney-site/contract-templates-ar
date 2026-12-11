@@ -2676,3 +2676,8 @@
 - **`git apply` رفض الباتش كله** (٢٩٣/٢٩٣ عند سطر ١) بينما السطور **مطابقة بايت ببايت** للملفات — اتحلّ بـ`patch -p1 --fuzz=0` اللى طبّق نضيف وصفر rejects.
 - **صفر ريكى · صفر purge.**
 - **مين نفّذها:** وكيل النشر.
+## 324 — 2026-12-11 · round4: أقسام محتوى فى ٣ صفحات hub + `general-release` تبقى `noindex,follow`
+
+- **الإصلاح:** `namadhij/powers-of-attorney` · `requests-certificates` · `wages-leave` اتملّوا أقسام محتوى حقيقية · `general-release.html` بقى **`noindex,follow`** (تاج واحد) واتشال من الـ`sitemap` (**٢٬٩٨٢ → ٢٬٩٨١**) مع `lastmod` والـ`baseline.json`.
+- **٦ ملفات · صفر ملفات جديدة · `git apply --check` نضيف · البوابة عدّت.**
+- **مين نفّذها:** وكيل النشر.
