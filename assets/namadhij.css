@@ -82,3 +82,13 @@ ul.nm-list > li.nm-hide{display:none}
 @media (min-width:600px) and (max-width:899px){
   ul.nm-list{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
+
+/* ---------- ٩) شريط التحميل تحت الهيرو ---------- */
+.nm-dl{margin:18px 0 0;padding:16px;border:1px solid #E7E1D2;border-radius:14px;background:#FBF9F4;text-align:center}
+.nm-dl-btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:0 26px;border-radius:12px;background:#C9A94E;color:#12263A;font-weight:800;font-size:1rem;text-decoration:none;box-shadow:0 2px 0 #a9883a}
+.nm-dl-btn:hover,.nm-dl-btn:focus-visible{background:#D8B95C}
+.nm-dl-btn svg{width:20px;height:20px;fill:none;stroke:#12263A;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.nm-dl-note{margin:8px 0 0;font-size:.8rem;color:#5A6472}
+.nm-dl-sub{margin:10px 0 0;font-size:.85rem;color:#12263A}
+/* شريط التحميل الثابت بتاع الموقع مش محتاجينه هنا: الزرار فوق الهيرو */
+#dlbar,#ac-herocta,#ac-dlbar{display:none!important}
