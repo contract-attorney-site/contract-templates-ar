@@ -1179,3 +1179,8 @@ a.skip:focus{left:8px!important;width:auto;height:auto;overflow:visible;padding:
 
 /* P1: /faq/ بيحمّل style.css بس، فزرار القائمة كان 16×28 من غير أى تنسيق. حد اللمس 44×44. */
 .menu-btn{min-width:44px;min-height:44px}
+
+/* v15 (١١ ديسمبر) — أهداف لمس: breadcrumb كان ١٩–٣٢px، وزرار الكوكيز ٧٦×٣٤ و«×» ١٧×٣٤ */
+.crumb a{display:inline-block;padding-block:7px;line-height:20px}
+html body .ccbar .ccb:not(#z):not(#z){background:#12263A!important;color:#fff!important;min-height:44px!important}
+html body .ccbar .ccx:not(#z):not(#z){min-width:44px!important;min-height:44px!important}

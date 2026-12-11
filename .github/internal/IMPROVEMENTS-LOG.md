@@ -2480,3 +2480,15 @@
 - **الريكى:** `?v=539ae9aa` → **`?v=e6042a84`** فى **٢٦٠٥ صفحة** · صفر مرجع قديم · `stale_refs=0`.
 - **مالمسوش:** `mobile-fixes-v2.css` · `home-ds.css` · `cookie-consent.js`.
 - **مين نفّذها:** وكيل النشر.
+## 296 — 2026-12-11 · v15: الزرار الكحلى على الموقع كله + أهداف لمس (breadcrumb / «موافق» / «×»)
+
+- **العيوب:** الزرار الكحلى كان على الرئيسية بس (`home-ds.css`)، وباقى الصفحات لسه دهبى (`#B08D57` / `#d8b85c`). وbreadcrumb `/faq/` ٦٢×٣٢، «موافق» ٧٦×٣٤، «×» ١٧×٣٤ — كلهم تحت ٤٤px.
+- **الإصلاح (٣ ملفات، صفر HTML):**
+  - `style.css` + `assets/mobile-fixes-v2.css`: القاعدة المشتركة `html body .ccbar .ccb:not(#z):not(#z){background:#12263A;color:#fff;min-height:44px}` و`.ccx{min-width:44px;min-height:44px}` — `:not(#z):not(#z)` عشان تغلب وزن `cc-buttons.css` (٢ ID + `!important`).
+  - `style.css`: `.crumb a{display:inline-block;padding-block:7px;line-height:20px}` → ٤٥px.
+  - `home-ds.css`: القاعدة المحلية اتشالت واستبدلت بتعليق بيشاور على المشتركة.
+- **pre-image طابق ٣/٣ بالبايت:** `home-ds.css` ٥٥٬٣٥٧ `91388f20` · `mobile-fixes-v2.css` ٨١٬١٤٧ `4fa4c3db` · `style.css` ١١٨٬٦٧١ `8b4501e9`.
+- **الناتج طابق ٣/٣:** `home-ds.css` ٥٥٬٤٢٣ **`0898eeb0`** · `mobile-fixes-v2.css` ٨١٬٤٧١ **`5aab4baf`** · `style.css` ١١٩٬٠٨٧ **`7ba3bc78`** — و`cmp` مطابق للملفات المسلَّمة.
+- **الريكى:** ٥٬١٧٧ مرجع على ٣٬٠١٣ صفحة (`5aab4baf` ×٣٠١٢ · `7ba3bc78` ×٢١٣٩ · `0898eeb0` ×٢٦) · **صفر مرجع للمفاتيح القديمة** · `stale_refs=0`.
+- **مالمسوش:** `cookie-consent.js` · `assets/wa-float.js` (`e6042a84`).
+- **مين نفّذها:** وكيل النشر.

@@ -1238,3 +1238,7 @@ html[lang="ar"] a[href="/which-contract.html"]{display:inline-block;padding-bloc
    --ccbar-h بيتحط من cookie-consent.js وبيرجع 0px بعد الموافقة، فالمساحة بتتشال فورًا.
    الأزرار فضلت 44px (حد اللمس) — الحل مساحة مش تصغير. */
 html body:has(.ccbar) footer{margin-bottom:0}
+
+/* v15 (١١ ديسمبر) — زرار «موافق» كحلى على كل الصفحات (كان دهبى #B08D57 / #d8b85c).
+   :not(#z):not(#z) عشان يغلب قواعد cc-buttons.css اللى وزنها ٢ ID + !important */
+html body .ccbar .ccb:not(#z):not(#z){background:#12263A!important;color:#fff!important}

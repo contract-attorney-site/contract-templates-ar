@@ -569,7 +569,7 @@ body:has(#grid) #grid .card .row .dlink{min-height:44px!important;display:flex!i
 @media (min-width:821px){
   body:has(#grid) #grid > .ccbar{width:min(560px,100%)!important;max-width:560px!important;margin-inline:auto!important;justify-self:center!important}
 }
-body:has(#grid) #grid > .ccbar .ccb{background:#12263A!important;color:#fff!important}
+/* v15: قاعدة الزرار الكحلى انتقلت لـmobile-fixes-v2.css + style.css عشان تبقى واحدة على كل الصفحات */
 /* ج) عناوين الكروت على الموبايل: ٣ سطور بحد أقصى + خط ١٣.٥px → صفر عنوان مقصوص */
 @media (max-width:480px){
   body:has(#grid):has(#grid):has(#grid) #grid .card h3{-webkit-line-clamp:3!important;font-size:13.5px!important;line-height:1.3!important}
