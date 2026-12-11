@@ -665,3 +665,16 @@ html body:has(#contract-fulltext) .hero .ac-dl--end .ac-btn:not(#p1):not(#p2):fo
     transition:opacity .18s ease, transform .2s ease !important;
   }
 }
+
+/* v24 — توازن هيرو النماذج عند 1280+: الوصف يرجع تحت العنوان مباشرة، والزرارين فى العمود التانى ممتدين.
+   السبب: الصف الأول كان بياخد ارتفاعه من بلوك الزرارين (١٣٤–١٩٢px) مش من العنوان (٤١px)،
+   فالوصف كان بينزل صف تحت (فجوة ٣٨–١٠٤px). الموبايل مش متأثر: كله جوه min-width:980px. */
+@media (min-width:980px){
+html body:has(#contract-fulltext) .hero>div>.ac-dl,
+html body:has(#contract-fulltext) .hero>div>.ac-buy{grid-column:2!important;grid-row:1/span 9!important;align-self:start!important;margin-top:0!important}
+html body:has(#contract-fulltext) .hero>div>h1{grid-column:1!important;grid-row:1!important}
+html body:has(#contract-fulltext) .hero>div>.lede{grid-column:1!important;grid-row:2!important}
+html body:has(#contract-fulltext) .hero>div>.b7-free{grid-column:1!important;grid-row:3!important}
+html body:has(#contract-fulltext) .hero>div>.ac-actions{grid-row:10!important;grid-column:1/-1!important}
+html body:has(#contract-fulltext) .hero>div>.license{grid-row:11!important;grid-column:1/-1!important}
+}
