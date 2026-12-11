@@ -9,17 +9,23 @@
   if(!lists.length) return;
   var items=[]; lists.forEach(function(ul){ ul.classList.add('nm-list');
     [].slice.call(ul.children).forEach(function(li){ items.push(li); }); });
+  var fromItemList=false;
   var total=(function(){
     var ls=document.querySelectorAll('script[type="application/ld+json"]');
     for(var i=0;i<ls.length;i++){ try{ var d=JSON.parse(ls[i].textContent);
-      if(d && d.mainEntity && d.mainEntity['@type']==='ItemList' && d.mainEntity.numberOfItems>0) return d.mainEntity.numberOfItems;
+      if(d && d.mainEntity && d.mainEntity['@type']==='ItemList' && d.mainEntity.numberOfItems>0){ fromItemList=true; return d.mainEntity.numberOfItems; }
     }catch(e){} }
     return items.length;
   })();
+  // صفحة الأب: مفيش ItemList → مفيش عدّاد ولا بحث ولا شرائح تصنيفات
+  if(!fromItemList) return;
 
-  // عدّاد فى العنوان
+  // العدّاد: بيتحط فى HTML من الأول (مفيش إزاحة)، والـJS بيحطه بس لو مش موجود
   var h1=main.querySelector('h1');
-  if(h1 && total){ var b=document.createElement('span'); b.className='nm-count'; b.textContent=total+' نموذجًا'; h1.appendChild(document.createTextNode(' ')); h1.appendChild(b); }
+  if(h1 && total && fromItemList && !h1.querySelector('.nm-count')){
+    var b=document.createElement('span'); b.className='nm-count'; b.textContent=total+' نموذجًا';
+    h1.appendChild(document.createTextNode(' ')); h1.appendChild(b);
+  }
 
   // مربع البحث
   var wrap=document.createElement('div'); wrap.className='nm-search';
