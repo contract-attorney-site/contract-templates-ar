@@ -179,3 +179,12 @@ html body.ac-chips-open[data-catalog-page] div.chips[role="group"]>.chip:nth-chi
 html body[data-catalog-page] div.chips[role="group"]{max-height:none!important;flex-wrap:wrap!important;height:auto!important;overflow:visible!important}
 html body[data-catalog-page] div.chips[role="group"]>.chip{flex:0 0 auto!important;white-space:nowrap!important}
 }
+
+/* v29 — بار الكوكيز على الكتالوج: كان ٦٨px ويبدأ من ٧٧٦px، فبيغطى زرار «كل التصنيفات» (٧٤٠–٧٨٤px) بـ٧٫٧px.
+   بقى ٤٨px + مساحة تحت الصفحة ٥٢px، فالزرار ظاهر كامل ومفيش محتوى بيتغطى فى آخر الصفحة. */
+@media (max-width:700px){
+html body[data-catalog-page] .ccbar{padding:4px 10px calc(4px + env(safe-area-inset-bottom))!important;font-size:12px!important;line-height:1.35!important;gap:4px!important;max-height:48px!important}
+html body[data-catalog-page] .ccbar .ccb{min-height:36px!important;padding:0 10px!important;font-size:12.5px!important}
+html body[data-catalog-page] .ccbar .ccx{font-size:17px!important;padding:0 2px!important}
+html body[data-catalog-page]:has(.ccbar){padding-bottom:52px!important}
+}
