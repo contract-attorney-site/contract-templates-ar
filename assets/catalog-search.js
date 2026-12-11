@@ -29,7 +29,7 @@
     idx.forEach(function(r){ bk[r.k]=(bk[r.k]||0)+1; by[r.th]=(by[r.th]||0)+1; });
     kindChips.forEach(function(b){
       var k=b.getAttribute('data-kind'), n=(k==='all')?tot:(bk[k]||0);
-      b.textContent=(k==='all'?ALL:(k==='contract'?KCON:KFORM))+' ('+n+')';
+      b.textContent=(b.getAttribute('data-label')||(k==='all'?ALL:(k==='contract'?KCON:KFORM)))+' ('+n+')';
     });
     thChips.forEach(function(b){ var k=b.getAttribute('data-th')||''; b.textContent=k+' ('+(by[k]||0)+')'; });
     var byh={}; idx.forEach(function(r){ if(r.h) byh[r.h]=(byh[r.h]||0)+1; });
@@ -38,9 +38,12 @@
 
   function fetchIndex(){
     if(idx||loading) return; loading=true;
-    fetch('/catalog-index.json?v=3ccd118a',{credentials:'same-origin'})
+    var IDX=(document.body&&document.body.getAttribute('data-index'))||'/catalog-index.json?v=3ccd118a';
+    fetch(IDX,{credentials:'same-origin'})
       .then(function(r){return r.json();})
       .then(function(d){
+        var SEC=(document.body&&document.body.getAttribute('data-sec'))||'';
+        if(SEC) d=d.filter(function(a){ return String(a[10]||'')===SEC; });
         idx=d.map(function(a){return {s:a[0],t:a[1],c:a[2],k:a[3],d:a[4],
           u:a[0]+'.html', f:'/files/'+a[0]+'.docx?v='+a[5], y:a[6],
           th:a[7]||'', fi:a[8]||a[2], h:a[9]||''};});
