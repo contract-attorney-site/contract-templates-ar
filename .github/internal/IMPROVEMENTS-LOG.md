@@ -2441,3 +2441,9 @@
 - **النتيجة:** **٣٣٩/٣٣٩ عدّوا** · صفر صفحة فشلت · **صفر ملف أصغر من نسخته فى HEAD** · `gate OK` · `rekey --check` OK (صفر تغيير CSS/JS فمفيش rekey).
 - **فحص تنفيذ JS:** كل `on*` attribute وكل `<script>` داخلى فى الـ٣٣٩ اتفسّروا بـ`new Function` — **١٬١٨٦ وحدة، صفر فشل** (٣٬٠٥٥ اتخطّوا: خارجى أو JSON-LD).
 - **مين نفّذها:** وكيل النشر.
+## 291 — 2026-12-11 · SEO: لينك سياقى لنموذج المتجر فى ٧ مقالات
+
+- **الإضافة:** سطر واحد فى كل مقال من السبعة — `<p>النموذج الجاهز: <a href="/…">…</a>.</p>` — بيربط المقال بصفحة النموذج المقابلة له (`/supply-agreement.html` · `/service-level-agreement.html` · `/c62-02-engineering-supervision.html` · `/operation-maintenance-contract.html` · `/end-of-service-settlement.html` · `/indefinite-employment-contract.html` · `/seasonal-employment.html`).
+- **التحقق:** `sha_before` ٧/٧ مطابق لـ`HEAD` · `sha_after` ٧/٧ مطابق للمانيفست · `git apply --check` نضيف · **٧ ملفات بس وكلهم تحت `articles/`** · صفر لينك مكرر (كل هدف مرة واحدة فى صفحته).
+- **صفر CSS جديد · صفر rekey · صفر تعديل نص مقال تانى.**
+- **مين نفّذها:** وكيل النشر.
