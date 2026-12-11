@@ -3157,3 +3157,10 @@
 - **المصدر:** كل النصوص منقولة حرفيًا من نفس الوثيقة. صفر نص جديد، صفر بند محذوف. فقرة التوقيع ٨-٦ اترقّمت ٨-٢.
 - **التحقق:** ١٨ عنوانًا متطابقة بين الوورد والصفحة · ترقيم متصل بلا فجوة · تطابق **١/١** · PDF **٥ صفحات** · فحص بصرى على صفحة ٢.
 - **مين نفّذها:** وكيل النشر.
+## 393 — 2026-12-12 · إعادة بناء ١٣ وثيقة فيها عناوين بنود مدسوسة (نفس عيب ٣٩٠)
+
+- **الملفات:** `egy-notary-partition-contract` (١٩ بندًا) · `egy-financial-lease-assignment-contract` (٢٠) · `egy-financial-leasing-contract` (٢٠) · `egy-notary-registered-lease-contract` (١٩) · `egy-financial-lease-amendment-addendum` (١٨) · `egy-notary-movable-gift-contract` (١٨) · `egy-notary-settlement-contract` (١٨) · `egy-lessee-assignment-notice` (١٦) · `egy-notary-official-mortgage-contract` (١٧) · `egy-notary-official-sale-contract` (١٥) · `egy-notary-usufruct-waiver-contract` (١٧) · `egy-sale-leaseback-contract` (١٧) · `egy-notary-property-gift-contract` (١٦).
+- **العيب:** عناوين بنود مدسوسة فى أول فقرات بنود تانية (مثال `egy-notary-partition-contract`: «١١-٢ البند الحادي عشر: الضرائب يتحمل كل شريك...»)، وعناوين `h3` بتوعد ببنود تانية خالص.
+- **الطريقة:** كل فقرة مدسوسة اتقسمت لعنوان بند + فقرة، وبعدها **إعادة ترقيم كاملة** لكل الوثيقة (عناوين بأرقامها العربية بالترتيب، وفقرات بترقيم متصل داخل كل بند). كل النصوص منقولة حرفيًا — **صفر نص جديد، صفر بند محذوف**.
+- **التحقق:** صفر عنوان مدسوس فى الـ١٣ · ترقيم متصل بلا فجوة ولا تكرار (وورد وصفحة) · تطابق الصفحة = الوورد **١٣/١٣ بالحرف** · **عدد الصفحات مطابق فى الـ١٣ PDF**.
+- **مين نفّذها:** وكيل النشر.
