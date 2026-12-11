@@ -251,3 +251,26 @@ if(document.readyState!=='loading')sync();else document.addEventListener('DOMCon
     cap();
   } catch (e) {}
 })();
+
+/* عدّاد المشاهدات: الرقم كان بيفضل "..." للأبد لأن مفيش حاجة بتكتبه.
+   بيقرا TOTAL من GoatCounter (نفس الخدمة اللى الموقع بيستخدمها أصلًا)، مرة كل ساعة،
+   وبيحجز عرض الرقم قبل ما يجى عشان مفيش انزياح، ولو الطلب فشل السطر بيتخفى.
+   وعلى الصفحات اللى قاعدة font-size:0 بتاعة فوتر الفواصل بتخفى العنوان، بيتلف فى span بمقاس. */
+(function(){var e=document.getElementById('vc');if(!e)return;var p=e.parentElement;if(!p)return;
+try{var cs=window.getComputedStyle(p);
+ if(parseFloat(cs.fontSize)===0){
+  for(var i=0;i<p.childNodes.length;i++){var n=p.childNodes[i];
+   if(n.nodeType===3&&n.textContent.replace(/\s/g,'')!==''){
+     var w=document.createElement('span');w.style.cssText='font-size:13px;color:#D7E0EE';
+     p.insertBefore(w,n);w.appendChild(n);break;}}}
+}catch(x){}
+function set(t){e.textContent=t;}
+var c=null;try{c=sessionStorage.getItem('vc_n');}catch(x){}
+if(c){set(c);return;}
+e.style.minWidth='52px';
+function hide(){p.style.display='none';}
+if(!window.fetch){hide();return;}
+fetch('https://mashroo1.goatcounter.com/counter/TOTAL.json',{mode:'cors'})
+ .then(function(r){if(!r.ok)throw 0;return r.json();})
+ .then(function(d){var n=d&&(d.count||d.count_unique);if(!n||n==='0')throw 0;set(n);try{sessionStorage.setItem('vc_n',n);}catch(x){}})
+ .catch(hide);})();
