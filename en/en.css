@@ -335,3 +335,12 @@ html[lang="en"] .hero-dark .doc-toc{color:#12263A!important}
   html[lang="en"] #contract-fulltext table.ft-table{width:100%!important;min-width:0!important}
   html[lang="en"],html[lang="en"] body{overflow-x:clip!important}
 }
+
+/* ---- v20: عمود السايدبار الفاضى فى صفحات النماذج الإنجليزية ----
+   الـpatch بتاع 2026-12-10 فعّل display:grid على .hero.hero-dark.doc-grid
+   بـgrid-template-columns فيها عمود تانى 300px لـ`.doc-toc` — والعنصر ده
+   مش موجود فى أى صفحة (٠ فى HTML و٠ فى JS). النتيجة: ٣٠٠px فضاء أبيض دايم
+   = ٢٥٪ من عرض الشبكة. الإصلاح: نرجع block ونمركز المحتوى بعرضه المقروء ٨٦٨px. */
+@media (min-width:980px){
+  html[lang="en"] body .hero.hero-dark.doc-grid{display:block!important;max-width:868px!important;margin-inline:auto!important}
+}
