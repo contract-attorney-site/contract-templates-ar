@@ -2492,3 +2492,10 @@
 - **الريكى:** ٥٬١٧٧ مرجع على ٣٬٠١٣ صفحة (`5aab4baf` ×٣٠١٢ · `7ba3bc78` ×٢١٣٩ · `0898eeb0` ×٢٦) · **صفر مرجع للمفاتيح القديمة** · `stale_refs=0`.
 - **مالمسوش:** `cookie-consent.js` · `assets/wa-float.js` (`e6042a84`).
 - **مين نفّذها:** وكيل النشر.
+## 297 — 2026-12-11 · `mou.html` → قشرة تحويل لـ`/mou-agreement.html`
+
+- **العيب:** `mou.html` صفحة شرح مالهاش نص عقد، وبتنافس `/mou-agreement.html` (صفحة النموذج) على نفس النية.
+- **الإصلاح:** `mou.html` بقت قشرة تحويل (٦٥٥ بايت): canonical + `meta refresh` + `noindex,follow` → `/mou-agreement.html`، ولينك اليد. ولينكين فى `articles/mou-agreement-essentials` و`articles/share-sale-contract-essentials` على الوجهة الجديدة. وسطر `mou.html` اتشال من `sitemap.xml`.
+- **التحقق:** `sha_before` ٥/٥ مطابق لـ`HEAD` · `sha_after` ٥/٥ مطابق للمانيفست · **٥ ملفات بس** · `mou-agreement.html` **متلمستش** (`ef5e5edadd2c5794`) · `build_sitemaps --check` = **OK**، `loc=2956` (كانت ٢٩٥٧)، `baseline.json sitemap_urls=2956`.
+- **صفر CSS جديد · صفر rekey.**
+- **مين نفّذها:** وكيل النشر.
