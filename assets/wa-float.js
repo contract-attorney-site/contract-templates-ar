@@ -74,10 +74,14 @@
      (قاعدة المالك: العائم مش فوق أى عنوان فى الشاشة الأولى) */
   var heads=[], cov=false, raf=0;
   function collect(){ heads=[].slice.call(document.querySelectorAll('h1,h2')); }
+  var coverTry=0;
   function coverCheck(){
     raf=0;
     var r=f.getBoundingClientRect();
-    if(!r.width||!r.height){return;}
+    /* الصندوق ٠×٠ لحظة القياس (لسه مش متصمّم) — إعادة محاولة محدودة بدل الرجوع النهائى،
+       عشان ما نرجعش لـdeadlock زى عيب `display:none` القديم. */
+    if(!r.width||!r.height){ if(coverTry<3){coverTry++;setTimeout(soon,120);} return; }
+    coverTry=0;
     var hit=false;
     for(var i=0;i<heads.length;i++){
       var b=heads[i].getBoundingClientRect();
@@ -91,4 +95,35 @@
   addEventListener('resize',soon);
   addEventListener('load',function(){ collect(); soon(); });
   setTimeout(function(){ collect(); soon(); },900);
+
+  /* ٥) إعادة القياس لما الـlayout يتغيّر — مش على scroll بس.
+     عيب مقيس: قبول/قفل شريط الكوكيز بيشيل الشريط (٤٨px) فالعنوان مبقاش يقطعه،
+     بس مفيش scroll event، فـcoverCheck مكانتش بتتنفذ و`.wa-cover` بتفضل على الزر
+     عند قمة الصفحة لحد أول تمرير ١px. */
+  var rzT=0;
+  function relayout(){
+    soon();
+    if(!rzT) rzT=setTimeout(function(){ rzT=0; collect(); soon(); },100);
+  }
+  if('ResizeObserver' in window){
+    try{ new ResizeObserver(relayout).observe(document.body); }catch(e){}
+  }
+  /* الشريط بيتشال بـd.remove() من غير event — نراقب الشجرة ونعيد القياس عند اختفائه */
+  if('MutationObserver' in window){
+    try{
+      new MutationObserver(function(ms){
+        for(var i=0;i<ms.length;i++){
+          var n=ms[i];
+          if(n.removedNodes && n.removedNodes.length){
+            for(var j=0;j<n.removedNodes.length;j++){
+              var x=n.removedNodes[j];
+              if(x.nodeType===1 && (x.classList&&x.classList.contains('ccbar')||x.querySelector&&x.querySelector('.ccbar'))){ relayout(); return; }
+            }
+          }
+          if(n.type==='attributes'){ relayout(); return; }
+        }
+      }).observe(document.body,{childList:true,subtree:true});
+    }catch(e){}
+  }
+  addEventListener('pageshow',relayout);
 })();
