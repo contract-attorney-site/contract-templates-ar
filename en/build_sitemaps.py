@@ -27,6 +27,7 @@ import html
 import json
 import os
 import re
+import subprocess
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -36,6 +37,100 @@ EN_SITEMAPS = ['en/sitemap.xml', 'sitemap-en.xml']
 ROBOTS = os.path.join(ROOT, 'robots.txt')
 BASELINE = os.path.join(ROOT, '.github', 'internal', 'guard', 'checker', 'baseline.json')
 TODAY = datetime.date.today().isoformat()
+
+# --- lastmod: the date a page's own content last changed -------------------
+# A commit that only swaps an asset key (?v=xxxxxxxx) is not a content change,
+# so it must not move a page's lastmod. Git history is read once per run.
+_KEY = re.compile(r'\?v=[0-9a-f]{6,}|\b[0-9a-f]{8}\b')
+_GIT_DATES = None
+
+
+def _git(*args):
+    return subprocess.run(('git',) + args, cwd=ROOT, capture_output=True, text=True).stdout
+
+
+def _plain(line):
+    return re.sub(r'\s+', ' ', _KEY.sub('', line)).strip()
+
+
+def git_dates():
+    """{path relative to ROOT: 'YYYY-MM-DD'} for every tracked page, else {}.
+
+    The newest commit that changed the file's content, key-only churn ignored;
+    a file whose content never changed since it was added keeps its add date.
+    """
+    global _GIT_DATES
+    if _GIT_DATES is not None:
+        return _GIT_DATES
+    _GIT_DATES = {}
+    log = _git('log', '--format=%H|%cs').strip()
+    if not log:
+        return _GIT_DATES
+    for row in log.split('\n'):
+        sha, _, date = row.partition('|')
+        diff = _git('diff', '-U0', '--no-renames', sha + '^', sha, '--', '*.html')
+        cur, minus, plus = None, [], []
+
+        def flush():
+            if (cur and cur not in _GIT_DATES
+                    and [_plain(x) for x in minus] != [_plain(x) for x in plus]):
+                _GIT_DATES[cur] = date
+
+        for line in diff.split('\n'):
+            if line.startswith('diff --git'):
+                flush()
+                cur, minus, plus = None, [], []
+            elif line.startswith('+++ b/'):
+                cur = line[6:].strip()
+            elif line.startswith('+++') or line.startswith('---'):
+                continue
+            elif line.startswith('+'):
+                plus.append(line[1:])
+            elif line.startswith('-'):
+                minus.append(line[1:])
+        flush()
+    date = None
+    for line in _git('log', '--format=C|%cs', '--diff-filter=A', '--no-renames', '--name-only').split('\n'):
+        if line.startswith('C|'):
+            date = line[2:]
+        elif line.strip() and date:
+            _GIT_DATES.setdefault(line.strip(), date)
+    return _GIT_DATES
+
+
+def sitemap_path(url):
+    rel = url[len(BASE):] if url.startswith(BASE) else url
+    if rel in ('', '/'):
+        return 'index.html'
+    if rel.endswith('/'):
+        return rel.lstrip('/') + 'index.html'
+    return rel.lstrip('/')
+
+
+def git_date(url):
+    """The last content-change date for a sitemap URL, or None when unknown."""
+    return git_dates().get(sitemap_path(url)) or None
+
+
+def refresh_root_lastmods():
+    """Point every <url> in sitemap.xml at its real git date, adding one if absent."""
+    if not git_dates():
+        return
+    raw = open(ROOT_SITEMAP, encoding='utf-8').read()
+
+    def fix(m):
+        blk = m.group(0)
+        loc = LOC.search(blk)
+        d = git_date(norm(loc.group(1))) if loc else None
+        if not d:
+            return blk
+        blk = re.sub(r'<lastmod>[^<]*</lastmod>', '', blk)
+        return blk.replace('</loc>', '</loc><lastmod>%s</lastmod>' % d, 1)
+
+    new = re.sub(r'<url>.*?</url>', fix, raw, flags=re.S)
+    if new != raw:
+        open(ROOT_SITEMAP, 'w', encoding='utf-8').write(new)
+        print('sitemap.xml: lastmod refreshed from git history')
 
 CANON = re.compile(r'<link[^>]+rel=["\']canonical["\'][^>]*>', re.I)
 HREF = re.compile(r'href=["\']([^"\']+)["\']', re.I)
@@ -168,7 +263,8 @@ def write_en_sitemaps(en_urls):
     keep = set(en_urls)
     ordered = [u for u in known if u in keep]
     ordered += sorted(u for u in en_urls if u not in set(ordered))
-    body = '\n'.join(en_entry(u, lastmods.get(u), indents.get(u, '')) for u in ordered)
+    body = '\n'.join(en_entry(u, git_date(u) or lastmods.get(u), indents.get(u, ''))
+                     for u in ordered)
     doc = ('<?xml version="1.0" encoding="UTF-8"?>\n'
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
            'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + body + '\n</urlset>\n')
@@ -186,8 +282,8 @@ def sync():
     missing = [u for u in wanted if u not in locs]
     if missing:
         raw = open(ROOT_SITEMAP, encoding='utf-8').read()
-        block = '\n'.join('  <url><loc>%s</loc><lastmod>%s</lastmod></url>' % (u, TODAY)
-                          for u in missing)
+        block = '\n'.join('  <url><loc>%s</loc><lastmod>%s</lastmod></url>'
+                          % (u, git_date(u) or TODAY) for u in missing)
         raw = raw.replace('</urlset>', block + '\n</urlset>', 1)
         open(ROOT_SITEMAP, 'w', encoding='utf-8').write(raw)
         print('sitemap.xml: added %d page(s)' % len(missing))
@@ -202,6 +298,8 @@ def sync():
                          % re.escape(u), '', raw, flags=re.S)
             print('sitemap.xml: dropped %s (no longer a live indexable page)' % u)
         open(ROOT_SITEMAP, 'w', encoding='utf-8').write(raw)
+
+    refresh_root_lastmods()
 
     en_urls = [u for u in root_locs() if u.startswith(BASE + 'en/')]
     n = write_en_sitemaps(en_urls)
