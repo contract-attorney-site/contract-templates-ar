@@ -220,14 +220,19 @@
     btn.setAttribute('aria-expanded', 'false');
     btn.setAttribute('aria-controls', box.id);
     btn.innerHTML = '<span>كل التصنيفات (' + n + ')</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
-    box.parentNode.insertBefore(btn, box.nextSibling);              /* الزرار بعد الشرائح */
+    var slotEl = document.getElementById('acFoldSlot');
+    if (slotEl) { slotEl.appendChild(btn); slotEl.style.setProperty('height','auto','important'); }
+    else { box.parentNode.insertBefore(btn, box.nextSibling); }
     var open = false;
     var ROWS = 3;
     /* الالتفاف بيتفرض على صندوق الموضوع بس وبـ!important عشان يغلب قاعدة السطر الواحد في الصفحة */
     var WRAP = [['flex-wrap', 'wrap'], ['height', 'auto'], ['max-height', 'none'], ['overflow', 'visible'],
                 ['overflow-x', 'visible'], ['overflow-y', 'visible'], ['-webkit-mask-image', 'none'],
                 ['mask-image', 'none'], ['align-items', 'center'], ['gap', '6px'], ['padding', '2px 0 6px']];
+    var wrapped = false;
     var setWrap = function (on) {
+      if (on === wrapped) return;
+      wrapped = on;
       WRAP.forEach(function (p) {
         if (on) box.style.setProperty(p[0], p[1], 'important');
         else box.style.removeProperty(p[0]);
@@ -240,15 +245,17 @@
     var layout = function () {
       all.forEach(function (c) { c.style.removeProperty('display'); });
       btn.style.display = 'none';
-      if (window.innerWidth > 820) { setWrap(false); return; }      /* الديسكتوب: كل التصنيفات ظاهرة بلا زرار */
+      if (slotEl) slotEl.style.setProperty('display','none','important');
+      if (window.innerWidth > 820) { return; }                      /* الديسكتوب: منلمسش الشرائح خالص */
       setWrap(true);
-      if (open) { btn.style.display = ''; return; }
+      if (open) { btn.style.display = ''; if (slotEl) slotEl.style.removeProperty('display'); return; }
       /* السطور بتتحسب بمجموعة (tolerance ١٠px) لأن الشيب اللي بيلف على سطرين بيرتفع/بينزل شوية */
       var tops = all.map(function (c) { return Math.round(c.getBoundingClientRect().top); }).sort(function (a, b) { return a - b; });
       var rows = [];
       tops.forEach(function (t) { if (!rows.length || t - rows[rows.length - 1] > 10) rows.push(t); });
       if (rows.length <= ROWS) { setWrap(false); return; }          /* تلات سطور أو أقل: مفيش زرار */
       btn.style.display = '';
+      if (slotEl) slotEl.style.removeProperty('display');
       var cutoff = rows[ROWS - 1] + 10;
       var hidden = 0;
       all.forEach(function (c) {
