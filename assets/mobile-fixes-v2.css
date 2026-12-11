@@ -1265,3 +1265,20 @@ html body .ccbar .ccb:not(#z):not(#z){background:#12263A!important;color:#fff!im
    ٢٣٨١ صفحة مفيهاش سطر حقوق ظاهر خالص (لأن .rights هو النسخة الوحيدة فيها). بيرجع يبان
    بنفس لون نص الفوتر #D7E0EE: 11.57:1 على #12263A و10.54:1 على #0C2A5B، بدل 2.10:1 بلونه القديم. */
 footer .rights{display:block!important;color:#D7E0EE!important}
+
+/* أمر المالك ١١ ديسمبر: أهداف اللمس. رفع اللينكات block لـ٤٤×٤٤.
+   الأزرار (.ac-btn/.ac-pager-btn والشرائح) مش هنا: cc-buttons.css بيوسّع منطقة اللمس لـ٤٤
+   بـ::after من غير ما يكبّر الشكل (36–40 بصريًا / 44 لمس)، ورفع min-height كان هيحرّك الكروت.
+   لينكات الجمل جوه الفقرات مستثناة (WCAG 2.5.8).
+   الخصوصية بـ٣×:not(#z) لأن الملف فيه قاعدة فوتر بـ:not(#z):not(#z) بتغلب أى حاجة أقل. */
+@media (max-width:820px){
+html body li>a[href]:not(#z):not(#z):not(#z){display:flex!important;align-items:center!important;min-height:44px!important}
+html body footer a:not(#z):not(#z):not(#z),html body p.en-switch a:not(#z):not(#z):not(#z),html body p.siteindex a:not(#z):not(#z):not(#z){
+ display:inline-block!important;min-height:44px!important;line-height:44px!important}
+html body .share a:not(#z):not(#z):not(#z),html body .nx-calc a:not(#z):not(#z):not(#z),html body .nmx-rest a:not(#z):not(#z):not(#z),html body .nmx-map a:not(#z):not(#z):not(#z),
+html body a.all:not(#z):not(#z):not(#z),html body p.alt2 a:not(#z):not(#z):not(#z){
+ min-height:44px!important;min-width:44px!important;display:inline-flex!important;
+ align-items:center!important;justify-content:center!important}
+html body .ac-tmap-hd button:not(#z):not(#z):not(#z),html body summary.nmx-more:not(#z):not(#z):not(#z){
+ min-height:44px!important;min-width:44px!important;display:inline-flex!important;align-items:center!important}
+}
