@@ -1260,3 +1260,8 @@ html body .ccbar .ccb:not(#z):not(#z){background:#12263A!important;color:#fff!im
   footer .lh-links a{padding-block:11px}
   .share.wrap>button{padding-block:10px}
 }
+
+/* ١١ ديسمبر: سطر الحقوق .rights كان مخفى بـdisplay:none!important، والنتيجة إن
+   ٢٣٨١ صفحة مفيهاش سطر حقوق ظاهر خالص (لأن .rights هو النسخة الوحيدة فيها). بيرجع يبان
+   بنفس لون نص الفوتر #D7E0EE: 11.57:1 على #12263A و10.54:1 على #0C2A5B، بدل 2.10:1 بلونه القديم. */
+footer .rights{display:block!important;color:#D7E0EE!important}
