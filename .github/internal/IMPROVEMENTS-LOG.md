@@ -3043,3 +3043,10 @@
 - **مش مرفوع:** `apply-pages.sh` و`pages.diff` (بتاع حزمة تانية، بيعيد كتابة `dl-track.js?v=56d213f4` — مفتاح مش بتاعنا) و`gate-f205438a.py` و`MANIFEST.txt`/`GATE-RESULT.txt`/`README.md`.
 - **مفيش لمس** لتواريخ التحقق ولا روابط المصادر الرسمية، ومفيش لينك للقوايم ولا لحزمة الإنذار.
 - **مين نفّذها:** وكيل النشر.
+## 379 — 2026-12-11 · anchors البريد من Cloudflare + الـ٤ صفحات فى السايت ماب
+
+- **الـanchors:** ٧ ملفات كانت فيها `<a href="/cdn-cgi/l/email-protection#…">` محفورة من الـHTML الحى (بتشتغل بس لأن Cloudflare بيحقن `email-decode.min.js`). اتغيّرت لـ`mailto:contractstore2027@outlook.com` عادى: `packs.html` · `packs/index.html` · الـ٣ أدلة · `contact/index.html` · `general-release.html`. **٧/٧، والريبو كله بقى صفر `/cdn-cgi/l/email-protection`.** الرندر على الحى مش هيتغيّر (Cloudflare بيحوّل العنوان تانى)، والمصدر بقى سليم بدونها.
+- **السايت ماب:** ٥ `<loc>` اتضافوا (`packs.html` · `packs/` · الـ٣ أدلة) بـ`lastmod` ٢٠٢٦-١٢-١١ → **٢٩٨٨**. اتضاف `packs/` كمان لأنها صفحة الهَب الحقيقية للقسم، مش بس الصفحات الأربعة.
+- **`/books/coloring/` ما اتلمسش** — عنده سايتماب لوحده، وده مقصود.
+- **التحقق:** `guard_en_sitemap` → `locs=2988 unique=2988 no_file=0 canonical_elsewhere=0 noindex=0`.
+- **مين نفّذها:** وكيل النشر.
