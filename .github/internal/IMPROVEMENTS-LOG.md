@@ -3581,4 +3581,12 @@
   - `footer p:has(#vc),footer #vc{color:#EADFC4!important}` — الفوتر زى ما هو بالحرف.
   - شلت الـoverride المحلى فى `about/` (كان بيفرض `#EADFC4` تحت ٦٠٠px) و`contact/` (كان `#826536`) — الاتنين بقوا بيورثوا القاعدة الجديدة.
 - **الريكى:** `style.css` → `f4f02b2a` (٢١٥١ مرجع) · `home-ds.css` → `93eaea22` (٥٦ مرجع)، ٢١٨٦ صفحة.
+- **تكملة (نفس اليوم):** القياس الحى كشف سياقين تانيين بخلفية غامقة: `home-ds.css` سطر ١٢٩ بيدّى `body>p[style]` خلفية كحلية (صفحات الكتالوج/الباكدج/cv) — كان `#3d4453` عليها = ١٫٥٨ (فشل)، وشريط الموبايل ≤٦٠٠px فى `mobile-fixes-v2.css` خلفيته `#07162f`. اتضاف: `body>p[style]:has(#vc)` → `#EADFC4` فى `home-ds.css`، و`@media (max-width:600px){p:has(#vc),#vc{color:#EADFC4}}` فى الملفين. **كل خلفية غامقة بقى ليها لونها المرافق فى نفس الملف اللى أنشأها** — مش لون واحد لكل الصفحات.
 - **البوابة:** عدّت كلها (identity · gate · braces · dupe_h1 · en_dlbar · en_sitemap · hero_css · lang_attr · meta_qual · orphan · redirects · rekey).
+
+## 459 — 2026-12-12 · تباين `#vc`: السياقان الغامقان اللى القياس الحى كشفهم
+
+- القياس على الحافة بعد ٤٥٨ كشف: `catalog-2.html` = **١٫٥٨** (فشل) — الفقرة برّه الفوتر لكن خلفيتها كحلية من `home-ds.css` سطر ١٢٩ (`body>p[style]{background:var(--navy)}`)، وعلى ≤٦٠٠px كل الصفحات بتتحول شريط `#07162f`.
+- **الإصلاح:** `body>p[style]:has(#vc),body>p[style] #vc{color:#EADFC4!important}` فى `home-ds.css` · `@media (max-width:600px){p:has(#vc),#vc{color:#EADFC4!important}}` فى `style.css` و`home-ds.css`.
+- **النتيجة المقيسة:** الفوتر ١٠٫٥٨ (جراديانت) · الكتالوج/الباكدج/cv فاتح على كحلى · الصفحات الفاتحة ٨٫٩٦ · الموبايل فاتح على `#07162f` ≈ ١٣٫٦.
+- الريكى: `style.css` → `abbbb2ba` · `home-ds.css` → `2c88ebf3`.
