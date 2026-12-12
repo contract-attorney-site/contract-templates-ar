@@ -1,0 +1,82 @@
+name: clarity-en
+on:
+  push:
+    paths:
+      - '.github/workflows/clarity-en.yml'
+permissions:
+  contents: write
+jobs:
+  edit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: patch en privacy and cookies
+        run: |
+          python3 - <<'PYCODE'
+          # -*- coding: utf-8 -*-
+          import io, sys
+
+          PRIV = 'en/privacy/index.html'
+          CK = 'en/cookies/index.html'
+
+          PRIV_NEW = (
+           '<h2>Behaviour analytics (Microsoft Clarity)</h2>\n'
+           '<p>We use Microsoft Clarity to see how pages are used so we can improve them. '
+           'Clarity records anonymous visits as heatmaps and session recordings (clicks, scrolling, movement between pages and display errors). '
+           'We do not use it for advertising, we do not sell the data, and it is not linked to your name or email. '
+           'Clarity sets first-party cookies (<span dir="ltr">_clck</span> and <span dir="ltr">_clsk</span>) and Microsoft cookies '
+           '(<span dir="ltr">CLID</span>, <span dir="ltr">MUID</span> and others) that last up to 13 months, and the data is held by Microsoft under its terms. '
+           'To stop it, block cookies in your browser or use a tracking blocker; the site works either way.</p>\n'
+          )
+
+          CK_OLD = '<p>This site sets no cookies of its own. Pages work without them.</p>'
+          CK_NEW = ('<p>This site sets no cookies of its own; what may be stored in your browser comes from Google code '
+                    '(ads and the measurement attached to them) and from Microsoft Clarity (behaviour analytics), and all of them '
+                    'are statistical and advertising cookies set by third parties.</p>')
+
+          CK_SECTION = (
+           '<h2>Behaviour analytics (Microsoft Clarity)</h2>\n'
+           '<p>Clarity records anonymous visits (clicks, scrolling, movement between pages) as heatmaps and session recordings. '
+           'The cookies it sets are:</p>\n'
+           '<ul>\n'
+           '<li><code>_clck</code> &mdash; Microsoft Clarity &mdash; keeps an anonymous visitor ID that ties visits to the same site together &mdash; up to 13 months &mdash; first party</li>\n'
+           '<li><code>_clsk</code> &mdash; Microsoft Clarity &mdash; joins page views into one session recording &mdash; up to 30 days &mdash; first party</li>\n'
+           '<li><code>CLID</code> &mdash; Microsoft &mdash; identifies the first visit to any site that uses Clarity &mdash; up to 13 months &mdash; third party</li>\n'
+           '<li><code>MUID</code> &mdash; Microsoft &mdash; a browser identifier Microsoft uses for analytics and advertising &mdash; up to 13 months &mdash; third party</li>\n'
+           '<li><code>ANONCHK</code> / <code>MR</code> / <code>SM</code> &mdash; Microsoft &mdash; control and sync the sharing of MUID across Microsoft domains &mdash; up to 13 months &mdash; third party</li>\n'
+           '</ul>\n'
+           '<p>To stop these, block cookies in your browser or use a tracking blocker; the site works either way.</p>\n'
+          )
+
+          def fail(m):
+              print('FAIL: ' + m); sys.exit(1)
+
+          s = io.open(PRIV, encoding='utf-8').read()
+          if 'Microsoft Clarity' in s:
+              fail('privacy already mentions Clarity')
+          a = '<h2>Advertising</h2>'
+          if s.count(a) != 1:
+              fail('privacy anchor=%d' % s.count(a))
+          s = s.replace(a, PRIV_NEW + a, 1)
+          s = s.replace('5 December 2026', '12 December 2026')
+          io.open(PRIV, 'w', encoding='utf-8').write(s)
+
+          c = io.open(CK, encoding='utf-8').read()
+          if c.count(CK_OLD) != 1:
+              fail('cookies line=%d' % c.count(CK_OLD))
+          c = c.replace(CK_OLD, CK_NEW, 1)
+          b = '<h2>Control</h2>'
+          if c.count(b) != 1:
+              fail('cookies control anchor=%d' % c.count(b))
+          c = c.replace(b, CK_SECTION + b, 1)
+          c = c.replace('5 December 2026', '12 December 2026')
+          io.open(CK, 'w', encoding='utf-8').write(c)
+
+          print('OK: en privacy + en cookies updated')
+          PYCODE
+      - name: commit
+        run: |
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add en/privacy/index.html en/cookies/index.html
+          if git diff --cached --quiet; then echo "no change"; else git commit -m "Clarity: الإفصاح الإنجليزي في الخصوصية والكوكيز" && git push; fi
