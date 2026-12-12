@@ -276,6 +276,33 @@ html body #grid .card:not(#z):not(#z):not(#z):not(#z):not(#z){
   html body #grid .card:hover{transform:none !important}
 }
 
+/* ── كروت الرئيسية (ابدأ من هنا) — a.nx-card ──────────────────────── */
+html body a.nx-card:not(#z):not(#z):not(#z):not(#z):not(#z){
+  box-shadow:
+    0 1px 1px rgba(18,38,58,.05),
+    0 4px 10px -4px rgba(18,38,58,.10),
+    0 16px 28px -18px rgba(18,38,58,.22),
+    inset 0 1px 0 rgba(255,255,255,.85),
+    inset 0 -1px 0 rgba(18,38,58,.05) !important;
+  transition: transform .28s cubic-bezier(.2,.7,.3,1), box-shadow .28s cubic-bezier(.2,.7,.3,1);
+  transform-style: preserve-3d;
+}
+@media (hover:hover) and (pointer:fine){
+  html body a.nx-card:hover:not(#z):not(#z):not(#z):not(#z):not(#z){
+    transform: perspective(900px) rotateX(1.5deg) rotateY(-1.5deg) translateY(-2px);
+    box-shadow:
+      0 2px 3px rgba(18,38,58,.06),
+      0 10px 20px -8px rgba(18,38,58,.16),
+      0 26px 40px -22px rgba(18,38,58,.28),
+      inset 0 1px 0 rgba(255,255,255,.95),
+      inset 0 -1px 0 rgba(18,38,58,.06) !important;
+  }
+}
+@media (prefers-reduced-motion: reduce){
+  html body a.nx-card{transition:none !important;transform:none !important}
+  html body a.nx-card:hover{transform:none !important}
+}
+
 /* nm-r5 · h3 مقصوص على الكتالوج عند ١٢٨٠ */
 html body:has(#grid) #grid .card h3:not(#z):not(#z):not(#z):not(#z):not(#z){
   min-width:100% !important; flex:0 0 auto !important; text-align:center; box-sizing:border-box;
