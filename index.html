@@ -279,6 +279,7 @@ body:has(#grid) #grid .card h3{
 </style>
 <script id="r4-item2-chips-js">
 (function(){
+ function init(){
   var chips=document.querySelector('.chips');
   if(!chips) return;
   var wrap=chips.parentElement;
@@ -293,6 +294,8 @@ body:has(#grid) #grid .card h3{
     btn.textContent=open?'أقل':('عرض كل التصنيفات ('+n+')');
   });
   wrap.parentNode.insertBefore(btn,wrap.nextSibling);
+ }
+ if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',init)}else{init()}
 })();
 
 </script>
