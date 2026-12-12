@@ -3386,3 +3386,10 @@
 - `broker.html`: `<link rel="canonical">` من `/real-estate-brokerage-contract.html` إلى `/real-estate-brokerage.html` (الصفحة `noindex,follow`، والـmeta refresh والحافة لسه بيحوّتوا على `-contract` زى ما هما).
 - لينكين كانوا بيشاوروا على `real-estate-brokerage-contract.html` بقوا `real-estate-brokerage.html`: فى **`sale-of-car.html`** و**`joint-venture-partnership.html`** (دول المصدرين الحقيقيين فى المانيفست — مش `property-sale-contract` و`social-media-management` اللى فى الطلب).
 - صفر تغيير تانى: `+3/−3` سطر.
+
+## 430 — 2026-12-12 · ١١ لينك داخلى فى «عقود ذات صلة» (٧ صفحات)
+
+- من المانيفست (`manifest-links-90bb4561.json`): ١١ `<li>` جديد بنفس الـinline style، جوّه `<ul>` البلوك بس.
+- **٧ صفحات:** `maintenance-contract` ٢ · `mou-agreement` ٣ · `work-exit-permit` ٢ · `cf-delay-violation-deduction` ١ · `clearance-certificate` ١ · `c62-05-preliminary-handover` ١ · `property-sale-contract` ١.
+- **التحقق:** ١١/١١ بالنص الحرفى · صفر `href` مكرر جوّه أى بلوك · إرجاع جسم الـ`<ul>` بيرجّع الملف مطابق للـHEAD ٧/٧.
+- الحزمة مبنية على `cb91738c0e` — التطبيق على نسخ الريبو الحالية.
