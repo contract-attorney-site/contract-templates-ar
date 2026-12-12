@@ -3380,3 +3380,9 @@
 - **٨ صفحات:** `joint-venture-partnership` ٢ · `legal-fees-contract` ٣ · `maintenance-contract` ٣ · `mou-agreement` ٣ · `property-sale-contract` ٢ · `real-estate-brokerage-contract` ٢ · `sale-of-car` ٣ · `social-media-management` ٣.
 - **التحقق:** الـ٢١ لينك موجودين بنص المانيفست بالحرف ٢١/٢١ · إرجاع جسم الـ`<ul>` للنسخة القديمة بيرجّع الملف مطابق للـHEAD ٨/٨ (صفر تغيير خارج البلوك).
 - الحزمة مبنية على `84cca7d` فمالمستهاش — التطبيق على نسخ الريبو الحالية.
+
+## 429 — 2026-12-12 · canonical `broker.html` + لينكين لصفحة الوساطة
+
+- `broker.html`: `<link rel="canonical">` من `/real-estate-brokerage-contract.html` إلى `/real-estate-brokerage.html` (الصفحة `noindex,follow`، والـmeta refresh والحافة لسه بيحوّتوا على `-contract` زى ما هما).
+- لينكين كانوا بيشاوروا على `real-estate-brokerage-contract.html` بقوا `real-estate-brokerage.html`: فى **`sale-of-car.html`** و**`joint-venture-partnership.html`** (دول المصدرين الحقيقيين فى المانيفست — مش `property-sale-contract` و`social-media-management` اللى فى الطلب).
+- صفر تغيير تانى: `+3/−3` سطر.
