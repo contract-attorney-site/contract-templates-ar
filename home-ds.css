@@ -173,9 +173,10 @@ body>p[style]{color:var(--meta);margin:0!important;padding:16px;background:var(-
 #grid .card .row .cta,#grid.lists .lg ul .card .row .cta{color:#12263A!important}
 .hero2 p a,.hero p a{color:#F3E3B0!important}
 
-/* تباين عدّاد المشاهدات */
-p:has(#vc){opacity:1!important;color:#EADFC4!important}
-#vc{opacity:1!important;color:#EADFC4!important}
+/* تباين عدّاد المشاهدات — واعى بالخلفية: الفوتر الكحلي #EADFC4 (11.6:1)، وأي أرضية فاتحة #3d4453 (8.96:1) */
+p:has(#vc){opacity:1!important;color:#3d4453!important}
+#vc{opacity:1!important;color:#3d4453!important}
+footer p:has(#vc),footer #vc{color:#EADFC4!important}
 #grid.lists .lg ul .card .row .cta,#grid.lists .lg ul .card .row .dlink{min-width:150px!important;min-height:44px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;background:linear-gradient(135deg,#D8B95C,#C9A94E)!important;color:#12263A!important;font-weight:700!important;padding:10px 16px!important;border-radius:10px!important;font-size:.9rem!important;line-height:1.2!important}
 #grid.lists .lg ul .card .row .cta,#grid.lists .lg ul .card .row .dlink,#grid .card .row .cta{color:#12263A!important}
 #grid.lists .lg ul .card .row .cta *,#grid.lists .lg ul .card .row .dlink *,#grid .card .row .cta *{color:#12263A!important;fill:#12263A!important}
