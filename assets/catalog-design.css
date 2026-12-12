@@ -188,3 +188,8 @@ html body[data-catalog-page] .ccbar .ccb{min-height:36px!important;padding:0 10p
 html body[data-catalog-page] .ccbar .ccx{font-size:17px!important;padding:0 2px!important}
 html body[data-catalog-page]:has(.ccbar){padding-bottom:52px!important}
 }
+
+/* نصوص قراءة 12px على الموبايل (home-ds.css بتحطها 11px تحت 860px) */
+@media (max-width:860px){
+  html body[data-catalog-page] #main #grid .card .cd{font-size:12px!important;line-height:1.5!important}
+}
