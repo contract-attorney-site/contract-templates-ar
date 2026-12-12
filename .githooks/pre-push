@@ -32,6 +32,7 @@ check hero_css    python3 .github/internal/guard/guard_hero_css.py
 check lang_attr   python3 .github/internal/guard/guard_lang_attr.py
 check meta_qual   python3 .github/internal/guard/guard_meta_quality.py
 check orphan      python3 .github/internal/guard/guard_orphan_blank.py .
+check redirects   python3 .github/internal/guard/check-redirects.py
 check rekey       python3 .github/internal/guard/rekey.py --check
 
 if [ $fail -ne 0 ]; then

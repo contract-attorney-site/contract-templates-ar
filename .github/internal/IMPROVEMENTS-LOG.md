@@ -3365,3 +3365,11 @@
   `/services.html`→`/services-agreement.html` (٥٦) · `/partner.html`→`/partnership-contract.html` (٢٥) · `/freelance.html`→`/free-work.html` (٢٥) · `/tpl-digital-marketing.html`→`/social-media-management.html` (٢٤) · `/software-development-contract.html`→`/software-development.html` (٣) · `/mou-between-companies.html`→`/mou-agreement.html` (١) · `/packs/favicon.ico`→`/favicon.ico` (٤).
 - **٦٥ ملف · ١٣٨ استبدال** — مطابق للمانيفست بالعدد.
 - **التحقق:** عكس الاستبدال بيرجّع كل ملف مطابق للـHEAD ٦٥/٦٥ · صفر `href` فاضل بالمسارات القديمة · `/explained/services.html` و`/explained/freelance.html` ما اتلمستش · صفر تغيير خارج `href`.
+
+## 427 — 2026-12-12 · خريطة التحويلات + فاحص يوقف الدفع
+
+- **`guard/redirects.json`** — مرجع الحقيقة: **٢٠٦** `file_redirects` (صفحة meta-refresh، ملفها موجود ومطابق) · **٥** `path_redirects` (قواعد مسار بلا ملف) · **١** `host_redirects` (ملف حقيقى والحافة بتحوّله).
+- **`guard/check-redirects.py`** — وضعان: بدون معامل = فحص ريبو (سريع، جوه `pre-push`) · `--live` = مقارنة كل مسار HTML بحالته على الحى.
+- **اتصلح أثناء التركيب:** قاعدة `/c72-w14-business-sale` كانت بتشاور على `/business-sale-contract.html` (**٤٠٤**) — اتظبطت على `/business-sale.html` الموجود.
+- **اتكشف:** `software-development-contract.html` ملف حقيقى ٦٠ كيلو، والحافة بتحوّله لـ`software-development.html` — المحتوى فى الريبو مش بيوصل للزائر. مسجّل فى `host_redirects`.
+- **النتيجة:** offline **٠ مشاكل** · live **٠ مشاكل** (٢١٢ تحويل · ٣٢٤٢ مسار).
