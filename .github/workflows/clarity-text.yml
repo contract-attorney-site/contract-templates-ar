@@ -1,0 +1,83 @@
+name: clarity-text
+on:
+  push:
+    paths:
+      - '.github/workflows/clarity-text.yml'
+permissions:
+  contents: write
+jobs:
+  edit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: patch privacy and cookies
+        run: |
+          python3 - <<'PYCODE'
+          # -*- coding: utf-8 -*-
+          import io, sys
+
+          PRIV = 'privacy/index.html'
+          CK   = 'cookies/index.html'
+
+          PRIV_NEW = (
+           '<h2>تحليل السلوك (Microsoft Clarity)</h2><p>نستخدم خدمة Microsoft Clarity لفهم كيفية استخدام الصفحات وتحسينها: '
+           'تسجّل الخدمة زيارات مجهولة الهوية على هيئة خرائط حرارية وتسجيلات جلسات (نقرات، تمرير، تنقّل بين الصفحات، وأخطاء العرض)، '
+           'ولا تُستخدم للإعلانات ولا لبيع البيانات، ولا تُربط باسمك أو بريدك الإلكتروني. تعتمد الخدمة على ملفات ارتباط من طرف أول '
+           '(<span dir="ltr">_clck</span> و<span dir="ltr">_clsk</span>) وملفات من Microsoft (<span dir="ltr">CLID</span> '
+           'و<span dir="ltr">MUID</span> وغيرهما) لمدة تصل إلى ١٣ شهراً، والبيانات محفوظة لدى Microsoft وفق شروطها. '
+           'لإيقافها: عطّل ملفات الارتباط في متصفحك أو استخدم إضافة حجب التتبع، والموقع يعمل كما هو.</p>'
+          )
+
+          CK_OLD = '<li><strong>الموقع نفسه لا يضع أي ملف ارتباط من عنده</strong>، والتصفح والتحميل يعملان بالكامل بدونه.</li>'
+          CK_NEW = ('<li><strong>الموقع نفسه لا يضع ملفات ارتباط من عنده</strong>؛ ما يُسجَّل في متصفحك يأتي من كود جوجل '
+                    '(إعلانات وقياس) ومن Microsoft Clarity (تحليل سلوك)، وكلها ملفات إحصائية وإعلانية من طرف ثالث.</li>')
+
+          def row(name, prov, purpose, dur, kind, code=True):
+              n = '<code>%s</code>' % name if code else name
+              return ('<tr><td data-label="الاسم">%s</td><td data-label="المزوّد">%s</td>'
+                      '<td data-label="الغرض">%s</td><td data-label="المدة">%s</td>'
+                      '<td data-label="النوع">%s</td></tr>') % (n, prov, purpose, dur, kind)
+
+          ROWS = (
+           row('_clck','Microsoft Clarity','معرّف زائر مجهول لربط زيارات الموقع نفسه','حتى ١٣ شهراً','طرف أول') +
+           row('_clsk','Microsoft Clarity','ربط مشاهدات الصفحات في تسجيل جلسة واحد','حتى ٣٠ يوماً','طرف أول') +
+           row('CLID','Microsoft','تعريف أول زيارة لموقع يستخدم Clarity','حتى ١٣ شهراً','طرف ثالث') +
+           row('MUID','Microsoft','معرّف متصفح لدى Microsoft للتحليلات والإعلانات','حتى ١٣ شهراً','طرف ثالث') +
+           '<tr><td data-label="الاسم"><code>ANONCHK</code> / <code>MR</code> / <code>SM</code></td>'
+           '<td data-label="المزوّد">Microsoft</td><td data-label="الغرض">ضبط مشاركة MUID ومزامنته عبر نطاقات Microsoft</td>'
+           '<td data-label="المدة">حتى ١٣ شهراً</td><td data-label="النوع">طرف ثالث</td></tr>'
+          )
+
+          def fail(msg):
+              print('FAIL: ' + msg); sys.exit(1)
+
+          # --- privacy: insert new section before the fonts section
+          s = io.open(PRIV, encoding='utf-8').read()
+          if 'Microsoft Clarity' in s:
+              fail('privacy already mentions Clarity')
+          anchor = '<h2>الخطوط</h2>'
+          if s.count(anchor) != 1:
+              fail('privacy anchor count=%d' % s.count(anchor))
+          s = s.replace(anchor, PRIV_NEW + anchor, 1)
+          s = s.replace('٩ ديسمبر ٢٠٢٦', '١٢ ديسمبر ٢٠٢٦')
+          io.open(PRIV, 'w', encoding='utf-8').write(s)
+
+          # --- cookies: summary line + table rows + date
+          c = io.open(CK, encoding='utf-8').read()
+          if c.count(CK_OLD) != 1:
+              fail('cookies summary line count=%d' % c.count(CK_OLD))
+          c = c.replace(CK_OLD, CK_NEW, 1)
+          if c.count('</tbody>') != 1:
+              fail('cookies tbody count=%d' % c.count('</tbody>'))
+          c = c.replace('</tbody>', ROWS + '</tbody>', 1)
+          c = c.replace('٩ ديسمبر ٢٠٢٦', '١٢ ديسمبر ٢٠٢٦')
+          io.open(CK, 'w', encoding='utf-8').write(c)
+
+          print('OK: privacy + cookies updated')
+          PYCODE
+      - name: commit
+        run: |
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add privacy/index.html cookies/index.html
+          if git diff --cached --quiet; then echo "no change"; else git commit -m "الخصوصية والكوكيز: إفصاح Microsoft Clarity" && git push; fi
