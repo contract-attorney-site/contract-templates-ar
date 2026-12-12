@@ -3373,3 +3373,10 @@
 - **اتصلح أثناء التركيب:** قاعدة `/c72-w14-business-sale` كانت بتشاور على `/business-sale-contract.html` (**٤٠٤**) — اتظبطت على `/business-sale.html` الموجود.
 - **اتكشف:** `software-development-contract.html` ملف حقيقى ٦٠ كيلو، والحافة بتحوّله لـ`software-development.html` — المحتوى فى الريبو مش بيوصل للزائر. مسجّل فى `host_redirects`.
 - **النتيجة:** offline **٠ مشاكل** · live **٠ مشاكل** (٢١٢ تحويل · ٣٢٤٢ مسار).
+
+## 428 — 2026-12-12 · ٢١ لينك داخلى فى بلوك «عقود ذات صلة» (٨ صفحات)
+
+- من مانيفست الحزمة (`links-manifest-03fd8984.csv`): ٢١ `<li>` جديد، بنفس الـinline style الموجود، جوّه `<ul>` البلوك بس.
+- **٨ صفحات:** `joint-venture-partnership` ٢ · `legal-fees-contract` ٣ · `maintenance-contract` ٣ · `mou-agreement` ٣ · `property-sale-contract` ٢ · `real-estate-brokerage-contract` ٢ · `sale-of-car` ٣ · `social-media-management` ٣.
+- **التحقق:** الـ٢١ لينك موجودين بنص المانيفست بالحرف ٢١/٢١ · إرجاع جسم الـ`<ul>` للنسخة القديمة بيرجّع الملف مطابق للـHEAD ٨/٨ (صفر تغيير خارج البلوك).
+- الحزمة مبنية على `84cca7d` فمالمستهاش — التطبيق على نسخ الريبو الحالية.
