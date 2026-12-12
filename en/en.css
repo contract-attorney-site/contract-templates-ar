@@ -110,7 +110,7 @@ html[lang="en"] header.top .nav a{color:#E9D9B4!important}
 html[lang="en"] header.top .nav a:hover{color:#fff!important}
 /* English clause titles run longer than the Arabic ones, so the list gets more room and a tighter rhythm */
 html[lang="en"] .hero{grid-template-columns:1.15fr .85fr;gap:36px}
-html[lang="en"] .clauses li a{font-size:12.5px;line-height:1.45}
+html[lang="en"] .clauses li a{font-size:12.5px;line-height:1.6}
 html[lang="en"] .clauses{gap:6px 18px}
 
 /* the shared sheets hide the menu button on the store pages; the English header needs it on mobile */

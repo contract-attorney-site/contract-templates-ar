@@ -47,7 +47,7 @@ html body:has(main#main > article) .intro p{
 html body:has(main#main > article) .intro p:last-child{margin-bottom:0 !important}
 
 html body:has(main#main > article) article p{
-  font-size:17px !important;line-height:1.85 !important;margin:0 0 16px !important;
+  font-size:17px !important;line-height:1.85 !important;margin:0 0 20px !important;
 }
 html body:has(main#main > article) article ul,
 html body:has(main#main > article) article ol{
@@ -95,7 +95,7 @@ html body:has(main#main > article) .morearts li a{
   display:flex !important;align-items:center !important;
   min-height:46px !important;padding:10px 14px !important;
   background:#fff !important;border:1px solid #e6e0d2 !important;border-radius:10px !important;
-  text-decoration:none !important;font-size:15.5px !important;line-height:1.5 !important;
+  text-decoration:none !important;font-size:15.5px !important;line-height:1.6 !important;
   color:#12263A !important;
 }
 html body:has(main#main > article) .morearts li a:hover,
@@ -269,3 +269,10 @@ html body .ad-slot:has(ins[data-ad-status="unfilled"]){
   display: none !important;
 }
 /* r2 9dec: key rotated to bypass a CDN entry cached before deploy */
+
+/* ===== AC-T10: type overrides (content pages only) ===== */
+html body main#main>article h2:not(#z):not(#z){font-size:24px!important;line-height:1.5!important;margin:32px 0 12px!important}
+html body main#main>article h3:not(#z):not(#z){font-size:20px!important;line-height:1.6!important}
+html body main#main>article p:not(#z):not(#z){font-size:17px!important;line-height:1.85!important;margin:0 0 20px!important}
+html body main#main>article li:not(#z):not(#z){line-height:1.85!important}
+html body main#main>article p.upd:not(#z):not(#z){font-size:12px!important;line-height:1.7!important;color:#5A6470!important;margin:0 0 16px!important}
