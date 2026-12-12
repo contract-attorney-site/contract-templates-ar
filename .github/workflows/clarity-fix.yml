@@ -1,0 +1,32 @@
+name: clarity-fix
+on:
+  push:
+    paths:
+      - '.github/workflows/clarity-fix.yml'
+permissions:
+  contents: write
+jobs:
+  edit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: fix cookie name direction
+        run: |
+          python3 - <<'PYCODE'
+          # -*- coding: utf-8 -*-
+          import io
+          p = 'cookies/index.html'
+          s = io.open(p, encoding='utf-8').read()
+          old = '<tr><td data-label="الاسم"><code>ANONCHK</code> / <code>MR</code> / <code>SM</code></td>'
+          new = '<tr><td data-label="الاسم" dir="ltr"><code>ANONCHK</code> / <code>MR</code> / <code>SM</code></td>'
+          assert s.count(old) == 1, s.count(old)
+          s = s.replace(old, new, 1)
+          io.open(p, 'w', encoding='utf-8').write(s)
+          print('OK: anonchk cell set to ltr')
+          PYCODE
+      - name: commit
+        run: |
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add cookies/index.html
+          if git diff --cached --quiet; then echo "no change"; else git commit -m "كوكيز: اتجاه خلية أسماء كوكيز Microsoft" && git push; fi
