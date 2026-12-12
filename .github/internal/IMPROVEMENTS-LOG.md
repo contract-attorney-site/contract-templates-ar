@@ -3218,3 +3218,9 @@
 - **التحقق:** إزالة السكربت والوحدة ترجّع كل ملف **مطابق للـHEAD** (فرق سطر جديد واحد بس) — **٨٧٦/٨٧٦** · `canonical` متغيّرش · `noindex` متغيّرش · البوابة و`rekey` عدّوا.
 - **إخفاء الوحدة غير المليانة:** `.ad-slot:has(ins[data-ad-status="unfilled"]){display:none}` و`.ad-slot:not(:has(ins.adsbygoogle))` موجودين فى `ac-blocks.css` ومستخدمين أصلًا فى ٢٬١٥٢ صفحة.
 - **مين نفّذها:** وكيل النشر.
+
+## 402 — 2026-12-12 · سدّ ثغرة الإخفاء فى ٦ صفحات
+
+- الفحص البصرى الحى كشف إن الوحدة فى **٦ صفحات** (`all-pages.html` · `all-pages-en.html` · `books/coloring/index.html` + ٣ صفحات كتب) بتفضل **٢٨٠px فراغ** لما تكون `unfilled`، لأن الصفحات دى مش بتحمّل أى من ملفات الـCSS اللى فيها قاعدة الإخفاء (`ac-blocks.css` / `articles-design.css` / `mobile-fixes-v2.css`).
+- الحل: إضافة نفس القاعدة (`:has(ins[data-ad-status="unfilled"])` + `:not(:has(ins.adsbygoogle))`) داخل `<style>` فى `<head>` للصفحات الستة بس. مفيش لمس لـ`ac-blocks.css` (المجمّد) ولا لنص المحتوى.
+- الباقى **٨٧٠ صفحة**: الوحدة بتتراجع لارتفاع **٠** فعليًا (متأكد حى على `article-102` و`namadhij/rental`).
