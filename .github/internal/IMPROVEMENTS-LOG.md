@@ -3494,3 +3494,10 @@
 - **og:image ناقص:** ١١٦ صفحة تحت `/legal/` أخدت الصورة الافتراضية بنفس البلوك المستخدم فى دفعة الـ٣١٢٣. **اتخطّى ٢** (`legal/disclaimer/index.html` و`legal/policy/index.html`) لأنهم stubs بـ`noindex` + `meta refresh`.
 - **البوابة:** إضافة بس · شيل الإضافة بيرجّع الملف مطابق للـHEAD · بلوك FAQPage واحد ٢/٢.
 - ملاحظة: الريبو كان اتقدّم بـ٣ كوميتات من وكيل تانى (Clarity) — اتعمل rebase يدوى بإعادة تطبيق التحويل على الأساس الجديد.
+
+## 448 — 2026-12-12 · استثناءات التحويل: تصحيح مسارين + `_redirects`
+
+- `web-development.html`: كان بيحوّل لـ`/catalog.html` → بقى `/software-development-contract.html` (canonical + og:url + meta refresh + JS).
+- `c72-w14-business-sale.html`: كان بيحوّل لـ`/catalog.html` → بقى `/business-sale.html` (نفس الأربعة).
+- `_redirects`: `business-sale-contract.html` (ملف **مش موجود**) → `business-sale.html`، فى السطرين.
+- `/contract-templates-en/*`: الوايلدكارد فى `_redirects` بس، وجيت هاب بيدى ٤٠٤ للمسار الابن — محتاج قاعدة على Cloudflare (مش من الريبو).
