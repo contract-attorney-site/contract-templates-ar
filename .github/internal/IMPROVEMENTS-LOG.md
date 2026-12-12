@@ -3358,3 +3358,10 @@
 
 - آخر الصفحات. صفر لمس لأى نص.
 - **ملاحظة:** بعض المسارات الحية بتخدم صفحة تانية غير ملف الريبو (صفحات تحويل بصيغ مختلفة: «تم النقل»، أو alias). البوابة بتتحقق إن الصفحة المخدومة فيها صورة مشاركة (أى صورة)، مش لازم الافتراضية.
+
+## 426 — 2026-12-12 · إصلاح ١٣٨ لينك داخلى فى ٦٥ ملف
+
+- استبدال نصى محدود على `href` بس، من مانيفست الحزمة (`linkfix-manifest-001f58dd.csv`):
+  `/services.html`→`/services-agreement.html` (٥٦) · `/partner.html`→`/partnership-contract.html` (٢٥) · `/freelance.html`→`/free-work.html` (٢٥) · `/tpl-digital-marketing.html`→`/social-media-management.html` (٢٤) · `/software-development-contract.html`→`/software-development.html` (٣) · `/mou-between-companies.html`→`/mou-agreement.html` (١) · `/packs/favicon.ico`→`/favicon.ico` (٤).
+- **٦٥ ملف · ١٣٨ استبدال** — مطابق للمانيفست بالعدد.
+- **التحقق:** عكس الاستبدال بيرجّع كل ملف مطابق للـHEAD ٦٥/٦٥ · صفر `href` فاضل بالمسارات القديمة · `/explained/services.html` و`/explained/freelance.html` ما اتلمستش · صفر تغيير خارج `href`.
