@@ -1092,8 +1092,12 @@ html:lang(ar) body :not(#z):not(#z):not(#z):not(svg):not(svg *):is(h1, html:lang
 p:has(#vc){opacity:1!important;color:#3d4453!important}
 #vc{opacity:1!important;color:#3d4453!important}
 footer p:has(#vc),footer #vc{color:#EADFC4!important}
-/* ≤600px: الفقرة بتتحول شريط غامق (#07162f) من mobile-fixes-v2.css — النص يرجع فاتح */
-@media (max-width:600px){p:has(#vc),#vc{color:#EADFC4!important}}
+/* ≤600px: العدّاد بيقف شريط غامق — الخلفية هنا صريحة مع اللون، مش موروثة من قاعدة تانية */
+@media (max-width:600px){
+  p:has(#vc){background:#07162f!important;color:#EADFC4!important}
+  #vc{color:#EADFC4!important}
+  footer p:has(#vc){background:transparent!important}
+}
 
 /* v26: روابط الناف في القالب الكريمي (هذا الملف) — كحلي على الخلفية الكريمية، في القائمة الأفقية وفي القائمة المفتوحة على الجوال.
    الملف المشترك assets/mobile-fixes-v2.css مبقاش بيحدد لون نص الناف لأي قالب. */
