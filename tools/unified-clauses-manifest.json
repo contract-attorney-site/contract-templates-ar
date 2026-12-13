@@ -1,0 +1,4109 @@
+[
+ {
+  "file": "index.html",
+  "actions": [
+   "skipped:no-fulltext"
+  ],
+  "changed": false
+ },
+ {
+  "file": "catalog.html",
+  "actions": [
+   "skipped:no-fulltext"
+  ],
+  "changed": false
+ },
+ {
+  "file": "settlement-agreement.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:replaced"
+  ],
+  "changed": true
+ },
+ {
+  "file": "purchase-order.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "quotation.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "franchise-agreement.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "e-store-management.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "warehousing.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "security-systems-supply.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "distribution-agreement.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "cargo-handling.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "approved-supplier.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "travel-agency-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "equipment-rental-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "yacht-charter.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "building-management.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "hotel-management.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "stable-unit-lease.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "commercial-lease.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "billboard-roof-lease.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "residential-lease.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "chalet-lease.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "food-truck-lease.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "furnished-property-lease.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "villa-lease.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "shelf-space-lease.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "warehouse-lease.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sublease-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "offplan-unit-sale-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "subcontracting-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "delay-compensation.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "technical-changes-disclaimer.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "consulting-agreement.html",
+  "actions": [
+   "skipped:multiple-dispute-clauses"
+  ],
+  "changed": false
+ },
+ {
+  "file": "engineering-consultancy-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "legal-fees-contract.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "nursery-management.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "digital-campaign-management.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "gym-management.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "residential-complex-management.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "medical-lab-management.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "farm-management.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "cafe-management.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "conditional-donation.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "software-license.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "content-licence.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "influencer-marketing-contract.html",
+  "actions": [
+   "skipped:multiple-dispute-clauses"
+  ],
+  "changed": false
+ },
+ {
+  "file": "parking-operation-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "operation-maintenance-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "interior-design.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "architectural-design.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "photo-video.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "institutional-catering.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "solar-epc.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "security-services-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "debt-assignment.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "software-testing-services.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "tax-advisory.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "compliance-governance.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "document-archiving-services.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "project-management-services.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "data-migration-services.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "direct-marketing-services.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "marketing-services.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "bpo-services.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "real-estate-valuation.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "security-guarding-services.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "technical-support.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "accounting-services-contract.html",
+  "actions": [
+   "skipped:multiple-dispute-clauses"
+  ],
+  "changed": false
+ },
+ {
+  "file": "internal-audit-services.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "cleaning-services.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "car-workshop.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "travel-agency.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "home-care.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "asset-pledge.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "maintenance-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "elevator-maintenance.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "school-transport.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:replaced"
+  ],
+  "changed": true
+ },
+ {
+  "file": "cloud-security-addendum.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "services-provision-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:replaced"
+  ],
+  "changed": true
+ },
+ {
+  "file": "resignation-acceptance.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "domestic-worker-recruitment.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "full-time.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "part-time-employment.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "free-work.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "fixed-term-employment-contract-egypt.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "seasonal-employment.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "temporary-employment.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sales-rep-commission.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "saudi-employment-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:replaced"
+  ],
+  "changed": true
+ },
+ {
+  "file": "usufruct-investment-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "roof-utilization-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "property-management-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "commercial-complex-management-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "vacant-land-lease.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "lease-to-own.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "asset-sale-agreement.html",
+  "actions": [
+   "skipped:multiple-dispute-clauses"
+  ],
+  "changed": false
+ },
+ {
+  "file": "vacant-land-sale-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:replaced"
+  ],
+  "changed": true
+ },
+ {
+  "file": "installment-sale.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "property-sale-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "real-estate-development.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "private-property-finance-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "property-partition-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "property-gift-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "complaint-form.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "angel-investor.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "safe-agreement.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "mutual-termination.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "seed-round-agreement.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "nda-mutual.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "shareholders-agreement.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "founders-agreement.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "commercial-arbitration-agreement.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "company-incorporation.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "recruitment-services-agreement.html",
+  "actions": [
+   "skipped:multiple-dispute-clauses"
+  ],
+  "changed": false
+ },
+ {
+  "file": "non-compete-agreement.html",
+  "actions": [
+   "skipped:multiple-dispute-clauses"
+  ],
+  "changed": false
+ },
+ {
+  "file": "murabaha.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "commercial-agency-agreement.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "agency-contract.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "franchise-disclosure.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "term-sheet.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "mou-agreement.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:replaced"
+  ],
+  "changed": true
+ },
+ {
+  "file": "c63-c15-real-estate-investment-partnership.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "construction-supervision-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "mep-supervision-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "renovation-supervision-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "building-renovation-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "heavy-equipment-supply-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "building-materials-supply-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "building-safety-inspection-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "contracting-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "saas-subscription-agreement.html",
+  "actions": [
+   "skipped:multiple-dispute-clauses"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hosting-maintenance-contract.html",
+  "actions": [
+   "skipped:multiple-dispute-clauses"
+  ],
+  "changed": false
+ },
+ {
+  "file": "trademark-license-contract.html",
+  "actions": [
+   "skipped:multiple-dispute-clauses"
+  ],
+  "changed": false
+ },
+ {
+  "file": "mobile-app-development.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:replaced"
+  ],
+  "changed": true
+ },
+ {
+  "file": "trademark-assignment.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "book-publishing.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "car-rental-contract.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "shop-partnership-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "egy-credit-offloading-guide.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:replaced"
+  ],
+  "changed": true
+ },
+ {
+  "file": "settlement-preventing-insolvency.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "preliminary-contract-for-joint-stock-company.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "memorandum-and-articles-of-association.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "ratification-of-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "probate-of-will.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "pharmacy-sale-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "mutual-rescission-of-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "lifetime-allowance-for-parents.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "lifetime-allowance-under-sale-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "lifetime-allowance-under-loan-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "lifetime-allowance-under-gift-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "will-establishing-lifetime-allowance.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "lifetime-allowance-as-secured-compensation.html",
+  "actions": [
+   "skipped:multiple-dispute-clauses"
+  ],
+  "changed": false
+ },
+ {
+  "file": "invitation-to-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "speculative-sale-of-estate.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "recovery-of-disputed-right.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "maritime-employment-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "usufruct-of-agricultural-land.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "usufruct-of-vacant-land-for-legal-entity.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "usufruct-of-movable-property.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "agricultural-land-lease.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "egy-vacant-land-lease-form.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "single-crop-land-lease.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sharecropping-lease.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "garden-lease.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "rooftop-ad-lease.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "ship-lease.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "car-lease.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "furnished-apartment-lease.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "lease-of-shop-or-workshop.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "egy-commercial-lease-form.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "movable-lease.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "egy-notary-registered-lease-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "facade-ad-lease.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "residential-lease-under-rent-law.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "joining-owners-association.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "agreement-fixing-lawyer-fees.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "contract-creating-perpetual-income-by-donation.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "permanent-income-secured-by-official-mortgage.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "appointment-of-receiver-over-estate.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "appointment-of-receiver-over-company.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "appointment-of-receiver-over-joint-property.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "contract-establishing-easement.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "contract-establishing-right-to-use-private-road.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "contract-establishing-right-of-residence.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "formation-of-owners-association.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "incomplete-owners-association.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "construction-labor-only-contract.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "release-of-ship-mortgage.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "release-of-aircraft-mortgage.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "regulation-for-managing-common-parts.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "preliminary-sale-of-agricultural-land.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "preliminary-sale-villa.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "preliminary-sale-of-empty-villa.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "preliminary-sale-of-mortgaged-property.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "preliminary-sale-of-building.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-by-broker-of-item-entrusted.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-by-representative-to-himself.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-by-guardian-of-minor-property.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-of-vacant-land.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-of-building-land.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-of-shares-in-company-under-formation.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-of-shares.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-of-state-private-property.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-with-deposit.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-of-patent.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-subject-to-third-party-choice.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-subject-to-trial.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-subject-to-tasting.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-subject-to-weighing.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-of-goods-by-endorsing-documents.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-of-estate-with-warranty.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-of-estate-share.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-of-garden-fruits.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-of-founders-shares.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-of-undivided-share.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-of-share-in-estate-to-heirs.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-of-right-of-way.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-of-right-of-drinking-water.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-of-usufruct.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-of-bare-ownership-only.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-of-copyright.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-of-disputed-right.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-of-disputed-right-with-security.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-of-industrial-design.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-of-option-to-will.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-of-future-thing.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-by-agent.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-of-pharmacy.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-of-clinic.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-of-bare-ownership.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-of-shop.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-with-mutual-easements.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-of-standing-crop.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-with-retained-title.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-with-disposal-restriction.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-with-inspection-option.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-with-substitution-condition.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-with-exchange-valuation.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-of-office.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-of-anothers-property.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-of-fungible-goods.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-of-goods-by-kind.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-of-agricultural-land-final.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-of-built-property.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "egy-financial-leasing-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "incorporation-of-limited-liability-company.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "power-of-attorney-to-manage-farm.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "special-power-of-attorney-to-sell-property.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "special-power-of-attorney-for-vehicle.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "special-power-of-attorney-to-buy-property.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "special-power-of-attorney-to-lawyer.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "special-power-of-attorney-for-cassation.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "general-official-power-of-attorney.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "official-sale-of-vessel.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "official-sale-of-aircraft.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "transfer-of-right-secured-by-mortgage.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "ship-mortgage-for-loan.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "aircraft-mortgage-for-loan.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "mortgage-release.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "release-of-commercial-premises-mortgage.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "official-gift-of-property-without-consideration.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "official-gift-of-property-with-consideration.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "official-gift-of-movables.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "official-promise-of-gift-of-property.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "official-deed-general-form.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "possessory-mortgage-property.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "possessory-real-estate-mortgage-for-loan.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "mortgage-debt.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "official-mortgage-property.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "official-real-estate-mortgage-for-loan.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "egy-notary-official-mortgage-contract.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "mortgage-shop.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "commercial-premises-mortgage.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "mortgage-movable.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "tangible-movable-mortgage.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "joint-venture-partnership.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "joint-venture-for-shop-exploitation.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "joint-venture-for-quarry-exploitation.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "joint-venture-for-purchasing-goods.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "joint-venture-for-book-printing.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "settlement-for-failure-to-deliver-sold-item.html",
+  "actions": [
+   "skipped:multiple-dispute-clauses"
+  ],
+  "changed": false
+ },
+ {
+  "file": "settlement-between-heirs-and-beneficiary.html",
+  "actions": [
+   "skipped:multiple-dispute-clauses"
+  ],
+  "changed": false
+ },
+ {
+  "file": "settlement-accelerating-loan.html",
+  "actions": [
+   "skipped:multiple-dispute-clauses"
+  ],
+  "changed": false
+ },
+ {
+  "file": "settlement-in-vacant-land-eviction-case.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "settlement-in-shop-eviction-case.html",
+  "actions": [
+   "skipped:multiple-dispute-clauses"
+  ],
+  "changed": false
+ },
+ {
+  "file": "settlement-in-ownership-dispute.html",
+  "actions": [
+   "skipped:multiple-dispute-clauses"
+  ],
+  "changed": false
+ },
+ {
+  "file": "settlement-with-bankrupt-after-adjudication.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "loan-of-vacant-land.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "loan-of-agricultural-tractor.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "loan-of-car.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "loan-of-dwelling.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "informal-gift-of-movables.html",
+  "actions": [
+   "skipped:multiple-dispute-clauses"
+  ],
+  "changed": false
+ },
+ {
+  "file": "employment-in-free-zone.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "collective-employment-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "individual-employment-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "employment-for-shop-or-factory-management.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "employment-for-bakery-management.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "employment-for-shop-watchman.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "employment-for-private-school-teaching.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "employment-with-progressive-pay.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "employment-with-foreign-worker.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "loan-with-security.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "perpetual-income-loan.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "bank-credit-facility-with-official-mortgage.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "good-loan.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "official-loan-by-credit-facility.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "loan-of-fungible-thing.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "loan-to-agricultural-tenant.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "loan-to-employee-with-salary-assignment.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "partition-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "partition-of-usufruct.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "partition-by-ownership.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "egy-notary-partition-contract.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "guarantee-without-joint-liability.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "joint-and-several-guarantee-with-debtor.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "brokerage-with-promise-to-buy.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "construction-contract-lump-sum.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "construction-contract-by-unit-price.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "carpentry-works-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "contract-for-book-printing-and-binding.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "contract-for-building-demolition.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "contract-with-engineer-for-design.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "subcontracting-agreement.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "barter-contract-for-disputed-right.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "barter-contract-without-exchange-rate.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "barter-contract-for-easement-rights.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "barter-contract-for-usufruct-rights.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "gift-establishing-right-of-residence.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "gift-establishing-usufruct.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "egy-notary-property-gift-contract.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "egy-notary-movable-gift-contract.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "deposit-for-fee.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "irregular-deposit.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "promise-of-sale.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "promise-to-sell-and-buy.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "preference-promise.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "promise-to-buy.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "promise-to-guarantee.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "official-promise-to-grant-loan-and-mortgage.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "contract-creating-perpetual-income.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "decision-to-revoke-gift.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "guarantee-of-guarantor-without-joint-liability.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "guarantee-of-credit-facility.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "guarantee-of-incapacitated-person.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sale-contract-draft.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "will-of-usufruct-of-property.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "will-appointing-executor.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "will-of-common-share-in-estate.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "will-of-specific-identified-property.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "will-dividing-estate-among-heirs.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "will-including-right-in-leased-property.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "hr-contract-renewal-agreement.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-employment-contract-renewal-agreement.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-vacancy-announcement.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-employee-personal-card.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-dismissal-statutory-letter.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-payroll-data-tool.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-payroll-calculator-tool.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-ticket-issuance-order.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-conflict-of-interest-declaration.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-employee-absence-report.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-termination-absence.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-termination-poor-performance.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-termination-disciplinary-outcome.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-retirement-termination.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-termination-false-data.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-termination-business-needs.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-termination-medical-unfitness.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-termination-grave-breach.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-termination-mutual-agreement.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-probation-termination.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-secondment-allowance.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-travel-ticket-allowance.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-attendance-card.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-work-injury-report.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-employee-absconding-report.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-death-report.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-overtime-assignment.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-bank-account-statement.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-dues-statement.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-insurance-wage-statement.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-preemployment-medical-referral.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-after-hours-access-permit.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-working-hours-instructions.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-nosi-authorization.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-nosi-e-signature-authorization.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-course-evaluation.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-service-extension-after-retirement.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-disabled-workers-count.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-candidate-reference-check-letter.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-application-decline-letter.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-employee-grievance-letter.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-termination-fixed-term-expiry.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-medical-insurance-stop-letter.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-medical-referral-doctor.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-medical-referral-hospital.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-medical-referral-lab.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-employee-commendation-letter.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-reporting-for-duty-letter.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-job-offer-letter.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-branch-transfer-letter.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-proposed-leave-plan.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-annual-leave-record.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-emergency-hajj-leave-register.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-sick-leave-record.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-staff-cards-register.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-issued-tickets-register.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-returned-tickets-register.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-disciplinary-record.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-employee-training-record.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-work-injuries-register.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-work-injury-record.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-housing-allowance-record.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-employee-performance-record.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-visitor-register.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-employee-absence-record.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-insurance-policies-register.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-sick-leave-sheet.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-penalties-register.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-social-status-sheet.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-wage-progression-sheet.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-resignation-acceptance.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-hiring-decision-form.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-annual-leave-entitlement-sheet.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-daily-lateness-sheet.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-manpower-needs-estimate.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-training-attendance-sheet.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-payroll-sheet.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-daily-absence-sheet.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-shortlisted-candidates-sheet.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-candidates-interview-schedule.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-medical-insurance-members-sheet.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-admin-expenses-sheet.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-unit-staffing-needs.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-medical-claims-followup.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-performance-guarantee.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "hr-exit-interview.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-job-specification.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-new-insured-subscription.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-internal-transfer-form.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-visitor-badge-form.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-employee-data-update-form.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-employee-number-allocation.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-employee-status-change.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-authority-delegation-form.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-internal-memo-form.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-employee-suggestions-form.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-handbook-amendment-suggestions.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "hr-internal-training-program.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "service-level-agreement.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "cloud-hosting.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "website-design-development.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "software-development.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "cybersecurity.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "it-services.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "employee-secondment.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "manpower-recruitment.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "manpower-supply.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "fixed-term-employment.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "delivery-rider.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "office-lease.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "real-estate-partnership.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "real-estate-brokerage.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "company-management.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "restaurant-management.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "construction-works.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "fitout-contract.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "investment-contract.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "joint-venture.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "catering-supply.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "goods-supply.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "customs-clearance.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "freight-logistics.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "government-transactions.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "private-tutoring.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "content-writing-translation.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "graphic-design-branding.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sponsorship.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "training-development.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "personal-guarantee.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "interest-free-loan.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "toll-manufacturing.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:exists-inline"
+  ],
+  "changed": true
+ },
+ {
+  "file": "mutual-termination-agreement.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "affiliate.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "app-terms.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "architectural-design-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "c62-01-finishing-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "c62-02-engineering-supervision.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "c62-07-land-share-partnership.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "c62-08-real-estate-development.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "c62-09-sublease.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "c63-c01-food-truck-rental.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "c63-c02-food-truck-sale.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "c63-c03-wedding-hall-rental.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "c63-c04-chalet-rental.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "c63-c05-yacht-boat-rental.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "c63-c06-wedding-couple-photography.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "c63-c07-event-photography.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "c63-c08-restaurant-management-operation.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:replaced"
+  ],
+  "changed": true
+ },
+ {
+  "file": "c63-c09-design-services.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "c63-c11-influencer-discount-code-commission.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "c63-c13-security-systems-supply-install.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "c63-c14-prepared-meals-supply.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "c63-c19-stable-unit-lease.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "c63-c20-supermarket-space-lease.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "catering-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "cleaning-services-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "company-mgmt-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "content-writing-translation-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "cybersecurity-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "digital-campaign-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "digital-content-licence-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "elevator-maintenance-contract.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "freelance-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "graphic-design-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "institution-mgmt-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "interior-design-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "land-lease.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "loi.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "manufacturing-contract.html",
+  "actions": [
+   "skipped:no-clause-headings"
+  ],
+  "changed": false
+ },
+ {
+  "file": "photography-video-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "property-valuation-contract.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "qard-hasan-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "residential-compound-management-contract.html",
+  "actions": [
+   "dispute:inserted",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sla-agreement.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "sponsorship-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "store-mgmt-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:inserted"
+  ],
+  "changed": true
+ },
+ {
+  "file": "technical-services-contract.html",
+  "actions": [
+   "dispute:replaced",
+   "definitions:replaced"
+  ],
+  "changed": true
+ }
+]
