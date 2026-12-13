@@ -97,6 +97,34 @@ def main():
             if n != shown_cats:
                 errors.append('%s shows %d categories, the nav shows %d' % (label, n, shown_cats))
 
+    # 1c. chips must be the same categories with the same numbers, and the total
+    #     must equal the catalog cards and the rows of catalog-index.json
+    idx_path = os.path.join(ROOT, 'catalog-index.json')
+    if os.path.exists(idx_path):
+        import json as _json
+        idx = _json.load(open(idx_path, encoding='utf-8'))
+        if len(idx) != total:
+            errors.append('catalog-index.json has %d rows, catalog has %d cards' % (len(idx), total))
+        idx_per = collections.Counter(r[7] for r in idx)
+        for cat, n in idx_per.items():
+            if per_cat.get(cat, 0) != n:
+                errors.append('catalog-index "%s" = %d, catalog cards = %d' % (cat, n, per_cat.get(cat, 0)))
+    chips = re.findall(r'<button class="chip[^"]*" data-c="([^"]+)">([^<]*)</button>', home)
+    for c, label in chips:
+        mnum = re.search(r'\((\d+)\)', label)
+        if not mnum:
+            continue
+        n = int(mnum.group(1))
+        if c == 'الكل':
+            if n != total:
+                errors.append('chip "الكل (%d)" but catalog has %d cards' % (n, total))
+            continue
+        if per_cat.get(c, 0) != n:
+            errors.append('chip "%s" shows %d, catalog has %d' % (c, n, per_cat.get(c, 0)))
+    shown_cats_chips = {c for c, _ in chips if c != 'الكل'}
+    if len(shown_cats_chips) != len(per_cat):
+        errors.append('chips show %d categories, catalog has %d' % (len(shown_cats_chips), len(per_cat)))
+
     # 2. totals
     for m in re.finditer(r'الكل \((\d+)\)', home):
         if int(m.group(1)) != total:
