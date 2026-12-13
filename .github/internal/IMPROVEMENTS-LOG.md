@@ -3836,3 +3836,10 @@
 - **العدد:** **١٦٩ صفحة اتنقلت** · **٦ اتخطّوا** (`angel-investor` · `cloud-security-addendum` · `franchise-disclosure` · `shareholders-agreement` · `software-testing-services` · `tax-advisory`) لأن `#contract-fulltext` فيهم بيقفل **قبل** آخر بند (ماركب غير متوازن قديم) — النقل فيهم إما يخرّب الترتيب أو يطلّع البند برّه المتن.
 - **التباين بعد النقل:** الـ٦٧ صفحة كلهم بقوا **١٥.٦٤:١** (كانوا ١.٢٥:١) — قياس `getComputedStyle` فى متصفح حقيقى.
 - **البوابات:** `check-clause-anchors` · `check-html-parse` (٠ خطأ جديد) · `check-glued` · `check-counts` · `check-links` · `sitemap --check` — كلهم خضر.
+
+## 495 · الستة الباقيين: إصلاح قفلة `#contract-fulltext` ثم نقل البند + بوابة مطلقة
+
+- **العيب:** فى ٦ صفحات (`angel-investor` · `cloud-security-addendum` · `franchise-disclosure` · `shareholders-agreement` · `software-testing-services` · `tax-advisory`) `</div>` بتاع `#contract-fulltext` كان **قبل آخر بند** (القوة القاهرة)، فالبند الأخير — وبلوك «عقود ذات صلة» بعده — برّه متن العقد.
+- **الإصلاح:** `tools/fix-fulltext-close.py` بينقل `</div>` واحدة لمكانها قبل `<section id="related-contracts">`، وبعدها `tools/move-dispute-clause.py` بينقل بند المنازعات جوّه المتن. تحقق لكل صفحة: النص الظاهرى مطابق قبل/بعد، عدد الـdivs زى ما هو، والقفلة بقت بعد آخر بند.
+- **النتيجة:** **١٦٩ + ٦ = ١٧٥ صفحة** البند جوه المتن قبل الـrelated، والترتيب سليم (بند المنازعات بعد القوة القاهرة).
+- **بوابة مطلقة:** `check-html-parse.py` بقى يفشل على أى صفحة `#contract-fulltext` بيقفل فيها قبل آخر بند، حتى لو العيب قديم. **١٩ صفحة قديمة** بالعيب ده مسجّلة فى `tools/html-close-allowlist.txt` (١٦ الـ`</div>` فيها مش مقفول أصلاً، و٣ فيهم قسم SEO بين القفلة وآخر بند). الاختبار السلبى اتأكد: شيل اسم من القايمة → FAIL.

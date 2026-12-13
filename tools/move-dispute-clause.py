@@ -164,10 +164,12 @@ def verify(t):
     if m < 0:
         return False, 'marker-lost'
     ft = t.find('id="contract-fulltext"')
-    rel = t.find(REL_START)
-    if rel < 0:
-        rel = len(t)
-    if ft < 0 or not (ft < m < rel):
+    close = div_close(t, ft) if ft >= 0 else -1
+    if close < 0:
+        close = t.find(REL_START)
+    if close < 0:
+        close = len(t)
+    if ft < 0 or not (ft < m < close):
         return False, 'not-in-fulltext'
     if inside_related(t):
         return False, 'still-in-related'
