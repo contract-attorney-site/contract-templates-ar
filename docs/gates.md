@@ -23,3 +23,37 @@ Run any gate on its own from the repo root:
 
 `check-glued.py` takes an optional directory argument, which is how it is
 tested against a fixture that must fail.
+
+## Sitemap gate: run it in the right order
+
+`tools/sitemap.py --check` compares the `<loc>` set of the committed
+`sitemap.xml` with the pages in the repo. `<lastmod>` is derived from `git log`,
+which makes the order of the two commits matter:
+
+    # 1. commit the page changes first
+    git commit -am "content: ..."
+    # 2. then regenerate the sitemap so lastmod picks up the new commit date
+    python3 tools/sitemap.py
+    # 3. commit the sitemap
+    git commit -am "sitemap: ..."
+
+Generating the sitemap *before* committing the pages leaves every changed page a
+day stale in `<lastmod>`; the gate still passes (it compares links), but the
+dates are wrong until the next regeneration.
+
+### Two ways a clean clone used to fail this gate
+
+1. **The generator was not in the repo.** `tools/sitemap.py` existed on disk but
+   `.git/info/exclude` ignores `tools/`, so it was never committed and
+   `sh .githooks/pre-push` died with `can't open file 'tools/sitemap.py'` on any
+   fresh clone. New files under `tools/` need `git add -f`. Check with
+   `git ls-tree -r --name-only HEAD -- tools/`.
+2. **`--check` compared the whole file.** A byte comparison made a clean clone
+   fail whenever `<lastmod>` differed, which is always in a `--depth 1` clone
+   (no history) and common when the sitemap was generated before the page
+   commit. The check now compares `<loc>` only and prints the missing/extra
+   URLs, so a shallow clone passes too.
+
+Verify both with a throwaway clone, not in your working copy:
+
+    git clone --depth 1 <repo> /tmp/cc && cd /tmp/cc && sh .githooks/pre-push
