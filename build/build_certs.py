@@ -36,8 +36,8 @@ def build_docx(c):
     doc_setup(doc, landscape=True)
     pg_borders(doc)
     add_par(doc, '', size=6, space_after=2)
-    add_par(doc, c['subject'], size=34, bold=True, align='center', color='12263A', space_after=6)
-    add_par(doc, 'تُمنح هذه الشهادة إلى', size=13, align='center', color='5C6472', space_after=8)
+    add_par(doc, __import__('print_pdf').dh(c['subject']), size=34, bold=True, align='center', color='12263A', space_after=6)
+    add_par(doc, 'تمنح هذه الشهادة إلى', size=13, align='center', color='5C6472', space_after=8)
     pn = add_par(doc, '.............................................', size=26, bold=True, align='center', color='12263A', space_after=12)
     pn.paragraph_format.left_indent = Cm(6.5)
     pn.paragraph_format.right_indent = Cm(6.5)
@@ -45,9 +45,10 @@ def build_docx(c):
     pbdr = OxmlElement('w:pBdr'); bb = OxmlElement('w:bottom')
     bb.set(qn('w:val'), 'single'); bb.set(qn('w:sz'), '6'); bb.set(qn('w:space'), '4'); bb.set(qn('w:color'), 'C9B98A')
     pbdr.append(bb); pPr.append(pbdr)
+    import print_pdf as PP
     for line in c['body']:
-        add_par(doc, line, size=13.5, align='center', line=1.9, space_after=6)
-    add_par(doc, 'حُررت في: ............. / ............. / .............', size=11.5, align='center', color='5C6472', space_after=14)
+        add_par(doc, PP.dh(line), size=13, align='center', line=1.9, space_after=6)
+    add_par(doc, 'تاريخ التحرير ............. / ............. / .............', size=11.5, align='center', color='5C6472', space_after=14)
     t = add_table(doc, [['الجهة المانحة', 'الجهة المستلمة'],
                         ['الاسم: .............', 'الاسم: .............'],
                         ['التوقيع: .............', 'التوقيع: .............']], header=True, widths=[12.5, 12.5])
@@ -130,7 +131,9 @@ def build_page(c):
 def main():
     for c in CERTS:
         docx = build_docx(c)
-        pdf = to_pdf(docx, os.path.join(ROOT, 'files'))
+        import print_pdf as PP
+        pdf = PP.html_to_pdf(PP.cert_html(c, darken_until(THEME[c['slug']][0])),
+                             os.path.join(ROOT, 'files', c['slug'] + '.pdf'))
         prev = os.path.join(ROOT, 'assets/preview', c['slug'] + '-page1-v4.webp')
         make_preview(pdf, prev, w=900, h=636, dpi=140)
         accent = darken_until(THEME[c['slug']][0])

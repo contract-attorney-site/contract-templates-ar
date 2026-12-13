@@ -46,19 +46,20 @@ def build_docx(l):
     doc = Document()
     doc_setup(doc)
     add_title(doc, 'نموذج ' + l['h1'])
-    add_par(doc, 'التاريخ: ............. / ............. / .............', size=11.5, color='5C6472')
-    add_par(doc, 'السيد/السيدة: .............', bold=True, size=13.5)
-    add_par(doc, 'المسمى الوظيفي: .............', size=11.5, color='5C6472')
-    add_par(doc, 'الجهة: .............', size=11.5, color='5C6472')
+    add_par(doc, 'التاريخ ............. / ............. / .............', size=11.5, color='5C6472')
+    add_par(doc, 'السيد/السيدة ............. ', bold=True, size=13.5)
+    add_par(doc, 'المسمى الوظيفي .............', size=11.5, color='5C6472')
+    add_par(doc, 'الجهة .............', size=11.5, color='5C6472')
     add_par(doc, 'الموضوع: ' + l['subject'], bold=True, size=12.5)
     add_par(doc, 'تحية طيبة وبعد،', bold=True)
+    import print_pdf as PP0
     for p in l['paras']:
-        add_par(doc, p, align='just', line=1.9, space_after=10)
+        add_par(doc, PP0.dh(p), align='just', line=1.9, space_after=10)
     add_par(doc, '', space_after=2)
-    add_par(doc, 'الاسم: .............', size=11.5)
-    add_par(doc, 'الصفة: .............', size=11.5)
-    add_par(doc, 'التوقيع: .............', size=11.5)
-    add_par(doc, 'التاريخ: .............', size=11.5)
+    add_par(doc, 'الاسم .............', size=11.5)
+    add_par(doc, 'الصفة .............', size=11.5)
+    add_par(doc, 'التوقيع .............', size=11.5)
+    add_par(doc, 'التاريخ .............', size=11.5)
     out = os.path.join(ROOT, 'files', l['slug'] + '.docx')
     doc.save(out)
     return out
@@ -77,7 +78,8 @@ def build_page(l):
           '<a class="ac-btn ac-btn--secondary" href="/files/%s.pdf?v=%s" download>'
           '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11.2m0 0l-4.2-4.2M12 14.7l4.2-4.2M4.5 19.5h15"/></svg>'
           '<span>تحميل PDF<small>مجانًا · بدون تسجيل</small></span></a>') % (slug, dh, slug, ph)
-    paras = '\n'.join('<p>%s</p>' % p for p in l['paras'])
+    import print_pdf as PP0
+    paras = '\n'.join('<p>%s</p>' % PP0.dh(p) for p in l['paras'])
     sign = ('<div class="lt-sign"><div><span>الاسم</span><b>الاسم: .............</b></div>'
             '<div><span>الصفة</span><b>الصفة: .............</b></div>'
             '<div><span>التوقيع</span><b>التوقيع: .............</b></div>'
@@ -110,10 +112,10 @@ def build_page(l):
    <div class="lt-sheet">
      <div class="lt-frame" aria-hidden="true"></div>
      <div id="contract-fulltext">
-       <p class="lt-date">التاريخ: ............. / ............. / .............</p>
-       <p class="lt-to">السيد/السيدة: .............</p>
-       <p class="lt-role">المسمى الوظيفي: .............</p>
-       <p class="lt-org">الجهة: .............</p>
+       <p class="lt-date">التاريخ ............. / ............. / .............</p>
+       <p class="lt-to">السيد/السيدة ............. </p>
+       <p class="lt-role">المسمى الوظيفي ............. </p>
+       <p class="lt-org">الجهة ............. </p>
        <p class="lt-subject"><b>الموضوع:</b> %s</p>
        <p class="lt-greet">تحية طيبة وبعد،</p>
        %s
@@ -134,7 +136,8 @@ def main():
     os.makedirs(os.path.join(ROOT, 'files'), exist_ok=True)
     for l in LETTERS:
         docx = build_docx(l)
-        pdf = to_pdf(docx, os.path.join(ROOT, 'files'))
+        import print_pdf as PP
+        pdf = PP.html_to_pdf(PP.letter_html(l), os.path.join(ROOT, 'files', l['slug'] + '.pdf'))
         prev = os.path.join(ROOT, 'assets/preview', l['slug'] + '-page1-v4.webp')
         make_preview(pdf, prev)
         accent = darken_until(THEME[l['slug']][0])
