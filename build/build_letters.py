@@ -133,10 +133,13 @@ def build_page(l):
        slug, CAT_SLUG, frame, accent, esc(l['subject']), paras, sign, tips, esc(l['short']), faq, accent, rel)
     extra = letters_css_link()
     if slug in ORN:
-        extra += ('<style>.lt-sheet{background-image:url(/assets/letters/%s);background-size:100%% 100%%;'
-                  'background-repeat:no-repeat;padding:30mm 24mm 24mm 82mm}'
+        extra += ('<style>.lt-sheet{background:#FAF6EE url(/assets/letters/%s) left top no-repeat;'
+                  'background-size:100%% 100%%;padding:30mm 24mm 24mm 82mm}'
                   '.lt-sheet #contract-fulltext{position:relative;z-index:2}'
-                  '.lt-sheet .lt-subject{background:transparent;border-inline-start:0}</style>' % ORN[slug])
+                  '.lt-sheet .lt-subject{background:transparent;border-inline-start:0}'
+                  '@media(max-width:760px){.lt-sheet{background-size:auto 200px;'
+                  'padding:212px 16px 22px 16px}.lt-sheet #contract-fulltext{font-size:15.5px}}'
+                  '</style>' % ORN[slug])
     return page_shell(slug, l['h1'], title, l['meta_desc'], slug + '-og.jpg', body, extra_css=extra)
 
 def main():
