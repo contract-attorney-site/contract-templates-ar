@@ -9,7 +9,7 @@ def dh(s):
 
 def dots(s):
     """يحط RLM حوالين النقط عشان ترتيب النقط والفاصلة يطلع صح فى طبقة النص."""
-    return re.sub(r'(\.{4,})', RLM + r'\1' + RLM, s)
+    return re.sub(r'(\.{4,})', r'\1' + RLM, s)
 
 def esc(s):
     return (s.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;'))
@@ -51,14 +51,14 @@ def cert_html(c, accent='#B08D57'):
     return '''<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>%s
 .frame{position:absolute;inset:7mm;border:2.6pt double %s}
 .frame2{position:absolute;inset:9.5mm;border:0.6pt solid %s;opacity:.45}
-.inner{position:relative;padding:20mm 4mm 6mm}
+.inner{position:relative;display:flex;flex-direction:column;justify-content:space-between;height:100%%;padding:18mm 4mm 14mm}
 .t{font-size:27pt;font-weight:700;text-align:center;color:#12263A;margin:2mm 0 1mm}
 .s{font-size:11.5pt;text-align:center;color:#5C6472;margin:0 0 1mm}
 .n{width:64%%;margin:2mm auto 5mm;border-bottom:0.9pt solid #C9B98A;height:12mm;position:relative}
 .n span{position:absolute;left:0;right:0;bottom:1.5mm;text-align:center;font-size:15pt;color:#B9B0A0;letter-spacing:2pt}
 .b{font-size:12.5pt;line-height:1.95;text-align:center;max-width:80%%;margin:0 auto 2.2mm}
 .d{font-size:10.5pt;text-align:center;color:#5C6472;margin:3mm 0 0}
-.sig{display:flex;justify-content:space-between;width:80%%;margin:8mm auto 0}
+.sig{display:flex;justify-content:space-between;width:80%%;margin:0 auto}
 .sig div{width:46%%;border-top:0.7pt solid #DCD5C4;padding-top:1.5mm;font-size:9.5pt;color:#5C6472}
 .sig b{display:block;color:#1B2A44;font-size:10.5pt;margin-bottom:1mm}
 .seal{position:absolute;left:16mm;bottom:14mm;width:24mm;height:24mm;border:1.2pt dashed %s;border-radius:50%%;display:flex;align-items:center;justify-content:center;font-size:8pt;color:%s}
