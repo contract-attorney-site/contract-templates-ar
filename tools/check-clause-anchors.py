@@ -84,7 +84,11 @@ def main():
             if '<!-- unified:dispute:v1 -->' not in s:
                 hs = []
             DIS = re.compile(r'تسوية|نزاع|نزاعات|منازع|منازعات|الاختصاص|المحاكم|القانون الواجب التطبيق|القانون\s+والاختصاص|فض\s+المنازعات')
-            dh = [h for h in hs if DIS.search(h)]
+            # «البند الأول - النزاع:» / «- سبب النزاع:» فى عقود الصلح هو موضوع
+            # العقد (النزاع محل الصلح) مش بند فض منازعات — مش بيتحسب تكرار.
+            SUBJECT = re.compile(r'^\s*البند\s+[^:]{0,24}[-–]\s*(?:(?:سبب\s+)?النزاع|بدل\s+التسوية)\s*:?\s*$')
+            IS_CLAUSE = re.compile(r'^\s*(?:البند\s|[٠-٩]+\s*[\.\-])')
+            dh = [h for h in hs if DIS.search(h) and IS_CLAUSE.match(h) and not SUBJECT.match(h)]
             fh = [h for h in hs if 'تعريف' in h and 'التمهيد' not in h]
             if len(dh) > 1:
                 numbered.append((rel, 'بند منازعات مكرر: %s' % [x[:40] for x in dh]))
