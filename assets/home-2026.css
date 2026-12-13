@@ -663,3 +663,18 @@ html body footer p.lh-links > *{
   #grid .card .thumb{width:64px}
   #grid .card .dlink{font-size:13.5px;padding:0 6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 }
+
+/* ---------- CTA الهيرو (جولة النصوص) ---------- */
+.banner__cta{display:flex;flex-wrap:wrap;gap:10px;margin:var(--s4) 0 0}
+.banner__cta .btn{min-height:48px;padding:10px 24px}
+@media(max-width:520px){
+  .banner__cta{margin-top:14px;gap:8px}
+  .banner__cta .btn{flex:1 1 auto;min-height:46px;padding:10px 16px}
+}
+/* الهيرو: زر البحث ثانوى عشان الـCTA يفضل الأساسى، ونقط الفواصل تتشال لما السطر يتقسم */
+.banner__search .btn{background:#fff;border-color:var(--line);color:var(--navy);min-height:48px}
+.banner__search .btn:hover{border-color:var(--gold);color:var(--gold-t);filter:none}
+@media(max-width:640px){
+  .banner__promise{gap:6px 14px}
+  .banner__promise>span:not(:last-child)::after{content:none!important;margin:0}
+}
