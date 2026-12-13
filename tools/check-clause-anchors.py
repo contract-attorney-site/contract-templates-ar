@@ -34,6 +34,7 @@ def main():
     pages = {}
     broken = []
     numbered = []
+    courts = []
     for p in files:
         rel = os.path.relpath(p, ROOT).replace(os.sep, '/')
         try:
@@ -59,6 +60,13 @@ def main():
                 continue
             if ('id="%s"' % frag) not in ts:
                 broken.append((rel, target, frag, 'مفيش id مطابق'))
+        # بوابة ٣: صفحة فيها بند المنازعات الموحّد ممنوع يفضل فيها أى صياغة محاكم/اختصاص قديمة
+        if '<!-- unified:dispute:v1 -->' in s:
+            OLD = re.compile(r'المعمول به في دولة|محاكم دولة|تختص محاكم|اختصت محاكم')
+            for m in OLD.finditer(s):
+                courts.append((rel, m.group(0)))
+            if re.search(r'<div class="art"[^>]*>\s*</div>', s):
+                courts.append((rel, 'حاوية فاضية <div class="art"></div>'))
         i = s.find('id="contract-fulltext"')
         if i != -1:
             seg = s[i:]
@@ -90,13 +98,15 @@ def main():
                         if b != a + 1:
                             numbered.append((rel, 'تخطى/ترتيب: %d → %d' % (a, b)))
                             break
-    print('صفحات: %d | لينكات #clause مكسورة: %d | صفحات بترقيم بايظ: %d' % (len(pages), len(broken), len(numbered)))
+    print('صفحات: %d | لينكات #clause مكسورة: %d | صفحات بترقيم بايظ: %d | صياغة محاكم قديمة: %d'
+          % (len(pages), len(broken), len(numbered), len(courts)))
     for b in broken[:10]: print('  BROKEN', b)
     for n in numbered[:10]: print('  NUMBER', n)
-    if broken or numbered:
+    for c in courts[:10]: print('  OLD-COURTS', c)
+    if broken or numbered or courts:
         print('FAIL: البوابة رفضت — صلّح قبل الدفع')
         return 1
-    print('OK: كل #clause-N ليه id، وكل ترقيم بنود متسلسل')
+    print('OK: كل #clause-N ليه id، وكل ترقيم بنود متسلسل، وصفر صياغة محاكم قديمة')
     return 0
 
 
