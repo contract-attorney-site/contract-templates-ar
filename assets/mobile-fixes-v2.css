@@ -1301,3 +1301,11 @@ html body .ac-tmap-hd button:not(#z):not(#z):not(#z),html body summary.nmx-more:
 /* ٣) سطر «نماذج مرتبطة»: #6b7280 على الكحلى #12263A = 3.18:1. بقى #D7E0EE = 11.57:1.
       الدهبى #D4B483 نفسه على نفس الكحلى = 7.81:1 (سليم) فما اتغيّرش. */
 body > p[style*="max-width:56rem"]{color:#D7E0EE!important}
+
+/* ١٣ ديسمبر ١١:٢٤ — «كلمتين ملزوقين»: كان الفاصل «·» مخفى بـfont-size:0 فالكلمات التزقت
+   (قانونيةمصرية / الموقعالرئيسى). الحل: مسافة حقيقية بين لينكات الفوتر + إرجاع نص الفقرات
+   اللى كان بيتصفّر (سطر خريطة الموقع وفقرة /packs/) بدل ما يختفى خالص. */
+@media (max-width:860px){
+  html body footer a:not(#z):not(#z):not(#z):not(#z){margin-inline:5px!important}
+  html body footer > p:not(.rights):not(#z):not(#z):not(#z){font-size:14px!important;line-height:1.6!important}
+}
