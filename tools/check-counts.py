@@ -19,6 +19,8 @@ import glob
 import os
 import collections
 
+AR_DIGITS = str.maketrans('٠١٢٣٤٥٦٧٨٩', '0123456789')
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 # namadhij folder -> catalog data-cat value
@@ -85,6 +87,15 @@ def main():
             errors.append('%s (%s): no number shown, expected %d' % (folder, name, real))
         elif int(shown) != real:
             errors.append('%s (%s): shows %s, catalog has %d' % (folder, name, shown, real))
+
+    # 1b. the category count shown to the reader must equal the categories shown
+    shown_cats = len(re.findall(r'<a href="/namadhij/[a-z-]+/"><b>', home))
+    for pat, label in ((r'<span>(\d+) تصنيفًا</span>', 'hero facts line'),
+                       (r'<summary>كل الـ(\d+) تصنيفًا</summary>', 'category nav summary')):
+        for m in re.finditer(pat, home):
+            n = int(m.group(1).translate(AR_DIGITS))
+            if n != shown_cats:
+                errors.append('%s shows %d categories, the nav shows %d' % (label, n, shown_cats))
 
     # 2. totals
     for m in re.finditer(r'الكل \((\d+)\)', home):
