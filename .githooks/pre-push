@@ -38,6 +38,7 @@ check sitemap     python3 tools/sitemap.py --check
 check links       python3 tools/check-links.py
 check counts      python3 tools/check-counts.py
 check glued       python3 tools/check-glued.py
+check no-arb      python3 tools/check-no-arbitration.py
 
 if [ $fail -ne 0 ]; then
   echo
