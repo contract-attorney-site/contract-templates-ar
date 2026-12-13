@@ -195,7 +195,7 @@
   "/tpl-shop-sale.html": "/sale-of-shop.html",
   "/tpl-sla.html": "/sla-agreement.html",
   "/tpl-sla/index.html": "/sla-agreement.html",
-  "/tpl-software-dev.html": "/catalog.html",
+  "/tpl-software-dev.html": "/software-development.html",
   "/tpl-special-agency.html": "/agency-contract.html",
   "/tpl-special-agency/index.html": "/agency-contract.html",
   "/tpl-supply.html": "/supply-agreement.html",
@@ -207,14 +207,14 @@
   "/unilateral-nda-agreement.html": "/confidentiality-acknowledgment.html",
   "/unilateral-nda-agreement/index.html": "/confidentiality-acknowledgment.html",
   "/vehicle-lease-contract.html": "/transport-vehicle-lease.html",
-  "/web-development.html": "/software-development-contract.html"
+  "/web-development.html": "/software-development.html"
  },
  "path_redirects": {
   "/c72-w14-business-sale": "/business-sale.html",
   "/contract-templates-en": "/en/",
   "/contract-templates-en/*": "/en/",
   "/sale": "/sale-contract-draft.html",
-  "/web-development": "/software-development-contract.html"
+  "/web-development": "/software-development.html"
  },
  "host_redirects": {
   "/software-development-contract.html": "/software-development.html"
