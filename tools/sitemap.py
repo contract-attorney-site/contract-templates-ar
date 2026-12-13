@@ -98,10 +98,21 @@ def main():
     xml = render(pages)
     if '--check' in sys.argv:
         old = open(OUT, encoding='utf-8').read() if os.path.exists(OUT) else ''
-        if old.strip() != xml.strip():
+        # المقارنة على اللينكات بس: <lastmod> مشتق من تاريخ الكوميت، فلو اتولّد قبل
+        # الكوميت بيبقى متأخر يوم، وفى كلون shallow مفيش تاريخ أصلاً — والاتنين
+        # بيعملوا FAIL كاذب على كلون نضيف. المهم إن كل صفحة ليها لينك، ولا لينك زيادة.
+        import re as _re
+        def locs(x):
+            return sorted(_re.findall(r'<loc>([^<]+)</loc>', x))
+        lo, ln = locs(old), locs(xml)
+        if lo != ln:
+            miss = [u for u in ln if u not in set(lo)]
+            extra = [u for u in lo if u not in set(ln)]
             print('sitemap.xml مش متزامن مع الريبو — شغّل: python3 tools/sitemap.py')
+            print('  ناقص %d: %s' % (len(miss), miss[:5]))
+            print('  زايد %d: %s' % (len(extra), extra[:5]))
             return 1
-        print('sitemap.xml متزامن (%d صفحة)' % len(pages))
+        print('sitemap.xml متزامن (%d صفحة، اللينكات مطابقة)' % len(pages))
         return 0
     open(OUT, 'w', encoding='utf-8').write(xml)
     print('sitemap.xml: %d صفحة' % len(pages))
