@@ -455,7 +455,8 @@
     if(empty) fillEmpty();
     else if(noneTxtEl) noneTxtEl.textContent=noneTxt0;
     if(none) none.hidden=!empty;
-    if(cnt) cnt.textContent=filtering?('('+list.length+')'):cnt0;
+    /* ١٣ ديسمبر: العدّ كان بيتحسب قبل تحميل الفهرس، فأول ضغطة على «الكل» كانت تكتب (0). */
+    if(cnt && (idx || !filtering)) cnt.textContent=filtering?('('+list.length+')'):cnt0;
   }
   window.acApplyCatalog=apply;
 
