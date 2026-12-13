@@ -3790,3 +3790,11 @@
 - `og/hr-forms-all-og.jpg` و`og/real-estate-brokerage-contract-og.jpg` (١٢٠٠×٦٣٠)، و`og:image` + `twitter:image` فى الصفحتين بقوا على صورتهما بدل صورة «عقد الوكالة».
 - المانيفست `manifest4.json` منفصل، وصفر تلامس مع الدفعات السابقة. صفر تغيير فى النصوص أو CSS.
 - **بكده صفر صفحة على صورة الوكالة** ما عدا `agency-contract.html` اللى صورتها هى صورة الوكالة فعلاً.
+
+## 485 · الـsitemap.xml بقى بيتولّد من الريبو
+
+- **السبب:** السايت ماب كان مكتوب بالإيد، فأى صفحة تتنشر وما تتضافش فيه تفضل مخفية عن جوجل للأبد — وده اللى حصل مع `real-estate-brokerage-contract.html`.
+- **الجديد:** `tools/sitemap.py` بيمشى على كل صفحات HTML ويحط كل صفحة قابلة للفهرسة، وبيمنع: ستَب ٣٠١ (من `redirects.json`) · `noindex` · `404.html` · ملفات تحقق الملكية · **وأى صفحة الـcanonical بتاعها بيشاور على URL تانى**.
+- **الربط بالبناء:** `check sitemap python3 tools/sitemap.py --check` اتضاف فى `.githooks/pre-push`، فـ`tools/push.sh` بيرفض أى دفع والسايت ماب مش متزامن مع الريبو.
+- **قبل → بعد:** ٢٩٨٩ → ٢٩٩٦ لينك (+٧، صفر محذوف): `books/coloring/` وأربع صفحاتها · `packs/checklists.html` · `packs/legal-notice.html` · `real-estate-brokerage-contract.html`.
+- **التحقق:** `guard_en_sitemap.py` = `locs=2996 unique=2996 duplicate=0 no_file=0 canonical_elsewhere=0 noindex=0` و`OK`.

@@ -34,6 +34,7 @@ check meta_qual   python3 .github/internal/guard/guard_meta_quality.py
 check orphan      python3 .github/internal/guard/guard_orphan_blank.py .
 check redirects   python3 .github/internal/guard/check-redirects.py
 check rekey       python3 .github/internal/guard/rekey.py --check
+check sitemap     python3 tools/sitemap.py --check
 
 if [ $fail -ne 0 ]; then
   echo
