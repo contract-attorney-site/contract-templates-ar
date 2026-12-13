@@ -678,3 +678,10 @@ html body footer p.lh-links > *{
   .banner__promise{gap:6px 14px}
   .banner__promise>span:not(:last-child)::after{content:none!important;margin:0}
 }
+/* الهيرو على الموبايل: خانة البحث والزرار فى صف واحد */
+@media(max-width:640px){
+  .banner__search{display:flex!important;flex-direction:row!important;align-items:center!important;gap:8px!important}
+  .banner__search .search__field{flex:1 1 auto!important;min-width:0!important}
+  .banner__search .search__field input{width:100%!important}
+  .banner__search .btn{flex:0 0 auto!important;width:auto!important;min-width:0!important;padding:0 16px!important;min-height:48px!important}
+}
