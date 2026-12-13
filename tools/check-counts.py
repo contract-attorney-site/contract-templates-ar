@@ -40,6 +40,7 @@ CAT_MAP = {
     'admin-minutes-tech': 'إدارة ومحاضر وتقنية',
     'employee-file': 'ملف الموظف ولوائحه',
     'wills-estates': 'وصايا وتركات',
+    'thanks-congrats': 'خطابات الشكر والتهنئة',
     # categories with no catalog cards: no number may be shown
     'resignation': None,
     'partnership': None,

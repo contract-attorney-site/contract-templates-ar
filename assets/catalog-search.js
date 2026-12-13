@@ -38,7 +38,7 @@
 
   function fetchIndex(){
     if(idx||loading) return; loading=true;
-    var IDX=(document.body&&document.body.getAttribute('data-index'))||'/catalog-index.json?v=3ccd118a';
+    var IDX=(document.body&&document.body.getAttribute('data-index'))||'/catalog-index.json?v=6d1486be';
     fetch(IDX,{credentials:'same-origin'})
       .then(function(r){return r.json();})
       .then(function(d){
