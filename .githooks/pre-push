@@ -35,6 +35,9 @@ check orphan      python3 .github/internal/guard/guard_orphan_blank.py .
 check redirects   python3 .github/internal/guard/check-redirects.py
 check rekey       python3 .github/internal/guard/rekey.py --check
 check sitemap     python3 tools/sitemap.py --check
+check links       python3 tools/check-links.py
+check counts      python3 tools/check-counts.py
+check glued       python3 tools/check-glued.py
 
 if [ $fail -ne 0 ]; then
   echo
