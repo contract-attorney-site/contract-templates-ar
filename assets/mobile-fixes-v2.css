@@ -1282,3 +1282,22 @@ html body a.all:not(#z):not(#z):not(#z),html body p.alt2 a:not(#z):not(#z):not(#
 html body .ac-tmap-hd button:not(#z):not(#z):not(#z),html body summary.nmx-more:not(#z):not(#z):not(#z){
  min-height:44px!important;min-width:44px!important;display:inline-flex!important;align-items:center!important}
 }
+
+/* ===== ١٣ ديسمبر ١١:١٥ — إصلاح الفوتر المشترك (أمر المالك) =====
+   ١) بين ٦٠١ و٨٦٠ كانت لينكات الفوتر بـfont-size:0: القاعدة العامة بتصفّر .wrap
+      والقواعد اللى بترجّع المقاس مقيّدة بـp:last-child و<a> المباشر بس، فسطر
+      «الدعم والتواصل / راسلنا على واتساب / تابعنا على X» كان بيختفى تمامًا.
+   ٢) تراكب النص: قاعدة ٤٤px كانت بتحطّ line-height:44px على <a> جوّه <p> ارتفاع سطره ٢٤.٥px،
+      فالسطر يتكبّر ٥٠px ويغطى السطر اللى بعده. الحل: نفس هدف اللمس ٤٤px بـmin-height
+      بدون تغيير line-height. */
+@media (max-width:860px){
+  html body footer .wrap > p > a:not(#z):not(#z):not(#z){display:inline-flex!important;align-items:center!important;font-size:14px!important;line-height:1.5!important;min-height:34px!important;margin:2px 6px}
+  html body footer a:not(#z):not(#z):not(#z):not(#z){line-height:1.5!important}
+  html body footer .wrap > p:not(:last-child):not(#z):not(#z):not(#z){font-size:14px!important;line-height:1.5!important}
+}
+@media (max-width:820px){
+  html body footer a:not(#z):not(#z):not(#z):not(#z){display:inline-flex!important;align-items:center!important;min-height:44px!important;line-height:1.5!important}
+}
+/* ٣) سطر «نماذج مرتبطة»: #6b7280 على الكحلى #12263A = 3.18:1. بقى #D7E0EE = 11.57:1.
+      الدهبى #D4B483 نفسه على نفس الكحلى = 7.81:1 (سليم) فما اتغيّرش. */
+body > p[style*="max-width:56rem"]{color:#D7E0EE!important}
