@@ -38,15 +38,18 @@
 
   function fetchIndex(){
     if(idx||loading) return; loading=true;
-    var IDX=(document.body&&document.body.getAttribute('data-index'))||'/catalog-index.json?v=6d1486be';
+    var IDX=(document.body&&document.body.getAttribute('data-index'))||'/catalog-index.json?v=b8afa143';
     fetch(IDX,{credentials:'same-origin'})
       .then(function(r){return r.json();})
       .then(function(d){
         var SEC=(document.body&&document.body.getAttribute('data-sec'))||'';
         if(SEC) d=d.filter(function(a){ return String(a[10]||'')===SEC; });
-        idx=d.map(function(a){return {s:a[0],t:a[1],c:a[2],k:a[3],d:a[4],
+        idx=d.map(function(a){var th=(a[10]&&a[10].length)?a[10]:null;return {s:a[0],t:a[1],c:a[2],k:a[3],d:a[4],
           u:a[0]+'.html', f:'/files/'+a[0]+'.docx?v='+a[5], y:a[6],
-          th:a[7]||'', fi:a[8]||a[2], h:a[9]||''};});
+          th:a[7]||'', fi:a[8]||a[2], h:a[9]||'',
+          img:th?th[0]:('assets/preview/'+a[0]+'-page1-v4.webp'),
+          imgAlt:th?th[1]:('\u0645\u0639\u0627\u064a\u0646\u0629 '+a[1]),
+          imgW:th?th[2]:390, imgH:th?th[3]:260};});
         loading=false; paintChips(); if(P) applyParams(); if(want) apply();
       })
       .catch(function(){ loading=false; });
@@ -62,7 +65,8 @@
     var a=document.createElement('article'); a.className='card';
     a.setAttribute('data-cat',r.th); a.setAttribute('data-fine',r.fi);
     a.setAttribute('data-kind',r.k); a.setAttribute('data-i',r.s);
-    a.innerHTML='<span class="tag">'+r.fi+'</span><h3>'+r.t+'</h3>'
+    a.innerHTML='<a class="thumb" href="'+r.u+'"><img src="'+r.img+'" sizes="(max-width:640px) 45vw, 160px" alt="'+r.imgAlt+'" width="'+r.imgW+'" height="'+r.imgH+'" loading="lazy" decoding="async"></a>'
+      +'<span class="tag">'+r.fi+'</span><h3>'+r.t+'</h3>'
       +'<span class="kind k-'+r.k+'">'+(r.k==='contract'?'\u0639\u0642\u062f':'\u0646\u0645\u0648\u0630\u062c')+'</span>'
       +'<p class="cd">'+r.d+'</p><div class="row">'
       +'<button type="button" class="ac-btn ac-btn--sm ac-btn--secondary fav-btn" data-fav="'+r.s+'" aria-pressed="false"><span class="fav-ic" aria-hidden="true">\u2661</span><span class="fav-txt">\u0627\u0644\u0645\u0641\u0636\u0644\u0629</span></button>'

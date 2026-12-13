@@ -41,9 +41,13 @@ def main():
     for l in ITEMS:
         if l['slug'] in have:
             continue
+        ph0 = sha8(os.path.join(ROOT, 'assets/preview', l['slug'] + '-page1-v4.webp'))
+        w0, h0 = (900, 636) if l['slug'].startswith('certificate-') else (620, 876)
         idx.append([l['slug'], l['h1'], l['fine'], 'form', l['card_desc'],
                     sha8(os.path.join(ROOT, 'files', l['slug'] + '.docx')),
-                    l['h1'], CAT_NAME, l['fine']])
+                    l['h1'], CAT_NAME, l['fine'], '',
+                    ['assets/preview/%s-page1-v4.webp?v=%s' % (l['slug'], ph0),
+                     'معاينة ' + l['h1'], w0, h0]])
     idx.sort(key=lambda r: r[0])
     json.dump(idx, open(ip, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print('catalog-index rows', len(idx))
