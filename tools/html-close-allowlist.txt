@@ -1,22 +1,6 @@
 # صفحات فيها #contract-fulltext بيقفل قبل آخر بند — عيب قديم سابق للبوابة.
 # البوابة بتفشل على أى صفحة تانية، وعلى أى صفحة من دول لو زاد عندها العدد.
 # المطلوب: القايمة تفضل تنقص لحد ما تبقى فاضية.
-egy-financial-lease-amendment-addendum.html
-egy-financial-lease-assignment-contract.html
-egy-financial-leasing-contract.html
-egy-lessee-assignment-notice.html
-egy-lessor-assignment-rights-contract.html
-egy-new-lessor-assignment-request.html
-egy-notary-movable-gift-contract.html
-egy-notary-official-mortgage-contract.html
-egy-notary-official-sale-contract.html
-egy-notary-partition-contract.html
-egy-notary-property-gift-contract.html
-egy-notary-registered-lease-contract.html
-egy-notary-settlement-contract.html
-egy-notary-usufruct-waiver-contract.html
-egy-sale-contract-assignment-lessor.html
-egy-sale-leaseback-contract.html
 mutual-termination.html
 saudi-employment-contract.html
 settlement-agreement.html

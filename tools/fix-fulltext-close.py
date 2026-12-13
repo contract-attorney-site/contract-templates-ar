@@ -55,6 +55,31 @@ def fix(t):
     ft = t.find('id="contract-fulltext"')
     close = div_close(t, ft)
     rs = t.find('<section id="related-contracts"')
+    if close < 0:
+        # المتن مش مقفول خالص: لو الصفحة ناقصة </div> واحدة بس، القفلة مكانها
+        # قبل بلوك «عقود ذات صلة» مباشرة — بعد آخر بند.
+        bal = t.count('<div') - t.count('</div>')
+        relstart = t.find('<!--related-contracts:start-->')
+        if bal < 1 or relstart < 0 or rs < 0:
+            return None, 'unclosed balance=%s relstart=%s' % (bal, relstart)
+        stack = []
+        for m in re.finditer(r'<div\b[^>]*>|</div>', t):
+            if m.group(0).startswith('</'):
+                if stack:
+                    stack.pop()
+            else:
+                stack.append(m.group(0))
+        if not stack or 'contract-fulltext' not in stack[-1]:
+            return None, 'fulltext-not-innermost-open'
+        t3 = t[:relstart] + '</div>\n' + t[relstart:]
+        if text_of(t) != text_of(t3):
+            return None, 'text-changed'
+        if t3.count('<div') - t3.count('</div>') != bal - 1:
+            return None, 'balance-not-reduced-by-one'
+        c3 = div_close(t3, t3.find('id="contract-fulltext"'))
+        if c3 < 0 or c3 > t3.find('<section id="related-contracts"'):
+            return None, 'close-after-section'
+        return t3, 'inserted-close'
     if close < 0 or rs < 0 or rs < close:
         return None, 'layout-unexpected close=%s rs=%s' % (close, rs)
     if not t.startswith('</div>', close):
