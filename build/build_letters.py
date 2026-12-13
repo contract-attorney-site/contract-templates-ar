@@ -135,7 +135,7 @@ def build_page(l):
     if slug in ORN:
         extra += ('<style>.lt-sheet{background:#FAF6EE url(/assets/letters/%s) left top no-repeat;'
                   'background-size:100%% 100%%;padding:30mm 24mm 24mm 82mm}'
-                  '.lt-sheet #contract-fulltext{position:relative;z-index:2}'
+                  '.lt-sheet #contract-fulltext{position:relative;z-index:2;background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important;padding:0!important;margin:0!important}'
                   '.lt-sheet .lt-subject{background:transparent;border-inline-start:0}'
                   '@media(max-width:760px){.lt-sheet{background-size:auto 200px;'
                   'padding:212px 16px 22px 16px}.lt-sheet #contract-fulltext{font-size:15.5px}}'
