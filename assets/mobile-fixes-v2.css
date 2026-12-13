@@ -1309,3 +1309,14 @@ body > p[style*="max-width:56rem"]{color:#D7E0EE!important}
   html body footer a:not(#z):not(#z):not(#z):not(#z){margin-inline:5px!important}
   html body footer > p:not(.rights):not(#z):not(#z):not(#z){font-size:14px!important;line-height:1.6!important}
 }
+
+/* ===== ١٣ ديسمبر ٣:٢٧م — جولة التصميم: ٣ بنود ===== */
+/* ١) سطر الكوكيز على /en/ كان مقطوع: النص nowrap جوّه بار بعرض ٢٣٣px (scrollWidth 392).
+      الحل: يلتفّ على سطرين، والبار يطول بدل ما يقص. */
+html body .ccbar:not(#z):not(#z) .cct{white-space:normal!important;overflow-wrap:anywhere!important;line-height:1.45!important}
+html body .ccbar:not(#z):not(#z){max-height:none!important;height:auto!important;align-items:center!important}
+/* ٢) زرار واتساب فى الهيدر ٣٦×٣٦ ← ٤٤×٤٤ على كل الصفحات */
+.wa-head{width:44px!important;height:44px!important;min-width:44px!important;min-height:44px!important}
+.wa-head svg{width:24px!important;height:24px!important}
+/* ٣) الشيبس ٤٤px كهدف لمس (كان ٤٠ على الرئيسية و٣٢ فى مواضع) */
+html body .chip:not(#z):not(#z){min-height:44px!important}
