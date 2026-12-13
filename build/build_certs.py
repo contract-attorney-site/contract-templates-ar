@@ -50,8 +50,8 @@ def build_docx(c):
         add_par(doc, PP.dh(line), size=13, align='center', line=1.9, space_after=6)
     add_par(doc, 'تاريخ التحرير ............. / ............. / .............', size=11.5, align='center', color='5C6472', space_after=14)
     t = add_table(doc, [['الجهة المانحة', 'الجهة المستلمة'],
-                        ['الاسم: .............', 'الاسم: .............'],
-                        ['التوقيع: .............', 'التوقيع: .............']], header=True, widths=[12.5, 12.5])
+                        ['الاسم .............', 'الاسم .............'],
+                        ['التوقيع .............', 'التوقيع .............']], header=True, widths=[12.5, 12.5])
     add_par(doc, '', size=4, space_after=4)
     ps = add_par(doc, 'الختم', size=11, align='center', color='8C8577', space_after=6)
     ps.paragraph_format.left_indent = Cm(12)
