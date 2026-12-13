@@ -685,3 +685,6 @@ html body footer p.lh-links > *{
   .banner__search .search__field input{width:100%!important}
   .banner__search .btn{flex:0 0 auto!important;width:auto!important;min-width:0!important;padding:0 16px!important;min-height:48px!important}
 }
+/* شيب التصنيف جوه الكارت: الاسم الكامل من نفس الـ١٥، بيلفّ بدل ما يتقص */
+#grid .card .tag{white-space:normal;max-width:100%;text-align:center;line-height:1.45;padding:3px 9px}
+@media(max-width:520px){#grid .card .tag{border-radius:9px;padding:2px 8px}}
