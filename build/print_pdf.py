@@ -11,6 +11,21 @@ def dots(s):
     """يحط RLM حوالين النقط عشان ترتيب النقط والفاصلة يطلع صح فى طبقة النص."""
     return re.sub(r'(\.{4,})', r'\1' + RLM, s)
 
+AR_DIGITS = str.maketrans('0123456789', '٠١٢٣٤٥٦٧٨٩')
+DOTRUN = re.compile(r'\.{3,}')
+
+def leader(width_mm):
+    return '<span class="dli" style="width:%dmm"></span>' % width_mm
+
+def fmt(s, dot_mm=1.9, cap=52):
+    """هاركات + أرقام عربية-هندية + فاصلة عربية + شرطة قائد بدل النقط + esc."""
+    s = dh(s).translate(AR_DIGITS).replace(',', '،')
+    s = re.sub(r'\s+([،:؛])', r'\1', s)
+    s = esc(s)
+    # RLM بعد كل علامة ترقيم: يمنع pdftotext من حشر مسافة قبل الفاصلة/النقطتين
+    s = re.sub(r'([،:؛])(?= |$)', r'\1' + RLM, s)
+    return s
+
 def esc(s):
     return (s.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;'))
 
@@ -18,34 +33,38 @@ CSS_COMMON = '''
 @page{size:%s;margin:0}
 *{box-sizing:border-box}
 html,body{margin:0;padding:0}
-body{font-family:"Noto Naskh Arabic","Noto Sans Arabic",serif;color:#1B2A44;-webkit-print-color-adjust:exact}
+body{font-family:"Noto Naskh Arabic","Noto Sans Arabic","Noto Sans",sans-serif;color:#1B2A44;-webkit-print-color-adjust:exact}
 .page{width:%s;height:%s;position:relative;background:#fff;padding:%s}
 '''
 
 def letter_html(l, orn=None):
-    paras = ''.join('<p class="b">%s</p>' % dots(esc(dh(p))) for p in l['paras'])
+    dots13 = '.............'
+    paras = ''.join('<p class="b">%s</p>' % fmt(d) for d in l['paras'])
     return '''<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>%s
-.b{font-size:13pt;line-height:2.05;margin:0 0 4.6mm;text-align:justify;text-align-last:right}
-h1{font-size:17pt;text-align:center;color:#12263A;margin:0 0 6mm;padding-bottom:3mm;border-bottom:1.2pt solid #B08D57;font-weight:700}
-.f{font-size:11pt;margin:0 0 2mm;color:#5C6472}
+.b{font-size:13pt;line-height:1.9;margin:0 0 12pt;text-align:right}
+h1{font-size:20pt;text-align:center;color:#12263A;margin:0 0 18pt;padding-bottom:3mm;border-bottom:1.2pt solid #B08D57;font-weight:700}
+.f{font-size:11.5pt;margin:0 0 2.4mm;color:#5C6472;text-align:right}
 .f b{color:#1B2A44;font-size:12.5pt}
-.sub{font-size:12pt;font-weight:700;margin:5mm 0 5mm;padding:2.5mm 0}
-.greet{font-size:13pt;font-weight:700;margin:0 0 3mm}
-.sign{margin-top:9mm;padding-top:3mm;border-top:1px dashed #D9D2C2;font-size:11pt;color:#3C4658}
+.sub{font-size:12.5pt;font-weight:700;margin:6mm 0 5mm;padding:2.5mm 0;text-align:right}
+.greet{font-size:13pt;font-weight:700;margin:14pt 0 3mm;text-align:right}
+.sign{margin-top:9mm;padding-top:3mm;border-top:1px dashed #D9D2C2;font-size:11pt;color:#3C4658;text-align:right}
 .sign div{margin:0 0 2mm}
+.dli{display:inline-block;height:0;border-bottom:1.1pt dotted #7E879A;vertical-align:baseline;position:relative;top:-0.16em;margin:0 1.2mm}
 </style>%s</head><body><div class="page">
 <h1>%s</h1>
-<p class="f">التاريخ ............. / ............. / .............</p>
-<p class="f"><b>السيد/السيدة ............. </b></p>
-<p class="f">المسمى الوظيفي ............. </p>
-<p class="f">الجهة ............. </p>
-<p class="sub">الموضوع: %s</p>
+<p class="f">التاريخ %s / %s / %s</p>
+<p class="f"><b>السيد/السيدة %s</b></p>
+<p class="f">المسمى الوظيفي %s</p>
+<p class="f">الجهة %s</p>
+<p class="sub">الموضوع:%s %s</p>
 <p class="greet">تحية طيبة وبعد،</p>
 %s
-<div class="sign"><div>الاسم ............. </div><div>الصفة ............. </div><div>التوقيع ............. </div><div>التاريخ ............. </div></div>
+<div class="sign"><div>الاسم %s</div><div>الصفة %s</div><div>التوقيع %s</div><div>التاريخ %s</div></div>
 </div></body></html>''' % (CSS_COMMON % ('A4', '210mm', '297mm', '30mm 24mm 22mm 82mm'),
                              ('<style>.page{background:url(file:///tmp/site/assets/letters/%s) center/100%% 100%% no-repeat}</style>' % orn) if orn else '',
-                             esc(dh(l['h1'])), dots(esc(dh(l['subject']))), paras)
+                             fmt(l['h1']), dots13, dots13, dots13, dots13, dots13, dots13,
+                             RLM, fmt(l['subject']), paras,
+                             dots13, dots13, dots13, dots13)
 
 def cert_html(c, accent='#B08D57'):
     body = ''.join('<p class="b">%s</p>' % dots(esc(dh(x))) for x in c['body'])
