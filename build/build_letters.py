@@ -32,6 +32,7 @@ THEME = {
  'congratulations-letter-new-position':('#3A4A5C', 'corners', 'badge'),
  'congratulations-letter-company-anniversary':('#7A6233','band','building'),
 }
+ORN = {'congratulations-letter-wedding': 'orn-wedding.jpg'}
 CAT_SLUG = 'thanks-congrats'
 CAT_NAME = 'خطابات الشكر والتهنئة'
 
@@ -130,7 +131,13 @@ def build_page(l):
  <section class="lt-block" style="--lt-accent:%s;--lt-tint:#FBF7EC"><h2>خطابات ذات صلة</h2><div class="lt-cards">%s</div></section>
 ''' % (CAT_SLUG, CAT_NAME, esc(l['h1']), icon(ic), CAT_NAME, l['fine'], esc(l['h1']), esc(lede), dl,
        slug, CAT_SLUG, frame, accent, esc(l['subject']), paras, sign, tips, esc(l['short']), faq, accent, rel)
-    return page_shell(slug, l['h1'], title, l['meta_desc'], slug + '-og.jpg', body, extra_css=letters_css_link())
+    extra = letters_css_link()
+    if slug in ORN:
+        extra += ('<style>.lt-sheet{background-image:url(/assets/letters/%s);background-size:100%% 100%%;'
+                  'background-repeat:no-repeat;padding:30mm 24mm 24mm 82mm}'
+                  '.lt-sheet #contract-fulltext{position:relative;z-index:2}'
+                  '.lt-sheet .lt-subject{background:transparent;border-inline-start:0}</style>' % ORN[slug])
+    return page_shell(slug, l['h1'], title, l['meta_desc'], slug + '-og.jpg', body, extra_css=extra)
 
 def main():
     os.makedirs(os.path.join(ROOT, 'files'), exist_ok=True)

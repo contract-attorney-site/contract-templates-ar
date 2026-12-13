@@ -22,18 +22,18 @@ body{font-family:"Noto Naskh Arabic","Noto Sans Arabic",serif;color:#1B2A44;-web
 .page{width:%s;height:%s;position:relative;background:#fff;padding:%s}
 '''
 
-def letter_html(l):
+def letter_html(l, orn=None):
     paras = ''.join('<p class="b">%s</p>' % dots(esc(dh(p))) for p in l['paras'])
     return '''<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>%s
 .b{font-size:13pt;line-height:2.05;margin:0 0 4.6mm;text-align:justify;text-align-last:right}
 h1{font-size:17pt;text-align:center;color:#12263A;margin:0 0 6mm;padding-bottom:3mm;border-bottom:1.2pt solid #B08D57;font-weight:700}
 .f{font-size:11pt;margin:0 0 2mm;color:#5C6472}
 .f b{color:#1B2A44;font-size:12.5pt}
-.sub{font-size:12pt;font-weight:700;margin:5mm 0 5mm;padding:2.5mm 4mm;border-right:2.5pt solid #B08D57;background:#FCF8EE}
+.sub{font-size:12pt;font-weight:700;margin:5mm 0 5mm;padding:2.5mm 0}
 .greet{font-size:13pt;font-weight:700;margin:0 0 3mm}
 .sign{margin-top:9mm;padding-top:3mm;border-top:1px dashed #D9D2C2;font-size:11pt;color:#3C4658}
 .sign div{margin:0 0 2mm}
-</style></head><body><div class="page">
+</style>%s</head><body><div class="page">
 <h1>%s</h1>
 <p class="f">التاريخ ............. / ............. / .............</p>
 <p class="f"><b>السيد/السيدة ............. </b></p>
@@ -43,7 +43,8 @@ h1{font-size:17pt;text-align:center;color:#12263A;margin:0 0 6mm;padding-bottom:
 <p class="greet">تحية طيبة وبعد،</p>
 %s
 <div class="sign"><div>الاسم ............. </div><div>الصفة ............. </div><div>التوقيع ............. </div><div>التاريخ ............. </div></div>
-</div></body></html>''' % (CSS_COMMON % ('A4', '210mm', '297mm', '22mm 24mm'),
+</div></body></html>''' % (CSS_COMMON % ('A4', '210mm', '297mm', '30mm 24mm 22mm 82mm'),
+                             ('<style>.page{background:url(file:///tmp/site/assets/letters/%s) center/100%% 100%% no-repeat}</style>' % orn) if orn else '',
                              esc(dh(l['h1'])), dots(esc(dh(l['subject']))), paras)
 
 def cert_html(c, accent='#B08D57'):
