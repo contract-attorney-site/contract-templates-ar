@@ -3874,3 +3874,9 @@
 - **الإصلاح:** البلوك اتنقل بكامله لقبل قفلة الحاوية (بعد آخر فقرة فى البند) فى: `egy-credit-offloading-guide` · `power-of-attorney-to-manage-farm` · `special-power-of-attorney-to-sell-property` · `special-power-of-attorney-for-vehicle` · `special-power-of-attorney-to-buy-property` · `special-power-of-attorney-to-lawyer` · `special-power-of-attorney-for-cassation` · `hr-performance-guarantee`.
 - **التحقق:** نفس الطول بالبايت · نفس قائمة الوسوم · نفس عُقد النص بالحرف · عدد الـdivs زى ما هو · صفر خطأ تركيب · البند بقى قبل البلوك.
 - **صفحة تانية:** `general-official-power-of-attorney` البند فيها جوه `section#seo-depth-task2` بعد أشرطة التحميل — عيب مكان مختلف، متسجّل ومتصلّحش هنا.
+
+## 500 · شيل لينكات «بند التحكيم — بنك البنود» من ٤ عقود
+
+- **القرار:** اللينك مش نص عقد، وبيودّى على بند اتلغى — يتشال.
+- **الصفحات:** `franchise-agreement` · `distribution-agreement` · `commercial-agency-agreement` · `service-level-agreement` — اتشال `<p class="seo-more">` بالكامل (كان فيه اللينك لوحده، ٢١٣ حرف).
+- **التحقق:** «تحكيم» بقى صفر فى الأربع · صفر خطأ تركيب · `check-clause-anchors` OK · باقى الصفحة متلمسش.
