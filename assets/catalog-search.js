@@ -322,12 +322,23 @@
   var pagerEls=[].slice.call(document.querySelectorAll('.ac-pager'));
   var catpage0=cpEl?cpEl.textContent:'';
   var pagerHTML0=pagerEls.map(function(e){return e.innerHTML;});
+  var numsEl=document.querySelector('.ac-pager-nums');
+  var numsHTML0=numsEl?numsEl.innerHTML:'';
   var title0=document.title;
   var brand=(title0.split('|').pop()||'').trim();
   var h1El=document.querySelector('h1');
   var h1Text=(h1El&&h1El.firstChild&&h1El.firstChild.nodeType===3)?h1El.firstChild:null;
   var h1Orig=h1Text?h1Text.nodeValue:'';
   function pagesOf(n){ return Math.max(1, Math.ceil(n/PER)); }
+  function numsMarkup(p,pages){
+    var out='';
+    for(var i=1;i<=pages;i++){
+      out += (i===p)
+        ? '<a href="#" data-pg="'+i+'" aria-current="page">'+i+'</a>'
+        : '<a href="#" data-pg="'+i+'">'+i+'</a>';
+    }
+    return out;
+  }
   function pagerMarkup(p,pages){
     var prev = p>1 ? '<a class="ac-pager-btn" rel="prev" href="#" data-pg="'+(p-1)+'">\u2192 \u0627\u0644\u0633\u0627\u0628\u0642</a>' : '<span class="ac-pager-btn is-off" aria-disabled="true">\u2192 \u0627\u0644\u0633\u0627\u0628\u0642</span>';
     var next = p<pages ? '<a class="ac-pager-btn" rel="next" href="#" data-pg="'+(p+1)+'">\u0627\u0644\u062a\u0627\u0644\u064a \u2190</a>' : '<span class="ac-pager-btn is-off" aria-disabled="true">\u0627\u0644\u062a\u0627\u0644\u064a \u2190</span>';
@@ -336,6 +347,7 @@
   function restoreServer(){
     if(cpEl){ cpEl.textContent=catpage0; cpEl.style.display=''; }
     pagerEls.forEach(function(e,i){ e.innerHTML=pagerHTML0[i]||''; e.style.display=''; });
+    if(numsEl){ numsEl.innerHTML=numsHTML0; numsEl.style.display=''; }
     if(shown) shown.textContent='';
     document.title=title0;
     if(h1Text) h1Text.nodeValue=h1Orig;
@@ -352,6 +364,7 @@
     if(cpEl) cpEl.textContent = '\u0635\u0641\u062d\u0629 '+pgCur+' \u0645\u0646 '+pages+' \u00b7 \u0627\u0644\u0643\u0631\u0648\u062a '+a+'\u2013'+end+' \u0645\u0646 '+total;
     var hideBar=(total===0);
     pagerEls.forEach(function(e){ e.innerHTML=pagerMarkup(pgCur,pages); e.style.display = hideBar ? 'none' : ''; });
+    if(numsEl){ numsEl.innerHTML = hideBar ? '' : numsMarkup(pgCur,pages); numsEl.style.display = hideBar ? 'none' : ''; }
     if(cpEl) cpEl.style.display = hideBar ? 'none' : '';
   }
   function syncUrl(raw){
