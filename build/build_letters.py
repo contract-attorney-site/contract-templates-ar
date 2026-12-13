@@ -139,11 +139,11 @@ def build_page(l):
                   '.lt-sheet .lt-subject{background:transparent;border-inline-start:0}'
                   '.lt-ornband{display:none}'
                   '@media(max-width:760px){.lt-sheet{background:#FAF6EE!important;padding:0 16px 22px!important}'
-                  '.lt-ornband{display:block;height:185px;margin:0 -16px 16px;background:url(/assets/letters/%s) top center no-repeat;'
+                  '.lt-ornband{display:block;height:185px;margin:0 -16px 16px;background:url(/assets/letters/%s-band.jpg) top center no-repeat;'
                   'background-size:100%% auto;-webkit-mask-image:linear-gradient(to bottom,#000 50%%,transparent 100%%);'
                   'mask-image:linear-gradient(to bottom,#000 50%%,transparent 100%%)}'
                   '.lt-sheet #contract-fulltext{font-size:15.5px}.lt-sheet #contract-fulltext>*{background:transparent!important}}'
-                  '</style>' % (ORN[slug], ORN[slug]))
+                  '</style>' % (ORN[slug], ORN[slug].replace('.jpg','')))
     if slug in ORN:
         body = body.replace('<div class="lt-sheet">', '<div class="lt-sheet"><div class="lt-ornband" aria-hidden="true"></div>', 1)
     return page_shell(slug, l['h1'], title, l['meta_desc'], slug + '-og.jpg', body, extra_css=extra)
