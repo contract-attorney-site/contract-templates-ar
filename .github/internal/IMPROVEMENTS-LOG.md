@@ -3922,3 +3922,9 @@
 - **الصيغ اللى اتوحّدت:** «البند … - القانون والاختصاص:» (١٣١) · «٩. تسوية المنازعات» (٢٠) · «… وتسوية النزاعات» (٧) · «تسوية النزاعات والاختصاص» و«القانون المصرى والمنازعات» وغيرها (١١).
 - **اتخطّى ٥:** `hr-contract-renewal-agreement` · `hr-employment-contract-renewal-agreement` · `hr-termination-mutual-agreement` · `manufacturing-contract` · `mutual-termination-agreement` — البلوك الموحّد فيهم تحت عنوان «تعريفات»، أى العيب مش فى العنوان ده (مسجّل، محتاج قرار).
 - **التحقق لكل صفحة:** العنوان القديم اختفى · العنوان الجديد ظاهر مرة واحدة · عدد عناوين h3 زى ما هو · كل عقد النص برّه العناوين مطابق · قايمة `id="clause-N"` مطابقة · صفر خطأ تركيب · `check-clause-anchors` و`check-no-arbitration` و`check-glued` OK.
+
+## 508 · الـ٥ «تعريفات»: البلوك الموحّد بقى تحت عنوانه
+
+- **العيب:** فى `hr-contract-renewal-agreement` · `hr-employment-contract-renewal-agreement` · `hr-termination-mutual-agreement` · `manufacturing-contract` · `mutual-termination-agreement` مفيش بنود مرقّمة أصلاً، فالبند الموحّد اتحقن آخر المتن **من غير عنوان** وظهر تحت عنوان «تعريفات».
+- **الإصلاح:** `<div class="art"><h3>القانون الواجب التطبيق وتسوية المنازعات</h3></div>` قبل ماركر البند بالظبط. **بلا رقم** — الصفحات مش مرقّمة، وأى رقم كان هيبقى ترقيم مخترع. مفيش محتوى اتنقل.
+- **التحقق:** نفس عقد النص الظاهرى + العنوان الجديد بس · عدد `<h3>` زاد واحد · البند بقى تحت عنوانه فى الخمسة · صفر خطأ تركيب · `check-clause-anchors` و`check-no-arbitration` و`check-glued` و`check-counts` OK.
