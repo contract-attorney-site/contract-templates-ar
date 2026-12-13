@@ -137,9 +137,15 @@ def build_page(l):
                   'background-size:100%% 100%%;padding:30mm 24mm 24mm 82mm}'
                   '.lt-sheet #contract-fulltext{position:relative;z-index:2;background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important;padding:0!important;margin:0!important}'
                   '.lt-sheet .lt-subject{background:transparent;border-inline-start:0}'
-                  '@media(max-width:760px){.lt-sheet{background-size:auto 200px;'
-                  'padding:212px 16px 22px 16px}.lt-sheet #contract-fulltext{font-size:15.5px}}'
-                  '</style>' % ORN[slug])
+                  '.lt-ornband{display:none}'
+                  '@media(max-width:760px){.lt-sheet{background:#FAF6EE!important;padding:0 16px 22px!important}'
+                  '.lt-ornband{display:block;height:185px;margin:0 -16px 16px;background:url(/assets/letters/%s) top center no-repeat;'
+                  'background-size:100%% auto;-webkit-mask-image:linear-gradient(to bottom,#000 50%%,transparent 100%%);'
+                  'mask-image:linear-gradient(to bottom,#000 50%%,transparent 100%%)}'
+                  '.lt-sheet #contract-fulltext{font-size:15.5px}.lt-sheet #contract-fulltext>*{background:transparent!important}}'
+                  '</style>' % (ORN[slug], ORN[slug]))
+    if slug in ORN:
+        body = body.replace('<div class="lt-sheet">', '<div class="lt-sheet"><div class="lt-ornband" aria-hidden="true"></div>', 1)
     return page_shell(slug, l['h1'], title, l['meta_desc'], slug + '-og.jpg', body, extra_css=extra)
 
 def main():
