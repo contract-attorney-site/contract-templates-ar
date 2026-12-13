@@ -171,5 +171,31 @@ a.skip:focus{left:8px!important;width:auto;height:auto;overflow:visible;padding:
 <script defer src="/assets/ac-ui.js?v=601507c6"></script>
 <script src="/en/en-ui.js?v=ed9abc65" defer></script>
 
+
+<style id="en-page-fixes">
+/* --- /en/ page fixes: page-scoped only, no shared stylesheet touched --- */
+/* 1) accordion buttons: icon inline with the question at every width */
+html body details>summary{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:12px!important;min-height:44px!important}
+html body details>summary::after{flex:0 0 auto!important;margin-inline-start:auto!important}
+html body details>summary{padding:10px 0!important}
+/* 2) favourites badge: never show an empty/zero pill */
+html body .fav-link .fav-count[hidden],html body .fav-link .fav-count:empty{display:none!important}
+/* 3) share strip: side padding on mobile, 44px targets */
+html body .share.wrap{padding:14px 16px!important;justify-content:flex-start!important}
+html body .share.wrap b{margin-inline-end:6px}
+html body .share.wrap a,html body .share.wrap button{min-height:44px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important}
+@media(min-width:861px){html body .share.wrap{padding:14px 0!important}}
+/* 4) end of page: no dead 96px strip, no 146px footer padding */
+html body{padding-bottom:0!important}
+html body:has(.ccbar){padding-bottom:76px!important}
+html body footer,html body:has(.ccbar) footer,html body:has(.ccbar) footer.ft{padding-bottom:28px!important}
+/* 5) header nav: keep one row from 861px up */
+@media(min-width:861px){
+  html body header.top .bar{flex-wrap:nowrap!important;align-items:center!important}
+  html body header.top nav{flex-wrap:nowrap!important;overflow:visible!important;white-space:nowrap!important;width:auto!important;gap:0 12px!important;padding:0!important}
+  html body header.top nav a{white-space:nowrap!important;margin:0!important;padding:8px 2px!important;font-size:.95rem!important}
+  html body header.top .logo{flex:0 0 auto!important;max-width:none!important}
+}
+</style>
 </body>
 </html> 
