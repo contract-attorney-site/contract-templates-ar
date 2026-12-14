@@ -13,6 +13,8 @@ Offline checks (any failure = exit 1):
   TARGET_MISSING a redirect target does not exist in the repo
   CHAIN          a redirect target is itself a redirect
   SELF           a redirect points at itself
+  CANON_MISMATCH a redirect stub's canonical disagrees with its final target
+  CANON_MISSING  a redirect stub has no canonical tag
 
 Live checks (--live, any failure = exit 1):
   LIVE_UNREGISTERED  the site redirects a path that redirects.json does not list
@@ -25,6 +27,7 @@ import json, os, re, sys, urllib.request, concurrent.futures as cf
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 MAP = os.path.join(ROOT, '.github', 'internal', 'guard', 'redirects.json')
 REF = re.compile(r'http-equiv="refresh"[^>]*url=([^"\'>]+)', re.I)
+CANON = re.compile(r'<link[^>]*rel="canonical"[^>]*href="([^"]+)"', re.I)
 BASE = 'https://arabiccontracts.com'
 
 
@@ -88,6 +91,14 @@ def offline(data):
             problems.append(('STALE_ENTRY', src, 'file redirects to %s, map says %s' % (declared, tgt)))
         if tgt == src:
             problems.append(('SELF', src, tgt))
+        cm = CANON.search(open(f, encoding='utf-8', errors='ignore').read())
+        if not cm:
+            problems.append(('CANON_MISSING', src, 'redirect stub has no canonical'))
+        else:
+            canon = cm.group(1).strip().replace(BASE, '')
+            canon = canon if canon.startswith('/') else '/' + canon
+            if canon != tgt:
+                problems.append(('CANON_MISMATCH', src, 'canonical %s, redirect target %s' % (canon, tgt)))
         r = resolve(tgt)
         if r is None:
             problems.append(('TARGET_MISSING', src, tgt))

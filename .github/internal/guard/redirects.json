@@ -1,12 +1,12 @@
 {
  "_note": "خريطة التحويلات — مرجع الحقيقة. file_redirects: صفحات meta-refresh (ملفها موجود ومطابق). path_redirects: قواعد مسار بلا ملف. host_redirects: ملف حقيقى لكن الحافة بتحوّله (قاعدة Cloudflare) — المحتوى فى الريبو مش بيوصل للزائر.",
- "_count": 212,
+ "_count": 207,
  "file_redirects": {
   "/affiliate-marketing.html": "/commission.html",
   "/arbitration-agreement.html": "/commercial-arbitration-agreement.html",
   "/broker.html": "/real-estate-brokerage-contract.html",
-  "/brokerage-contract.html": "/real-estate-brokerage.html",
-  "/brokerage-contract/index.html": "/real-estate-brokerage.html",
+  "/brokerage-contract.html": "/real-estate-brokerage-contract.html",
+  "/brokerage-contract/index.html": "/real-estate-brokerage-contract.html",
   "/c63-c16-partnership-agreement.html": "/partnership-contract.html",
   "/c63-c22-employment-extension-project.html": "/hr-contract-renewal-agreement.html",
   "/c63-c22-employment-extension-project/index.html": "/hr-contract-renewal-agreement.html",
@@ -124,8 +124,8 @@
   "/mou.html": "/mou-agreement.html",
   "/partner.html": "/partnership-contract.html",
   "/property-mgmt-contract.html": "/property-management-contract.html",
-  "/re-brokerage-contract.html": "/real-estate-brokerage.html",
-  "/re-brokerage-contract/index.html": "/real-estate-brokerage.html",
+  "/re-brokerage-contract.html": "/real-estate-brokerage-contract.html",
+  "/re-brokerage-contract/index.html": "/real-estate-brokerage-contract.html",
   "/re-eviction-notice.html": "/tenant-vacate-notice.html",
   "/re-eviction-notice/index.html": "/tenant-vacate-notice.html",
   "/re-key-handover-minutes.html": "/key-handover-log.html",
@@ -207,7 +207,8 @@
   "/unilateral-nda-agreement.html": "/confidentiality-acknowledgment.html",
   "/unilateral-nda-agreement/index.html": "/confidentiality-acknowledgment.html",
   "/vehicle-lease-contract.html": "/transport-vehicle-lease.html",
-  "/web-development.html": "/software-development.html"
+  "/web-development.html": "/software-development.html",
+  "/real-estate-brokerage.html": "/real-estate-brokerage-contract.html"
  },
  "path_redirects": {
   "/c72-w14-business-sale": "/business-sale.html",
