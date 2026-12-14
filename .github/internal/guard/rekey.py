@@ -21,7 +21,8 @@ REF = re.compile(r'="([^"]*?)\?v=([0-9a-f]{6,40})([^"]*)"')
 # assets that MUST always carry a ?v=: a known asset loaded with no key at all is
 # a defect, not a page that is out of scope
 KNOWN = {'style.css', 'en.css', 'mobile-fixes-v2.css', 'cookie-consent.js',
-         'dl-track.js', 'contract-design.css', 'home-ds.css', 'ac-blocks.css'}
+         'dl-track.js', 'contract-design.css', 'home-ds.css', 'ac-blocks.css',
+         'ads-units.css', 'ads-units.js'}
 BARE_ASSET = re.compile(r'="([^"]*?\.(?:css|js))(#[^"]*)?"', re.I)
 # local downloadable files (docx/pdf) that carry NO ?v= at all
 BARE = re.compile(r'="([^"]*?\.(?:docx|pdf))(#[^"]*)?"', re.I)

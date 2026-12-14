@@ -1,5 +1,0 @@
-/* Adsterra banner boxes — reserved space so the page never jumps while a banner loads. */
-.ads-banner{display:flex;align-items:center;justify-content:center;margin:26px auto;padding:0;overflow:hidden;max-width:100%}
-.ads-banner:empty{display:none}
-.ads-banner iframe,.ads-banner img,.ads-banner ins{max-width:100%!important}
-@media(max-width:820px){.ads-banner{margin:20px auto}}
