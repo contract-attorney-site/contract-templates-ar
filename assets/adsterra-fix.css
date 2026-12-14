@@ -4,6 +4,6 @@
       loader runs, so the unit never pushes the page down (CLS). */
 @media(max-width:820px){.adsterra-mid{display:none!important}}
 @media(min-width:821px){.adsterra-foot{display:none!important}}
-.adsterra-slot{margin:16px auto;text-align:center;overflow:hidden;line-height:0}
+.adsterra-slot{margin:16px auto;text-align:center;overflow:hidden;line-height:0!important}
 .adsterra-auto{max-width:320px;min-height:50px}
 @media(min-width:821px){.adsterra-auto{max-width:300px;min-height:250px}}
