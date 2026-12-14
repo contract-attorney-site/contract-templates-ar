@@ -22,7 +22,7 @@ REF = re.compile(r'="([^"]*?)\?v=([0-9a-f]{6,40})([^"]*)"')
 # a defect, not a page that is out of scope
 KNOWN = {'style.css', 'en.css', 'mobile-fixes-v2.css', 'cookie-consent.js',
          'dl-track.js', 'contract-design.css', 'home-ds.css', 'ac-blocks.css',
-         'adsterra-auto.js'}
+         'adsterra-auto.js', 'adsterra-fix.css'}
 BARE_ASSET = re.compile(r'="([^"]*?\.(?:css|js))(#[^"]*)?"', re.I)
 # local downloadable files (docx/pdf) that carry NO ?v= at all
 BARE = re.compile(r'="([^"]*?\.(?:docx|pdf))(#[^"]*)?"', re.I)
