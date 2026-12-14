@@ -51,17 +51,16 @@
        Build only what the viewport can show: 320x50 on phones, 728x90 + 300x250 above. */
     var phone = window.innerWidth <= 820;
 
-    if (!phone && !document.querySelector('[data-adsterra="top"]')) {
-      var t = slot("top");
-      main.insertBefore(t, main.firstChild);
-      fill(t, keys.top);
-    }
+    /* one unit per width: 300x250 on desktop, 320x50 on phones. Adsterra fills a
+       single key per load, so a second unit would only add blank reserved space. */
     if (!phone && !document.querySelector('[data-adsterra="mid"]')) {
       var m = slot("mid");
       var blocks = main.querySelectorAll("h2, section, p");
       var anchor = blocks.length > 6 ? blocks[Math.floor(blocks.length / 2)] : null;
-      if (anchor && anchor.parentNode) anchor.parentNode.insertBefore(m, anchor);
-      else main.appendChild(m);
+      var crumb = document.querySelector(".crumbs");
+      if (crumb && crumb.parentNode) crumb.parentNode.insertBefore(m, crumb.nextSibling);
+      else if (anchor && anchor.parentNode) anchor.parentNode.insertBefore(m, anchor);
+      else main.insertBefore(m, main.firstChild);
       fill(m, keys.mid);
     }
     if (phone && !document.querySelector('[data-adsterra="foot"]')) {
