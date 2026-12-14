@@ -240,7 +240,14 @@ def dl_hash_checks(root):
                         name = unquote(name)
                     except Exception:
                         pass
-                if name not in cache: continue
+                if name not in cache:
+                    key = (rel, name)
+                    if key not in seen:
+                        seen.add(key)
+                        rows.append({'level': 'WARN', 'code': 'DL_MISSING',
+                                     'msg': '%s?v=%s — الملف مش موجود فى الريبو (اللينك هيرجّع 404)' % (name, v),
+                                     'url': rel})
+                    continue
                 if cache[name] != v:
                     key = (rel, name)
                     if key in seen: continue

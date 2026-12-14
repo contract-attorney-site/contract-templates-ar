@@ -1,6 +1,6 @@
 {
  "_note": "خريطة التحويلات — مرجع الحقيقة. file_redirects: صفحات meta-refresh (ملفها موجود ومطابق). path_redirects: قواعد مسار بلا ملف. host_redirects: ملف حقيقى لكن الحافة بتحوّله (قاعدة Cloudflare) — المحتوى فى الريبو مش بيوصل للزائر.",
- "_count": 207,
+ "_count": 206,
  "file_redirects": {
   "/affiliate-marketing.html": "/commission.html",
   "/arbitration-agreement.html": "/commercial-arbitration-agreement.html",
@@ -207,15 +207,15 @@
   "/unilateral-nda-agreement.html": "/confidentiality-acknowledgment.html",
   "/unilateral-nda-agreement/index.html": "/confidentiality-acknowledgment.html",
   "/vehicle-lease-contract.html": "/transport-vehicle-lease.html",
-  "/web-development.html": "/software-development.html",
-  "/real-estate-brokerage.html": "/real-estate-brokerage-contract.html"
+  "/web-development.html": "/software-development.html"
  },
  "path_redirects": {
   "/c72-w14-business-sale": "/business-sale.html",
   "/contract-templates-en": "/en/",
   "/contract-templates-en/*": "/en/",
   "/sale": "/sale-contract-draft.html",
-  "/web-development": "/software-development.html"
+  "/web-development": "/software-development.html",
+  "/real-estate-brokerage.html": "/real-estate-brokerage-contract.html"
  },
  "host_redirects": {
   "/software-development-contract.html": "/software-development.html"
