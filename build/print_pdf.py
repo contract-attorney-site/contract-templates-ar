@@ -67,7 +67,7 @@ h1{font-size:20pt;text-align:center;color:#12263A;margin:0 0 18pt;padding-bottom
                              dots13, dots13, dots13, dots13)
 
 def cert_html(c, accent='#B08D57'):
-    body = ''.join('<p class="b">%s</p>' % dots(esc(dh(x))) for x in c['body'])
+    body = ''.join('<p class="b">%s</p>' % fmt(x) for x in c['body'])
     return '''<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>%s
 .frame{position:absolute;inset:7mm;border:2.6pt double %s}
 .frame2{position:absolute;inset:9.5mm;border:0.6pt solid %s;opacity:.45}
