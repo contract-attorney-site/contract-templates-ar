@@ -686,3 +686,10 @@ html body:has(#contract-fulltext) .hero>div>.license{grid-row:11!important;grid-
 :root{--ac-anchor-top:172px}
 @media (max-width:820px){:root{--ac-anchor-top:109px}}
 #contract-fulltext [id^="sec-"]{scroll-margin-top:calc(var(--ac-anchor-top) + 10px)!important}
+
+/* Two contract pages carry the action bar without a dark .hero wrapper (shop-partnership-contract,
+   car-rental-contract). Their secondary buttons keep the dark-hero styling (white text on
+   rgba(255,255,255,.07)) and land on the cream page background: measured contrast 1.06:1, i.e. the
+   buttons are invisible. Give the secondary buttons a dark-on-light variant wherever no .hero exists.
+   Selector is scoped by :has(.hero) so the other 1167 pages are untouched. */
+html body:not(:has(.hero)) .ac-actions--v2 .ac-btn--secondary{color:#12263A!important;border-color:rgba(18,38,58,.24)!important;background:rgba(18,38,58,.04)!important}

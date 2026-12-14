@@ -29,6 +29,7 @@ check dupe_h1     python3 .github/internal/guard/guard_dupe_h1.py
 check en_dlbar    python3 .github/internal/guard/guard_en_dlbar.py
 check en_sitemap  python3 .github/internal/guard/guard_en_sitemap.py
 check hero_css    python3 .github/internal/guard/guard_hero_css.py
+check hero_req    python3 .github/internal/guard/guard_hero_required.py
 check lang_attr   python3 .github/internal/guard/guard_lang_attr.py
 check meta_qual   python3 .github/internal/guard/guard_meta_quality.py
 check orphan      python3 .github/internal/guard/guard_orphan_blank.py .
