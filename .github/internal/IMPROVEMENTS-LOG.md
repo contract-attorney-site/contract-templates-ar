@@ -4162,3 +4162,19 @@
 - **اللى اتعمل:** `real-estate-brokerage.html` بقى ستَب ٣٠١ عليها (زى ستَب `broker.html`) · الأربع سلاسل (`brokerage-contract.html` · `brokerage-contract/index.html` · `re-brokerage-contract.html` · `re-brokerage-contract/index.html`) اتحوّلوا **مباشرة** على الهدف مش على الصفحة القديمة · السايت ماب نقص ١ (٣٠٢٥ → ٣٠٢٤) لأن الستَب بيتستثنى تلقائيًا · ٣٤ لينك `<a>` فى ٢٠ صفحة + ٢ `hreflang` (ar وx-default) فى `en/sitemap.xml` و`en/real-estate-brokerage.html` اتحوّلوا على الهدف · `hreflang-manifest.json` (٣ مداخل) و`MANIFEST.txt` (٤ صفوف) وJSON-LD فى `namadhij/rental/index.html` اتحدّثوا.
 - **بوابة جديدة:** `check-redirects.py` بقى بيفشل الدفع بـ`CANON_MISMATCH` (الـcanonical فى الستَب بيخالف هدف التحويل النهائى) و`CANON_MISSING` (ستَب بلا canonical). **اختبار سلبى:** لمّا رجّعت canonical ستَب لصفحة قديمة طلع `CANON_MISMATCH /re-brokerage-contract.html` و١ مشكلة — وبعد الرجوع صفر. البوابة كانت أصلاً فى `pre-push` باسم `redirects`، فالتوسيع دخل تلقائيًا.
 - **فخ اتلقط واتصلح قبل الدفع:** أول تمرير استخدم regex عام على `href=` فغيّر كمان `rel="canonical"` و`hreflang="en"` و`og:url` فى صفحتين تانيين (كان هيخلّى `en/real-estate-brokerage.html` يشاور على URL مش موجود). **القاعدة:** تعديل لينكات URL عامة يتعمل على وسوم `<a>` + `hreflang="ar"`/`x-default` بس، والـcanonical الذاتى يتساب.
+
+## 539 · سكربت شيل رقم تليفون المالك — جاهز، **متشغّلش** (قرار المالك: يتنفّذ بعد إتمام البيع)
+
+- **الملف:** `tools/strip-owner-phone.py` — التشغيل الافتراضى **dry run**؛ مفيش كتابة إلا بـ`--apply`. متعمّد إنه مايشتغلش بالغلط.
+- **الرقم:** `201094475294` — **٧٬٧٣١ موضع فى ٣٬٠٦٨ صفحة**، وكلهم `<a href="https://wa.me/…">` (زرار واتساب عائم/فى الهيدر/فى الفوتر). **صفر** `tel:`، **صفر** `"telephone"` فى JSON-LD، وصفر رقم مكتوب كنص ظاهر.
+- **بيشيل إيه:** العنصر `<a>` **كاملاً** (مش الـ`href` بس — ده كان هيسيب زرار ميت `href=""`)، وبعد كده أى wrapper فضى، وكمان الزرار اللى **بيتبنى بالجافاسكريبت** فى `assets/dl-track.js` (`var WA = …` + شريط التحميل) وتعليق فى `assets/contract-design.css`.
+- **إثبات إن مفيش حاجة بتتكسر:** السكربت بيعيد قراءة كل ملف بعد الشيل ويفشل لو ظهر `wa.me` أو `href=""` أو أنكور بلا نص/صورة **جديد** (المشاكل الموجودة قبله مش محسوبة عليه). **محاكاة تنفيذ كاملة** على الشجرة: ٧٬٧٣١ أنكور اتشالوا، صفر wrapper فضى، صفر مشكلة جديدة، وبوابات `check-links` · `check-glued` · `guard_braces` · `guard_dupe_h1` · `guard_lang_attr` · `guard_orphan_blank` **كلها OK** على الشجرة المشيلة. بعدها `git checkout -- .` رجّع الشجرة زى ما كانت.
+- **التفعيل فى دقيقة (لما المالك يقول «البيع خلص»):**
+  ```
+  python3 tools/strip-owner-phone.py --apply
+  python3 .github/internal/guard/rekey.py            # لو الـcss اتغيّر مفتاحه
+  git -c user.name=contract-attorney-bot -c user.email=bot@arabiccontracts.com commit -am "remove owner phone"
+  sh tools/push.sh "$U" HEAD:main                     # البوابات كلها هتشتغل تلقائيًا
+  ```
+  وبعد الدفع: تأكيد حى إن `https://arabiccontracts.com/` وصفحة عقد مش فيهم `wa.me/201094475294`، وإن زرار التحميل لسه شغال.
+- **متحفظ:** السكربت مش بيتعامل مع الأصول اللى فيها الرقم بصيغة تانية؛ أى ملف جديد فيه الرقم هيتوقف عنده ويبلّغ بدل ما يعدّله بالسكوت.
