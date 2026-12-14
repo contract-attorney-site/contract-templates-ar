@@ -10,7 +10,8 @@
 .lt-dl{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:18px 0 8px}
 .lt-dl .ac-btn{min-height:52px;font-size:15.5px;padding:0 22px;border-radius:12px}
 .lt-tools{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 0 22px}
-.lt-tools .ac-btn{min-height:44px;border-radius:10px}
+/* ٤٤px ظاهرة (مش بس منطقة لمس): لازم نتغلب على :not(#cc):not(#cc).ac-btn--sm اللى بتحط 40 */
+:not(#cc):not(#cc).lt-tools .ac-btn{min-height:44px!important;border-radius:10px}
 .lt-note{margin:14px auto 0;max-width:62ch;font-size:13px;line-height:1.8;color:#7A7263}
 
 /* المنصة: ورقة A4 على خلفية دافئة */
