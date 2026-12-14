@@ -32,7 +32,15 @@ THEME = {
  'congratulations-letter-new-position':('#3A4A5C', 'corners', 'badge'),
  'congratulations-letter-company-anniversary':('#7A6233','band','building'),
 }
-ORN = {'congratulations-letter-wedding': 'orn-wedding.jpg'}
+ORN = {
+ 'congratulations-letter-wedding': 'orn-wedding.jpg',
+ 'congratulations-letter-newborn': 'orn-newborn-page.jpg',
+ 'congratulations-letter-graduation': 'orn-graduation-page.jpg',
+ 'congratulations-letter-eid-al-fitr': 'orn-eid-page.jpg',
+ 'congratulations-letter-eid-al-adha': 'orn-eid-page.jpg',
+ 'congratulations-letter-ramadan': 'orn-ramadan-page.jpg',
+ 'congratulations-letter-national-day': 'orn-national-day-page.jpg',
+}
 CAT_SLUG = 'thanks-congrats'
 CAT_NAME = 'خطابات الشكر والتهنئة'
 
@@ -133,8 +141,8 @@ def build_page(l):
        slug, CAT_SLUG, frame, accent, esc(l['subject']), paras, sign, tips, esc(l['short']), faq, accent, rel)
     extra = letters_css_link()
     if slug in ORN:
-        extra += ('<style>.lt-sheet{background:#FAF6EE url(/assets/letters/%s) left top no-repeat;'
-                  'background-size:100%% 100%%;padding:30mm 24mm 24mm 82mm}'
+        extra += ('<style>.lt-sheet{background:#FAF6EE url(/assets/letters/%s) left top/100%% 100%% no-repeat;'
+                  'padding:30mm 24mm 24mm 76mm}'
                   '.lt-sheet #contract-fulltext{position:relative;z-index:2;background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important;padding:0!important;margin:0!important}'
                   '.lt-sheet .lt-subject{background:transparent;border-inline-start:0}'
                   '.lt-ornband{display:none}'

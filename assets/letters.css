@@ -120,3 +120,8 @@
 /* متن الخطاب محاذى يمين زى الخطاب الرسمى */
 .lt-sheet #contract-fulltext,.lt-sheet #contract-fulltext p,.lt-sheet #contract-fulltext p.lt-date,.lt-sheet #contract-fulltext .lt-sign{text-align:right}
 .lt-sheet #contract-fulltext p{margin:0 0 12pt;line-height:1.9}
+/* لينكات باهتة على أبيض: تباين 4.5:1 على الأقل */
+.lt-tools .ac-btn--ghost{color:#2A3B52!important;border-color:#C6CDD8!important;background:#fff!important}
+.lt-tools .ac-btn--ghost:hover{background:#F2F5FA!important;color:#12263A!important}
+.lt-sheet .lt-note,.lt-block .lt-note{color:#4A5568}
+.lt-cards a{color:#12263A}

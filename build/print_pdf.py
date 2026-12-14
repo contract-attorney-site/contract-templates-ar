@@ -60,8 +60,8 @@ h1{font-size:20pt;text-align:center;color:#12263A;margin:0 0 18pt;padding-bottom
 <p class="greet">تحية طيبة وبعد،</p>
 %s
 <div class="sign"><div>الاسم %s</div><div>الصفة %s</div><div>التوقيع %s</div><div>التاريخ %s</div></div>
-</div></body></html>''' % (CSS_COMMON % ('A4', '210mm', '297mm', '30mm 24mm 22mm 82mm'),
-                             ('<style>.page{background:url(file:///tmp/site/assets/letters/%s) center/100%% 100%% no-repeat}</style>' % orn) if orn else '',
+</div></body></html>''' % (CSS_COMMON % ('A4', '210mm', '297mm', '30mm 24mm 22mm 76mm'),
+                             ('<style>.page{background:#FAF6EE url(file:///tmp/site/assets/letters/%s) left top/100%% 100%% no-repeat}</style>' % orn) if orn else '',
                              fmt(l['h1']), dots13, dots13, dots13, dots13, dots13, dots13,
                              RLM, fmt(l['subject']), paras,
                              dots13, dots13, dots13, dots13)
