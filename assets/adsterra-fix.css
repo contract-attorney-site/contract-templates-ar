@@ -2,6 +2,5 @@
    1. A slot that did not fill must not reserve blank space.
    2. One unit visible per width: 728x90 + 300x250 on desktop, 320x50 on phones. */
 .adsterra-slot{min-height:0!important}
-.adsterra-slot:empty,.adsterra-slot:not(:has(iframe)){display:none!important}
 @media(max-width:820px){.adsterra-top,.adsterra-mid{display:none!important}}
 @media(min-width:821px){.adsterra-foot{display:none!important}}
