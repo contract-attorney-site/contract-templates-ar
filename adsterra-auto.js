@@ -19,21 +19,6 @@
   var keys = ZONES[host];
   if (!keys) return;
 
-  /* /en/ pages: ads off. Owner order 2026-12-14: a content-farm creative
-     (Chrome logo + fake earnings) was serving on the English store. The
-     reserved placeholder is collapsed so the page keeps no empty gap. */
-  function hideSlots() {
-    var els = document.querySelectorAll('[data-adsterra], .adsterra-slot');
-    for (var i = 0; i < els.length; i++) { els[i].style.display = 'none'; }
-  }
-  var p = location.pathname;
-  if (p === '/en' || p.indexOf('/en/') === 0) {
-    if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', hideSlots);
-    } else { hideSlots(); }
-    return;
-  }
-
   var SIZES = {
     top:  { w: 728, h: 90 },
     mid:  { w: 300, h: 250 },
