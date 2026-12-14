@@ -126,3 +126,8 @@ html body:not(#lt-x):not(#lt-y) .lt-tools a.ac-btn--ghost{color:#2A3B52!importan
 html body:not(#lt-x):not(#lt-y) .lt-tools a.ac-btn--ghost:hover{background:#F2F5FA!important;color:#12263A!important;border-color:#8E9AA9!important}
 .lt-sheet .lt-note,.lt-block .lt-note{color:#4A5568}
 .lt-cards a{color:#12263A}
+
+/* فوتر صفحة القسم: الصفحة مش بتحمّل style.css (هو اللى بيلوّن الفوتر كحلى ويحدد لون لينكاته) */
+html body:not(:has(.lt-sheet)) footer{background:linear-gradient(180deg,#0c2a5b,#07162f)!important}
+html body:not(:has(.lt-sheet)) footer a{color:#ecd9a8!important}
+html body:not(:has(.lt-sheet)) footer a:hover{color:#f1e3bd!important}
