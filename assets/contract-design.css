@@ -694,4 +694,6 @@ html body:has(#contract-fulltext) .hero>div>.license{grid-row:11!important;grid-
    Selector is scoped by :has(.hero) and carries two :not(#cc) ids to outrank the cc-buttons.css
    dark-container rule (2 ids + 3 classes); the other 1167 pages are untouched. */
 html body:not(:has(.hero)):not(#cc):not(#cc) .ac-actions .ac-btn--secondary{color:#12263A!important;border-color:rgba(18,38,58,.24)!important;background:rgba(18,38,58,.04)!important}
-html body:not(:has(.hero)):not(#cc):not(#cc) .ac-actions .ac-btn--secondary:hover,html body:not(:has(.hero)):not(#cc):not(#cc) .ac-actions .ac-btn--secondary:focus-visible{color:#12263A!important;border-color:rgba(18,38,58,.45)!important;background:rgba(18,38,58,.08)!important}
+html body:not(:has(.hero)):not(#cc):not(#cc) .ac-actions .ac-btn--ghost{color:#12263A!important;border-color:rgba(18,38,58,.28)!important;background:transparent!important}
+html body:not(:has(.hero)):not(#cc):not(#cc) .ac-actions .ac-btn--secondary:hover,html body:not(:has(.hero)):not(#cc):not(#cc) .ac-actions .ac-btn--secondary:focus-visible,
+html body:not(:has(.hero)):not(#cc):not(#cc) .ac-actions .ac-btn--ghost:hover,html body:not(:has(.hero)):not(#cc):not(#cc) .ac-actions .ac-btn--ghost:focus-visible{color:#12263A!important;border-color:rgba(18,38,58,.45)!important;background:rgba(18,38,58,.08)!important}
