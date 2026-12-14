@@ -234,6 +234,13 @@ def dl_hash_checks(root):
                 continue
             for m in DL.finditer(h):
                 name, v = m.group(1), m.group(2)
+                # hrefs are often page-relative (files/x.pdf inside books/coloring/):
+                # resolve against the page's own directory first, then the repo root
+                if name not in cache:
+                    rel_dir = os.path.dirname(rel)
+                    cand = os.path.normpath(os.path.join(rel_dir, name)).replace(os.sep, '/')
+                    if cand in cache:
+                        name = cand
                 if name not in cache:
                     try:
                         from urllib.parse import unquote
