@@ -46,13 +46,17 @@
   function mount() {
     var main = document.querySelector("main, .content, #content, article");
     if (!main) return;
+    /* Site rule (owner): one visible unit per width. Adsterra fills only one key per
+       page load, so creating the units a width hides meant phones showed nothing.
+       Build only what the viewport can show: 320x50 on phones, 728x90 + 300x250 above. */
+    var phone = window.innerWidth <= 820;
 
-    if (!document.querySelector('[data-adsterra="top"]')) {
+    if (!phone && !document.querySelector('[data-adsterra="top"]')) {
       var t = slot("top");
       main.insertBefore(t, main.firstChild);
       fill(t, keys.top);
     }
-    if (!document.querySelector('[data-adsterra="mid"]')) {
+    if (!phone && !document.querySelector('[data-adsterra="mid"]')) {
       var m = slot("mid");
       var blocks = main.querySelectorAll("h2, section, p");
       var anchor = blocks.length > 6 ? blocks[Math.floor(blocks.length / 2)] : null;
@@ -60,7 +64,7 @@
       else main.appendChild(m);
       fill(m, keys.mid);
     }
-    if (!document.querySelector('[data-adsterra="foot"]')) {
+    if (phone && !document.querySelector('[data-adsterra="foot"]')) {
       var f = slot("foot");
       var footer = document.querySelector("footer");
       if (footer && footer.parentNode) footer.parentNode.insertBefore(f, footer);
