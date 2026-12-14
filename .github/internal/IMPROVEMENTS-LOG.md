@@ -4065,3 +4065,12 @@
 - **السبب:** الكلمة مكررة مرتين فى نفس العنوان («حزمة نماذج الموارد البشرية — ٥٢ نموذجًا» + شارة «حزمة»)، وعلى ٣٩٠ كانت بتحشر نفسها وسط العنوان.
 - **الإصلاح:** `<span class="kind"> حزمة</span>` اتشال من `hr-forms-all.html` بس. صفر تغيير تانى — `hr-forms.html` زى ما هو وشارة «نموذج» فيه سليمة.
 - **التحقق:** العنوان لسه كامل «حزمة نماذج الموارد البشرية — ٥٢ نموذجًا» · سطر واحد على ١٢٨٠ · تلات سطور مرتبة على ٣٩٠ · الصفحة ٢٠٠.
+
+## 525 · دفعة المرادفات: ٨ عناوين + ١٢ وصف من تحليل ٢٢٠ استعلام
+
+- **المصدر:** GSC «طلبات البحث» ٥–١١ ديسمبر · دفعة `synonyms-38` من وكيل السيو.
+- **العناوين (٨):** `equipment-downtime-report` («وقت توقف») · `shop-partnership-contract` («طرفين» بدل «شريكين») · `c63-c08-restaurant-management-operation` («أو كافية») · `work-exit-permit` («من العمل») · `data-accuracy-acknowledgment` («إقرار وتعهد») · `egy-notary-general-poa` («شامل وموثق») · `document-file-cover` («محكمة») · `egy-notary-social-insurance-poa` («توكيل وتفويض»). كلهم ≤٦٠ حرف، و`og:title` متزامن.
+- **الأوصاف (١٢):** العبارة اتضافت كجملة أخيرة فى نهاية الوصف الحالى (بعد نقطة) — `goods-receipt-note` · `contract-termination-notice` · `mutual-termination-agreement` · `sale-with-retained-title` · `application-for-commercial-register-annotation` · `poa-car-sale-management` · `egy-notary-cassation-poa` · `legal-fees-contract` · `parent-teacher-council-minutes` · `car-rental-contract` · `written-warning` · `egy-notary-no-marriage-obstacle`. `og:description` اتزامن معاهم.
+- **مستثنى بقرار المالك:** `manufacturing-contract` — الملف نفسه بيقول إن استبدال «لحساب الغير» بـ«لدى الغير» ممكن يخسّر الاستعلام التانى. العنوان متغيّرش.
+- **صفر لمس** لنص قانونى أو `h1` أو CSS · ٢٠ ملف بس.
+- **تحذير طول (مش خطأ):** ٣ أوصاف فوق ١٦٠ حرف بعد الإضافة — `sale-with-retained-title` ١٧٧ · `mutual-termination-agreement` ١٧٠ · `legal-fees-contract` ١٧٠.
