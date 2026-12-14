@@ -46,30 +46,26 @@
   function mount() {
     var main = document.querySelector("main, .content, #content, article");
     if (!main) return;
-    /* Site rule (owner): one visible unit per width. Adsterra fills only one key per
-       page load, so creating the units a width hides meant phones showed nothing.
-       Build only what the viewport can show: 320x50 on phones, 728x90 + 300x250 above. */
+    /* Site rule (owner): one visible unit per width, placed under the breadcrumb
+       (before the content). Adsterra fills only one key per page load, so only the
+       unit the current width can show is built: 320x50 on phones, 300x250 above.
+       The page carries a static placeholder (data-adsterra="auto"): the space is
+       reserved in the HTML before this script runs, which is what keeps CLS down. */
     var phone = window.innerWidth <= 820;
-
-    /* one unit per width: 300x250 on desktop, 320x50 on phones. Adsterra fills a
-       single key per load, so a second unit would only add blank reserved space. */
-    if (!phone && !document.querySelector('[data-adsterra="mid"]')) {
-      var m = slot("mid");
-      var blocks = main.querySelectorAll("h2, section, p");
-      var anchor = blocks.length > 6 ? blocks[Math.floor(blocks.length / 2)] : null;
+    var name = phone ? "foot" : "mid";
+    var el = document.querySelector('[data-adsterra="auto"]') ||
+             document.querySelector('[data-adsterra="mid"], [data-adsterra="foot"]');
+    if (el) {
+      el.setAttribute("data-adsterra", name);
+      el.className = "adsterra-slot adsterra-auto adsterra-" + name;
+    } else {
+      el = slot(name);
       var crumb = document.querySelector(".crumbs");
-      if (crumb && crumb.parentNode) crumb.parentNode.insertBefore(m, crumb.nextSibling);
-      else if (anchor && anchor.parentNode) anchor.parentNode.insertBefore(m, anchor);
-      else main.insertBefore(m, main.firstChild);
-      fill(m, keys.mid);
+      if (crumb && crumb.parentNode) crumb.parentNode.insertBefore(el, crumb.nextSibling);
+      else if (main.children.length > 1) main.insertBefore(el, main.children[1]);
+      else main.insertBefore(el, main.firstChild);
     }
-    if (phone && !document.querySelector('[data-adsterra="foot"]')) {
-      var f = slot("foot");
-      var footer = document.querySelector("footer");
-      if (footer && footer.parentNode) footer.parentNode.insertBefore(f, footer);
-      else document.body.appendChild(f);
-      fill(f, keys.foot);
-    }
+    fill(el, keys[name]);
   }
 
   if (document.readyState === "loading") {
