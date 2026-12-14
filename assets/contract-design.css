@@ -678,3 +678,12 @@ html body:has(#contract-fulltext) .hero>div>.b7-free{grid-column:1!important;gri
 html body:has(#contract-fulltext) .hero>div>.ac-actions{grid-row:10!important;grid-column:1/-1!important}
 html body:has(#contract-fulltext) .hero>div>.license{grid-row:11!important;grid-column:1/-1!important}
 }
+
+/* Contract pages: the clause TOC links point at [id^="sec-"] headings, and without a scroll margin
+   the heading lands at viewport top under the sticky header (measured top=0). Header height differs
+   by breakpoint; on mobile the clause tocbar sits right under the header, so its height is added there.
+   --ac-hdr-h tracks the header height: change it here if the header changes. */
+:root{--ac-hdr-h:98px}
+@media (max-width:820px){:root{--ac-hdr-h:56px}}
+#contract-fulltext [id^="sec-"]{scroll-margin-top:calc(var(--ac-hdr-h) + 10px)!important}
+@media (max-width:820px){#contract-fulltext [id^="sec-"]{scroll-margin-top:calc(var(--ac-hdr-h) + var(--ac-tocbar-h) + 8px)!important}}
