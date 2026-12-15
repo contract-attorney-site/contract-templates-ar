@@ -4351,3 +4351,14 @@
 - **مين نفّذها:** task agent «تعميق محتوى الصفحات» بأمر الوكيل الرئيسى
 - **التحقق:** بوابات pre-push + التحقق البصرى على الحي.
 
+## 558 · تعميق ١١ صفحة: إكمال قائمة GSC (دفعة ٥)
+
+- **التاريخ والوقت:** 2026-12-15 20:33 EET
+- **الكوميت:** (الكوميت الحالى)
+- **عدد الصفحات:** ١١ — `personal-guarantee` · `sale-with-retained-title` · `property-management-contract` · `asset-receipt-acknowledgment` · `fixed-asset-inventory-minute` · `card-receipt-acknowledgment` · `safety-committee-minutes` · `social-media-management` · `legal-fees-contract` · `hr-wage-progression-sheet` · `tpl-digital-marketing`
+- **اللي اتغير:** نفس البنية (`<section id="deep-dive-v1">` + أسئلة خاصة بالنوع + `FAQPage`). الصفحات غير العقدية (إقرار أصول، محضر جرد، إقرار بطاقة، محضر لجنة سلامة، صحيفة تدرج أجور) اتكتب لها «قبل ما…» و«الحقول اللي لازم تراجعها».
+- **الكلمات المضافة لكل صفحة:** personal-guarantee 443 · sale-with-retained-title 422 · property-management-contract 419 · asset-receipt-acknowledgment 408 · fixed-asset-inventory-minute 392 · card-receipt-acknowledgment 386 · safety-committee-minutes 380 · social-media-management 409 · legal-fees-contract 381 · hr-wage-progression-sheet 384 · tpl-digital-marketing 376.
+- **اللى مالمسش:** نص النموذج — عناوين `h3` زى ما هى: personal-guarantee 16 · sale-with-retained-title 16 · property-management-contract 24 · asset-receipt-acknowledgment 6 · fixed-asset-inventory-minute 7 · card-receipt-acknowledgment 6 · safety-committee-minutes 7 · social-media-management 16 · legal-fees-contract 18 · hr-wage-progression-sheet 0 · tpl-digital-marketing 0.
+- **مين نفّذها:** task agent «تعميق محتوى الصفحات» بأمر الوكيل الرئيسى
+- **التحقق:** بوابات pre-push + التحقق البصرى على الحي.
+
