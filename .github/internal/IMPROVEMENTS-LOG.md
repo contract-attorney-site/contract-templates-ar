@@ -4327,3 +4327,15 @@
 - **مين نفّذها:** task agent «تعميق محتوى الصفحات» بأمر الوكيل الرئيسى
 - **التحقق:** بوابات pre-push + التحقق البصرى على الحي.
 
+## 556 · تعميق ١٠ صفحات من قائمة Search Console الحقيقية (دفعة ٣)
+
+- **التاريخ والوقت:** 2026-12-15 20:16 EET
+- **الكوميت:** (الكوميت الحالى)
+- **عدد الصفحات:** ١٠ — `real-estate-brokerage-contract` · `property-sale-contract` · `document-receipt-acknowledgment` · `salary-adjustment-request` · `supply-agreement` · `application-for-commercial-register-annotation` · `agreement-fixing-lawyer-fees` · `data-accuracy-acknowledgment` · `shop-partnership-contract` · `goods-receipt-note`
+- **اللي اتغير:** نفس البنية (`<section id="deep-dive-v1">` + استبدال «أسئلة متكررة» العامة بأسئلة خاصة بالنوع + تحديث `FAQPage`). الترتيب من ملف GSC لأعلى ١٠٠ صفحة، بعد حل صفحات التحويل (٢٤ رابطًا) لصفحاتها الهدف.
+- **الكلمات المضافة لكل صفحة:** real-estate-brokerage-contract 534 · property-sale-contract 484 · document-receipt-acknowledgment 403 · salary-adjustment-request 408 · supply-agreement 431 · application-for-commercial-register-annotation 410 · agreement-fixing-lawyer-fees 407 · data-accuracy-acknowledgment 426 · shop-partnership-contract 425 · goods-receipt-note 433.
+- **اللى مالمسش:** نص العقد وأى بند قانونى — عناوين `h3` زى ما هى: real-estate-brokerage-contract 20 · property-sale-contract 24 · document-receipt-acknowledgment 5 · salary-adjustment-request 5 · supply-agreement 18 · application-for-commercial-register-annotation 3 · agreement-fixing-lawyer-fees 9 · data-accuracy-acknowledgment 5 · shop-partnership-contract 20 · goods-receipt-note 5.
+- **ملاحظة:** أربع صفحات كانت تحت ٤٠٠ كلمة بعد الإضافة (طلب التأشير، إقرار صحة البيانات، محضر الاستلام) فاتكمّلت بخطأ شائع إضافى وسؤال إضافى.
+- **مين نفّذها:** task agent «تعميق محتوى الصفحات» بأمر الوكيل الرئيسى
+- **التحقق:** بوابات pre-push + التحقق البصرى على الحي.
+
