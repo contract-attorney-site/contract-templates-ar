@@ -4315,3 +4315,15 @@
 - **مين نفّذها:** task agent «تعميق محتوى الصفحات» بأمر الوكيل الرئيسى
 - **التحقق:** `sh .githooks/pre-push` — ١٩ بوابة كلهم OK. والتحقق البصرى على الصفحات الحية بعد البناء.
 
+## 555 · تعميق ١٠ صفحات إضافية + رفع صفحتين للحد الأدنى (دفعة ٢ من ١٠٠)
+
+- **التاريخ والوقت:** 2026-12-15 20:18 EET
+- **الكوميت:** (الكوميت الحالى)
+- **عدد الصفحات:** ١٠ جديدة — `freelance-contract` · `saudi-employment-contract` · `individual-employment-contract` · `temporary-employment` · `seasonal-employment` · `general-official-power-of-attorney` · `special-power-of-attorney-to-lawyer` · `special-power-of-attorney-to-sell-property` · `special-power-of-attorney-to-buy-property` · `special-power-of-attorney-for-vehicle` — وتكميل صفحتين من الدفعة الأولى (`part-time-employment` · `free-work`) لزيادة خطأ شائع وسؤال.
+- **اللي اتغير:** نفس بنية الدفعة الأولى (`<section id="deep-dive-v1">`: قبل ما توقّع · البنود اللي لازم تراجعها · مثال معبأ · سطر نطاق) + استبدال «أسئلة متكررة» العامة بأسئلة خاصة بالنوع وتحديث `FAQPage` JSON-LD.
+- **الكلمات المضافة لكل صفحة:** freelance-contract 473 · saudi-employment-contract 476 · individual-employment-contract 429 · temporary-employment 431 · seasonal-employment 431 · general-official-power-of-attorney 447 · special-power-of-attorney-to-lawyer 429 · special-power-of-attorney-to-sell-property 463 · special-power-of-attorney-to-buy-property 438 · special-power-of-attorney-for-vehicle 417 · part-time-employment 431 · free-work 445.
+- **اللى مالمسش:** نص العقد وأى بند قانونى — عناوين `h3` زى ما هى: freelance-contract 12 · saudi-employment-contract 23 · individual-employment-contract 9 · temporary-employment 16 · seasonal-employment 15 · general-official-power-of-attorney 10 · special-power-of-attorney-to-lawyer 10 · special-power-of-attorney-to-sell-property 10 · special-power-of-attorney-to-buy-property 10 · special-power-of-attorney-for-vehicle 9 · part-time-employment 16 · free-work 16.
+- **ملاحظة تقنية:** صفحة `seasonal-employment` كان قسم الأسئلة فيها فيه سلوت إعلانى قبل `<h2>`، فالأداة اتعدلت تتعامل مع القسم بالبحث الموضعى بدل الـregex الثابت (السلوت الإعلانى اتحفظ زى ما هو).
+- **مين نفّذها:** task agent «تعميق محتوى الصفحات» بأمر الوكيل الرئيسى
+- **التحقق:** بوابات pre-push + التحقق البصرى على الحي.
+
