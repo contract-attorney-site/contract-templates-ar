@@ -4384,3 +4384,14 @@
 - **الترتيب:** اتعمل `fetch` لأحدث `main` الأول (كان فيه `6406392 content: deepen 9 zero-click pages (batch 6)`)، والتعديل اتعمل على النسخة الجديدة — فمفيش تعارض مع شغل وكيل المحتوى.
 - **مين نفّذها:** وكيل النشر (task agent «النشر — arabiccontracts.com») بأمر الوكيل الرئيسى
 - **التحقق:** على الحي بعد البناء: عنوان ووصف ٣ صفحات منهم مطابقين للحزمة.
+
+## 560 · تعميق ٩ صفحات من قائمة صفر النقرات (دفعة ٧)
+
+- **التاريخ والوقت:** 2026-12-15 20:44 EET
+- **الكوميت:** (الكوميت الحالى)
+- **عدد الصفحات:** ٩ — `partition-contract` · `mou-agreement` · `clearance-certificate` · `performance-bonus-request` · `key-handover-log` · `tenant-vacate-notice` · `hr-fixed-term-non-renewal` · `cf-delay-violation-deduction` · `f72-w42-bank-transfer-request`
+- **اللي اتغير:** نفس البنية. الصفحات غير العقدية (إخلاء طرف، طلب مكافأة، سجل مفاتيح، إخطار إخلاء، إشعار عدم تجديد، خصم غرامة، طلب تحويل بنكى) اتكتب لها «قبل ما…» و«الحقول اللي لازم تراجعها».
+- **الكلمات المضافة لكل صفحة:** partition-contract 419 · mou-agreement 423 · clearance-certificate 400 · performance-bonus-request 390 · key-handover-log 391 · tenant-vacate-notice 410 · hr-fixed-term-non-renewal 416 · cf-delay-violation-deduction 405 · f72-w42-bank-transfer-request 409.
+- **اللى مالمسش:** نص النموذج — عناوين `h3` زى ما هى: partition-contract 9 · mou-agreement 20 · clearance-certificate 4 · performance-bonus-request 6 · key-handover-log 5 · tenant-vacate-notice 14 · hr-fixed-term-non-renewal 0 · cf-delay-violation-deduction 6 · f72-w42-bank-transfer-request 6.
+- **مين نفّذها:** task agent «تعميق محتوى الصفحات» بأمر الوكيل الرئيسى
+- **التحقق:** بوابات pre-push + التحقق البصرى على الحي.
