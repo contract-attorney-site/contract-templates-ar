@@ -36,7 +36,7 @@ check orphan      python3 .github/internal/guard/guard_orphan_blank.py .
 check redirects   python3 .github/internal/guard/check-redirects.py
 check rekey       python3 .github/internal/guard/rekey.py --check
 check sitemap     python3 tools/sitemap.py --check
-# check ads removed 2026-12-15: tools/check-ads.py has never been in the repo (log 551)
+check ads         python3 tools/check-ads.py
 check links       python3 tools/check-links.py
 check counts      python3 tools/check-counts.py
 check glued       python3 tools/check-glued.py
