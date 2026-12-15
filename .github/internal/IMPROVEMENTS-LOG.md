@@ -4339,3 +4339,15 @@
 - **مين نفّذها:** task agent «تعميق محتوى الصفحات» بأمر الوكيل الرئيسى
 - **التحقق:** بوابات pre-push + التحقق البصرى على الحي.
 
+## 557 · تعميق ١٠ صفحات من قائمة GSC (دفعة ٤)
+
+- **التاريخ والوقت:** 2026-12-15 20:26 EET
+- **الكوميت:** (الكوميت الحالى)
+- **عدد الصفحات:** ١٠ — `document-file-cover` · `contractor-claim-letter` · `transport-vehicle-lease` · `land-lease` · `training-development` · `cleaning-services-contract` · `maintenance-contract` · `marketing-services` · `sales-rep-commission` · `bid-opening-minutes`
+- **اللي اتغير:** نفس البنية (`<section id="deep-dive-v1">` + أسئلة خاصة بالنوع + `FAQPage`). الصفحات اللي مش عقود (حافظة مستندات، مطالبة مالية، محضر فتح مظاريف) اتكتب لها عنوانان مخصصان: «قبل ما تستخدم…» و«الحقول اللي لازم تراجعها» بدل «البنود».
+- **الكلمات المضافة لكل صفحة:** document-file-cover 419 · contractor-claim-letter 425 · transport-vehicle-lease 415 · land-lease 423 · training-development 409 · cleaning-services-contract 415 · maintenance-contract 415 · marketing-services 426 · sales-rep-commission 422 · bid-opening-minutes 410.
+- **اللى مالمسش:** نص النموذج وأى بند — عناوين `h3` زى ما هى: document-file-cover 1 · contractor-claim-letter 0 · transport-vehicle-lease 15 · land-lease 25 · training-development 16 · cleaning-services-contract 20 · maintenance-contract 23 · marketing-services 16 · sales-rep-commission 16 · bid-opening-minutes 6.
+- **ملاحظة:** `c72-w08-cleaning-services` طلع صفحة تحويل بنص مختلف («النموذج ده بقى على صفحة تانية») فاتحوّل لصفحته الهدف `cleaning-services-contract`، وأداة التطبيق بقت تكتشف التحويل بأى نص.
+- **مين نفّذها:** task agent «تعميق محتوى الصفحات» بأمر الوكيل الرئيسى
+- **التحقق:** بوابات pre-push + التحقق البصرى على الحي.
+
