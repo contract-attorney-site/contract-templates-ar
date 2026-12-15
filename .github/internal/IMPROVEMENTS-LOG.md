@@ -4304,3 +4304,14 @@
 - **ملاحظة (مش عيب جديد):** نصوص اللينكات فى `all-pages.html` للسبع صفحات كانت أصلاً مختلفة عن عناوينها قبل التعديل (مثلاً «عقد خدمات تدريب وتطوير»)، فالتعديل ماوسّعش الفرق — بس لو المالك عايز الفهرس يطابق العناوين الجديدة، ده شغل منفصل.
 - **مين نفّذها:** وكيل النشر (task agent «النشر — arabiccontracts.com») بأمر الوكيل الرئيسى
 - **التحقق:** على الحي بعد البناء: عنوان التاب (`document.title`) فى متصفح حقيقى لـ٣ صفحات = العنوان الجديد.
+## 554 · تعميق ١٠ صفحات: محتوى أصلي حوالين النموذج (دفعة ١ من ١٠٠)
+
+- **التاريخ والوقت:** 2026-12-15 20:12 EET
+- **الكوميت:** (الكوميت الحالى)
+- **عدد الصفحات:** ١٠ — `residential-lease` · `furnished-apartment-lease` · `commercial-lease` · `villa-lease` · `car-lease` · `agricultural-land-lease` · `full-time` · `fixed-term-employment` · `part-time-employment` · `free-work`
+- **اللي اتغير:** لكل صفحة قسم جديد `<section id="deep-dive-v1">` فيه: «قبل ما توقّع …» (٦ أخطاء شائعة خاصة بالنوع)، و«البنود اللي لازم تراجعها في النموذج» (٥–٧ بنود بأسمائها الفعلية فى الصفحة وأثر تغيّرها حسب الحالة)، و«مثال معبأ» بسيناريو وأرقام، وسطر نطاق صريح. وكذلك استبدال قسم «أسئلة متكررة» العام (٤ أسئلة بنفس النص على مئات الصفحات) بـ٥ أسئلة خاصة بالنوع + سؤال النطاق، وتحديث `FAQPage` JSON-LD ليطابق النص الظاهر.
+- **الكلمات المضافة لكل صفحة:** residential-lease 670 · furnished-apartment-lease 539 · commercial-lease 513 · villa-lease 482 · car-lease 458 · agricultural-land-lease 478 · full-time 454 · fixed-term-employment 403 · part-time-employment 383 · free-work 397 (المتوسط 477)
+- **اللى مالمسش:** نص العقد وأى بند قانونى — عدد عناوين `h3` زى ما هو فى كل صفحة: residential-lease 25 · furnished-apartment-lease 16 · commercial-lease 23 · villa-lease 16 · car-lease 16 · agricultural-land-lease 16 · full-time 16 · fixed-term-employment 16 · part-time-employment 16 · free-work 16. صفر أرقام مواد قانونية، وصفر ادعاء قانونى محدد.
+- **مين نفّذها:** task agent «تعميق محتوى الصفحات» بأمر الوكيل الرئيسى
+- **التحقق:** `sh .githooks/pre-push` — ١٩ بوابة كلهم OK. والتحقق البصرى على الصفحات الحية بعد البناء.
+
