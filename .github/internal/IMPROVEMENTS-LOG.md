@@ -4395,3 +4395,14 @@
 - **اللى مالمسش:** نص النموذج — عناوين `h3` زى ما هى: partition-contract 9 · mou-agreement 20 · clearance-certificate 4 · performance-bonus-request 6 · key-handover-log 5 · tenant-vacate-notice 14 · hr-fixed-term-non-renewal 0 · cf-delay-violation-deduction 6 · f72-w42-bank-transfer-request 6.
 - **مين نفّذها:** task agent «تعميق محتوى الصفحات» بأمر الوكيل الرئيسى
 - **التحقق:** بوابات pre-push + التحقق البصرى على الحي.
+## 561 · تعميق ٨ صفحات: إكمال قائمة صفر النقرات (دفعة ٨)
+
+- **التاريخ والوقت:** 2026-12-15 20:49 EET
+- **الكوميت:** (الكوميت الحالى)
+- **عدد الصفحات:** ٨ — `f72-w46-order-cancellation` · `hr-medical-referral-hospital` · `debt-acknowledgment` · `partnership-contract` · `task-assignment` · `inter-warehouse-transfer-request` · `c62-05-preliminary-handover` · `salary-certificate`
+- **اللي اتغير:** نفس البنية. `calc-installments` **مستثناة**: صفحة حاسبة بتستشهد بمواد قانونية، وأى إضافة عليها تلمس محتوى قانونى — سيبناها.
+- **الكلمات المضافة لكل صفحة:** f72-w46-order-cancellation 405 · hr-medical-referral-hospital 373 · debt-acknowledgment 403 · partnership-contract 408 · task-assignment 361 · inter-warehouse-transfer-request 362 · c62-05-preliminary-handover 386 · salary-certificate 380.
+- **اللى مالمسش:** نص النموذج — عناوين `h3` زى ما هى: f72-w46-order-cancellation 6 · hr-medical-referral-hospital 0 · debt-acknowledgment 15 · partnership-contract 20 · task-assignment 5 · inter-warehouse-transfer-request 5 · c62-05-preliminary-handover 7 · salary-certificate 5.
+- **مين نفّذها:** task agent «تعميق محتوى الصفحات» بأمر الوكيل الرئيسى
+- **التحقق:** بوابات pre-push + التحقق البصرى على الحي.
+
