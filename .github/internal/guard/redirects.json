@@ -1,6 +1,6 @@
 {
  "_note": "خريطة التحويلات — مرجع الحقيقة. file_redirects: صفحات meta-refresh (ملفها موجود ومطابق). path_redirects: قواعد مسار بلا ملف. host_redirects: ملف حقيقى لكن الحافة بتحوّله (قاعدة Cloudflare) — المحتوى فى الريبو مش بيوصل للزائر.",
- "_count": 206,
+ "_count": 208,
  "file_redirects": {
   "/affiliate-marketing.html": "/commission.html",
   "/arbitration-agreement.html": "/commercial-arbitration-agreement.html",
@@ -158,6 +158,7 @@
   "/tpl-brokerage-buyer.html": "/brokerage-with-promise-to-buy.html",
   "/tpl-brokerage-buyer/index.html": "/brokerage-with-promise-to-buy.html",
   "/tpl-car-sale-retention.html": "/sale-of-car.html",
+  "/tpl-car-sale.html": "/sale-of-car.html",
   "/tpl-commission-agency.html": "/agency-commission-statement.html",
   "/tpl-contracting-works.html": "/contracting-contract.html",
   "/tpl-contracting-works/index.html": "/contracting-contract.html",
@@ -166,6 +167,7 @@
   "/tpl-distribution/index.html": "/distribution-agreement.html",
   "/tpl-easement.html": "/contract-establishing-easement.html",
   "/tpl-easement/index.html": "/contract-establishing-easement.html",
+  "/tpl-employment-fulltime.html": "/full-time-employment-contract.html",
   "/tpl-equipment-sale-retention.html": "/sale-with-retained-title.html",
   "/tpl-equipment-sale-retention/index.html": "/sale-with-retained-title.html",
   "/tpl-event-sponsorship.html": "/sponsorship-contract.html",
