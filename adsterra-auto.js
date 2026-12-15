@@ -9,7 +9,7 @@
   window.__adsterraLoaded = true;
 
   var ZONES = {
-    "arabiccontracts.com":          { top: "c99a212313848e0f01f04359f3098c60", mid: "305d789d46382ab3a92ec44cad3b49c7", foot: "cfa94c2efe5d62d17c16b58a83c382a6" },
+    /* store host disabled 2026-12-15: violating creative (digital-network-hub) served on /en/ */
     "en.arabiccontracts.com":       { top: "5201539f0fca853be6ea7b7c861737c9", mid: "83e57ae2fe9e026693c67dbef10a6c67", foot: "91ccfacb86a07d1cec19dd6ed7909053" },
     "articles.arabiccontracts.com": { top: "b639f5c7a700f998bf0cff548fbc6a79", mid: "4ca1443b981ec6d9164446962dc410c9", foot: "c63001fa4aecde0b86c29c7f35ba5f45" },
     "guides.arabiccontracts.com":   { top: "3cedbf9e3462e407a39342862f7e498d", mid: "d8b24f6533186bd497c4bcc15f4473ee", foot: "3a5767b1fb241047738bb552dadb86b6" }
