@@ -4362,3 +4362,14 @@
 - **مين نفّذها:** task agent «تعميق محتوى الصفحات» بأمر الوكيل الرئيسى
 - **التحقق:** بوابات pre-push + التحقق البصرى على الحي.
 
+## 559 · تعميق ٩ صفحات من قائمة صفر النقرات (دفعة ٦)
+
+- **التاريخ والوقت:** 2026-12-15 20:40 EET
+- **الكوميت:** (الكوميت الحالى)
+- **عدد الصفحات:** ٩ — `tenant-lease-termination-notice` · `hr-termination-mutual-agreement` · `hr-nosi-authorization` · `equipment-downtime-report` · `work-exit-permit` · `mutual-termination` · `egy-notary-no-marriage-obstacle` · `general-poa` · `power-of-attorney`
+- **اللي اتغير:** نفس البنية. صفحة `power-of-attorney` هي صفحة فهرس للتوكيلات، فأضيف لها قسم «قبل ما توقّع توكيلًا خاصًا» + «اللي لازم تراجعه في أي توكيل خاص» بدون قسم أسئلة (مفيش أسئلة على الصفحة أصلًا). باقى الصفحات غير العقدية اتكتب لها «قبل ما…» و«الحقول اللي لازم تراجعها».
+- **الكلمات المضافة لكل صفحة:** tenant-lease-termination-notice 425 · hr-termination-mutual-agreement 425 · hr-nosi-authorization 412 · equipment-downtime-report 408 · work-exit-permit 390 · mutual-termination 411 · egy-notary-no-marriage-obstacle 421 · general-poa 406 · power-of-attorney 368.
+- **اللى مالمسش:** نص النموذج — عناوين `h3` زى ما هى: tenant-lease-termination-notice 7 · hr-termination-mutual-agreement 2 · hr-nosi-authorization 0 · equipment-downtime-report 6 · work-exit-permit 5 · mutual-termination 16 · egy-notary-no-marriage-obstacle 13 · general-poa 0 · power-of-attorney 0.
+- **مين نفّذها:** task agent «تعميق محتوى الصفحات» بأمر الوكيل الرئيسى
+- **التحقق:** بوابات pre-push + التحقق البصرى على الحي.
+
