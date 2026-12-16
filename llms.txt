@@ -2,6 +2,8 @@
 
 > نماذج وعقود عربية جاهزة للتحميل بصيغة Word وPDF: نص كامل للقراءة، قابل للتعديل على بياناتك، بدون تسجيل حساب. النماذج للاسترشاد وليست استشارة قانونية.
 
+> آخر فحص للكتالوج: 2026-12-16 — العدد مطابق لـ catalog-index.json (1251 نموذجًا)، والموقع مجاني بالكامل: بلا أسعار وبلا بوابة دفع.
+
 ## الصفحات الأساسية
 - الكتالوج (1251 نموذجًا): https://arabiccontracts.com/catalog.html
 - كل النماذج أبجديًا: https://arabiccontracts.com/all-templates.html
@@ -9,7 +11,6 @@
 - من نحن: https://arabiccontracts.com/about/
 - تواصل: https://arabiccontracts.com/contact/
 - المفضلة: https://arabiccontracts.com/favorites/
-
 ## الأقسام
 - أجور وإجازات وجزاءات (108): https://arabiccontracts.com/catalog.html?cat=%D8%A3%D8%AC%D9%88%D8%B1%20%D9%88%D8%A5%D8%AC%D8%A7%D8%B2%D8%A7%D8%AA%20%D9%88%D8%AC%D8%B2%D8%A7%D8%A1%D8%A7%D8%AA
 - توثيق ووكالات وإقرارات (114): https://arabiccontracts.com/catalog.html?cat=%D8%AA%D9%88%D8%AB%D9%8A%D9%82%20%D9%88%D9%88%D9%83%D8%A7%D9%84%D8%A7%D8%AA%20%D9%88%D8%A5%D9%82%D8%B1%D8%A7%D8%B1%D8%A7%D8%AA
@@ -27,7 +28,6 @@
 - ملف الموظف ولوائحه (47): https://arabiccontracts.com/catalog.html?cat=%D9%85%D9%84%D9%81%20%D8%A7%D9%84%D9%85%D9%88%D8%B8%D9%81%20%D9%88%D9%84%D9%88%D8%A7%D8%A6%D8%AD%D9%87
 - خطابات الشكر والتهنئة (28): https://arabiccontracts.com/catalog.html?cat=%D8%AE%D8%B7%D8%A7%D8%A8%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B4%D9%83%D8%B1%20%D9%88%D8%A7%D9%84%D8%AA%D9%87%D9%86%D8%A6%D8%A9
 - تأمين وسفر وتدريب (54): https://arabiccontracts.com/catalog.html?cat=%D8%AA%D8%A3%D9%85%D9%8A%D9%86%20%D9%88%D8%B3%D9%81%D8%B1%20%D9%88%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8
-
 ## English
 - English catalog: https://arabiccontracts.com/en/catalog.html
 - English all templates: https://arabiccontracts.com/en/all-templates.html
