@@ -165,3 +165,13 @@ html body:has(.ccbar) .wafloat.wafloat{--wab:66px}
 :where(html:lang(ar)) .ac-builder-cta{font-family:Tajawal,"IBM Plex Sans Arabic",system-ui,sans-serif}
 :where(html:lang(ar)) .ac-bbar{font-family:Tajawal,"IBM Plex Sans Arabic",system-ui,sans-serif}
 :where(html:lang(ar)) .ac-bbar-src{font-family:Tajawal,"IBM Plex Sans Arabic",system-ui,sans-serif}
+
+/* ==== بلوك «جواب مباشر» (ac-da): سؤال الباحث بجملة جواب أولًا، فوق محتوى الصفحة ==== */
+.ac-da{margin:18px 0 22px;padding:18px 20px;text-align:start;background:#F7F4EC;border:1px solid #E4DCC8;border-inline-start:4px solid #D8B95C;border-radius:14px}
+.ac-da h2{margin:0 0 10px;text-align:start;font-size:20px;line-height:1.55;color:#12203A;font-weight:800}
+.ac-da p{margin:0 0 10px;text-align:start;font-size:16px;line-height:1.9;color:#243449}
+.ac-da ul{margin:0;padding-inline-start:20px}
+.ac-da li{text-align:start;font-size:15px;line-height:1.95;color:#2C3A4E;margin:0 0 5px}
+.ac-da li b{color:#12203A}
+.ac-da a{color:#826536;text-decoration:underline;text-underline-offset:2px}
+@media(max-width:700px){.ac-da{margin:14px 0 18px;padding:14px 15px}.ac-da h2{font-size:17px;line-height:1.5}.ac-da p{font-size:14.5px;line-height:1.85}.ac-da li{font-size:13.5px;line-height:1.85}}
