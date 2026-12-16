@@ -4609,3 +4609,13 @@
 - **العطل الثاني:** `/all-pages-en.html` كان بيشاور على `/en/real-estate-brokerage-contract.html` (404). اتغيّر لـ`/en/real-estate-brokerage.html` (200).
 - **قبل/بعد:** ٢٦ ملف (لينكات الإيميل) + سطر واحد في الكتالوج الإنجليزي. صفر تعديل في أي نص نموذج أو ملف تحميل.
 - **التحقق:** جيت كامل + فحص لايف إن مفيش `email-protection` في HTML الصفحات، واللينك الإنجليزي بيرجع 200.
+
+## 566 · ٣٠١ لسبع صفحات مكررة + إعادة توليد الخريطة
+
+- **التاريخ والوقت:** 2026-12-16 17:52 EET
+- **القاعدة:** في كل زوج صفحات بنفس العنوان، الأساسي هو الأكتر لينكات داخلية، والتعادل بيحسمه الشكل والأقدمية. التاني بيتحوّل ستَب ٣٠١ على الأساسي (مش بيتشال) عشان أي لينك خارجي قديم يفضل شغال.
+- **الأزواج:** `receipt-of-contract-execution-technical-standards` ← `contractor-performance-receipt` (١٢ مقابل ٨) · `f72-w24-purchase-request` ← `purchase-request` (٢ مقابل ٥٩) · `supplier-performance-evaluation` ← `f72-w25-vendor-evaluation` (٦ مقابل ٩) · `hr-employment-contract-renewal-agreement` ← `hr-contract-renewal-agreement` (٨ مقابل ١٠) · `hr-employment-contract-review-notice` ← `hr-contract-review-notice` (١٠ مقابل ١٣) · `software-development-contract` ← `software-development` (٠ مقابل ١٩) · `shurut/index.html` ← `/terms/` (٠ مقابل ٢٧٢٧).
+- **مستثنى:** `explained/car-lease.html` و`explained/car-rental.html` — المحتوى مختلف فعلًا (تشابه ٠٫٢٦)، فمش مكرر. اتغيّر عنوان وH1 كل واحدة لكلمة مختلفة.
+- **الخريطة:** أُعيد توليدها بعد الاستبعاد: ٣٠٤٨ لينك (كانت ٣٠٤٩؛ الصفحات السبعة بقت ستَب مستبعدة تلقائيًا).
+- **قبل/بعد:** ٧ صفحات بقت ستَب + `redirects.json` (٢٠٨ → ٢١٤) + صفحتين اتغيّر عنوانهم وH1.
+- **التحقق:** جيت كامل + فحص لايف بعد البناء.
