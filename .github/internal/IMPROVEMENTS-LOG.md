@@ -4640,3 +4640,11 @@
 - **قبل/بعد:** أسئلة مخفية ٢٩ → ٠ · سكيما غلط ٣١ → ٠ · صور بدون alt ١٣ → ٠.
 - **اللي **م**اتعملش:** تفريد السؤال المكرر «هل هذا استشارة قانونية؟» في ٥٥٢ صفحة — محتاج كتابة سؤال خاص بكل نموذج.
 - **التحقق:** جيت كامل + فحص لايف بعد البناء.
+
+## قرار ٥٦٩ · الملفات في `/files/` و`/en/files/` ممنوعة من الفهرسة بالكامل
+
+- **التاريخ:** 2026-12-16
+- **القرار (المالك، عبر الوكيل الرئيسي):** كل المسارات تحت `/files/` و`/en/files/` تفضل `noindex, nofollow` عن طريق قاعدة Transform Rule على Cloudflare. **مفيش استثناءات** — صفحة التحميل هي اللي تظهر في نتائج البحث، مش الملف الخام.
+- **التنفيذ الحالي:** قاعدة «noindex files downloads (X-Robots-Tag)» مفعّلة على الزون، شرطها `starts_with(http.request.uri.path, "/files/") or starts_with(http.request.uri.path, "/en/files/")`، والإجراء `set X-Robots-Tag: noindex, nofollow`.
+- **التحقق (٩:٤٥ م، `curl -I`):** الأربعة الملفات المذكورة في الطلب — application-for-commercial-register-annotation · tender-opening-minutes · customer-account-statement · salary-certificate — كلهم **200** و`x-robots-tag: noindex, nofollow` و`content-type: application/pdf`. التحميل شغال، والمحتوى والأسماء ما اتغيّرش.
+- **ممنوع مستقبلًا:** أي شغل يضيف استثناء للمسارات دي، أو يشيل القاعدة، يحتاج قرار مالك صريح.
