@@ -4457,3 +4457,102 @@
 - **قبل/بعد:** `robots.txt` +سطر · `books/coloring/robots.txt` +سطرين · صفحة `/search/index.html` جديدة. صفر تعديل في أي صفحة محتوى.
 - **مين نفّذها:** وكيل النشر (task agent «النشر — arabiccontracts.com») بأمر الوكيل الرئيسى (تعديلات تقنية آمنة).
 - **التحقق:** بعد البناء: `/robots.txt` يعلن الثلاث سوايتماب · `/search?q=إيجار` يحوّل لـ`/?q=إيجار` · `/search` يحوّل للرئيسية.
+## 560 · تعميق ٩ صفحات من قائمة صفر النقرات (دفعة ٧)
+
+- **التاريخ والوقت:** 2026-12-15 20:44 EET
+- **الكوميت:** (الكوميت الحالى)
+- **عدد الصفحات:** ٩ — `partition-contract` · `mou-agreement` · `clearance-certificate` · `performance-bonus-request` · `key-handover-log` · `tenant-vacate-notice` · `hr-fixed-term-non-renewal` · `cf-delay-violation-deduction` · `f72-w42-bank-transfer-request`
+- **اللي اتغير:** نفس البنية. الصفحات غير العقدية (إخلاء طرف، طلب مكافأة، سجل مفاتيح، إخطار إخلاء، إشعار عدم تجديد، خصم غرامة، طلب تحويل بنكى) اتكتب لها «قبل ما…» و«الحقول اللي لازم تراجعها».
+- **الكلمات المضافة لكل صفحة:** partition-contract 419 · mou-agreement 423 · clearance-certificate 400 · performance-bonus-request 390 · key-handover-log 391 · tenant-vacate-notice 410 · hr-fixed-term-non-renewal 416 · cf-delay-violation-deduction 405 · f72-w42-bank-transfer-request 409.
+- **اللى مالمسش:** نص النموذج — عناوين `h3` زى ما هى: partition-contract 9 · mou-agreement 20 · clearance-certificate 4 · performance-bonus-request 6 · key-handover-log 5 · tenant-vacate-notice 14 · hr-fixed-term-non-renewal 0 · cf-delay-violation-deduction 6 · f72-w42-bank-transfer-request 6.
+- **مين نفّذها:** task agent «تعميق محتوى الصفحات» بأمر الوكيل الرئيسى
+- **التحقق:** بوابات pre-push + التحقق البصرى على الحي.
+## 561 · تعميق ٨ صفحات: إكمال قائمة صفر النقرات (دفعة ٨)
+
+- **التاريخ والوقت:** 2026-12-15 20:49 EET
+- **الكوميت:** (الكوميت الحالى)
+- **عدد الصفحات:** ٨ — `f72-w46-order-cancellation` · `hr-medical-referral-hospital` · `debt-acknowledgment` · `partnership-contract` · `task-assignment` · `inter-warehouse-transfer-request` · `c62-05-preliminary-handover` · `salary-certificate`
+- **اللي اتغير:** نفس البنية. `calc-installments` **مستثناة**: صفحة حاسبة بتستشهد بمواد قانونية، وأى إضافة عليها تلمس محتوى قانونى — سيبناها.
+- **الكلمات المضافة لكل صفحة:** f72-w46-order-cancellation 405 · hr-medical-referral-hospital 373 · debt-acknowledgment 403 · partnership-contract 408 · task-assignment 361 · inter-warehouse-transfer-request 362 · c62-05-preliminary-handover 386 · salary-certificate 380.
+- **اللى مالمسش:** نص النموذج — عناوين `h3` زى ما هى: f72-w46-order-cancellation 6 · hr-medical-referral-hospital 0 · debt-acknowledgment 15 · partnership-contract 20 · task-assignment 5 · inter-warehouse-transfer-request 5 · c62-05-preliminary-handover 7 · salary-certificate 5.
+- **مين نفّذها:** task agent «تعميق محتوى الصفحات» بأمر الوكيل الرئيسى
+- **التحقق:** بوابات pre-push + التحقق البصرى على الحي.
+
+
+## 555 · zero-click v2: وصف `property-management-contract` (الباقى كان مطابق من ٥٥٤)
+
+- **التاريخ والوقت:** 2026-12-15 20:53 EET
+- **الكوميت:** (الكوميت الحالى)
+- **عدد الصفحات:** صفحة واحدة اتغيرت فعليًا
+- **اللي اتغير:** حزمة `zero-click-titles` v2 (٣٠ صفحة فى السكربت). المقارنة مع الريبو بعد `fetch` لأحدث `main` (`d8df7a1`): **٢٩ صفحة قيمها مطابقة أصلًا** للى نزل فى مدخل ٥٥٤، والتغيير الحقيقى الوحيد هو `<meta name="description">` لصفحة `/property-management-contract.html` (العنوان زي ما هو). الفحص الآلى: صفر تغيير خارج `<title>`/`description`. `rekey`: `stale_refs=0`.
+- **مين نفّذها:** وكيل النشر (task agent «النشر — arabiccontracts.com») بأمر الوكيل الرئيسى
+- **التحقق:** على الحي بعد البناء: العنوان والوصف الجداد لـ٣ صفحات (منهم property-management-contract) مطابقين للريبو.
+
+## 556 · إزالة ادعاءات مخالفة للواقع: المحامى الممارس فى /en/privacy/ + الطلبات المخصصة فى /contact/ + رقم واتساب من /en/contact/
+
+- **التاريخ والوقت:** 2026-12-15 21:07 EET
+- **الكوميت:** (الكوميت الحالى)
+- **عدد الصفحات:** ٣ — `en/privacy/index.html` · `contact/index.html` · `en/contact/index.html`
+- **اللي اتغير:**
+  - **`/en/privacy/`:** اتشال «This store is operated by a practising lawyer» و«Postal address, commercial register and tax card are being completed…» — الصفحة مكانتش بتقول الحقيقة (المتجر مش مُدار من محامٍ ممارس، والعنوان والسجل والبطاقة الضريبية مش «بتتكمل»). الباقى زى ما هو.
+  - **`/contact/`:** اتشال «الطلبات المخصصة» من `<title>` و`og:title` و`description` (الخدمة اتلغت ٨ ديسمبر)، والوصف بقى «الدعم والاستفسارات»؛ والقناة الأساسية بقت الإيميل `contractstore2027@outlook.com` مع واتساب كبديل. واتشال كمان «طلبات الشراء» من سطر الدعم (المتجر مجانى).
+  - **`/en/contact/`:** رقم الواتساب اتشال نهائيًا — صفر `wa.me` وصفر `201094475294` فى الصفحة: أيقونة الهيدر العائمة، والزرار العائم `.wafloat`، ولينك المتن، ولينك الفوتر — كله بقى إيميل `contractstore2027@outlook.com`. (سكربت `wa-float.js` بيفضل محمَّل بس بيرجع فورًا لو مفيش `.wafloat`.)
+- **قبل/بعد:** ٣ ملفات، ٧ أسطر داخلة و٧ خارجة. `rekey`: `stale_refs=0`. البوابة ١٨/١٨ OK.
+- **مين نفّذها:** وكيل النشر (task agent «النشر — arabiccontracts.com») بأمر الوكيل الرئيسى
+- **التحقق:** على الحي بعد البناء: الصفحات التلاتة بترجّع ٢٠٠، و`grep` على الحي مش لاقى الرقم فى `/en/contact/` ولا «practising lawyer» فى `/en/privacy/`.
+
+> **تكملة ٥٥٦:** أول كوميت ساب `og:title` فى `/contact/` فيه «الطلبات المخصصة» (الاستبدال وقع على `<title>` بس). اتصلح فى الكوميت اللى بعده، والصفحة دلوقتى صفر occurrence للعبارة.
+
+> **تكملة ٥٥٦ (ب):** بناءً على قرار المالك: جملة «contact us on WhatsApp» اتشالت من `/en/privacy/` هى وقسم «Who we are» اللى فضل فاضى بعدها — مفيش نص جديد، والقسم هيرجع بنصه فى حزمة السياسات (بند ٤). رقم الواتساب فى باقى الموقع (٣٠٩٢ صفحة) **مالمسش** بقرار المالك: الأيقونة لينك مسموحة، الممنوع ظهور الرقم كنص.
+
+## 557 · الصفحات الثمانية (شروط/خصوصية/تسليم واسترداد/تواصل) بنص وكيل السياسات — جاهزة للنشر ١٦ ديسمبر ١٠:٠٠
+
+- **التاريخ والوقت:** 2026-12-15 21:30 EET (تجهيز؛ النشر مجدول بكرة ١٠ الصبح بأمر الوكيل الرئيسى)
+- **الكوميت:** (الكوميت الحالى)
+- **عدد الصفحات:** ٨ — `/terms/` · `/privacy/` · `/refund/` · `/contact/` · `/en/terms/` · `/en/privacy/` · `/en/refund/` · `/en/contact/`
+- **المصدر:** `pageshelf-policies-pack-2026-12-15-992c245a.md` أقسام ٢.١–٢.٤ (عربى) و٣.١–٣.٤ (إنجليزى). النص منقول حرفيًا؛ التحويل من ماركداون لـHTML بـ`apply_policies.py` (عناوين `###` → `<h2>`، قوايم → `<ul><li>`، وbold/links).
+- **اللى اتغير:** جسم كل صفحة من بعد سلوت الإعلان لـ`</main>`، وسطر «آخر تحديث» بقى ١٥ ديسمبر ٢٠٢٦ (فى مكانه تحت الـ`<h1>`، مش سطر زيادة). القالب (head/nav/footer/السكربتات/مفاتيح `?v=`) زى ما هو.
+- **تصحيحات ميتا لازمّة عشان الصفحات متتناقضش مع نفسها:**
+  - عنوان `/privacy/` كان فيه تاريخ قديم (١٢ ديسمبر) → ١٥ ديسمبر.
+  - `/refund/` بقى «سياسة التسليم والاسترداد» فى `<title>` و`<h1>` (زى اسم القسم المعتمد)، و`/en/refund/` H1 بقى «Refund and Delivery Policy».
+  - وصف `/terms/` كان بيقول «الصياغة المخصصة» (خدمة ملغاة) → وصف جديد من نص القسم.
+  - وصف `/refund/` كان بيقول «استرداد المدفوعات للمنتجات الرقمية» (الموقع مجانى) → وصف جديد.
+  - وصف `/en/contact/` كان بيقول «reach the store on WhatsApp» → بقى بالإيميل.
+- **قبل/بعد:** جسم الصفحات: terms ٣٢٧٧→٣٢٦٠ · privacy ٥١٨٨→٢٦٢٠ · refund ٦٥٤→١٣٩٩ · contact ٥٥٣→٩٢٠ · en/terms ٣٢٥٤→٣٧٦٥ · en/privacy ٣١٨٨→٣١٦٦ · en/refund ٧٧٨→١٧١١ · en/contact ٢٨٤→١١١٤ (حروف). صفر بقايا ماركداون (`**`/`###`/links خام). `rekey`: `stale_refs=0`. البوابة ١٨/١٨ OK.
+- **مين نفّذها:** وكيل النشر (task agent «النشر — arabiccontracts.com») بأمر الوكيل الرئيسى
+- **التحقق:** بعد النشر بكرة: الصفحات التمانية ٢٠٠، والنص مطابق للحزمة، ومفيش «بعد الدفع» ولا «الصياغة المخصصة» ولا واتساب فى `/en/contact/`.
+
+## 558 · تحويلان لعنوانين ميتين كانوا بيوصلوا 404 من المدونة
+
+- **التاريخ والوقت:** 2026-12-15 22:47 EET
+- **الكوميت:** (الكوميت الحالى)
+- **المشكلة:** صفحة «المكتبة القانونية» على `articles.arabiccontracts.com` (`/p/blog-page_02.html`) كانت بتشاور على عنوانين على الموقع بيرجعوا 404: `/tpl-car-sale.html` و`/tpl-employment-fulltime.html`. فحص ٥٢ لينك داخلى على المدونة (الرئيسية + الـ٨ صفحات المنشورة) لقى الاتنين دول بس ميتين.
+- **اللى اتعمل:**
+  - المدونة: اللينكين اتحوّلوا للعنوانين الحقيقيين `/sale-of-car.html` و`/full-time-employment-contract.html` (الاتنين ٢٠٠، والعنوان مطابق لنص اللينك). الصفحة اتنشرت تانى من محرّر Blogger، والتحقق اللايف: صفر occurrence للعنوانين القدام و٨٢ لينك زى ما هم.
+  - الموقع: ملفَّى meta-refresh جديدين بنفس قالب الـ٢٠٦ تحويلات (`/tpl-car-sale.html` ١٧٨١ بايت · `/tpl-employment-fulltime.html` ١٨٣٥ بايت)، واتسجلوا فى `file_redirects` و`_count` بقى ٢٠٨.
+- **قبل/بعد:** ملفان جديدان + `redirects.json` سطرين وعدّاد. صفر تعديل فى أى صفحة محتوى.
+- **مين نفّذها:** وكيل النشر (task agent «النشر — arabiccontracts.com») بأمر الوكيل الرئيسى، وقرار المالك إن التحويلات إصلاح 404 مش نشر محتوى.
+- **التحقق:** بعد البناء: `/tpl-car-sale.html` و`/tpl-employment-fulltime.html` يرجّعوا ٢٠٠ مع meta-refresh للهدف، والهدفين ٢٠٠.
+- **ملاحظة النشر:** النشر العام موقوف بأمر المالك. كوميت الـ٨ صفحات سياسات (`e0a2e80`) محفوظ على فرع محلى `policies-staged-16dec` ومش مدفوع، والـpush ده فيه التحويلين بس.
+
+## 559 · robots.txt يعلن خريطة الإنجليزية · و/search بقى مسار حي
+
+- **التاريخ والوقت:** 2026-12-16 07:05 EET
+- **الكوميت:** (الكوميت الحالى)
+- **المشكلة (١):** `/robots.txt` كان بيعلن `sitemap.xml` و`books/coloring/sitemap-coloring.xml` بس، وخريطة الإنجليزية `https://arabiccontracts.com/en/sitemap.xml` (٣٤٦ رابط، كلها ٢٠٠) مش معلنة في أي robots. و`books/coloring/robots.txt` كان بيعلن خريطة الألوان لوحدها. يعني نفس المضيف بيردّ بقوائم سايت ماب مختلفة حسب المسار.
+- **الإصلاح (١):** `robots.txt` بقى يعلن الثلاثة (عربي + إنجليزي + ألوان)، و`books/coloring/robots.txt` بقى يعلن نفس الثلاثة. اتأكدت بـGooglebot UA إن `/robots.txt` بيرجّع الملف الصح (٢٠٠) مش صفحة ٤٠٤.
+- **المشكلة (٢):** `/search` و`/search/` و`/search?q=` كلهم ٤٠٤، ومفيش أي صفحة بتشاور عليهم. والـ`SearchAction` في ٣٤ صفحة بيشاور على `https://arabiccontracts.com/?q={q}`.
+- **الإصلاح (٢):** `/search/index.html` جديد: بيحوّل `?q=` إلى `/?q=` (وبدون q يروح للرئيسية)، `noindex`، و`canonical` للرئيسية، و`<a>` بديل لغير الجافاسكربت. الـ`SearchAction` **مالمسش** لأنه شغال فعلاً: اتأكدت في المتصفح إن `/?q=إيجار` بيملأ خانة البحث ويقطّع النتائج («ظاهر ١٢ من ٦١»).
+- **قبل/بعد:** `robots.txt` +سطر · `books/coloring/robots.txt` +سطرين · صفحة `/search/index.html` جديدة. صفر تعديل في أي صفحة محتوى.
+- **مين نفّذها:** وكيل النشر (task agent «النشر — arabiccontracts.com») بأمر الوكيل الرئيسى (تعديلات تقنية آمنة).
+- **التحقق:** بعد البناء: `/robots.txt` يعلن الثلاث سوايتماب · `/search?q=إيجار` يحوّل لـ`/?q=إيجار` · `/search` يحوّل للرئيسية.
+
+## 560 · /general-release.html خرج من noindex ودخل السايت ماب · و/guides-hub و/legal-library اتأكد إنهم صفحات تحويل مش محتوى
+
+- **التاريخ والوقت:** 2026-12-16 13:50 EET
+- **الطلب:** ٣ صفحات «محتوى حقيقي» متشالة من الفهرسة بتاج `noindex,follow`: `/general-release.html` · `/guides-hub/` · `/legal-library/`.
+- **اللي اتعمل:** `/general-release.html` بس: اتشال منه `<meta name="robots" content="noindex,follow">` (صفحة حقيقية، canonical على نفسها، `h1` + ٣ عناوين، ومربوطة من الكتالوج والمقالات)، واتضاف لـ`sitemap.xml` بسطر واحد بتاريخ النهاردة. السايت ماب اتظبط يدويًا عشان المولّد بيعيد ختم `lastmod` على ٣٠٤١ رابط بتاريخ النهاردة (الملفات كلها mtime النهاردة)، وده كان هيقول لجوجل إن كل الموقع اتغير.
+- **اللي **م**اتعملش وليه:** `/guides-hub/` و`/legal-library/` مش صفحات محتوى — كل واحدة صفحة تحويل ٣ سطور (`meta refresh` + `location.replace`) على `/articles/`، و`canonical` على `/articles/`، ومفيش أي متن. شيل `noindex` عنهم كان هيدخّل صفحة تحويل في الفهرس كنسخة مكررة من `/articles/`. لو المالك عايزهم hubs بمحتوى حقيقي، ده محتوى جديد ويروح له الأول.
+- **قبل/بعد:** سطر واحد في `general-release.html` + سطر في `sitemap.xml`. صفر تغيير في أي نص.
+- **مين نفّذها:** وكيل النشر بأمر الوكيل الرئيسى.
+- **التحقق:** بعد البناء: `/general-release.html` من غير تاج robots، والسايت ماب فيه ٣٠٤٩ رابط منها الصفحة دي.
