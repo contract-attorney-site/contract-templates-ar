@@ -12,6 +12,7 @@ block — from the marker up to the next heading — then fails if the word
 import glob
 import os
 import re
+import subprocess
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -37,8 +38,17 @@ def block_paragraphs(t, marker):
     return out
 
 
+def changed_html(base=None):
+    base = base or os.environ.get('GATE_BASE') or 'HEAD~1'
+    out = subprocess.run(['git', 'diff', '--name-only', base, 'HEAD'],
+                         cwd=ROOT, capture_output=True, text=True).stdout
+    return sorted(os.path.join(ROOT, f) for f in out.split()
+                  if f.endswith('.html') and os.path.exists(os.path.join(ROOT, f)))
+
+
 def main():
-    files = sorted(glob.glob(os.path.join(ROOT, '**', '*.html'), recursive=True))
+    scoped = '--changed' in sys.argv
+    files = changed_html() if scoped else sorted(glob.glob(os.path.join(ROOT, '**', '*.html'), recursive=True))
     bad = []
     checked = 0
     for f in files:

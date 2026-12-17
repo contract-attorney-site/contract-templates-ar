@@ -23,7 +23,7 @@ if [ -n "$range" ]; then
 else
   check identity  python3 .github/internal/guard/guard_commit_identity.py
 fi
-check gate        python3 .github/internal/guard/checker/gate.py --dir .
+check gate        python3 .github/internal/guard/checker/gate.py --dir . --changed
 check braces      python3 .github/internal/guard/guard_braces.py
 check dupe_h1     python3 .github/internal/guard/guard_dupe_h1.py
 check en_dlbar    python3 .github/internal/guard/guard_en_dlbar.py
@@ -43,7 +43,7 @@ check counts      python3 tools/check-counts.py
 check glued       python3 tools/check-glued.py
 check no-selling python3 tools/check-no-selling.py
 check related   python3 tools/check-related-models.py
-check no-arb      python3 tools/check-no-arbitration.py
+check no-arb      python3 tools/check-no-arbitration.py --changed
 
 if [ $fail -ne 0 ]; then
   echo

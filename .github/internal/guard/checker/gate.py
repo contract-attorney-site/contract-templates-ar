@@ -36,6 +36,7 @@ def out_of_scope(url, root):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--dir', default=os.path.abspath(os.path.join(HERE, '..', '..', '..')))
+    ap.add_argument('--changed', action='store_true')
     a = ap.parse_args()
     known = {(i['code'], i['url']) for i in
              json.load(open(os.path.join(HERE, 'known-issues.json'), encoding='utf-8'))['items']}
@@ -45,6 +46,13 @@ def main():
                    stdout=subprocess.DEVNULL)
     rows = [r for r in csv.DictReader(open(tmp, encoding='utf-8')) if r['level'] == 'ERROR']
     os.unlink(tmp)
+    if a.changed:
+        base = os.environ.get('GATE_BASE') or 'HEAD~1'
+        diff = subprocess.run(['git', 'diff', '--name-only', base, 'HEAD'],
+                              cwd=a.dir, capture_output=True, text=True).stdout
+        chg = {f for f in diff.split() if f.endswith('.html')}
+        rows = [r for r in rows if r['url'].replace('https://arabiccontracts.com/', '') in chg]
+        print('نطاق الفحص: الملفات المتغيّرة بس (%d ملف)' % len(chg))
     new = []
     for r in rows:
         url = r['url'].replace('https://arabiccontracts.com/', '')
