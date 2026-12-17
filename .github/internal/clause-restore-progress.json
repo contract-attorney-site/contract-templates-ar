@@ -1,5 +1,5 @@
 {
- "cursor": 145,
+ "cursor": 162,
  "done": [
   "accounting-services-contract.html",
   "asset-sale-agreement.html",
@@ -120,7 +120,24 @@
   "sale-of-standing-crop.html",
   "sale-of-undivided-share.html",
   "sale-of-usufruct.html",
-  "sale-of-vacant-land.html"
+  "sale-of-vacant-land.html",
+  "sale-with-deposit.html",
+  "sale-with-inspection-option.html",
+  "sale-with-retained-title.html",
+  "services-provision-contract.html",
+  "settlement-in-vacant-land-eviction-case.html",
+  "settlement-with-bankrupt-after-adjudication.html",
+  "shop-partnership-contract.html",
+  "sla-agreement.html",
+  "speculative-sale-of-estate.html",
+  "sponsorship-contract.html",
+  "store-mgmt-contract.html",
+  "subcontracting-contract.html",
+  "sublease-contract.html",
+  "technical-services-contract.html",
+  "travel-agency-contract.html",
+  "usufruct-investment-contract.html",
+  "vacant-land-sale-contract.html"
  ],
  "skipped": [
   "commercial-lease.html",
