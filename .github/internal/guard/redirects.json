@@ -1,6 +1,6 @@
 {
  "_note": "خريطة التحويلات — مرجع الحقيقة. file_redirects: صفحات meta-refresh (ملفها موجود ومطابق). path_redirects: قواعد مسار بلا ملف. host_redirects: ملف حقيقى لكن الحافة بتحوّله (قاعدة Cloudflare) — المحتوى فى الريبو مش بيوصل للزائر.",
- "_count": 752,
+ "_count": 720,
  "file_redirects": {},
  "path_redirects": {
   "/c72-w14-business-sale": "/business-sale.html",
@@ -722,9 +722,7 @@
   "/tpl-equipment-sale-retention/index.html": "/sale-with-retained-title.html",
   "/tpl-general-partnership/index.html": "/partnership-contract.html",
   "/f63-h15-payment-voucher/index.html": "/disbursement-memo.html",
-  "/encyclopedia/work/catalog.html": "/encyclopedia/work/",
-  "/fixed-term-employment-contract-egypt.html": "/employment-contracts.html",
-  "/fixed-term-employment-contract-egypt": "/employment-contracts.html"
+  "/encyclopedia/work/catalog.html": "/encyclopedia/work/"
  },
  "host_redirects": {
   "/civil-code-131-1948/article-127.html": "/civil-code-131-1948/chapter-01.html",
