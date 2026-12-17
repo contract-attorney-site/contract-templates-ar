@@ -1,3 +1,9 @@
+# ⚠️ ملف مرجعى فقط — مش بيتنفّذ على GitHub Pages.
+# GitHub Pages مبيقراش `_redirects` (ده اصطلاح Netlify / Cloudflare Pages).
+# اتأكدنا لايف 2026-12-17: /web-development و /sale بيرجعوا 200 مش 301،
+# و /contract-templates-en/anything بيرجع 404 مش 301.
+# الـ301 الحقيقى بيتعمل بقاعدة على Cloudflare (Bulk Redirects).
+# التحويلات الباقية صفحات meta-refresh مسجّلة فى .github/internal/guard/redirects.json.
 /web-development.html /software-development.html 301
 /c72-w14-business-sale.html /business-sale.html 301
 /web-development /software-development.html 301

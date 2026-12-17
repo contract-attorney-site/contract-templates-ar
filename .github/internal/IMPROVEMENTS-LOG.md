@@ -4777,3 +4777,12 @@
 - **السبب:** التلاتة في **Bulk Redirects** على Cloudflare (قائمة `arabic_contracts_stubs`) بهدف مختلف عن `redirects.json`.
 - **محاولة الإصلاح:** الجلسة المحفوظة بتسمح بـ**DELETE** على بنود القائمة (اتنفّذ بنجاح قبل كده)، لكن **PUT/POST/PATCH** مرفوضين (`invalid_json` / `Method not allowed for this authentication scheme`) — التعديل محتاج واجهة الداشبورد أو API token. **لم يتم أي تغيير على التلاتة.**
 - **الاستخدام:** `python3 tools/check-redirects-live.py --from-redirects-json` · `--pairs file.json` · `--json`.
+
+## 582 · توثيق حقيقة التحويلات + `_redirects` مش مستخدم
+
+- **التاريخ والوقت:** 2026-12-17 14:54 EET
+- **الغرض:** سؤال المالك «إزاى `redirects.json` بيتحوّل لتحويلات فعلية؟» — الإجابة اتقاست، والملف المضلِّل اتوثّق.
+- **القياس (١٠٣٥ زوجًا، فحص لايف):** **٢٠٧** بيرجعوا **301** (من Cloudflare Bulk Redirects) · **٨٢٨** بيرجعوا **200** صفحة meta-refresh + `noindex` + `canonical` على الهدف. عيّنة: `/tpl-car-sale.html` = 200 → `/sale-of-car.html`. **الريبو مبيولّدش 301 خالص.**
+- **`_redirects` (٩ سطور):** **مالوش أى تأثير** على GitHub Pages. الدليل لايف: `/web-development` = 200 (الملف بيقول 301) · `/sale` = 200 (الملف بيقول 301) · `/contract-templates-en/anything` = 404 (الملف بيقول 301). الأربعة اللي بـ`.html` بيرجعوا 301 من **الحافة** مش من الملف.
+- **الأثر المقاس (Search Console، آخر ٣ أشهر):** **٣٢٧** ستَب عندهم ظهور · **٢٣٠٨** ظهور · **١١١** نقرة = **٤٥٪** من نقرات الموقع (٢٤٤). الحد الأدنى المؤكد: جدول GSC بيقف عند ١٠٠٠ صف وفيه ٩٤٪ من الظهور و١٠٠٪ من النقرات.
+- **الموقع:** هيدر تحذيرى فى أول `_redirects` + قسم «قاعدة رابعة» فى `.github/internal/guard/README.md`. **صفر تغيير** فى `redirects.json` أو أى صفحة أو أى نص عقد.
