@@ -1,0 +1,80 @@
+name: link-cluster-pillars
+# الأمر الدائم ٣ (خطة حسن): كل صفحة فرعية ترجع لصفحتها المحورية.
+# المحور نفسه هو اللي بيحدد صفحاته: أي صفحة عقد مرتبطة من /namadhij/<section>/ بتاخد
+# لينك راجع للمحور بنص «كل <عنوان المحور>». بتتخطى الصفحات اللي بيطالبها أكتر من محور،
+# واللي مفيهاش بلوك «عقود ذات صلة»، واللي فيها اللينك أصلًا (الوركفلو آمن لو اشتغل تاني).
+on:
+  push:
+    paths:
+      - '.github/workflows/link-cluster-pillars.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  link:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: add pillar back-links to cluster pages
+        run: |
+          set -e
+          python3 - <<'PY'
+          import glob, os, re
+          STYLE = ('style="color:#826536!important;font-weight:600;text-decoration:none!important;'
+                   'background:transparent!important;display:inline-flex;align-items:center;min-height:24px"')
+          START, END = 'related-contracts:start', 'related-contracts:end'
+          rev, anchor = {}, {}
+          for p in sorted(glob.glob('namadhij/*/index.html')):
+              pillar = '/' + os.path.dirname(p) + '/'
+              if pillar == '/namadhij/':
+                  continue
+              html = open(p, encoding='utf-8').read()
+              m = re.search(r'<h1[^>]*>(.*?)</h1>', html, re.S)
+              title = re.sub(r'<[^>]+>', '', m.group(1)).strip() if m else ''
+              title = re.sub(r'\s*\d+\s*نموذج\S*', '', title).strip()
+              anchor[pillar] = ('كل ' + title) if title else 'كل النماذج'
+              for x in set(re.findall(r'href="/([a-z0-9-]+\.html)"', html)):
+                  rev.setdefault(x, set()).add(pillar)
+          changed, skipped_amb, skipped_block = [], 0, 0
+          for page, pillars in rev.items():
+              if len(pillars) != 1:
+                  skipped_amb += 1
+                  continue
+              pillar = next(iter(pillars))
+              if not os.path.exists(page):
+                  continue
+              html = open(page, encoding='utf-8').read()
+              if pillar in html:
+                  continue
+              if START not in html or END not in html:
+                  skipped_block += 1
+                  continue
+              a, b = html.index(START), html.index(END)
+              block = html[a:b]
+              m = re.search(r'</ul>', block)
+              if not m:
+                  skipped_block += 1
+                  continue
+              item = '<li><a href="%s" %s>%s</a></li>' % (pillar, STYLE, anchor[pillar])
+              open(page, 'w', encoding='utf-8').write(
+                  html[:a] + block[:m.start()] + item + block[m.start():] + html[b:])
+              changed.append(page)
+          print('linked %d cluster pages' % len(changed))
+          print('skipped: ambiguous %d, no related block %d' % (skipped_amb, skipped_block))
+          PY
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "nothing to commit"
+            exit 0
+          fi
+          git commit -m "seo: cluster pages link back to their pillar (Hassan 4.3 / order 3)"
+          for i in 1 2 3 4 5; do
+            if git push; then echo "pushed on attempt $i"; exit 0; fi
+            echo "push attempt $i rejected, rebasing on latest main"
+            git pull --rebase --autostash origin main || true
+            sleep 5
+          done
+          echo "push failed after 5 attempts"
+          exit 1
