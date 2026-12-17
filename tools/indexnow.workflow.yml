@@ -1,0 +1,17 @@
+name: indexnow
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: انتظر نشر GitHub Pages
+        run: sleep 90
+      - name: بلّغ IndexNow بالصفحات المتغيّرة
+        run: python3 tools/indexnow.py
