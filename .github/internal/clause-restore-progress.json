@@ -1,5 +1,5 @@
 {
- "cursor": 17,
+ "cursor": 45,
  "done": [
   "accounting-services-contract.html",
   "asset-sale-agreement.html",
@@ -17,12 +17,38 @@
   "school-transport.html",
   "security-services-contract.html",
   "settlement-agreement.html",
-  "trademark-license-contract.html"
+  "trademark-license-contract.html",
+  "building-materials-supply-contract.html",
+  "building-renovation-contract.html",
+  "building-safety-inspection-contract.html"
  ],
  "skipped": [
   "commercial-lease.html",
   "distribution-agreement.html",
   "residential-lease.html"
  ],
- "nochange": []
+ "nochange": [
+  "affiliate.html",
+  "agency-contract.html",
+  "agreement-fixing-lawyer-fees.html",
+  "agricultural-land-lease.html",
+  "aircraft-mortgage-for-loan.html",
+  "angel-investor.html",
+  "app-terms.html",
+  "appointment-of-receiver-over-company.html",
+  "appointment-of-receiver-over-estate.html",
+  "appointment-of-receiver-over-joint-property.html",
+  "approved-supplier.html",
+  "architectural-design-contract.html",
+  "architectural-design.html",
+  "asset-pledge.html",
+  "bank-credit-facility-with-official-mortgage.html",
+  "billboard-roof-lease.html",
+  "book-publishing.html",
+  "bpo-services.html",
+  "brokerage-with-promise-to-buy.html",
+  "building-management.html",
+  "c62-01-finishing-contract.html",
+  "c62-02-engineering-supervision.html"
+ ]
 }
