@@ -7,7 +7,7 @@
 import re, sys, os, docx
 
 STOP = ('تحريراً', 'التوقيعات', 'التوقيع', 'توقيع الطرف')
-WORD_HEAD = re.compile(r'^(?:البند\s+[^\n]{2,40}|[\u0660-\u0669]+\.\s+[^\n]{2,60})$')
+WORD_HEAD = re.compile(r'^(?:البند\s+[^\n]{2,80}|[\u0660-\u0669]+\.\s+[^\n]{2,80})$')
 
 
 def esc(t):
@@ -42,7 +42,7 @@ def word_clauses(docx_path):
     for t in ps:
         if t.startswith(STOP):
             break
-        if WORD_HEAD.match(t) and len(t) < 110:
+        if WORD_HEAD.match(t) and len(t) < 120:
             started = True
             cur = {'head': t, 'paras': []}
             out.append(cur)
@@ -64,11 +64,11 @@ def drop_extra(html, word_keys):
     """يحذف كل بند في الصفحة مالوش مقابل في ملف الوورد (عنوان + فقراته + سطره في الفهرس)."""
     removed = []
     while True:
-        heads = [(m.start(), m.end(), m.group(0), m.group(1)) for m in
+        heads = [(m.start(), m.end(), m.group(0), m.group(2), m.group(1)) for m in
                  re.finditer(r'<h3([^>]*)>(.*?)</h3>', html, re.S)]
         target = None
-        for s, e, whole, attrs in heads:
-            inner = re.sub(r'<[^>]+>', '', attrs)
+        for s, e, whole, inner, attrs in heads:
+            inner = re.sub(r'<[^>]+>', '', inner)
             k = key(inner)
             if not re.search(r'القانون|تسوية المنازعات|الاختصاص', k):
                 continue
@@ -92,6 +92,55 @@ def drop_extra(html, word_keys):
             html = re.sub(r'<li>\s*<a href="#%s">.*?</a>\s*</li>\s*' % re.escape(mid.group(1)), '', html, flags=re.S)
         removed.append(inner.strip()[:60])
     return html, removed
+
+
+import re
+
+ORD = ['الأول', 'الثاني', 'الثالث', 'الرابع', 'الخامس', 'السادس', 'السابع', 'الثامن', 'التاسع', 'العاشر',
+       'الحادي عشر', 'الثاني عشر', 'الثالث عشر', 'الرابع عشر', 'الخامس عشر', 'السادس عشر', 'السابع عشر',
+       'الثامن عشر', 'التاسع عشر', 'العشرون', 'الحادي والعشرون', 'الثاني والعشرون', 'الثالث والعشرون',
+       'الرابع والعشرون', 'الخامس والعشرون', 'السادس والعشرون', 'السابع والعشرون', 'الثامن والعشرون',
+       'التاسع والعشرون', 'الثلاثون']
+DIG = '٠١٢٣٤٥٦٧٨٩'
+
+
+def to_dig(n):
+    return ''.join(DIG[int(d)] for d in str(n))
+
+
+def renumber(html):
+    """يرقّم عناوين البنود تسلسليًا من ١، ويحدّث سطور الفهرس بنفس الأرقام."""
+    out = html
+    # numeric style: "<h3 id="sec-N">١. العنوان</h3>"
+    n = [0]
+
+    def fix_num(m):
+        n[0] += 1
+        head, title = m.group(1), m.group(2)
+        new = re.sub(r'^[٠-٩]+\.\s*', to_dig(n[0]) + '. ', title, count=1)
+        return '<h3%s>%s</h3>' % (head, new)
+
+    out = re.sub(r'<h3([^>]*)>\s*([٠-٩]+\.\s*[^<]+)</h3>', fix_num, out)
+    if n[0]:
+        # TOC: keep in the same order as the h3s, renumber the visible text
+        k = [0]
+
+        def fix_li(m):
+            k[0] += 1
+            return '<a href="%s">%s</a>' % (m.group(1), re.sub(r'^[٠-٩]+\.\s*', to_dig(k[0]) + '. ', m.group(2), count=1))
+        out = re.sub(r'<a href="(#[^"]+)">([٠-٩]+\.\s*[^<]+)</a>', fix_li, out)
+        return out
+    # ordinal style: "البند الأول: العنوان"
+    n2 = [0]
+
+    def fix_ord(m):
+        n2[0] += 1
+        head, title = m.group(1), m.group(2)
+        new = re.sub(r'^البند\s+[^:：◆]+', 'البند ' + ORD[min(n2[0], 30) - 1], title, count=1)
+        return '<h3%s>%s</h3>' % (head, new)
+
+    out = re.sub(r'<h3([^>]*)>\s*(البند\s+[^:：◆]+[:：◆][^<]+)</h3>', fix_ord, out)
+    return out
 
 
 def rewrite(html, docx_path):
@@ -150,6 +199,8 @@ def rewrite(html, docx_path):
         html = html[:e] + region_new + html[region_end:]
     wkeys = {key(c['head']) for c in wc}
     html, dropped = drop_extra(html, wkeys)
+    if dropped:
+        html = renumber(html)
     return html, 'clauses %d/%d changed %d dropped %d %s' % (len(pairs), len(wc), changed, len(dropped), dropped[:2])
 
 
