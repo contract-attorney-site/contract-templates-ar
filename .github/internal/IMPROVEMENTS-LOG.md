@@ -4752,3 +4752,15 @@
 - **فوق الطية (فحص بصري):** الفقرة بتبدأ عند ٣٠٧ بكسل وتنتهي عند ٣٩٩ في شاشة ٧٢٠ — ظاهرة بالكامل فوق الطية جوه الهيرو.
 - **البوابات:** ٢٣/٢٣. كوميت `e26b3e4e` (النشر الأول اتلغى بسبب دفعات وكلاء تانية، واتنشر مع الدفعة اللي بعده).
 - **بكده بند الجواب المباشر مقفول على التلات صفحات:** `hr-fixed-term-non-renewal` و`salary-certificate` و`c62-01-finishing-contract`.
+
+## 580 · تقديم ٦ صفحات للفهرسة (خريطة + IndexNow) والتحقق منها
+
+- **التاريخ والوقت:** 2026-12-17 14:27 EET
+- **الصفحات:** `/articles/supply-contracts-what-they-include` · `/articles/probation-termination-letter` · `/articles/work-tools-handover-minute` · `hr-fixed-term-non-renewal` · `salary-certificate` · `c62-01-finishing-contract`.
+- **الخريطة:** الستة كلهم **موجودين فعلًا** في `sitemap.xml` (٣٠٥٠ لينك) — اتأكدت من الخريطة اللايف لكل لينك (٦/٦ موجودين). مفيش إعادة توليد محتاجة، فما اتعملش أي تغيير في الخريطة.
+- **IndexNow:** اتبعتوا الستة في طلب واحد → **HTTP 200**. (IndexNow هو نفس المسار اللي بيوصّل Bing وYandex؛ مفيش مفتاح Bing Webmaster API عندنا، فده المسار الرسمي المتاح.)
+- **التحقق لايف:** **٦/٦ بيرجعوا ٢٠٠** · الـcanonical على نفس الصفحة في الستة · structured data ظاهرة:
+  - المقالات التلاتة: `Article` + `Organization` + `BreadcrumbList`.
+  - `hr-fixed-term-non-renewal`: `WebPage` + `Article` + `FAQPage` + `BreadcrumbList` + `Organization`.
+  - `salary-certificate` و`c62-01-finishing-contract`: `Article` + `FAQPage` + `BreadcrumbList` + `Organization`.
+- **الرقم:** **٦ صفحات اتقدمت للفهرسة النهاردة، ٦ منهم اتأكدوا ٢٠٠.**
