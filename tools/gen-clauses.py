@@ -31,7 +31,7 @@ def word_blocks(docx_path):
     title = ps[0]
     pre, clauses, cur = [], [], None
     for t in ps[1:]:
-        if t.startswith(STOP):
+        if t.startswith(STOP) and clauses:
             break
         if HEADW.match(t) and len(t) < 120:
             cur = {'head': t, 'paras': []}
@@ -75,14 +75,17 @@ def find_region(html, word_title, first_clause):
     return start, end
 
 
-def build(word):
+def build(word, old_ids=None):
     title, pre, clauses = word
-    out = ['<h2 id="sec-1">%s</h2>' % esc(title)]
+    old_ids = old_ids or []
+    id0 = old_ids[0] if len(old_ids) > 0 else 'sec-1'
+    out = ['<h2 id="%s">%s</h2>' % (id0, esc(title))]
     toc = ['<li><a href="#sec-1">%s</a></li>' % esc(title)]
     for p in pre:
         out.append('<p>%s</p>' % esc(p))
     for i, c in enumerate(clauses, start=2):
-        out.append('<h3 id="sec-%d">%s</h3>' % (i, esc(c['head'])))
+        hid = old_ids[i - 1] if len(old_ids) >= i else 'sec-%d' % i
+        out.append('<h3 id="%s">%s</h3>' % (hid, esc(c['head'])))
         toc.append('<li><a href="#sec-%d">%s</a></li>' % (i, esc(c['head'].rstrip(':'))))
         for p in c['paras']:
             out.append('<p>%s</p>' % esc(p))
@@ -97,7 +100,8 @@ def rewrite(html, docx_path):
     if not reg:
         return None, 'no clause anchor'
     s, e = reg
-    body_html, toc_html = build(word)
+    old_ids = re.findall(r'<h[23][^>]*id="([^"]+)"', html[s:e])
+    body_html, toc_html = build(word, old_ids)
     new = body_html + '\n '
     # الفهرس
     ti = html.find('<h2>بنود العقد</h2>')
@@ -110,8 +114,18 @@ def rewrite(html, docx_path):
             reg2 = find_region(html, word[0], word[2][0]['head'])
             if reg2:
                 s, e = reg2
+    old_seg = html[s:e]
+    o_open = len(re.findall(r'<div\b', old_seg))
+    o_close = len(re.findall(r'</div>', old_seg))
+    n_open = len(re.findall(r'<div\b', new))
+    n_close = len(re.findall(r'</div>', new))
+    deficit = (o_close - o_open) - (n_close - n_open)
+    if deficit > 0:
+        new = new + ('\n</div>' * deficit)
+    elif deficit < 0:
+        return None, 'div-imbalance %d' % deficit
     html = html[:s] + new + html[e:]
-    return html, 'clauses %d' % len(word[2])
+    return html, 'clauses %d divfix %d' % (len(word[2]), max(0, deficit))
 
 
 if __name__ == '__main__':
