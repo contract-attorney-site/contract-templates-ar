@@ -18,6 +18,9 @@
  *   --limit <n>         أقصى عدد صفحات بعد الرئيسية.
  *   --concurrency <n>   عدد الطلبات المتوازية (افتراضي 6).
  *   --schema org|any    org = لازم Organization زي المتجر؛ any = أي نوع سكيما معروف (افتراضي any).
+ *   --allow-payhip      يستثني لينك Payhip من فحص «مفيش بيع». مخصص لمدونة المتجر
+ *                       (pageshelfprintables) لأنها بتاعة متجر Pageshelf ولينك المنتج
+ *                       المدفوع فيها مطلوب — قرار ١٧ ديسمبر ٢٠٢٦.
  *   --json <file>       يحفظ النتيجة JSON.
  *
  * الخروج بـ 0 لو كل الصفحات ١٠/١٠، وبـ 1 لو فيه أي فشل.
@@ -43,11 +46,12 @@ const CONC = Math.max(1, Math.min(12, Number(arg('concurrency', 6)) || 6));
 const LINKS = Math.max(0, Math.min(10, Number(arg('links', 6))));
 const LIMIT = Number(arg('limit', 0)) || 0;
 const SCHEMA_MODE = String(arg('schema', 'any'));
+const ALLOW_PAYHIP = !!arg('allow-payhip', false);
 const PAGES_FILE = arg('pages', null);
 const USE_SITEMAP = !!arg('sitemap', false);
 const JSON_OUT = arg('json', null);
 
-const SELLING = [
+const SELLING_ALL = [
   [/payhip/i, 'Payhip'],
   [/دولار/, 'دولار'],
   [/\$\s?\d/, 'سعر بالدولار'],
@@ -56,6 +60,7 @@ const SELLING = [
   [/عبد\s?العزيز/, 'اسم المالك'],
   [/abdelaziz/i, 'اسم المالك (لاتيني)'],
 ];
+const SELLING = ALLOW_PAYHIP ? SELLING_ALL.filter(([, label]) => label !== 'Payhip') : SELLING_ALL;
 
 const KNOWN_TYPES = ['Organization', 'WebSite', 'WebPage', 'Blog', 'BlogPosting', 'Article',
   'NewsArticle', 'CollectionPage', 'BreadcrumbList', 'FAQPage', 'ItemList', 'Product', 'Person'];
