@@ -4895,3 +4895,11 @@
 - **السبب:** `tools/sitemap.py` كان بيستبعد `file_redirects` بس؛ الصفحات دي ملفاتها موجودة والحافة بتحوّلها، فمش في `file_redirects` ولا `path_redirects`.
 - **الإصلاح:** الـ٣٠ اتسجلوا في `host_redirects`، و`stubs()` بقى يستبعد `file_redirects` + `path_redirects` + `host_redirects`.
 - **النتيجة:** ١٩٨٧ → **١٩٦١** لينك. الـ٣٠ خرجوا، وكل هدف منهم موجود في الخريطة.
+
+## 596 · إصلاح `new-lawyers-guide.html` (كانت ٤٠٤)
+
+- **التاريخ والوقت:** 2026-12-17 18:22 EET
+- **العيب:** الصفحة **٤٠٤** لايف لأن الرفع حفظها باسم `new-lawyers-guide (2).html` بعد حذف القديمة. الصفحة مفهرسة، فكل ساعة ٤٠٤ خسارة.
+- **الإصلاح:** `git mv "new-lawyers-guide (2).html" new-lawyers-guide.html`. المحتوى هو الجديد نفسه (١٧٦٢ كلمة في `<main>`، canonical على المسار الصح)، والملف المكرر اتمسح بالنقل.
+- **السايت ماب:** اتولّد من جديد والصفحة رجعت فيه.
+- **متعطّل:** إعادة تسمية `.github/workflows/link-cluster-pillars (2).yml` مرفوضة — الـPAT ماعندهوش `workflow` scope. محتاجة تعديل من واجهة GitHub أو توكن بصلاحية workflow.
