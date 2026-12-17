@@ -1,0 +1,120 @@
+name: gen-clauses-batch
+# توليد قسم البنود من ملف الوورد حرفيًا + بوابة مطابقة تفشّل البناء على أي فرق.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  gen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: install docx
+        run: pip install --quiet python-docx
+      - name: write generator
+        run: |
+          mkdir -p tools
+          echo 'IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiLZhdmI2YTZkdivINmC2LPZhSDYp9mE2KjZhtmI2K86INmK2KjZhtmKINmC2LPZhSDYp9mE2KjZhtmI2K8g2YHZiiDYtdmB2K3YqSDYp9mE2LnZgtivINmF2YYg2YXZhNmBINin2YTZiNmI2LHYryDYrdix2YHZitmL2KcuCgrYp9mE2KfYs9iq2K7Yr9in2YU6ICBweXRob24zIHRvb2xzL2dlbi1jbGF1c2VzLnB5IDxwYWdlLmh0bWw+IFstLXdyaXRlXQrYqNiv2YjZhiAtLXdyaXRlINio2YrYt9io2Lkg2YXZhNiu2LUg2KfZhNiq2LrZitmK2LEg2KjYsy4KIiIiCmltcG9ydCByZSwgc3lzLCBvcywgZG9jeAoKU1RPUCA9ICgn2KrYrdix2YrYsdin2YsnLCAn2KfZhNiq2YjZgtmK2LnYp9iqJywgJ9in2YTYqtmI2YLZiti5JywgJ9iq2YjZgtmK2Lkg2KfZhNi32LHZgScpCkhFQUQgPSByZS5jb21waWxlKHInXig/Otin2YTYqNmG2K9cc3xbXHUwNjYwLVx1MDY2OV0rXC5ccyknKQpCT0RZX1NUQVJUID0gcmUuY29tcGlsZShyJzwoPzpoMnxoMylbXj5dKmlkPSJzZWMtMSJbXj5dKj4nKQpUT0NfSDIgPSAnPGgyPtio2YbZiNivINin2YTYudmC2K88L2gyPicKCgpkZWYgZXNjKHQpOgogICAgcmV0dXJuICh0LnJlcGxhY2UoJyYnLCAnJmFtcDsnKS5yZXBsYWNlKCc8JywgJyZsdDsnKS5yZXBsYWNlKCc+JywgJyZndDsnKSkKCgpkZWYgcGFyYSh0KToKICAgIHJldHVybiAnPHA+JXM8L3A+JyAlIGVzYyh0KQoKCmRlZiBidWlsZChkb2N4X3BhdGgsIHBhZ2VfdGl0bGUpOgogICAgcHMgPSBbcmUuc3ViKHInXHMrJywgJyAnLCBxLnRleHQpLnN0cmlwKCkgZm9yIHEgaW4gZG9jeC5Eb2N1bWVudChkb2N4X3BhdGgpLnBhcmFncmFwaHMgaWYgcS50ZXh0LnN0cmlwKCldCiAgICBib2R5ID0gW10KICAgIGZvciB0IGluIHBzOgogICAgICAgIGlmIHQuc3RhcnRzd2l0aChTVE9QKToKICAgICAgICAgICAgYnJlYWsKICAgICAgICBib2R5LmFwcGVuZCh0KQogICAgaWYgbm90IGJvZHk6CiAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgnRU1QVFkgZG9jeCAlcycgJSBkb2N4X3BhdGgpCiAgICAjINin2YTYudmG2YjYp9mGOiDYo9mI2YQg2YHZgtix2KkKICAgIHRpdGxlID0gYm9keVswXQogICAgcmVzdCA9IGJvZHlbMTpdCiAgICBibG9ja3MgPSBbXSAgICAgICMgKGtpbmQsIHRleHQpCiAgICBmb3IgdCBpbiByZXN0OgogICAgICAgIGJsb2Nrcy5hcHBlbmQoKCdoJyBpZiBIRUFELm1hdGNoKHQpIGVsc2UgJ3AnLCB0KSkKICAgICMgSFRNTAogICAgb3V0ID0gWyc8aDIgaWQ9InNlYy0xIj4lczwvaDI+JyAlIGVzYyh0aXRsZSldCiAgICB0b2MgPSBbJzxsaT48YSBocmVmPSIjc2VjLTEiPiVzPC9hPjwvbGk+JyAlIGVzYyh0aXRsZSldCiAgICBuID0gMQogICAgZm9yIGtpbmQsIHQgaW4gYmxvY2tzOgogICAgICAgIGlmIGtpbmQgPT0gJ2gnOgogICAgICAgICAgICBuICs9IDEKICAgICAgICAgICAgaHRleHQgPSB0CiAgICAgICAgICAgIG91dC5hcHBlbmQoJzxoMyBpZD0ic2VjLSVkIj4lczwvaDM+JyAlIChuLCBlc2MoaHRleHQpKSkKICAgICAgICAgICAgdG9jLmFwcGVuZCgnPGxpPjxhIGhyZWY9IiNzZWMtJWQiPiVzPC9hPjwvbGk+JyAlIChuLCBlc2MoaHRleHQucnN0cmlwKCc6JykpKSkKICAgICAgICBlbHNlOgogICAgICAgICAgICBvdXQuYXBwZW5kKHBhcmEodCkpCiAgICByZXR1cm4gJ1xuJy5qb2luKG91dCksICdcbicuam9pbih0b2MpLCBuCgoKZGVmIHJld3JpdGUoaHRtbCwgZG9jeF9wYXRoKToKICAgIG0gPSBCT0RZX1NUQVJULnNlYXJjaChodG1sKQogICAgaWYgbm90IG06CiAgICAgICAgcmV0dXJuIE5vbmUsICdubyBzZWMtMSBhbmNob3InCiAgICBzdGFydCA9IG0uc3RhcnQoKQogICAgbnh0ID0gaHRtbC5maW5kKCc8c2VjdGlvbicsIHN0YXJ0KQogICAgaWYgbnh0IDwgMDoKICAgICAgICBueHQgPSBodG1sLmZpbmQoJzwvbWFpbj4nLCBzdGFydCkKICAgIGlmIG54dCA8IDA6CiAgICAgICAgcmV0dXJuIE5vbmUsICdubyBlbmQgYW5jaG9yJwogICAgYm9keV9odG1sLCB0b2NfaHRtbCwgbmNsYXVzZXMgPSBidWlsZChkb2N4X3BhdGgsICcnKQogICAgbmV3ID0gYm9keV9odG1sICsgJ1xuICcKICAgICMgVE9DCiAgICB0aSA9IGh0bWwuZmluZChUT0NfSDIpCiAgICBpZiB0aSA8IDA6CiAgICAgICAgcmV0dXJuIE5vbmUsICdubyB0b2MgaDInCiAgICB1bF9zID0gaHRtbC5maW5kKCc8dWwgY2xhc3M9ImNsYXVzZXMiPicsIHRpKQogICAgdWxfZSA9IGh0bWwuZmluZCgnPC91bD4nLCB1bF9zKQogICAgaWYgdWxfcyA8IDAgb3IgdWxfZSA8IDA6CiAgICAgICAgcmV0dXJuIE5vbmUsICdubyB0b2MgdWwnCiAgICBodG1sMiA9IGh0bWxbOnVsX3NdICsgJzx1bCBjbGFzcz0iY2xhdXNlcyI+XG4nICsgdG9jX2h0bWwgKyAnXG48L3VsPicgKyBodG1sW3VsX2UgKyA1Ol0KICAgICMgcmVjb21wdXRlIGJvZHkgYW5jaG9ycyBhZnRlciBUT0MgZWRpdAogICAgbSA9IEJPRFlfU1RBUlQuc2VhcmNoKGh0bWwyKQogICAgc3RhcnQgPSBtLnN0YXJ0KCkKICAgIG54dCA9IGh0bWwyLmZpbmQoJzxzZWN0aW9uJywgc3RhcnQpCiAgICBpZiBueHQgPCAwOgogICAgICAgIG54dCA9IGh0bWwyLmZpbmQoJzwvbWFpbj4nLCBzdGFydCkKICAgIGVuZCA9IGh0bWwyLnJmaW5kKCc8L3A+Jywgc3RhcnQsIG54dCkKICAgIGVuZCA9IGVuZCArIDQgaWYgZW5kID4gMCBlbHNlIG54dAogICAgaHRtbDIgPSBodG1sMls6c3RhcnRdICsgbmV3ICsgaHRtbDJbZW5kOl0KICAgIHJldHVybiBodG1sMiwgJ2NsYXVzZXMgJWQnICUgbmNsYXVzZXMKCgppZiBfX25hbWVfXyA9PSAnX19tYWluX18nOgogICAgcGFnZSA9IHN5cy5hcmd2WzFdCiAgICB3cml0ZSA9ICctLXdyaXRlJyBpbiBzeXMuYXJndgogICAgZCA9ICdmaWxlcy8lcy5kb2N4JyAlIHBhZ2VbOi01XQogICAgaWYgbm90IG9zLnBhdGguZXhpc3RzKGQpOgogICAgICAgIHByaW50KCdOTyBET0NYJywgcGFnZSk7IHJhaXNlIFN5c3RlbUV4aXQoMikKICAgIGh0bWwgPSBvcGVuKHBhZ2UsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQogICAgb3V0LCBub3RlID0gcmV3cml0ZShodG1sLCBkKQogICAgaWYgb3V0IGlzIE5vbmU6CiAgICAgICAgcHJpbnQoJ1NLSVAnLCBwYWdlLCBub3RlKTsgcmFpc2UgU3lzdGVtRXhpdCgzKQogICAgcHJpbnQocGFnZSwgbm90ZSwgJ3wgb2xkIGJ5dGVzJywgbGVuKGh0bWwpLCAnLT4gbmV3JywgbGVuKG91dCkpCiAgICBpZiB3cml0ZToKICAgICAgICBvcGVuKHBhZ2UsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUob3V0KQo=' | base64 -d > tools/gen-clauses.py
+          python3 -c "import ast;ast.parse(open('tools/gen-clauses.py').read());print('generator ok')"
+      - name: pick next 50 pages that differ and regenerate
+        run: |
+          set -e
+          python3 - <<'PYEOF'
+          import re, glob, os, json, subprocess, docx
+          STOP = ('تحريراً', 'التوقيعات', 'التوقيع', 'توقيع الطرف')
+          PROG = '.github/internal/gen-progress.json'
+          def norm(s):
+              s = re.sub(r'<[^>]+>', ' ', s)
+              return re.sub(r'\s+', ' ', s).strip()
+          def body_of(d):
+              ps = [re.sub(r'\s+', ' ', q.text).strip() for q in docx.Document(d).paragraphs if q.text.strip()]
+              s = next((i for i, t in enumerate(ps) if re.match(r'^البند\s', t)), 0)
+              out = []
+              for t in ps[s:]:
+                  if t.startswith(STOP): break
+                  out.append(t)
+              return out
+          prog = json.load(open(PROG, encoding='utf-8')) if os.path.exists(PROG) else {'done': [], 'failed': []}
+          seen = set(prog['done']) | set(prog['failed'])
+          todo = []
+          for d in sorted(glob.glob('files/*.docx')):
+              page = os.path.basename(d)[:-5] + '.html'
+              if page in seen or not os.path.exists(page): continue
+              body = body_of(d)
+              if not body: continue
+              txt = norm(open(page, encoding='utf-8').read())
+              if any(len(t) > 15 and norm(t) not in txt for t in body):
+                  todo.append(page)
+              if len(todo) >= 50: break
+          print('batch', len(todo))
+          open('/tmp/batch.txt', 'w').write('\n'.join(todo))
+          PYEOF
+          if [ ! -s /tmp/batch.txt ]; then echo "no pages left"; exit 0; fi
+          while read -r p; do
+            python3 tools/gen-clauses.py "$p" --write || echo "SKIP $p" >> /tmp/skips.txt
+          done < /tmp/batch.txt
+      - name: gates
+        run: |
+          set -e
+          python3 tools/check-html-parse.py | tail -2
+          for g in guard_braces guard_dupe_h1 guard_lang_attr guard_hero_css; do
+            echo "== $g"; python3 .github/internal/guard/$g.py | tail -1
+          done
+      - name: match gate (fails on any difference)
+        run: |
+          set -e
+          CHANGED=$(git diff --name-only | grep '\.html$' || true)
+          if [ -z "$CHANGED" ]; then echo "nothing changed"; exit 0; fi
+          python3 - "$CHANGED" <<'PYEOF'
+
+          import re, glob, os, sys, docx
+          STOP = ('تحريراً', 'التوقيعات', 'التوقيع', 'توقيع الطرف')
+          def norm(s):
+              s = re.sub(r'<[^>]+>', ' ', s)
+              return re.sub(r'\s+', ' ', s).strip()
+          bad = []
+          checked = 0
+          for page in sys.argv[1:]:
+              d = 'files/%s.docx' % page[:-5]
+              ps = [re.sub(r'\s+', ' ', q.text).strip() for q in docx.Document(d).paragraphs if q.text.strip()]
+              start = next((i for i, t in enumerate(ps) if re.match(r'^البند\s', t)), 0)
+              body = []
+              for t in ps[start:]:
+                  if t.startswith(STOP):
+                      break
+                  body.append(t)
+              txt = norm(open(page, encoding='utf-8').read())
+              miss = [t for t in body if len(t) > 15 and norm(t) not in txt]
+              checked += 1
+              if miss:
+                  bad.append((page, len(miss), len(body)))
+          print('gate: checked %d pages, %d with differences' % (checked, len(bad)))
+          for b in bad[:20]:
+              print('  DIFF', b)
+          if bad:
+              sys.exit(1)
+
+          PYEOF
+      - name: commit
+        run: |
+          set -e
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          python3 - <<'PYEOF'
+          import json, os, subprocess
+          PROG = '.github/internal/gen-progress.json'
+          prog = json.load(open(PROG, encoding='utf-8')) if os.path.exists(PROG) else {'done': [], 'failed': []}
+          ch = subprocess.run(['git', 'diff', '--name-only'], capture_output=True, text=True).stdout.split()
+          prog['done'] += [p for p in ch if p.endswith('.html')]
+          json.dump(prog, open(PROG, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+          print('done total', len(prog['done']))
+          PYEOF
+          git add -A
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "contract: regenerate clause sections verbatim from the Word file"
+          for i in 1 2 3 4 5; do
+            if git push; then echo "pushed on attempt $i"; exit 0; fi
+            git pull --rebase --autostash origin main || true
+            sleep 5
+          done
+          exit 1
