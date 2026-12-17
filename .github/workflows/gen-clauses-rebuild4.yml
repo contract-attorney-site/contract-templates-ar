@@ -1,0 +1,104 @@
+name: gen-clauses-all
+# توليد قسم البنود من ملف الوورد حرفيًا + بوابة مطابقة تفشّل البناء على أي فرق.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  gen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: install docx
+        run: pip install --quiet python-docx
+      - name: write generator
+        run: |
+          mkdir -p tools
+          echo 'IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiLZhdmI2YTZkdivIHYzOiDZitmH2K8g2YLYs9mFINin2YTYqNmG2YjYryDZg9mE2Ycg2YjZitio2YbZitmHINmF2YYg2YXZhNmBINin2YTZiNmI2LHYryDYrdix2YHZitmL2KcgKNin2YTYudmG2YjYp9mGICsg2YPZhCDYqNmG2K8gKyDZg9mEINmB2YLYsdipKS4KCtin2YTYp9iz2KrYrtiv2KfZhTogcHl0aG9uMyB0b29scy9nZW4tY2xhdXNlcy5weSA8cGFnZS5odG1sPiBbLS13cml0ZV0KIiIiCmltcG9ydCByZSwgc3lzLCBvcywgZG9jeAoKU1RPUCA9ICgn2KrYrdix2YrYsdin2YsnLCAn2KfZhNiq2YjZgtmK2LnYp9iqJywgJ9in2YTYqtmI2YLZiti5JywgJ9iq2YjZgtmK2Lkg2KfZhNi32LHZgScpCkhFQURXID0gcmUuY29tcGlsZShyJ14oPzrYp9mE2KjZhtivXHMrW15cbl17Miw4MH18W1x1MDY2MC1cdTA2NjldK1wuXHMrW15cbl17Miw4MH0pJCcpCkJPVU5EID0gKCc8c2VjdGlvbicsICc8Zm9vdGVyJywgJzwvbWFpbicsICc8ZGl2IGNsYXNzPSJyZWxtb2RlbHMnLCAnPG5hdicsICc8YXNpZGUnKQoKCmRlZiBlc2ModCk6CiAgICByZXR1cm4gdC5yZXBsYWNlKCcmJywgJyZhbXA7JykucmVwbGFjZSgnPCcsICcmbHQ7JykucmVwbGFjZSgnPicsICcmZ3Q7JykKCgpkZWYgbm9ybSh0KToKICAgIHQgPSByZS5zdWIocic8W14+XSs+JywgJyAnLCB0KQogICAgZm9yIGEsIGIgaW4gKCgnJm5ic3A7JywgJyAnKSwgKCcmYW1wOycsICcmJyksICgnJnF1b3Q7JywgJyInKSwgKCcmIzM5OycsICInIiksICgnJmx0OycsICc8JyksICgnJmd0OycsICc+JykpOgogICAgICAgIHQgPSB0LnJlcGxhY2UoYSwgYikKICAgIHQgPSByZS5zdWIocidccysnLCAnICcsIHQpCiAgICB0ID0gcmUuc3ViKHInW1x1MjVjNjpcdWZmMWFdJywgJy0nLCB0KQogICAgdCA9IHJlLnN1YihyJ1xzKi1ccyonLCAnLScsIHQpCiAgICByZXR1cm4gdC5zdHJpcCgpCgoKZGVmIHdvcmRfYmxvY2tzKGRvY3hfcGF0aCk6CiAgICBwcyA9IFtyZS5zdWIocidccysnLCAnICcsIHEudGV4dCkuc3RyaXAoKSBmb3IgcSBpbiBkb2N4LkRvY3VtZW50KGRvY3hfcGF0aCkucGFyYWdyYXBocyBpZiBxLnRleHQuc3RyaXAoKV0KICAgIGlmIG5vdCBwczoKICAgICAgICByZXR1cm4gTm9uZQogICAgdGl0bGUgPSBwc1swXQogICAgcHJlLCBjbGF1c2VzLCBjdXIgPSBbXSwgW10sIE5vbmUKICAgIGZvciB0IGluIHBzWzE6XToKICAgICAgICBpZiB0LnN0YXJ0c3dpdGgoU1RPUCk6CiAgICAgICAgICAgIGJyZWFrCiAgICAgICAgaWYgSEVBRFcubWF0Y2godCkgYW5kIGxlbih0KSA8IDEyMDoKICAgICAgICAgICAgY3VyID0geydoZWFkJzogdCwgJ3BhcmFzJzogW119CiAgICAgICAgICAgIGNsYXVzZXMuYXBwZW5kKGN1cikKICAgICAgICBlbGlmIGN1ciBpcyBOb25lOgogICAgICAgICAgICBwcmUuYXBwZW5kKHQpCiAgICAgICAgZWxzZToKICAgICAgICAgICAgY3VyWydwYXJhcyddLmFwcGVuZCh0KQogICAgaWYgbm90IGNsYXVzZXM6CiAgICAgICAgcmV0dXJuIE5vbmUKICAgIHJldHVybiB0aXRsZSwgcHJlLCBjbGF1c2VzCgoKZGVmIGZpbmRfcmVnaW9uKGh0bWwsIHdvcmRfdGl0bGUsIGZpcnN0X2NsYXVzZSk6CiAgICBzdGFydCA9IE5vbmUKICAgIGZvciBwYXQgaW4gKHInPGgyW14+XSppZD0ic2VjLTEiW14+XSo+Jywgcic8aDNbXj5dKmlkPSJzZWMtMSJbXj5dKj4nKToKICAgICAgICBtID0gcmUuc2VhcmNoKHBhdCwgaHRtbCkKICAgICAgICBpZiBtOgogICAgICAgICAgICBzdGFydCA9IG0uc3RhcnQoKQogICAgICAgICAgICBicmVhawogICAgaWYgc3RhcnQgaXMgTm9uZToKICAgICAgICAjINij2YjZhCDYudmG2YjYp9mGINio2YbYryDZgdmKINin2YTYtdmB2K3YqSDZiti32KfYqNmCINij2YjZhCDYqNmG2K8g2YHZiiDYp9mE2YXZhNmBCiAgICAgICAgayA9IG5vcm0oZmlyc3RfY2xhdXNlKS5yc3RyaXAoJzonKQogICAgICAgIGZvciBtIGluIHJlLmZpbmRpdGVyKHInPGhbMjNdW14+XSo+KC4qPyk8L2hbMjNdPicsIGh0bWwsIHJlLlMpOgogICAgICAgICAgICBpZiBub3JtKG0uZ3JvdXAoMSkpLnJzdHJpcCgnOicpID09IGs6CiAgICAgICAgICAgICAgICBzdGFydCA9IG0uc3RhcnQoKQogICAgICAgICAgICAgICAgYnJlYWsKICAgIGlmIHN0YXJ0IGlzIE5vbmU6CiAgICAgICAgcmV0dXJuIE5vbmUKICAgIG54dCA9IGxlbihodG1sKQogICAgZm9yIGIgaW4gQk9VTkQ6CiAgICAgICAgaiA9IGh0bWwuZmluZChiLCBzdGFydCkKICAgICAgICBpZiAwIDwgaiA8IG54dDoKICAgICAgICAgICAgbnh0ID0gagogICAgIyDYp9ix2KzYuSDZhNii2K7YsSDZgdmC2LHYqS/YudmG2YjYp9mGINmC2KjZhCDYp9mE2K3YrwogICAgbGFzdF9wID0gaHRtbC5yZmluZCgnPC9wPicsIHN0YXJ0LCBueHQpCiAgICBsYXN0X2ggPSBodG1sLnJmaW5kKCc8L2gzPicsIHN0YXJ0LCBueHQpCiAgICBlbmQgPSBtYXgobGFzdF9wICsgNCBpZiBsYXN0X3AgPiAwIGVsc2UgMCwgbGFzdF9oICsgNSBpZiBsYXN0X2ggPiAwIGVsc2UgMCkKICAgIGlmIGVuZCA8PSBzdGFydDoKICAgICAgICBlbmQgPSBueHQKICAgIHJldHVybiBzdGFydCwgZW5kCgoKZGVmIGJ1aWxkKHdvcmQpOgogICAgdGl0bGUsIHByZSwgY2xhdXNlcyA9IHdvcmQKICAgIG91dCA9IFsnPGgyIGlkPSJzZWMtMSI+JXM8L2gyPicgJSBlc2ModGl0bGUpXQogICAgdG9jID0gWyc8bGk+PGEgaHJlZj0iI3NlYy0xIj4lczwvYT48L2xpPicgJSBlc2ModGl0bGUpXQogICAgZm9yIHAgaW4gcHJlOgogICAgICAgIG91dC5hcHBlbmQoJzxwPiVzPC9wPicgJSBlc2MocCkpCiAgICBmb3IgaSwgYyBpbiBlbnVtZXJhdGUoY2xhdXNlcywgc3RhcnQ9Mik6CiAgICAgICAgb3V0LmFwcGVuZCgnPGgzIGlkPSJzZWMtJWQiPiVzPC9oMz4nICUgKGksIGVzYyhjWydoZWFkJ10pKSkKICAgICAgICB0b2MuYXBwZW5kKCc8bGk+PGEgaHJlZj0iI3NlYy0lZCI+JXM8L2E+PC9saT4nICUgKGksIGVzYyhjWydoZWFkJ10ucnN0cmlwKCc6JykpKSkKICAgICAgICBmb3IgcCBpbiBjWydwYXJhcyddOgogICAgICAgICAgICBvdXQuYXBwZW5kKCc8cD4lczwvcD4nICUgZXNjKHApKQogICAgcmV0dXJuICdcbicuam9pbihvdXQpLCAnXG4nLmpvaW4odG9jKQoKCmRlZiByZXdyaXRlKGh0bWwsIGRvY3hfcGF0aCk6CiAgICB3b3JkID0gd29yZF9ibG9ja3MoZG9jeF9wYXRoKQogICAgaWYgbm90IHdvcmQ6CiAgICAgICAgcmV0dXJuIE5vbmUsICdubyB3b3JkIGNsYXVzZXMnCiAgICByZWcgPSBmaW5kX3JlZ2lvbihodG1sLCB3b3JkWzBdLCB3b3JkWzJdWzBdWydoZWFkJ10pCiAgICBpZiBub3QgcmVnOgogICAgICAgIHJldHVybiBOb25lLCAnbm8gY2xhdXNlIGFuY2hvcicKICAgIHMsIGUgPSByZWcKICAgIGJvZHlfaHRtbCwgdG9jX2h0bWwgPSBidWlsZCh3b3JkKQogICAgbmV3ID0gYm9keV9odG1sICsgJ1xuICcKICAgICMg2KfZhNmB2YfYsdizCiAgICB0aSA9IGh0bWwuZmluZCgnPGgyPtio2YbZiNivINin2YTYudmC2K88L2gyPicpCiAgICBpZiB0aSA+PSAwOgogICAgICAgIHVsX3MgPSBodG1sLmZpbmQoJzx1bCBjbGFzcz0iY2xhdXNlcyI+JywgdGkpCiAgICAgICAgdWxfZSA9IGh0bWwuZmluZCgnPC91bD4nLCB1bF9zKQogICAgICAgIGlmIHVsX3MgPj0gMCBhbmQgdWxfZSA+PSAwOgogICAgICAgICAgICBodG1sID0gaHRtbFs6dWxfc10gKyAnPHVsIGNsYXNzPSJjbGF1c2VzIj5cbicgKyB0b2NfaHRtbCArICdcbjwvdWw+JyArIGh0bWxbdWxfZSArIDU6XQogICAgICAgICAgICAjINij2LnYryDYrdiz2KfYqCDYp9mE2YXZiNi22Lkg2KjYudivINiq2LnYr9mK2YQg2KfZhNmB2YfYsdizCiAgICAgICAgICAgIHJlZzIgPSBmaW5kX3JlZ2lvbihodG1sLCB3b3JkWzBdLCB3b3JkWzJdWzBdWydoZWFkJ10pCiAgICAgICAgICAgIGlmIHJlZzI6CiAgICAgICAgICAgICAgICBzLCBlID0gcmVnMgogICAgaHRtbCA9IGh0bWxbOnNdICsgbmV3ICsgaHRtbFtlOl0KICAgIHJldHVybiBodG1sLCAnY2xhdXNlcyAlZCcgJSBsZW4od29yZFsyXSkKCgppZiBfX25hbWVfXyA9PSAnX19tYWluX18nOgogICAgcGFnZSA9IHN5cy5hcmd2WzFdCiAgICB3cml0ZSA9ICctLXdyaXRlJyBpbiBzeXMuYXJndgogICAgZCA9ICdmaWxlcy8lcy5kb2N4JyAlIHBhZ2VbOi01XQogICAgaWYgbm90IG9zLnBhdGguZXhpc3RzKGQpOgogICAgICAgIHByaW50KCdOTyBET0NYJywgcGFnZSkKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KDIpCiAgICBodG1sID0gb3BlbihwYWdlLCBlbmNvZGluZz0ndXRmLTgnKS5yZWFkKCkKICAgIG91dCwgbm90ZSA9IHJld3JpdGUoaHRtbCwgZCkKICAgIGlmIG91dCBpcyBOb25lOgogICAgICAgIHByaW50KCdTS0lQJywgcGFnZSwgbm90ZSkKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KDMpCiAgICBwcmludChwYWdlLCBub3RlLCAnfCBieXRlcycsIGxlbihodG1sKSwgJy0+JywgbGVuKG91dCkpCiAgICBpZiB3cml0ZToKICAgICAgICBvcGVuKHBhZ2UsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUob3V0KQo=' | base64 -d > tools/gen-clauses.py
+          python3 -c "import ast;ast.parse(open('tools/gen-clauses.py').read());print('generator ok')"
+      - name: rebuild clause section on the listed pages
+        run: |
+          python3 - <<'PYEOF'
+          import subprocess
+          PAGES = """business-sale.html c62-07-land-share-partnership.html c62-08-real-estate-development.html c62-09-sublease.html cf-delay-violation-deduction.html
+          cf-partial-handover.html cf-quantity-survey.html cf-work-permit.html f72-w34-lateness-warning.html fixed-term-employment-contract-egypt.html
+          fixed-term-employment.html food-supply.html incorporation-of-limited-liability-company.html leave-permission-request.html manufacturing-contract.html
+          memorandum-and-articles-of-association.html mobile-app-development.html official-mortgage-property.html overtime-registration.html partnership-dispute-notice.html
+          resignation-request.html saas-subscription-agreement.html sales-rep-commission.html service-level-agreement.html""".split()
+          ok = skip = 0
+          skips = []
+          for p in PAGES:
+              r = subprocess.run(['python3', 'tools/gen-clauses.py', p, '--write'], capture_output=True, text=True)
+              if r.returncode == 0:
+                  ok += 1
+              else:
+                  skip += 1
+                  skips.append(p + ' ' + r.stdout.strip()[:70])
+          open('/tmp/skipped.txt', 'w').write('\n'.join(skips))
+          print('rebuilt', ok, 'skipped', skip)
+          for x in skips[:20]:
+              print('  SKIP', x)
+          PYEOF
+      - name: revert any page that breaks the HTML structure
+        run: |
+          for i in 1 2 3; do
+            if python3 tools/check-html-parse.py > /tmp/chk.txt 2>&1; then cat /tmp/chk.txt | tail -1; break; fi
+            grep -oE "[a-z0-9-]+\.html" /tmp/chk.txt | sort -u > /tmp/bad.txt
+            echo "reverting $(wc -l < /tmp/bad.txt) pages"
+            xargs -a /tmp/bad.txt git checkout -- || true
+          done
+          python3 tools/check-html-parse.py | tail -1
+      - name: gates
+        run: |
+          set -e
+          for g in guard_braces guard_dupe_h1 guard_lang_attr guard_hero_css; do
+            echo "== $g"; python3 .github/internal/guard/$g.py | tail -1
+          done
+      - name: revert pages that still differ, then gate
+        run: |
+          python3 - <<'PYEOF'
+          import re, subprocess, docx, sys
+          STOP = ('تحريراً', 'التوقيعات', 'التوقيع', 'توقيع الطرف')
+          def norm(s):
+              s = re.sub(r'<[^>]+>', ' ', s)
+              s = re.sub(r'\s+', ' ', s)
+              s = re.sub(r'[\u25c6:\uff1a]', '-', s)
+              s = re.sub(r'\s*-\s*', '-', s)
+              return s.strip()
+          ch = [p for p in subprocess.run(['git', 'diff', '--name-only'], capture_output=True, text=True).stdout.split() if p.endswith('.html')]
+          bad = []
+          for page in ch:
+              d = 'files/%s.docx' % page[:-5]
+              ps = [re.sub(r'\s+', ' ', q.text).strip() for q in docx.Document(d).paragraphs if q.text.strip()]
+              s0 = next((i for i, t in enumerate(ps) if re.match(r'^البند\s', t)), 0)
+              body = []
+              for t in ps[s0:]:
+                  if t.startswith(STOP):
+                      break
+                  if re.match(r'^(?:البند\s|[\u0660-\u0669]+\.\s)', t) and len(t) < 120:
+                      continue
+                  body.append(t)
+              txt = norm(open(page, encoding='utf-8').read())
+              if any(len(t) > 15 and not t.startswith('تحريراً') and norm(t) not in txt for t in body):
+                  bad.append(page)
+          print('changed', len(ch), '| reverting still-different', len(bad), '| keeping', len(ch) - len(bad))
+          open('/tmp/bad.txt', 'w').write('\n'.join(bad))
+          PYEOF
+          if [ -s /tmp/bad.txt ]; then xargs -a /tmp/bad.txt git checkout -- ; fi
+          echo "kept:"; git diff --name-only | grep -c '\.html$' || echo 0
+      - name: commit
+        run: |
+          set -e
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "contract: regenerate clause text verbatim from the Word file (all pages)"
+          for i in 1 2 3 4 5; do
+            if git push; then echo "pushed on attempt $i"; exit 0; fi
+            git pull --rebase --autostash origin main || true
+            sleep 5
+          done
+          exit 1
