@@ -1,6 +1,6 @@
 {
  "_note": "خريطة التحويلات — مرجع الحقيقة. file_redirects: صفحات meta-refresh (ملفها موجود ومطابق). path_redirects: قواعد مسار بلا ملف. host_redirects: ملف حقيقى لكن الحافة بتحوّله (قاعدة Cloudflare) — المحتوى فى الريبو مش بيوصل للزائر.",
- "_count": 751,
+ "_count": 741,
  "file_redirects": {
   "fixed-term-employment-contract-egypt.html": "/employment-contracts.html"
  },
@@ -724,7 +724,28 @@
   "/tpl-equipment-sale-retention/index.html": "/sale-with-retained-title.html",
   "/tpl-general-partnership/index.html": "/partnership-contract.html",
   "/f63-h15-payment-voucher/index.html": "/disbursement-memo.html",
-  "/encyclopedia/work/catalog.html": "/encyclopedia/work/"
+  "/encyclopedia/work/catalog.html": "/encyclopedia/work/",
+  "/cv.html": "/cv-experienced.html",
+  "/en/employment-contract-template.html": "/en/catalog.html",
+  "/en/independent-contractor-agreement.html": "/en/catalog.html",
+  "/en/nda-template.html": "/en/catalog.html",
+  "/en/power-of-attorney-template.html": "/en/catalog.html",
+  "/en/rental-agreement-template.html": "/en/catalog.html",
+  "/en/sections/companies-trade.html": "/en/catalog.html",
+  "/en/sections/contracting-construction.html": "/en/catalog.html",
+  "/en/sections/custody-notices-settlements.html": "/en/catalog.html",
+  "/en/sections/employee-file-policies.html": "/en/catalog.html",
+  "/en/sections/employment-hiring.html": "/en/catalog.html",
+  "/en/sections/insurance-travel-training.html": "/en/catalog.html",
+  "/en/sections/management-minutes-tech.html": "/en/catalog.html",
+  "/en/sections/mortgages-finance.html": "/en/catalog.html",
+  "/en/sections/notarisation-poa.html": "/en/catalog.html",
+  "/en/sections/real-estate-leases.html": "/en/catalog.html",
+  "/en/sections/requests-inspections.html": "/en/catalog.html",
+  "/en/sections/sale-gifts.html": "/en/catalog.html",
+  "/en/sections/services-consultancy.html": "/en/catalog.html",
+  "/en/sections/wages-leave-penalties.html": "/en/catalog.html",
+  "/en/sections/wills-estates.html": "/en/catalog.html"
  },
  "host_redirects": {
   "/civil-code-131-1948/article-127.html": "/civil-code-131-1948/chapter-01.html",
