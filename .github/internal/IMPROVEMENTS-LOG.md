@@ -4911,3 +4911,4 @@
 - **البوابة:** `check-no-arbitration.py` و`checker/gate.py` بقوا يقبلوا `--changed` ويقروا `git diff GATE_BASE..HEAD`، و`.githooks/pre-push` بينده بيهم. من غير الفلاج بيفضلوا يفحصوا الموقع كله زي الأول.
 - **مش اتعمل:** صفر حذف (مفيش صفحة استوفت معايير الحذف؛ الوحيدين أقل من ٣٠٠ كلمة ومش متوصلين `404.html` وملف إثبات ملكية جوجل). و`?v=` على لينكات التحميل اتسابت — قاعدة `rekey` بترفض لينك تحميل من غير مفتاح.
 - **للمالك:** بند تحكيم في `mobile-app-development.html` (١٦-٣) و`services-provision-contract.html` (16-2)، وفراغات `[المبلغ]`/`[التاريخ]` في `cleaning-services-contract.html` — دي نصوص ملفه.
+- **إضافة (٥٩٩):** `/fixed-term-employment-contract-egypt.html` بقى **301 حقيقي** على الحافة (`/employment-contracts.html`) في نفس قائمة `requested_path_redirects` (بقت ٢٣ عنصر، كلهم 301 في فحص شامل واحد). الملف لسه موجود كـmeta-refresh لكن التحويل بيحصل قبل ما يوصل، فالمدخل اتنقل في `redirects.json` من `file_redirects` إلى `host_redirects` (بقوا ٠ و٣١).

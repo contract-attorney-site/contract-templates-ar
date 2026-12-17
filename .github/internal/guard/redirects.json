@@ -1,9 +1,7 @@
 {
  "_note": "خريطة التحويلات — مرجع الحقيقة. file_redirects: صفحات meta-refresh (ملفها موجود ومطابق). path_redirects: قواعد مسار بلا ملف. host_redirects: ملف حقيقى لكن الحافة بتحوّله (قاعدة Cloudflare) — المحتوى فى الريبو مش بيوصل للزائر.",
- "_count": 741,
- "file_redirects": {
-  "fixed-term-employment-contract-egypt.html": "/employment-contracts.html"
- },
+ "_count": 742,
+ "file_redirects": {},
  "path_redirects": {
   "/c72-w14-business-sale": "/business-sale.html",
   "/contract-templates-en": "/en/",
@@ -745,7 +743,8 @@
   "/en/sections/sale-gifts.html": "/en/catalog.html",
   "/en/sections/services-consultancy.html": "/en/catalog.html",
   "/en/sections/wages-leave-penalties.html": "/en/catalog.html",
-  "/en/sections/wills-estates.html": "/en/catalog.html"
+  "/en/sections/wills-estates.html": "/en/catalog.html",
+  "/fixed-term-employment-contract-egypt.html": "/employment-contracts.html"
  },
  "host_redirects": {
   "/civil-code-131-1948/article-127.html": "/civil-code-131-1948/chapter-01.html",
