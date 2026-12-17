@@ -1,0 +1,57 @@
+name: link-lease-pillar
+# قاعدة ٤.٣ (خطة حسن، ١٦ ديسمبر ٢٠٢٦): كل صفحة عقد إيجار ترجع للمحور /namadhij/rental/
+# بنص رابط «كل نماذج الإيجار» جوه بلوك «عقود ذات صلة» الموجود أصلًا.
+# مفيش لمس لنص العقد، ولا للعنوان، ولا للوصف، ولا لأي رقم.
+on:
+  push:
+    paths:
+      - '.github/workflows/link-lease-pillar.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  link:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: add pillar link to lease pages
+        run: |
+          set -e
+          python3 - <<'PY'
+          import glob, re
+          PILLAR = '/namadhij/rental/'
+          ANCHOR = 'كل نماذج الإيجار'
+          STYLE = ('style="color:#826536!important;font-weight:600;text-decoration:none!important;'
+                   'background:transparent!important;display:inline-flex;align-items:center;min-height:24px"')
+          START, END = 'related-contracts:start', 'related-contracts:end'
+          changed = []
+          for path in sorted(glob.glob('*.html')):
+              html = open(path, encoding='utf-8').read()
+              if START not in html or END not in html or PILLAR in html:
+                  continue
+              m = re.search(r'<h1[^>]*>(.*?)</h1>', html, re.S)
+              h1 = re.sub(r'<[^>]+>', '', m.group(1)) if m else ''
+              if 'عقد إيجار' not in h1 and 'نموذج إيجار' not in h1:
+                  continue
+              a, b = html.index(START), html.index(END)
+              block = html[a:b]
+              m = re.search(r'</ul>', block)
+              if not m:
+                  continue
+              item = '<li><a href="%s" %s>%s</a></li>' % (PILLAR, STYLE, ANCHOR)
+              open(path, 'w', encoding='utf-8').write(
+                  html[:a] + block[:m.start()] + item + block[m.start():] + html[b:])
+              changed.append(path)
+          print('linked %d lease pages to %s' % (len(changed), PILLAR))
+          for p in changed:
+              print('  ' + p)
+          PY
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "nothing to commit"
+          else
+            git commit -m "seo: lease pages link back to /namadhij/rental/ (Hassan 4.3)"
+            git push
+          fi
