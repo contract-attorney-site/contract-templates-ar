@@ -1,7 +1,9 @@
 {
  "_note": "خريطة التحويلات — مرجع الحقيقة. file_redirects: صفحات meta-refresh (ملفها موجود ومطابق). path_redirects: قواعد مسار بلا ملف. host_redirects: ملف حقيقى لكن الحافة بتحوّله (قاعدة Cloudflare) — المحتوى فى الريبو مش بيوصل للزائر.",
- "_count": 720,
- "file_redirects": {},
+ "_count": 751,
+ "file_redirects": {
+  "fixed-term-employment-contract-egypt.html": "/employment-contracts.html"
+ },
  "path_redirects": {
   "/c72-w14-business-sale": "/business-sale.html",
   "/contract-templates-en": "/en/",
