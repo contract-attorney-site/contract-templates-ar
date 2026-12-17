@@ -1,0 +1,34 @@
+name: fix2-1217
+on:
+  push:
+    paths:
+      - '.github/workflows/fix2-1217.yml'
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: restore law pages, fix stub links, restore about line
+        run: |
+          set -e
+          git config user.name "contract-attorney-bot"
+          git config user.email "bot@arabiccontracts.com"
+          python3 correct_1217.py
+          sed -i 's#href="/partner.html"#href="/partnership-contract.html"#g' shop-partnership-contract.html articles/founders-agreement-basics.html articles/partnership-agreement-basics.html
+          python3 -c 'p="about/index.html";s=open(p,encoding="utf-8").read();s=s.replace("ومراجعة العقود، والعمل يشمل","ومراجعة العقود، بخبرة تتجاوز عشرين عامًا في العمل التعاقدي، والعمل يشمل",1);open(p,"w",encoding="utf-8").write(s)'
+          grep -q 'بخبرة تتجاوز عشرين عامًا' about/index.html
+          python3 .github/internal/guard/checker/gate.py --dir .
+          python3 .github/internal/guard/check-redirects.py
+          python3 tools/sitemap.py --check
+          python3 tools/check-ads.py
+          python3 tools/indexnow.py https://arabiccontracts.com/real-estate-brokerage-contract.html https://arabiccontracts.com/supply-agreement.html https://arabiccontracts.com/tenant-lease-termination-notice.html https://arabiccontracts.com/hr-termination-mutual-agreement.html https://arabiccontracts.com/agreement-fixing-lawyer-fees.html https://arabiccontracts.com/contractor-claim-letter.html https://arabiccontracts.com/partition-contract.html https://arabiccontracts.com/cleaning-services-contract.html https://arabiccontracts.com/training-development.html https://arabiccontracts.com/partnership-contract.html https://arabiccontracts.com/equipment-rental-contract.html https://arabiccontracts.com/used-car-sale.html || true
+          rm -f correct_1217.py .github/workflows/fix2-1217.yml
+          git add -A
+          git commit -m "gsc rules: restore law pages with impressions (batch stays at 500 removals), point partner links at the final page, restore approved about line, indexnow the 12 final urls"
+          for i in 1 2 3; do
+            if git push; then break; else git pull --rebase -q || true; sleep 8; fi
+          done
