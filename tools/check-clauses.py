@@ -31,6 +31,11 @@ def canon(s):
     return re.sub(r'\s+', ' ', s).strip()
 
 
+def is_redirect(page):
+    h = open(page, encoding='utf-8').read()
+    return 'http-equiv="refresh"' in h and len(h) < 2000
+
+
 def check(page, d):
     ps = [re.sub(r'\s+', ' ', q.text).strip() for q in docx.Document(d).paragraphs if q.text.strip()]
     if not any(HEADW.match(t) for t in ps):
@@ -49,6 +54,8 @@ def main():
     for d in sorted(glob.glob('files/*.docx')):
         page = os.path.basename(d)[:-5] + '.html'
         if not os.path.exists(page):
+            continue
+        if is_redirect(page):
             continue
         status, miss, total = check(page, d)
         rows.append({'page': page, 'status': status, 'missing': miss, 'total': total})

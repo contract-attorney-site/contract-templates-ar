@@ -5,7 +5,7 @@
 """
 import re, sys, os, docx
 
-STOP = ('تحريراً', 'التوقيعات', 'التوقيع', 'توقيع الطرف')
+STOP = ('إرشادات التعبئة', 'إرشادات الاستخدام', 'إرشادات')
 HEADW = re.compile(r'^(?:البند\s+[^\n]{2,80}|[\u0660-\u0669]+\.\s+[^\n]{2,80})$')
 BOUND = ('<section', '<footer', '</main', '<div class="relmodels', '<nav', '<aside')
 
