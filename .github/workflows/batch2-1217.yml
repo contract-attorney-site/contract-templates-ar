@@ -1,0 +1,36 @@
+name: batch2-1217
+on:
+  push:
+    paths:
+      - '.github/workflows/batch2-1217.yml'
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: apply
+        run: |
+          set -e
+          git config user.name "contract-attorney-bot"
+          git config user.email "bot@arabiccontracts.com"
+          cp /tmp/removals.csv /tmp/x 2>/dev/null || true
+          python3 .github/internal/guard/checker/gate.py --dir . > /tmp/before.txt 2>&1 || true
+          python3 build_collections2.py
+          python3 .github/internal/guard/check-redirects.py
+          python3 tools/sitemap.py --check
+          python3 tools/check-ads.py
+          python3 .github/internal/guard/checker/gate.py --dir . > /tmp/after.txt 2>&1 || true
+          if comm -13 <(sort /tmp/before.txt) <(sort /tmp/after.txt) | grep -q .; then
+            echo "NEW gate errors:"; comm -13 <(sort /tmp/before.txt) <(sort /tmp/after.txt); exit 1
+          fi
+          rm -f build_collections.py build_collections2.py .github/workflows/batch2-1217.yml
+          git add -A
+          git commit -m "batch 2: 16 collection pages (143 forms merged), 260 thin zero-impression pages removed, internal links repointed"
+          for i in 1 2 3; do
+            git pull --rebase -q || true
+            if git push; then break; else sleep 10; fi
+          done
