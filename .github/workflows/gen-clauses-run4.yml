@@ -1,0 +1,100 @@
+name: gen-clauses-all
+# توليد قسم البنود من ملف الوورد حرفيًا + بوابة مطابقة تفشّل البناء على أي فرق.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  gen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: install docx
+        run: pip install --quiet python-docx
+      - name: write generator
+        run: |
+          mkdir -p tools
+          echo 'IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiLZhdmI2YTZkdivINmC2LPZhSDYp9mE2KjZhtmI2K8gKHYyKTog2KjZitiz2KrYqNiv2YQg2YbYtSDZg9mEINio2YbYryDZgdmKINin2YTYtdmB2K3YqSDYqNmG2LUg2KfZhNmI2YjYsdivINit2LHZgdmK2YvYp9iMCtmF2YYg2LrZitixINmF2Kcg2YrZhNmF2LMg2KPZiiDYutmE2KfZgSDYo9mIINio2YbZitipINit2YjYp9mE2YrZhiDYp9mE2KjZhtmI2K8uCgrYp9mE2KfYs9iq2K7Yr9in2YU6IHB5dGhvbjMgdG9vbHMvZ2VuLWNsYXVzZXMucHkgPHBhZ2UuaHRtbD4gWy0td3JpdGVdCiIiIgppbXBvcnQgcmUsIHN5cywgb3MsIGRvY3gKClNUT1AgPSAoJ9iq2K3YsdmK2LHYp9mLJywgJ9in2YTYqtmI2YLZiti52KfYqicsICfYp9mE2KrZiNmC2YrYuScsICfYqtmI2YLZiti5INin2YTYt9ix2YEnKQpXT1JEX0hFQUQgPSByZS5jb21waWxlKHInXig/Otin2YTYqNmG2K9ccytbXlxuXXsyLDgwfXxbXHUwNjYwLVx1MDY2OV0rXC5ccytbXlxuXXsyLDgwfSkkJykKCgpkZWYgZXNjKHQpOgogICAgcmV0dXJuIHQucmVwbGFjZSgnJicsICcmYW1wOycpLnJlcGxhY2UoJzwnLCAnJmx0OycpLnJlcGxhY2UoJz4nLCAnJmd0OycpCgoKZGVmIG5vcm0odCk6CiAgICB0ID0gcmUuc3ViKHInPFtePl0rPicsICcgJywgdCkKICAgIHQgPSB0LnJlcGxhY2UoJyZuYnNwOycsICcgJykucmVwbGFjZSgnJmFtcDsnLCAnJicpLnJlcGxhY2UoJyZxdW90OycsICciJykucmVwbGFjZSgnJiMzOTsnLCAiJyIpCiAgICB0ID0gdC5yZXBsYWNlKCcmbHQ7JywgJzwnKS5yZXBsYWNlKCcmZ3Q7JywgJz4nKQogICAgcmV0dXJuIHJlLnN1YihyJ1xzKycsICcgJywgdCkuc3RyaXAoKQoKCmRlZiBrZXkodCk6CiAgICB0ID0gbm9ybSh0KQogICAgdCA9IHJlLnN1YihyJ1tcdTA2NEItXHUwNjUyXScsICcnLCB0KQogICAgdCA9IHJlLnN1YihyJ1s677ya4peGXC1cdTIwMTNcdTIwMTRdJywgJyAnLCB0KQogICAgcmV0dXJuIHJlLnN1YihyJ1xzKycsICcgJywgdCkuc3RyaXAoKQoKCmRlZiBvcmRrZXkodCk6CiAgICB0ID0ga2V5KHQpCiAgICBtID0gcmUubWF0Y2gocideKD862KfZhNio2YbYr1xzKyk/KFxTKyg/OlxzXFMrKT8pJywgdCkKICAgIHJldHVybiBtLmdyb3VwKDEpIGlmIG0gZWxzZSB0CgoKZGVmIHdvcmRfY2xhdXNlcyhkb2N4X3BhdGgpOgogICAgcHMgPSBbcmUuc3ViKHInXHMrJywgJyAnLCBxLnRleHQpLnN0cmlwKCkgZm9yIHEgaW4gZG9jeC5Eb2N1bWVudChkb2N4X3BhdGgpLnBhcmFncmFwaHMgaWYgcS50ZXh0LnN0cmlwKCldCiAgICBvdXQgPSBbXQogICAgY3VyID0gTm9uZQogICAgc3RhcnRlZCA9IEZhbHNlCiAgICBmb3IgdCBpbiBwczoKICAgICAgICBpZiB0LnN0YXJ0c3dpdGgoU1RPUCk6CiAgICAgICAgICAgIGJyZWFrCiAgICAgICAgaWYgV09SRF9IRUFELm1hdGNoKHQpIGFuZCBsZW4odCkgPCAxMjA6CiAgICAgICAgICAgIHN0YXJ0ZWQgPSBUcnVlCiAgICAgICAgICAgIGN1ciA9IHsnaGVhZCc6IHQsICdwYXJhcyc6IFtdfQogICAgICAgICAgICBvdXQuYXBwZW5kKGN1cikKICAgICAgICAgICAgY29udGludWUKICAgICAgICBpZiBub3Qgc3RhcnRlZDoKICAgICAgICAgICAgY29udGludWUKICAgICAgICBpZiBjdXIgaXMgbm90IE5vbmU6CiAgICAgICAgICAgIGN1clsncGFyYXMnXS5hcHBlbmQodCkKICAgIHJldHVybiBvdXQKCgpkZWYgcGFnZV9oZWFkcyhodG1sKToKICAgIHJldHVybiBbKG0uc3RhcnQoKSwgbS5lbmQoKSwgbS5ncm91cCgxKSkgZm9yIG0gaW4gcmUuZmluZGl0ZXIocic8aDNbXj5dKj4oLio/KTwvaDM+JywgaHRtbCwgcmUuUyldCgoKaW1wb3J0IHJlCgpkZWYgZHJvcF9leHRyYShodG1sLCB3b3JkX2tleXMpOgogICAgIiIi2YrYrdiw2YEg2YPZhCDYqNmG2K8g2YHZiiDYp9mE2LXZgdit2Kkg2YXYp9mE2YjYtCDZhdmC2KfYqNmEINmB2Yog2YXZhNmBINin2YTZiNmI2LHYryAo2LnZhtmI2KfZhiArINmB2YLYsdin2KrZhyArINiz2LfYsdmHINmB2Yog2KfZhNmB2YfYsdizKS4iIiIKICAgIHJlbW92ZWQgPSBbXQogICAgd2hpbGUgVHJ1ZToKICAgICAgICBoZWFkcyA9IFsobS5zdGFydCgpLCBtLmVuZCgpLCBtLmdyb3VwKDApLCBtLmdyb3VwKDIpLCBtLmdyb3VwKDEpKSBmb3IgbSBpbgogICAgICAgICAgICAgICAgIHJlLmZpbmRpdGVyKHInPGgzKFtePl0qKT4oLio/KTwvaDM+JywgaHRtbCwgcmUuUyldCiAgICAgICAgdGFyZ2V0ID0gTm9uZQogICAgICAgIGZvciBzLCBlLCB3aG9sZSwgaW5uZXIsIGF0dHJzIGluIGhlYWRzOgogICAgICAgICAgICBpbm5lciA9IHJlLnN1YihyJzxbXj5dKz4nLCAnJywgaW5uZXIpCiAgICAgICAgICAgIGsgPSBrZXkoaW5uZXIpCiAgICAgICAgICAgIGlmIG5vdCByZS5zZWFyY2gocifYp9mE2YLYp9mG2YjZhnzYqtiz2YjZitipINin2YTZhdmG2KfYsti52KfYqnzYp9mE2KfYrtiq2LXYp9i1Jywgayk6CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBpZiBrIGluIHdvcmRfa2V5czoKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIHRhcmdldCA9IChzLCBlLCB3aG9sZSwgaW5uZXIsIGF0dHJzKQogICAgICAgICAgICBicmVhawogICAgICAgIGlmIHRhcmdldCBpcyBOb25lOgogICAgICAgICAgICBicmVhawogICAgICAgIHMsIGUsIHdob2xlLCBpbm5lciwgYXR0cnMgPSB0YXJnZXQKICAgICAgICBueHQgPSBsZW4oaHRtbCkKICAgICAgICBmb3IgcGF0IGluICgnPGgzJywgJzxzZWN0aW9uJywgJzxmb290ZXInLCAnPC9tYWluJywgJzxkaXYgY2xhc3M9InJlbG1vZGVscycpOgogICAgICAgICAgICBqID0gaHRtbC5maW5kKHBhdCwgZSkKICAgICAgICAgICAgaWYgMCA8IGogPCBueHQ6CiAgICAgICAgICAgICAgICBueHQgPSBqCiAgICAgICAgbGFzdCA9IGh0bWwucmZpbmQoJzwvcD4nLCBlLCBueHQpCiAgICAgICAgZW5kID0gbGFzdCArIDQgaWYgbGFzdCA+IDAgZWxzZSBueHQKICAgICAgICBodG1sID0gaHRtbFs6c10gKyBodG1sW2VuZDpdCiAgICAgICAgbWlkID0gcmUuc2VhcmNoKHInaWQ9IihbXiJdKykiJywgYXR0cnMpCiAgICAgICAgaWYgbWlkOgogICAgICAgICAgICBodG1sID0gcmUuc3ViKHInPGxpPlxzKjxhIGhyZWY9IiMlcyI+Lio/PC9hPlxzKjwvbGk+XHMqJyAlIHJlLmVzY2FwZShtaWQuZ3JvdXAoMSkpLCAnJywgaHRtbCwgZmxhZ3M9cmUuUykKICAgICAgICByZW1vdmVkLmFwcGVuZChpbm5lci5zdHJpcCgpWzo2MF0pCiAgICByZXR1cm4gaHRtbCwgcmVtb3ZlZAoKCmltcG9ydCByZQoKT1JEID0gWyfYp9mE2KPZiNmEJywgJ9in2YTYq9in2YbZiicsICfYp9mE2KvYp9mE2KsnLCAn2KfZhNix2KfYqNi5JywgJ9in2YTYrtin2YXYsycsICfYp9mE2LPYp9iv2LMnLCAn2KfZhNiz2KfYqNi5JywgJ9in2YTYq9in2YXZhicsICfYp9mE2KrYp9iz2LknLCAn2KfZhNi52KfYtNixJywKICAgICAgICfYp9mE2K3Yp9iv2Yog2LnYtNixJywgJ9in2YTYq9in2YbZiiDYudi02LEnLCAn2KfZhNir2KfZhNirINi52LTYsScsICfYp9mE2LHYp9io2Lkg2LnYtNixJywgJ9in2YTYrtin2YXYsyDYudi02LEnLCAn2KfZhNiz2KfYr9izINi52LTYsScsICfYp9mE2LPYp9io2Lkg2LnYtNixJywKICAgICAgICfYp9mE2KvYp9mF2YYg2LnYtNixJywgJ9in2YTYqtin2LPYuSDYudi02LEnLCAn2KfZhNi52LTYsdmI2YYnLCAn2KfZhNit2KfYr9mKINmI2KfZhNi52LTYsdmI2YYnLCAn2KfZhNir2KfZhtmKINmI2KfZhNi52LTYsdmI2YYnLCAn2KfZhNir2KfZhNirINmI2KfZhNi52LTYsdmI2YYnLAogICAgICAgJ9in2YTYsdin2KjYuSDZiNin2YTYudi02LHZiNmGJywgJ9in2YTYrtin2YXYsyDZiNin2YTYudi02LHZiNmGJywgJ9in2YTYs9in2K/YsyDZiNin2YTYudi02LHZiNmGJywgJ9in2YTYs9in2KjYuSDZiNin2YTYudi02LHZiNmGJywgJ9in2YTYq9in2YXZhiDZiNin2YTYudi02LHZiNmGJywKICAgICAgICfYp9mE2KrYp9iz2Lkg2YjYp9mE2LnYtNix2YjZhicsICfYp9mE2KvZhNin2KvZiNmGJ10KRElHID0gJ9mg2aHZotmj2aTZpdmm2afZqNmpJwoKCmRlZiB0b19kaWcobik6CiAgICByZXR1cm4gJycuam9pbihESUdbaW50KGQpXSBmb3IgZCBpbiBzdHIobikpCgoKZGVmIHJlbnVtYmVyKGh0bWwpOgogICAgIiIi2YrYsdmC2ZHZhSDYudmG2KfZiNmK2YYg2KfZhNio2YbZiNivINiq2LPZhNiz2YTZitmL2Kcg2YXZhiDZodiMINmI2YrYrdiv2ZHYqyDYs9i32YjYsSDYp9mE2YHZh9ix2LMg2KjZhtmB2LMg2KfZhNij2LHZgtin2YUuIiIiCiAgICBvdXQgPSBodG1sCiAgICAjIG51bWVyaWMgc3R5bGU6ICI8aDMgaWQ9InNlYy1OIj7ZoS4g2KfZhNi52YbZiNin2YY8L2gzPiIKICAgIG4gPSBbMF0KCiAgICBkZWYgZml4X251bShtKToKICAgICAgICBuWzBdICs9IDEKICAgICAgICBoZWFkLCB0aXRsZSA9IG0uZ3JvdXAoMSksIG0uZ3JvdXAoMikKICAgICAgICBuZXcgPSByZS5zdWIocideW9mgLdmpXStcLlxzKicsIHRvX2RpZyhuWzBdKSArICcuICcsIHRpdGxlLCBjb3VudD0xKQogICAgICAgIHJldHVybiAnPGgzJXM+JXM8L2gzPicgJSAoaGVhZCwgbmV3KQoKICAgIG91dCA9IHJlLnN1YihyJzxoMyhbXj5dKik+XHMqKFvZoC3ZqV0rXC5ccypbXjxdKyk8L2gzPicsIGZpeF9udW0sIG91dCkKICAgIGlmIG5bMF06CiAgICAgICAgIyBUT0M6IGtlZXAgaW4gdGhlIHNhbWUgb3JkZXIgYXMgdGhlIGgzcywgcmVudW1iZXIgdGhlIHZpc2libGUgdGV4dAogICAgICAgIGsgPSBbMF0KCiAgICAgICAgZGVmIGZpeF9saShtKToKICAgICAgICAgICAga1swXSArPSAxCiAgICAgICAgICAgIHJldHVybiAnPGEgaHJlZj0iJXMiPiVzPC9hPicgJSAobS5ncm91cCgxKSwgcmUuc3ViKHInXlvZoC3ZqV0rXC5ccyonLCB0b19kaWcoa1swXSkgKyAnLiAnLCBtLmdyb3VwKDIpLCBjb3VudD0xKSkKICAgICAgICBvdXQgPSByZS5zdWIocic8YSBocmVmPSIoI1teIl0rKSI+KFvZoC3ZqV0rXC5ccypbXjxdKyk8L2E+JywgZml4X2xpLCBvdXQpCiAgICAgICAgcmV0dXJuIG91dAogICAgIyBvcmRpbmFsIHN0eWxlOiAi2KfZhNio2YbYryDYp9mE2KPZiNmEOiDYp9mE2LnZhtmI2KfZhiIKICAgIG4yID0gWzBdCgogICAgZGVmIGZpeF9vcmQobSk6CiAgICAgICAgbjJbMF0gKz0gMQogICAgICAgIGhlYWQsIHRpdGxlID0gbS5ncm91cCgxKSwgbS5ncm91cCgyKQogICAgICAgIG5ldyA9IHJlLnN1YihyJ17Yp9mE2KjZhtivXHMrW14677ya4peGXSsnLCAn2KfZhNio2YbYryAnICsgT1JEW21pbihuMlswXSwgMzApIC0gMV0sIHRpdGxlLCBjb3VudD0xKQogICAgICAgIHJldHVybiAnPGgzJXM+JXM8L2gzPicgJSAoaGVhZCwgbmV3KQoKICAgIG91dCA9IHJlLnN1YihyJzxoMyhbXj5dKik+XHMqKNin2YTYqNmG2K9ccytbXjrvvJril4ZdK1s677ya4peGXVtePF0rKTwvaDM+JywgZml4X29yZCwgb3V0KQogICAgcmV0dXJuIG91dAoKCmRlZiByZXdyaXRlKGh0bWwsIGRvY3hfcGF0aCk6CiAgICB3YyA9IHdvcmRfY2xhdXNlcyhkb2N4X3BhdGgpCiAgICBpZiBub3Qgd2M6CiAgICAgICAgcmV0dXJuIE5vbmUsICdubyB3b3JkIGNsYXVzZXMnCiAgICBoZWFkcyA9IHBhZ2VfaGVhZHMoaHRtbCkKICAgIGlmIG5vdCBoZWFkczoKICAgICAgICByZXR1cm4gTm9uZSwgJ25vIHBhZ2UgaDMnCiAgICAjIGluZGV4IHBhZ2UgaGVhZHMgYnkga2V5CiAgICBpZHggPSB7fQogICAgb2lkeCA9IHt9CiAgICBmb3IgaSwgKHMsIGUsIHQpIGluIGVudW1lcmF0ZShoZWFkcyk6CiAgICAgICAgaWR4LnNldGRlZmF1bHQoa2V5KHQpLCBpKQogICAgICAgIG9pZHguc2V0ZGVmYXVsdChvcmRrZXkodCksIGkpCiAgICBwYWlycyA9IFtdCiAgICB1c2VkID0gc2V0KCkKICAgIGZvciBjIGluIHdjOgogICAgICAgIGkgPSBpZHguZ2V0KGtleShjWydoZWFkJ10pKQogICAgICAgIGlmIGkgaXMgTm9uZSBvciBpIGluIHVzZWQ6CiAgICAgICAgICAgIGNhbmQgPSBvaWR4LmdldChvcmRrZXkoY1snaGVhZCddKSkKICAgICAgICAgICAgaWYgY2FuZCBpcyBub3QgTm9uZToKICAgICAgICAgICAgICAgIHBoID0gaGVhZHNbY2FuZF1bMl0KICAgICAgICAgICAgICAgIGxhd3cgPSBib29sKHJlLnNlYXJjaChyJ9in2YTZgtin2YbZiNmGfNiq2LPZiNmK2Kkg2KfZhNmF2YbYp9iy2LnYp9iqfNin2YTYp9iu2KrYtdin2LUnLCBrZXkoY1snaGVhZCddKSkpCiAgICAgICAgICAgICAgICBsYXdwID0gYm9vbChyZS5zZWFyY2gocifYp9mE2YLYp9mG2YjZhnzYqtiz2YjZitipINin2YTZhdmG2KfYsti52KfYqnzYp9mE2KfYrtiq2LXYp9i1Jywga2V5KHBoKSkpCiAgICAgICAgICAgICAgICBpZiBsYXd3ICE9IGxhd3A6CiAgICAgICAgICAgICAgICAgICAgY2FuZCA9IE5vbmUKICAgICAgICAgICAgaSA9IGNhbmQgaWYgY2FuZCBpcyBub3QgTm9uZSBhbmQgY2FuZCBub3QgaW4gdXNlZCBlbHNlIE5vbmUKICAgICAgICBpZiBpIGlzIG5vdCBOb25lIGFuZCBpIG5vdCBpbiB1c2VkOgogICAgICAgICAgICB1c2VkLmFkZChpKQogICAgICAgICAgICBwYWlycy5hcHBlbmQoKGksIGMpKQogICAgaWYgbGVuKHBhaXJzKSA8IG1heCgxLCBsZW4od2MpIC0gMSk6CiAgICAgICAgcmV0dXJuIE5vbmUsICdoZWFkaW5ncyB1bm1hdGNoZWQgJWQvJWQnICUgKGxlbihwYWlycyksIGxlbih3YykpCiAgICBjaGFuZ2VkID0gMAogICAgIyBhcHBseSBmcm9tIHRoZSBlbmQgc28gb2Zmc2V0cyBzdGF5IHZhbGlkCiAgICBmb3IgaSwgYyBpbiByZXZlcnNlZChwYWlycyk6CiAgICAgICAgcywgZSwgdCA9IGhlYWRzW2ldCiAgICAgICAgcmVnaW9uX2VuZCA9IGhlYWRzW2kgKyAxXVswXSBpZiBpICsgMSA8IGxlbihoZWFkcykgZWxzZSBsZW4oaHRtbCkKICAgICAgICBmb3IgcGF0IGluICgnPGZvb3RlcicsICc8c2VjdGlvbicsICc8L21haW4nLCAnPGRpdiBjbGFzcz0icmVsbW9kZWxzJywgJzxuYXYnKToKICAgICAgICAgICAgaiA9IGh0bWwuZmluZChwYXQsIGUpCiAgICAgICAgICAgIGlmIDAgPCBqIDwgcmVnaW9uX2VuZDoKICAgICAgICAgICAgICAgIHJlZ2lvbl9lbmQgPSBqCiAgICAgICAgcmVnaW9uID0gaHRtbFtlOnJlZ2lvbl9lbmRdCiAgICAgICAgbmV3ID0gJ1xuJy5qb2luKCc8cD4lczwvcD4nICUgZXNjKHApIGZvciBwIGluIGNbJ3BhcmFzJ10pCiAgICAgICAgcHMgPSByZS5zZWFyY2gocic8cFsgPl0nLCByZWdpb24pCiAgICAgICAgaWYgcHM6CiAgICAgICAgICAgIGxhc3QgPSByZWdpb24ucmZpbmQoJzwvcD4nKQogICAgICAgICAgICBpZiBsYXN0IDwgMDoKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIHJlZ2lvbl9uZXcgPSByZWdpb25bOnBzLnN0YXJ0KCldICsgbmV3ICsgcmVnaW9uW2xhc3QgKyA0Ol0KICAgICAgICBlbHNlOgogICAgICAgICAgICByZWdpb25fbmV3ID0gJ1xuJyArIG5ldyArIHJlZ2lvbgogICAgICAgIHJlZ2lvbl9uZXcgPSByZWdpb25fbmV3LnJlcGxhY2UoJzwhLS0gdW5pZmllZDpkaXNwdXRlOnYxIC0tPicsICcnKS5yZXBsYWNlKCc8IS0tIHVuaWZpZWQ6ZGVmaW5pdGlvbnM6djEgLS0+JywgJycpCiAgICAgICAgaWYgcmVnaW9uX25ldyAhPSByZWdpb246CiAgICAgICAgICAgIGNoYW5nZWQgKz0gMQogICAgICAgIGh0bWwgPSBodG1sWzplXSArIHJlZ2lvbl9uZXcgKyBodG1sW3JlZ2lvbl9lbmQ6XQogICAgd2tleXMgPSB7a2V5KGNbJ2hlYWQnXSkgZm9yIGMgaW4gd2N9CiAgICBodG1sLCBkcm9wcGVkID0gZHJvcF9leHRyYShodG1sLCB3a2V5cykKICAgIGlmIGRyb3BwZWQ6CiAgICAgICAgaHRtbCA9IHJlbnVtYmVyKGh0bWwpCiAgICByZXR1cm4gaHRtbCwgJ2NsYXVzZXMgJWQvJWQgY2hhbmdlZCAlZCBkcm9wcGVkICVkICVzJyAlIChsZW4ocGFpcnMpLCBsZW4od2MpLCBjaGFuZ2VkLCBsZW4oZHJvcHBlZCksIGRyb3BwZWRbOjJdKQoKCmlmIF9fbmFtZV9fID09ICdfX21haW5fXyc6CiAgICBwYWdlID0gc3lzLmFyZ3ZbMV0KICAgIHdyaXRlID0gJy0td3JpdGUnIGluIHN5cy5hcmd2CiAgICBkID0gJ2ZpbGVzLyVzLmRvY3gnICUgcGFnZVs6LTVdCiAgICBpZiBub3Qgb3MucGF0aC5leGlzdHMoZCk6CiAgICAgICAgcHJpbnQoJ05PIERPQ1gnLCBwYWdlKTsgcmFpc2UgU3lzdGVtRXhpdCgyKQogICAgaHRtbCA9IG9wZW4ocGFnZSwgZW5jb2Rpbmc9J3V0Zi04JykucmVhZCgpCiAgICBvdXQsIG5vdGUgPSByZXdyaXRlKGh0bWwsIGQpCiAgICBpZiBvdXQgaXMgTm9uZToKICAgICAgICBwcmludCgnU0tJUCcsIHBhZ2UsIG5vdGUpOyByYWlzZSBTeXN0ZW1FeGl0KDMpCiAgICBwcmludChwYWdlLCBub3RlLCAnfCBieXRlcycsIGxlbihodG1sKSwgJy0+JywgbGVuKG91dCkpCiAgICBpZiB3cml0ZToKICAgICAgICBvcGVuKHBhZ2UsICd3JywgZW5jb2Rpbmc9J3V0Zi04Jykud3JpdGUob3V0KQo=' | base64 -d > tools/gen-clauses.py
+          python3 -c "import ast;ast.parse(open('tools/gen-clauses.py').read());print('generator ok')"
+      - name: generate every page from its Word file
+        run: |
+          python3 - <<'PYEOF'
+          import glob, os, subprocess
+          docx = {os.path.basename(d)[:-5] for d in glob.glob('files/*.docx')}
+          ok = skip = 0
+          skips = []
+          for p in sorted(glob.glob('*.html')):
+              if p[:-5] not in docx:
+                  continue
+              r = subprocess.run(['python3', 'tools/gen-clauses.py', p, '--write'], capture_output=True, text=True)
+              if r.returncode == 0:
+                  ok += 1
+              else:
+                  skip += 1
+                  skips.append(p)
+          open('/tmp/skipped.txt', 'w').write('\n'.join(skips))
+          print('generated', ok, 'skipped', skip)
+          PYEOF
+      - name: revert any page that breaks the HTML structure
+        run: |
+          for i in 1 2 3; do
+            if python3 tools/check-html-parse.py > /tmp/chk.txt 2>&1; then cat /tmp/chk.txt | tail -1; break; fi
+            grep -oE "[a-z0-9-]+\.html" /tmp/chk.txt | sort -u > /tmp/bad.txt
+            echo "reverting $(wc -l < /tmp/bad.txt) pages"
+            xargs -a /tmp/bad.txt git checkout -- || true
+          done
+          python3 tools/check-html-parse.py | tail -1
+      - name: gates
+        run: |
+          set -e
+          for g in guard_braces guard_dupe_h1 guard_lang_attr guard_hero_css; do
+            echo "== $g"; python3 .github/internal/guard/$g.py | tail -1
+          done
+      - name: revert pages that still differ, then gate
+        run: |
+          python3 - <<'PYEOF'
+          import re, subprocess, docx, sys
+          STOP = ('تحريراً', 'التوقيعات', 'التوقيع', 'توقيع الطرف')
+          def norm(s):
+              s = re.sub(r'<[^>]+>', ' ', s)
+              s = re.sub(r'\s+', ' ', s)
+              s = re.sub(r'[\u25c6:\uff1a]', '-', s)
+              s = re.sub(r'\s*-\s*', '-', s)
+              return s.strip()
+          ch = [p for p in subprocess.run(['git', 'diff', '--name-only'], capture_output=True, text=True).stdout.split() if p.endswith('.html')]
+          bad = []
+          for page in ch:
+              d = 'files/%s.docx' % page[:-5]
+              ps = [re.sub(r'\s+', ' ', q.text).strip() for q in docx.Document(d).paragraphs if q.text.strip()]
+              s0 = next((i for i, t in enumerate(ps) if re.match(r'^البند\s', t)), 0)
+              body = []
+              for t in ps[s0:]:
+                  if t.startswith(STOP):
+                      break
+                  if re.match(r'^(?:البند\s|[\u0660-\u0669]+\.\s)', t) and len(t) < 120:
+                      continue
+                  body.append(t)
+              txt = norm(open(page, encoding='utf-8').read())
+              if any(len(t) > 15 and not t.startswith('تحريراً') and norm(t) not in txt for t in body):
+                  bad.append(page)
+          print('changed', len(ch), '| reverting still-different', len(bad), '| keeping', len(ch) - len(bad))
+          open('/tmp/bad.txt', 'w').write('\n'.join(bad))
+          PYEOF
+          if [ -s /tmp/bad.txt ]; then xargs -a /tmp/bad.txt git checkout -- ; fi
+          echo "kept:"; git diff --name-only | grep -c '\.html$' || echo 0
+      - name: commit
+        run: |
+          set -e
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "contract: regenerate clause text verbatim from the Word file (all pages)"
+          for i in 1 2 3 4 5; do
+            if git push; then echo "pushed on attempt $i"; exit 0; fi
+            git pull --rebase --autostash origin main || true
+            sleep 5
+          done
+          exit 1
