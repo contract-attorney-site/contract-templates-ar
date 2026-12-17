@@ -1,0 +1,25 @@
+name: fix-descriptions
+# قرار ١٧ ديسمبر ٢٠٢٦: أوصاف الميتا الأطول من ١٧٠ حرفًا تتقصّر لـ١٦٠ أو أقل،
+# بقطع عند آخر علامة وقف — من غير أي كلام جديد.
+# بيشغّل tools/fix-long-descriptions.py مرة واحدة وبيوصل الناتج. مفيش لمس لأي نص في الصفحة.
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: shorten meta descriptions over 170 chars
+        run: |
+          set -e
+          python3 tools/fix-long-descriptions.py | tee /tmp/report.txt
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "nothing to commit"
+          else
+            git commit -m "seo: shorten meta descriptions over 170 chars to 160 or less"
+            git push
+          fi
