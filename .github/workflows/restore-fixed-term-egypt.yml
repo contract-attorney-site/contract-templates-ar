@@ -1,0 +1,30 @@
+name: restore-fixed-term-egypt
+# رجوع عن حذف fixed-term-employment-contract-egypt لحد ما تحويل Cloudflare يتركب —
+# القاعدة: مفيش ٤٠٤ على الموقع.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: revert the removal commit
+        run: |
+          set -e
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git revert --no-edit dba1f65
+          for i in 1 2 3 4 5; do
+            if git push; then echo "pushed on attempt $i"; exit 0; fi
+            git pull --rebase --autostash origin main || true
+            sleep 5
+          done
+          exit 1
+      - name: verify the page is back
+        run: |
+          ls -l fixed-term-employment-contract-egypt.html
+          grep -c "fixed-term-employment-contract-egypt" sitemap.xml || true
