@@ -25,7 +25,10 @@ def stubs():
         d = json.load(open(p, encoding='utf-8'))
     except Exception:
         return set()
-    return {k.lstrip('/') for k in d.get('file_redirects', {})}
+    out = set()
+    for key in ('file_redirects', 'path_redirects', 'host_redirects'):
+        out |= {k.lstrip('/') for k in d.get(key, {})}
+    return out
 
 
 def last_commit_dates():

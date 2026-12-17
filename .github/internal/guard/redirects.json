@@ -724,5 +724,36 @@
   "/f63-h15-payment-voucher/index.html": "/disbursement-memo.html",
   "/encyclopedia/work/catalog.html": "/encyclopedia/work/"
  },
- "host_redirects": {}
+ "host_redirects": {
+  "/civil-code-131-1948/article-127.html": "/civil-code-131-1948/chapter-01.html",
+  "/civil-code-131-1948/article-142.html": "/civil-code-131-1948/chapter-01.html",
+  "/civil-code-131-1948/article-148.html": "/civil-code-131-1948/chapter-01.html",
+  "/civil-code-131-1948/article-150.html": "/civil-code-131-1948/chapter-01.html",
+  "/civil-code-131-1948/article-163.html": "/civil-code-131-1948/chapter-03.html",
+  "/civil-code-131-1948/article-165.html": "/civil-code-131-1948/chapter-03.html",
+  "/civil-code-131-1948/article-222.html": "/civil-code-131-1948/chapter-08.html",
+  "/civil-code-131-1948/article-374.html": "/civil-code-131-1948/chapter-17.html",
+  "/civil-code-131-1948/article-430.html": "/civil-code-131-1948/chapter-18.html",
+  "/civil-code-131-1948/article-457.html": "/civil-code-131-1948/chapter-18.html",
+  "/civil-code-131-1948/article-559.html": "/civil-code-131-1948/chapter-24.html",
+  "/civil-code-131-1948/article-563.html": "/civil-code-131-1948/chapter-24.html",
+  "/civil-code-131-1948/article-590.html": "/civil-code-131-1948/chapter-24.html",
+  "/civil-code-131-1948/article-594.html": "/civil-code-131-1948/chapter-24.html",
+  "/civil-code-131-1948/article-663.html": "/civil-code-131-1948/chapter-26.html",
+  "/labor-law-14-2025/article-1.html": "/labor-law-14-2025/chapter-01.html",
+  "/labor-law-14-2025/article-101.html": "/labor-law-14-2025/chapter-06.html",
+  "/labor-law-14-2025/article-108.html": "/labor-law-14-2025/chapter-06.html",
+  "/labor-law-14-2025/article-125.html": "/labor-law-14-2025/chapter-06.html",
+  "/labor-law-14-2025/article-131.html": "/labor-law-14-2025/chapter-06.html",
+  "/labor-law-14-2025/article-134.html": "/labor-law-14-2025/chapter-06.html",
+  "/labor-law-14-2025/article-136.html": "/labor-law-14-2025/chapter-06.html",
+  "/labor-law-14-2025/article-138.html": "/labor-law-14-2025/chapter-06.html",
+  "/labor-law-14-2025/article-139.html": "/labor-law-14-2025/chapter-06.html",
+  "/labor-law-14-2025/article-141.html": "/labor-law-14-2025/chapter-06.html",
+  "/labor-law-14-2025/article-148.html": "/labor-law-14-2025/chapter-06.html",
+  "/labor-law-14-2025/article-150.html": "/labor-law-14-2025/chapter-06.html",
+  "/labor-law-14-2025/article-169.html": "/labor-law-14-2025/chapter-06.html",
+  "/labor-law-14-2025/article-249.html": "/labor-law-14-2025/chapter-10.html",
+  "/labor-law-14-2025/article-82.html": "/labor-law-14-2025/chapter-05.html"
+ }
 }
