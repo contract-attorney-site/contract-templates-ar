@@ -42,3 +42,22 @@
 ## ٥) عيب تركيب قديم في صفحتين
 
 `shelf-space-lease.html` و`temporary-employment.html`: `div` قسم النص بيقفل قبل آخر بند. العيب قديم (موجود قبل شغل توليد البنود) ومسجّل في `tools/html-close-allowlist.txt` عشان البوابة تعدّي. **محتاج قرار:** يتصلح ولا يفضل مسجّل؟
+
+---
+
+## ٦) فرق صياغة وتشكيل معروف (مش خطأ)
+
+القاعدة المطبّقة في `tools/check-clauses.py`: التشكيل واختلاف الهمزات والألف المقصورة والتاء المربوطة والنقطتين مقابل الشرطة = **فرق صياغة مقبول**، مش خطأ. أي كلمة أو بند ناقص = خطأ.
+
+**صفحات اتسجلت «فرق صياغة معروف»:**
+- `certificate-of-appreciation` · `certificate-employee-thanks` · `certificate-event-participation` · `certificate-performance-excellence` · `certificate-retiree-honor` · `certificate-training-completion` — الملف «تاريخ التحرير» والصفحة «حُررت في»، والملف «تمنح» والصفحة «تُمنح».
+- `congratulations-letter-new-position` — فرق في سطر عنوان النموذج.
+- `hr-course-report` · `hr-documents-followup-register` · `hr-offer-benefits-statement` · `hr-forms` · `hr-forms-all` — فروق عناوين/فهارس، مش بنود.
+
+---
+
+## ٧) صفحات نصها ناقص فعلًا (١٧ صفحة)
+
+`tools/check-clauses.py` بيرصد ١٧ صفحة فيها سطور من ملف الوورد مش موجودة في الصفحة. النوع الغالب: **بلوك التوقيع والتاريخ** ناقص من الصفحة (مثال `egy-financial-lease-end-release.html`: كلمة «توقيع» مش موجودة في الصفحة ولا مرة، وملفها فيه «توقيع الموثق أو الشاهدين» و«التاريخ»).
+
+**محتاج قرار:** نولّدهم من الملفات (زي الـ٧٣ اللي اتعملوا) ولا نسيبهم؟
