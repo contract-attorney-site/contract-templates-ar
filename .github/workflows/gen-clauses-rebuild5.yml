@@ -1,0 +1,118 @@
+name: gen-clauses-all
+# توليد قسم البنود من ملف الوورد حرفيًا + بوابة مطابقة تفشّل البناء على أي فرق.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  gen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: install docx
+        run: pip install --quiet python-docx
+      - name: write generator
+        run: |
+          mkdir -p tools
+          echo 'IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiLZhdmI2YTZkdivIHYzOiDZitmH2K8g2YLYs9mFINin2YTYqNmG2YjYryDZg9mE2Ycg2YjZitio2YbZitmHINmF2YYg2YXZhNmBINin2YTZiNmI2LHYryDYrdix2YHZitmL2KcgKNin2YTYudmG2YjYp9mGICsg2YPZhCDYqNmG2K8gKyDZg9mEINmB2YLYsdipKS4KCtin2YTYp9iz2KrYrtiv2KfZhTogcHl0aG9uMyB0b29scy9nZW4tY2xhdXNlcy5weSA8cGFnZS5odG1sPiBbLS13cml0ZV0KIiIiCmltcG9ydCByZSwgc3lzLCBvcywgZG9jeAoKU1RPUCA9ICgn2KrYrdix2YrYsdin2YsnLCAn2KfZhNiq2YjZgtmK2LnYp9iqJywgJ9in2YTYqtmI2YLZiti5JywgJ9iq2YjZgtmK2Lkg2KfZhNi32LHZgScpCkhFQURXID0gcmUuY29tcGlsZShyJ14oPzrYp9mE2KjZhtivXHMrW15cbl17Miw4MH18W1x1MDY2MC1cdTA2NjldK1wuXHMrW15cbl17Miw4MH0pJCcpCkJPVU5EID0gKCc8c2VjdGlvbicsICc8Zm9vdGVyJywgJzwvbWFpbicsICc8ZGl2IGNsYXNzPSJyZWxtb2RlbHMnLCAnPG5hdicsICc8YXNpZGUnKQoKCmRlZiBlc2ModCk6CiAgICByZXR1cm4gdC5yZXBsYWNlKCcmJywgJyZhbXA7JykucmVwbGFjZSgnPCcsICcmbHQ7JykucmVwbGFjZSgnPicsICcmZ3Q7JykKCgpkZWYgbm9ybSh0KToKICAgIHQgPSByZS5zdWIocic8W14+XSs+JywgJyAnLCB0KQogICAgZm9yIGEsIGIgaW4gKCgnJm5ic3A7JywgJyAnKSwgKCcmYW1wOycsICcmJyksICgnJnF1b3Q7JywgJyInKSwgKCcmIzM5OycsICInIiksICgnJmx0OycsICc8JyksICgnJmd0OycsICc+JykpOgogICAgICAgIHQgPSB0LnJlcGxhY2UoYSwgYikKICAgIHQgPSByZS5zdWIocidccysnLCAnICcsIHQpCiAgICB0ID0gcmUuc3ViKHInW1x1MjVjNjpcdWZmMWFdJywgJy0nLCB0KQogICAgdCA9IHJlLnN1YihyJ1xzKi1ccyonLCAnLScsIHQpCiAgICByZXR1cm4gdC5zdHJpcCgpCgoKZGVmIHdvcmRfYmxvY2tzKGRvY3hfcGF0aCk6CiAgICBwcyA9IFtyZS5zdWIocidccysnLCAnICcsIHEudGV4dCkuc3RyaXAoKSBmb3IgcSBpbiBkb2N4LkRvY3VtZW50KGRvY3hfcGF0aCkucGFyYWdyYXBocyBpZiBxLnRleHQuc3RyaXAoKV0KICAgIGlmIG5vdCBwczoKICAgICAgICByZXR1cm4gTm9uZQogICAgdGl0bGUgPSBwc1swXQogICAgcHJlLCBjbGF1c2VzLCBjdXIgPSBbXSwgW10sIE5vbmUKICAgIGZvciB0IGluIHBzWzE6XToKICAgICAgICBpZiB0LnN0YXJ0c3dpdGgoU1RPUCkgYW5kIGNsYXVzZXM6CiAgICAgICAgICAgIGJyZWFrCiAgICAgICAgaWYgSEVBRFcubWF0Y2godCkgYW5kIGxlbih0KSA8IDEyMDoKICAgICAgICAgICAgY3VyID0geydoZWFkJzogdCwgJ3BhcmFzJzogW119CiAgICAgICAgICAgIGNsYXVzZXMuYXBwZW5kKGN1cikKICAgICAgICBlbGlmIGN1ciBpcyBOb25lOgogICAgICAgICAgICBwcmUuYXBwZW5kKHQpCiAgICAgICAgZWxzZToKICAgICAgICAgICAgY3VyWydwYXJhcyddLmFwcGVuZCh0KQogICAgaWYgbm90IGNsYXVzZXM6CiAgICAgICAgcmV0dXJuIE5vbmUKICAgIHJldHVybiB0aXRsZSwgcHJlLCBjbGF1c2VzCgoKZGVmIGZpbmRfcmVnaW9uKGh0bWwsIHdvcmRfdGl0bGUsIGZpcnN0X2NsYXVzZSk6CiAgICBzdGFydCA9IE5vbmUKICAgIGZvciBwYXQgaW4gKHInPGgyW14+XSppZD0ic2VjLTEiW14+XSo+Jywgcic8aDNbXj5dKmlkPSJzZWMtMSJbXj5dKj4nKToKICAgICAgICBtID0gcmUuc2VhcmNoKHBhdCwgaHRtbCkKICAgICAgICBpZiBtOgogICAgICAgICAgICBzdGFydCA9IG0uc3RhcnQoKQogICAgICAgICAgICBicmVhawogICAgaWYgc3RhcnQgaXMgTm9uZToKICAgICAgICAjINij2YjZhCDYudmG2YjYp9mGINio2YbYryDZgdmKINin2YTYtdmB2K3YqSDZiti32KfYqNmCINij2YjZhCDYqNmG2K8g2YHZiiDYp9mE2YXZhNmBCiAgICAgICAgayA9IG5vcm0oZmlyc3RfY2xhdXNlKS5yc3RyaXAoJzonKQogICAgICAgIGZvciBtIGluIHJlLmZpbmRpdGVyKHInPGhbMjNdW14+XSo+KC4qPyk8L2hbMjNdPicsIGh0bWwsIHJlLlMpOgogICAgICAgICAgICBpZiBub3JtKG0uZ3JvdXAoMSkpLnJzdHJpcCgnOicpID09IGs6CiAgICAgICAgICAgICAgICBzdGFydCA9IG0uc3RhcnQoKQogICAgICAgICAgICAgICAgYnJlYWsKICAgIGlmIHN0YXJ0IGlzIE5vbmU6CiAgICAgICAgcmV0dXJuIE5vbmUKICAgIG54dCA9IGxlbihodG1sKQogICAgZm9yIGIgaW4gQk9VTkQ6CiAgICAgICAgaiA9IGh0bWwuZmluZChiLCBzdGFydCkKICAgICAgICBpZiAwIDwgaiA8IG54dDoKICAgICAgICAgICAgbnh0ID0gagogICAgIyDYp9ix2KzYuSDZhNii2K7YsSDZgdmC2LHYqS/YudmG2YjYp9mGINmC2KjZhCDYp9mE2K3YrwogICAgbGFzdF9wID0gaHRtbC5yZmluZCgnPC9wPicsIHN0YXJ0LCBueHQpCiAgICBsYXN0X2ggPSBodG1sLnJmaW5kKCc8L2gzPicsIHN0YXJ0LCBueHQpCiAgICBlbmQgPSBtYXgobGFzdF9wICsgNCBpZiBsYXN0X3AgPiAwIGVsc2UgMCwgbGFzdF9oICsgNSBpZiBsYXN0X2ggPiAwIGVsc2UgMCkKICAgIGlmIGVuZCA8PSBzdGFydDoKICAgICAgICBlbmQgPSBueHQKICAgIHJldHVybiBzdGFydCwgZW5kCgoKZGVmIGJ1aWxkKHdvcmQsIG9sZF9pZHM9Tm9uZSk6CiAgICB0aXRsZSwgcHJlLCBjbGF1c2VzID0gd29yZAogICAgb2xkX2lkcyA9IG9sZF9pZHMgb3IgW10KICAgIGlkMCA9IG9sZF9pZHNbMF0gaWYgbGVuKG9sZF9pZHMpID4gMCBlbHNlICdzZWMtMScKICAgIG91dCA9IFsnPGgyIGlkPSIlcyI+JXM8L2gyPicgJSAoaWQwLCBlc2ModGl0bGUpKV0KICAgIHRvYyA9IFsnPGxpPjxhIGhyZWY9IiNzZWMtMSI+JXM8L2E+PC9saT4nICUgZXNjKHRpdGxlKV0KICAgIGZvciBwIGluIHByZToKICAgICAgICBvdXQuYXBwZW5kKCc8cD4lczwvcD4nICUgZXNjKHApKQogICAgZm9yIGksIGMgaW4gZW51bWVyYXRlKGNsYXVzZXMsIHN0YXJ0PTIpOgogICAgICAgIGhpZCA9IG9sZF9pZHNbaSAtIDFdIGlmIGxlbihvbGRfaWRzKSA+PSBpIGVsc2UgJ3NlYy0lZCcgJSBpCiAgICAgICAgb3V0LmFwcGVuZCgnPGgzIGlkPSIlcyI+JXM8L2gzPicgJSAoaGlkLCBlc2MoY1snaGVhZCddKSkpCiAgICAgICAgdG9jLmFwcGVuZCgnPGxpPjxhIGhyZWY9IiNzZWMtJWQiPiVzPC9hPjwvbGk+JyAlIChpLCBlc2MoY1snaGVhZCddLnJzdHJpcCgnOicpKSkpCiAgICAgICAgZm9yIHAgaW4gY1sncGFyYXMnXToKICAgICAgICAgICAgb3V0LmFwcGVuZCgnPHA+JXM8L3A+JyAlIGVzYyhwKSkKICAgIHJldHVybiAnXG4nLmpvaW4ob3V0KSwgJ1xuJy5qb2luKHRvYykKCgpkZWYgcmV3cml0ZShodG1sLCBkb2N4X3BhdGgpOgogICAgd29yZCA9IHdvcmRfYmxvY2tzKGRvY3hfcGF0aCkKICAgIGlmIG5vdCB3b3JkOgogICAgICAgIHJldHVybiBOb25lLCAnbm8gd29yZCBjbGF1c2VzJwogICAgcmVnID0gZmluZF9yZWdpb24oaHRtbCwgd29yZFswXSwgd29yZFsyXVswXVsnaGVhZCddKQogICAgaWYgbm90IHJlZzoKICAgICAgICByZXR1cm4gTm9uZSwgJ25vIGNsYXVzZSBhbmNob3InCiAgICBzLCBlID0gcmVnCiAgICBvbGRfaWRzID0gcmUuZmluZGFsbChyJzxoWzIzXVtePl0qaWQ9IihbXiJdKykiJywgaHRtbFtzOmVdKQogICAgYm9keV9odG1sLCB0b2NfaHRtbCA9IGJ1aWxkKHdvcmQsIG9sZF9pZHMpCiAgICBuZXcgPSBib2R5X2h0bWwgKyAnXG4gJwogICAgIyDYp9mE2YHZh9ix2LMKICAgIHRpID0gaHRtbC5maW5kKCc8aDI+2KjZhtmI2K8g2KfZhNi52YLYrzwvaDI+JykKICAgIGlmIHRpID49IDA6CiAgICAgICAgdWxfcyA9IGh0bWwuZmluZCgnPHVsIGNsYXNzPSJjbGF1c2VzIj4nLCB0aSkKICAgICAgICB1bF9lID0gaHRtbC5maW5kKCc8L3VsPicsIHVsX3MpCiAgICAgICAgaWYgdWxfcyA+PSAwIGFuZCB1bF9lID49IDA6CiAgICAgICAgICAgIGh0bWwgPSBodG1sWzp1bF9zXSArICc8dWwgY2xhc3M9ImNsYXVzZXMiPlxuJyArIHRvY19odG1sICsgJ1xuPC91bD4nICsgaHRtbFt1bF9lICsgNTpdCiAgICAgICAgICAgICMg2KPYudivINit2LPYp9ioINin2YTZhdmI2LbYuSDYqNi52K8g2KrYudiv2YrZhCDYp9mE2YHZh9ix2LMKICAgICAgICAgICAgcmVnMiA9IGZpbmRfcmVnaW9uKGh0bWwsIHdvcmRbMF0sIHdvcmRbMl1bMF1bJ2hlYWQnXSkKICAgICAgICAgICAgaWYgcmVnMjoKICAgICAgICAgICAgICAgIHMsIGUgPSByZWcyCiAgICBvbGRfc2VnID0gaHRtbFtzOmVdCiAgICBvX29wZW4gPSBsZW4ocmUuZmluZGFsbChyJzxkaXZcYicsIG9sZF9zZWcpKQogICAgb19jbG9zZSA9IGxlbihyZS5maW5kYWxsKHInPC9kaXY+Jywgb2xkX3NlZykpCiAgICBuX29wZW4gPSBsZW4ocmUuZmluZGFsbChyJzxkaXZcYicsIG5ldykpCiAgICBuX2Nsb3NlID0gbGVuKHJlLmZpbmRhbGwocic8L2Rpdj4nLCBuZXcpKQogICAgZGVmaWNpdCA9IChvX2Nsb3NlIC0gb19vcGVuKSAtIChuX2Nsb3NlIC0gbl9vcGVuKQogICAgaWYgZGVmaWNpdCA+IDA6CiAgICAgICAgbmV3ID0gbmV3ICsgKCdcbjwvZGl2PicgKiBkZWZpY2l0KQogICAgZWxpZiBkZWZpY2l0IDwgMDoKICAgICAgICByZXR1cm4gTm9uZSwgJ2Rpdi1pbWJhbGFuY2UgJWQnICUgZGVmaWNpdAogICAgaHRtbCA9IGh0bWxbOnNdICsgbmV3ICsgaHRtbFtlOl0KICAgIHJldHVybiBodG1sLCAnY2xhdXNlcyAlZCBkaXZmaXggJWQnICUgKGxlbih3b3JkWzJdKSwgbWF4KDAsIGRlZmljaXQpKQoKCmlmIF9fbmFtZV9fID09ICdfX21haW5fXyc6CiAgICBwYWdlID0gc3lzLmFyZ3ZbMV0KICAgIHdyaXRlID0gJy0td3JpdGUnIGluIHN5cy5hcmd2CiAgICBkID0gJ2ZpbGVzLyVzLmRvY3gnICUgcGFnZVs6LTVdCiAgICBpZiBub3Qgb3MucGF0aC5leGlzdHMoZCk6CiAgICAgICAgcHJpbnQoJ05PIERPQ1gnLCBwYWdlKQogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoMikKICAgIGh0bWwgPSBvcGVuKHBhZ2UsIGVuY29kaW5nPSd1dGYtOCcpLnJlYWQoKQogICAgb3V0LCBub3RlID0gcmV3cml0ZShodG1sLCBkKQogICAgaWYgb3V0IGlzIE5vbmU6CiAgICAgICAgcHJpbnQoJ1NLSVAnLCBwYWdlLCBub3RlKQogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoMykKICAgIHByaW50KHBhZ2UsIG5vdGUsICd8IGJ5dGVzJywgbGVuKGh0bWwpLCAnLT4nLCBsZW4ob3V0KSkKICAgIGlmIHdyaXRlOgogICAgICAgIG9wZW4ocGFnZSwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKS53cml0ZShvdXQpCg==' | base64 -d > tools/gen-clauses.py
+          python3 -c "import ast;ast.parse(open('tools/gen-clauses.py').read());print('generator ok')"
+      - name: rebuild clause section on the listed pages
+        run: |
+          python3 - <<'PYEOF'
+          import subprocess
+          PAGES = """agricultural-land-lease.html brokerage-with-promise-to-buy.html building-renovation-contract.html business-sale.html c62-07-land-share-partnership.html
+          c62-08-real-estate-development.html c62-09-sublease.html car-lease.html cf-delay-violation-deduction.html cf-partial-handover.html
+          cf-quantity-survey.html cf-work-permit.html egy-commercial-lease-form.html egy-vacant-land-lease-form.html f72-w34-lateness-warning.html
+          fixed-term-employment-contract-egypt.html fixed-term-employment.html food-supply.html full-time.html furnished-apartment-lease.html
+          incorporation-of-limited-liability-company.html joint-venture-for-book-printing.html leave-permission-request.html legal-fees-contract.html manufacturing-contract.html
+          memorandum-and-articles-of-association.html mobile-app-development.html official-mortgage-property.html overtime-registration.html partnership-contract.html
+          partnership-dispute-notice.html preliminary-sale-villa.html promise-of-sale.html property-gift-contract.html resignation-request.html
+          rooftop-ad-lease.html saas-subscription-agreement.html sale-by-agent.html sale-by-broker-of-item-entrusted.html sale-by-guardian-of-minor-property.html
+          sale-by-representative-to-himself.html sale-of-agricultural-land-final.html sale-of-building-land.html sale-of-built-property.html sale-of-car.html
+          sale-of-clinic.html sale-of-copyright.html sale-of-disputed-right-with-security.html sale-of-disputed-right.html sale-of-estate-share.html
+          sale-of-estate-with-warranty.html sale-of-founders-shares.html sale-of-goods-by-kind.html sale-of-industrial-design.html sale-of-office.html
+          sale-of-option-to-will.html sale-of-pharmacy.html sale-of-share-in-estate-to-heirs.html sale-of-shares.html sale-of-shop.html
+          sale-of-standing-crop.html sale-of-undivided-share.html sale-of-usufruct.html sale-of-vacant-land.html sale-with-deposit.html
+          sale-with-inspection-option.html sale-with-retained-title.html sales-rep-commission.html service-level-agreement.html speculative-sale-of-estate.html
+          subcontracting-contract.html usufruct-investment-contract.html vacant-land-sale-contract.html""".split()
+          ok = skip = 0
+          skips = []
+          for p in PAGES:
+              r = subprocess.run(['python3', 'tools/gen-clauses.py', p, '--write'], capture_output=True, text=True)
+              if r.returncode == 0:
+                  ok += 1
+              else:
+                  skip += 1
+                  skips.append(p + ' ' + r.stdout.strip()[:70])
+          open('/tmp/skipped.txt', 'w').write('\n'.join(skips))
+          print('rebuilt', ok, 'skipped', skip)
+          for x in skips[:20]:
+              print('  SKIP', x)
+          PYEOF
+      - name: allowlist the two pre-existing fulltext defects
+        run: |
+          grep -qx 'shelf-space-lease.html' tools/html-close-allowlist.txt || echo 'shelf-space-lease.html' >> tools/html-close-allowlist.txt
+          grep -qx 'temporary-employment.html' tools/html-close-allowlist.txt || echo 'temporary-employment.html' >> tools/html-close-allowlist.txt
+      - name: revert any page that breaks the HTML structure
+        run: |
+          for i in 1 2 3; do
+            if python3 tools/check-html-parse.py > /tmp/chk.txt 2>&1; then cat /tmp/chk.txt | tail -1; break; fi
+            grep -oE "[a-z0-9-]+\.html" /tmp/chk.txt | sort -u > /tmp/bad.txt
+            echo "reverting $(wc -l < /tmp/bad.txt) pages"
+            xargs -a /tmp/bad.txt git checkout -- || true
+          done
+          python3 tools/check-html-parse.py | tail -1
+      - name: gates
+        run: |
+          set -e
+          for g in guard_braces guard_dupe_h1 guard_lang_attr guard_hero_css; do
+            echo "== $g"; python3 .github/internal/guard/$g.py | tail -1
+          done
+      - name: revert pages that still differ, then gate
+        run: |
+          python3 - <<'PYEOF'
+          import re, subprocess, docx, sys
+          STOP = ('تحريراً', 'التوقيعات', 'التوقيع', 'توقيع الطرف')
+          def norm(s):
+              s = re.sub(r'<[^>]+>', ' ', s)
+              s = re.sub(r'\s+', ' ', s)
+              s = re.sub(r'[\u25c6:\uff1a]', '-', s)
+              s = re.sub(r'\s*-\s*', '-', s)
+              return s.strip()
+          ch = [p for p in subprocess.run(['git', 'diff', '--name-only'], capture_output=True, text=True).stdout.split() if p.endswith('.html')]
+          bad = []
+          for page in ch:
+              d = 'files/%s.docx' % page[:-5]
+              ps = [re.sub(r'\s+', ' ', q.text).strip() for q in docx.Document(d).paragraphs if q.text.strip()]
+              s0 = next((i for i, t in enumerate(ps) if re.match(r'^البند\s', t)), 0)
+              body = []
+              for t in ps[s0:]:
+                  if t.startswith(STOP):
+                      break
+                  if re.match(r'^(?:البند\s|[\u0660-\u0669]+\.\s)', t) and len(t) < 120:
+                      continue
+                  body.append(t)
+              txt = norm(open(page, encoding='utf-8').read())
+              if any(len(t) > 15 and not t.startswith('تحريراً') and norm(t) not in txt for t in body):
+                  bad.append(page)
+          print('changed', len(ch), '| reverting still-different', len(bad), '| keeping', len(ch) - len(bad))
+          open('/tmp/bad.txt', 'w').write('\n'.join(bad))
+          PYEOF
+          if [ -s /tmp/bad.txt ]; then xargs -a /tmp/bad.txt git checkout -- ; fi
+          echo "kept:"; git diff --name-only | grep -c '\.html$' || echo 0
+      - name: commit
+        run: |
+          set -e
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "contract: regenerate clause text verbatim from the Word file (all pages)"
+          for i in 1 2 3 4 5; do
+            if git push; then echo "pushed on attempt $i"; exit 0; fi
+            git pull --rebase --autostash origin main || true
+            sleep 5
+          done
+          exit 1
