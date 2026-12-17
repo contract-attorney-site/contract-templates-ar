@@ -4764,3 +4764,16 @@
   - `hr-fixed-term-non-renewal`: `WebPage` + `Article` + `FAQPage` + `BreadcrumbList` + `Organization`.
   - `salary-certificate` و`c62-01-finishing-contract`: `Article` + `FAQPage` + `BreadcrumbList` + `Organization`.
 - **الرقم:** **٦ صفحات اتقدمت للفهرسة النهاردة، ٦ منهم اتأكدوا ٢٠٠.**
+
+## 581 · أداة فحص التحويلات لايف `tools/check-redirects-live.py` + ٣ تحويلات معلولة
+
+- **التاريخ والوقت:** 2026-12-17 14:48 EET
+- **الغرض:** التحقق إن كل 301 في `redirects.json` بيوصل لصفحة **200**، من غير **سلسلة** ومن غير **حلقة**.
+- **الطريقة:** لكل زوج (مصدر → هدف): المصدر لازم يرجع 301/308 (أو ستَب meta refresh على نفس الهدف)، والـLocation يوصل للهدف، والهدف يرجع 200 مباشرة، وبتتبع السلسلة لحد ٥ خطوات للتأكد إنها بتنتهي بـ200. ١٠ خيوط متوازية: ١٠٣٥ زوجًا في ~٢٠ ثانية.
+- **النتيجة على `redirects.json` كامل (١٠٣٥ زوجًا):** **١٠٣٢ سليم · ٣ معلولين**.
+  1. `/c72-w14-business-sale.html` → المفروض `/business-sale.html` (٢٠٠) · بيروح `/catalog.html`.
+  2. `/re-brokerage-contract/index.html` → المفروض `/real-estate-brokerage-contract.html` (٢٠٠) · بيروح `/real-estate-brokerage.html` وده **هو نفسه 301** (سلسلة).
+  3. `/tpl-software-dev.html` → المفروض `/software-development.html` (٢٠٠) · بيروح `/catalog.html`.
+- **السبب:** التلاتة في **Bulk Redirects** على Cloudflare (قائمة `arabic_contracts_stubs`) بهدف مختلف عن `redirects.json`.
+- **محاولة الإصلاح:** الجلسة المحفوظة بتسمح بـ**DELETE** على بنود القائمة (اتنفّذ بنجاح قبل كده)، لكن **PUT/POST/PATCH** مرفوضين (`invalid_json` / `Method not allowed for this authentication scheme`) — التعديل محتاج واجهة الداشبورد أو API token. **لم يتم أي تغيير على التلاتة.**
+- **الاستخدام:** `python3 tools/check-redirects-live.py --from-redirects-json` · `--pairs file.json` · `--json`.
