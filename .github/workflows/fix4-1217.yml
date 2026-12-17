@@ -1,0 +1,32 @@
+name: fix4-1217
+on:
+  push:
+    paths:
+      - '.github/workflows/fix4-1217.yml'
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: neutral country answer
+        run: |
+          set -e
+          git config user.name "contract-attorney-bot"
+          git config user.email "bot@arabiccontracts.com"
+          python3 -c 'p="all-templates.html";s=open(p,encoding="utf-8").read();old="النماذج العربية تشير إلى أنظمة دولة ................. ما لم يُذكر خلاف ذلك. تحقق من النظام المطبق عليك قبل استعماله.";new="النماذج مكتوبة بصياغة عامة تصلح لأكثر من دولة، وتحتاج مراجعة البنود المحلية قبل الاستخدام. ونذكر في صفحات النماذج المواد القانونية المصرية التي بُني عليها كل نموذج.";n=s.count(old);s=s.replace(old,new);open(p,"w",encoding="utf-8").write(s);print("replaced",n)'
+          grep -c 'أنظمة دولة' all-templates.html || true
+          python3 .github/internal/guard/checker/gate.py --dir .
+          python3 .github/internal/guard/check-redirects.py
+          python3 tools/sitemap.py --check
+          python3 tools/check-ads.py
+          rm -f .github/workflows/fix4-1217.yml
+          git add -A
+          git commit -m "faq: neutral multi-country answer, no blank country placeholder"
+          for i in 1 2 3; do
+            git pull --rebase -q || true
+            if git push; then break; else sleep 10; fi
+          done
