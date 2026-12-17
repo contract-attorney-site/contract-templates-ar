@@ -1,0 +1,32 @@
+{
+ "done": [
+  "agreement-fixing-lawyer-fees.html",
+  "aircraft-mortgage-for-loan.html",
+  "appointment-of-receiver-over-company.html",
+  "appointment-of-receiver-over-estate.html",
+  "appointment-of-receiver-over-joint-property.html",
+  "carpentry-works-contract.html",
+  "collective-employment-contract.html",
+  "commercial-premises-mortgage.html",
+  "contract-creating-perpetual-income-by-donation.html",
+  "contract-creating-perpetual-income.html",
+  "contract-establishing-easement.html",
+  "contract-establishing-right-of-residence.html",
+  "contract-establishing-right-to-use-private-road.html",
+  "contract-for-book-printing-and-binding.html",
+  "contract-for-building-demolition.html",
+  "decision-to-revoke-gift.html",
+  "deposit-for-fee.html",
+  "employment-for-bakery-management.html",
+  "employment-for-private-school-teaching.html",
+  "employment-for-shop-or-factory-management.html",
+  "employment-for-shop-watchman.html",
+  "employment-in-free-zone.html",
+  "employment-with-foreign-worker.html",
+  "employment-with-progressive-pay.html"
+ ],
+ "skipped": [
+  "commercial-arbitration-agreement.html"
+ ],
+ "nochange": []
+}
