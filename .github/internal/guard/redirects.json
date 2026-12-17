@@ -1,6 +1,6 @@
 {
  "_note": "خريطة التحويلات — مرجع الحقيقة. file_redirects: صفحات meta-refresh (ملفها موجود ومطابق). path_redirects: قواعد مسار بلا ملف. host_redirects: ملف حقيقى لكن الحافة بتحوّله (قاعدة Cloudflare) — المحتوى فى الريبو مش بيوصل للزائر.",
- "_count": 721,
+ "_count": 720,
  "file_redirects": {},
  "path_redirects": {
   "/c72-w14-business-sale": "/business-sale.html",
