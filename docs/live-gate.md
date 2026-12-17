@@ -16,8 +16,8 @@
     # موقع Pageshelf المجاني — ١٣٤ صفحة
     node tools/live-gate.mjs --site https://pageshelf-1jd.pages.dev --sitemap --links 3
 
-    # مدونة المتجر — ٣١ صفحة
-    node tools/live-gate.mjs --site https://pageshelfprintables.blogspot.com --sitemap --links 3 --concurrency 4
+    # مدونة المتجر — ٣١ صفحة (Payhip مسموح هنا)
+    node tools/live-gate.mjs --site https://pageshelfprintables.blogspot.com --sitemap --links 3 --concurrency 4 --allow-payhip
 
     # الأربعة مرة واحدة
     sh tools/run-all.sh            # أو: sh tools/run-all.sh --json
@@ -45,6 +45,7 @@
 - **الفحص العاشر:** الأصل بيفحص `/files/` والكتالوج. هنا بيفحص لحد ٦ لينكات تحميل أو صفحات داخلية (`--links N`)، وبيتخطى `/feeds/` و`?m=1` و`favicon` والصور والـCSS.
 - **إعادة المحاولة:** 429/5xx أو انقطاع بيتكرر ٣ مرات قبل ما يتحسب فشل — Blogger بيرجّع 503 تحت الضغط، والفحص من غير إعادة محاولة كان بيطلع ١٥ فشل وهمي في مدونة المقالات.
 - **204 مقبول** في فحص اللينكات (favicon وغيره).
+- **`--allow-payhip`:** يستثني لينك Payhip من فحص «مفيش بيع». مقصود لمدونة المتجر `pageshelfprintables.blogspot.com` بس: المدونة بتاعة متجر Pageshelf ولينك المنتج المدفوع فيها صح ومطلوب (قرار ١٧ ديسمبر ٢٠٢٦). أي موقع تاني بيتفحص بالوضع الافتراضي.
 
 ## نتيجة ١٧ ديسمبر ٢٠٢٦ (قياس لايف)
 
