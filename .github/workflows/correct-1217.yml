@@ -1,0 +1,28 @@
+name: correct-1217
+on:
+  push:
+    paths:
+      - '.github/workflows/correct-1217.yml'
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: apply gsc protection and re-gate
+        run: |
+          set -e
+          git config user.name "contract-attorney-bot"
+          git config user.email "bot@arabiccontracts.com"
+          python3 correct_1217.py
+          python3 .github/internal/guard/checker/gate.py --dir .
+          python3 .github/internal/guard/check-redirects.py
+          python3 tools/sitemap.py --check
+          python3 tools/check-ads.py
+          rm -f correct_1217.py .github/workflows/correct-1217.yml
+          git add -A
+          git commit -m "gsc rules: restore law pages with impressions (201 A/B + 120 spare), keep batch at 500 removals"
+          git push
