@@ -58,6 +58,42 @@ def page_heads(html):
     return [(m.start(), m.end(), m.group(1)) for m in re.finditer(r'<h3[^>]*>(.*?)</h3>', html, re.S)]
 
 
+import re
+
+def drop_extra(html, word_keys):
+    """يحذف كل بند في الصفحة مالوش مقابل في ملف الوورد (عنوان + فقراته + سطره في الفهرس)."""
+    removed = []
+    while True:
+        heads = [(m.start(), m.end(), m.group(0), m.group(1)) for m in
+                 re.finditer(r'<h3([^>]*)>(.*?)</h3>', html, re.S)]
+        target = None
+        for s, e, whole, attrs in heads:
+            inner = re.sub(r'<[^>]+>', '', attrs)
+            k = key(inner)
+            if not re.search(r'القانون|تسوية المنازعات|الاختصاص', k):
+                continue
+            if k in word_keys:
+                continue
+            target = (s, e, whole, inner, attrs)
+            break
+        if target is None:
+            break
+        s, e, whole, inner, attrs = target
+        nxt = len(html)
+        for pat in ('<h3', '<section', '<footer', '</main', '<div class="relmodels'):
+            j = html.find(pat, e)
+            if 0 < j < nxt:
+                nxt = j
+        last = html.rfind('</p>', e, nxt)
+        end = last + 4 if last > 0 else nxt
+        html = html[:s] + html[end:]
+        mid = re.search(r'id="([^"]+)"', attrs)
+        if mid:
+            html = re.sub(r'<li>\s*<a href="#%s">.*?</a>\s*</li>\s*' % re.escape(mid.group(1)), '', html, flags=re.S)
+        removed.append(inner.strip()[:60])
+    return html, removed
+
+
 def rewrite(html, docx_path):
     wc = word_clauses(docx_path)
     if not wc:
@@ -77,6 +113,12 @@ def rewrite(html, docx_path):
         i = idx.get(key(c['head']))
         if i is None or i in used:
             cand = oidx.get(ordkey(c['head']))
+            if cand is not None:
+                ph = heads[cand][2]
+                laww = bool(re.search(r'القانون|تسوية المنازعات|الاختصاص', key(c['head'])))
+                lawp = bool(re.search(r'القانون|تسوية المنازعات|الاختصاص', key(ph)))
+                if laww != lawp:
+                    cand = None
             i = cand if cand is not None and cand not in used else None
         if i is not None and i not in used:
             used.add(i)
@@ -106,7 +148,9 @@ def rewrite(html, docx_path):
         if region_new != region:
             changed += 1
         html = html[:e] + region_new + html[region_end:]
-    return html, 'clauses %d/%d changed %d' % (len(pairs), len(wc), changed)
+    wkeys = {key(c['head']) for c in wc}
+    html, dropped = drop_extra(html, wkeys)
+    return html, 'clauses %d/%d changed %d dropped %d %s' % (len(pairs), len(wc), changed, len(dropped), dropped[:2])
 
 
 if __name__ == '__main__':
