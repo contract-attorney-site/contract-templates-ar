@@ -1,0 +1,74 @@
+name: remove-fixed-term-egypt
+# حذف صفحة fixed-term-employment-contract-egypt (قرار المالك) + تحويل 301 من redirects.json.
+# ملف الوورد يفضل في المصدر. اللينك يفضل شغال كتحويل.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  remove:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: remove page, sitemap entries, internal links, add redirect
+        run: |
+          set -e
+          SRC=fixed-term-employment-contract-egypt.html
+          TGT=/employment-contracts.html
+          git rm -q "$SRC"
+          python3 - <<'PYEOF'
+          import json, re, os
+          SRC = 'fixed-term-employment-contract-egypt.html'
+          TGT = '/employment-contracts.html'
+          # سايت ماب
+          for f in ('sitemap.xml', 'sitemap-en.xml', 'sitemap-images.xml'):
+              if not os.path.exists(f):
+                  continue
+              t = open(f, encoding='utf-8').read()
+              n = t
+              n = re.sub(r'<url>\s*<loc>[^<]*%s</loc>.*?</url>\s*' % re.escape(SRC), '', n, flags=re.S)
+              n = re.sub(r'<url>\s*<loc>[^<]*%s</loc>.*?</url>\s*' % re.escape(SRC[:-5]), '', n, flags=re.S)
+              if n != t:
+                  open(f, 'w', encoding='utf-8').write(n)
+                  print('sitemap cleaned:', f)
+          # لينكات داخلية في صفحات الفهارس
+          for f in ('all-pages.html', 'all-pages-en.html', 'all-templates.html'):
+              if not os.path.exists(f):
+                  continue
+              t = open(f, encoding='utf-8').read()
+              n = re.sub(r'<li[^>]*>\s*<a[^>]*href="[^"]*%s"[^>]*>.*?</a>\s*</li>\s*' % re.escape(SRC), '', t, flags=re.S)
+              n = re.sub(r'<a[^>]*href="[^"]*%s"[^>]*>.*?</a>' % re.escape(SRC), '', n, flags=re.S)
+              if n != t:
+                  open(f, 'w', encoding='utf-8').write(n)
+                  print('links cleaned:', f)
+          # التحويل
+          p = '.github/internal/guard/redirects.json'
+          d = json.load(open(p, encoding='utf-8'))
+          pr = d.setdefault('path_redirects', {})
+          pr['/' + SRC] = TGT
+          pr['/' + SRC[:-5]] = TGT
+          d['_count'] = len(pr) + len(d.get('file_redirects', {})) + len(d.get('host_redirects', {}))
+          json.dump(d, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+          print('redirect added:', '/' + SRC, '->', TGT)
+          PYEOF
+          ls files/fixed-term-employment-contract-egypt.docx && echo "docx kept"
+      - name: gates
+        run: |
+          set -e
+          python3 .github/internal/guard/check-redirects.py | tail -5
+          python3 tools/check-html-parse.py | tail -2
+          for g in guard_braces guard_dupe_h1 guard_lang_attr; do echo "== $g"; python3 .github/internal/guard/$g.py | tail -1; done
+      - name: commit
+        run: |
+          set -e
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "site: remove fixed-term-employment-contract-egypt and add its redirect"
+          for i in 1 2 3 4 5; do
+            if git push; then echo "pushed on attempt $i"; exit 0; fi
+            git pull --rebase --autostash origin main || true
+            sleep 5
+          done
+          exit 1
