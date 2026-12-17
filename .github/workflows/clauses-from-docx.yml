@@ -1,0 +1,110 @@
+name: clauses-from-docx
+# نقل حرفي لنص بند تسوية المنازعات والتعريفات من ملف الوورد المعتمد إلى الصفحة،
+# بدل البلوك الموحّد. مفيش أي تغيير في أي بند تاني. ٢٠ صفحة (تجربة).
+on:
+  push:
+    paths:
+      - '.github/workflows/clauses-from-docx.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: install docx
+        run: pip install --quiet python-docx
+      - name: restore clauses verbatim
+        run: |
+          set -e
+          python3 - <<'PY'
+          import re, docx
+          T = str.maketrans('٠١٢٣٤٥٦٧٨٩', '0123456789')
+          def norm(s): return re.sub(r'\s+', ' ', s.translate(T)).strip()
+          CL = re.compile(r'^(\d{1,2})\s*[-–]\s*(\d{1,2})')
+          HEAD = re.compile(r'^البند\s+[^:：]{2,25}[:：]\s*(.*)$')
+          KW = {'dispute': re.compile(r'(تسوية|المنازعات|النزاعات|القانون الواجب التطبيق)'),
+                'definitions': re.compile(r'(التعريفات|التفسير|المصطلحات)')}
+          BAD = re.compile(r'(الملحق رقم|جدول التوقيع|التوقيع والتاريخ)')
+          FILES = """accounting-services-contract.html asset-sale-agreement.html commercial-lease.html
+          consulting-agreement.html distribution-agreement.html equipment-rental-contract.html
+          furnished-property-lease.html hosting-maintenance-contract.html maintenance-contract.html
+          mobile-app-development.html offplan-unit-sale-contract.html property-management-contract.html
+          recruitment-services-agreement.html residential-lease.html saas-subscription-agreement.html
+          saudi-employment-contract.html school-transport.html security-services-contract.html
+          settlement-agreement.html trademark-license-contract.html""".split()
+
+          def section(lines, kind):
+              segs = []
+              cur = None
+              for l in lines:
+                  h = HEAD.match(l)
+                  if h and not CL.match(norm(l)):
+                      cur = {'title': h.group(1).strip(), 'body': []}
+                      segs.append(cur)
+                      continue
+                  if cur is not None and CL.match(norm(l)):
+                      cur['body'].append(l)
+              for s in segs:
+                  if KW[kind].search(s['title']) and s['body']:
+                      return s['body']
+              return None
+
+          def span_p(html, marker):
+              i = html.find(marker)
+              if i < 0:
+                  return None
+              start = html.find('-->', i) + 3
+              div = html.find('</div>', start)
+              if div < 0:
+                  return None
+              last = html.rfind('</p>', start, div)
+              if last < 0:
+                  return None
+              return (start, last + 4)
+
+          changed = []
+          for f in FILES:
+              html = open(f, encoding='utf-8').read()
+              try:
+                  lines = [q.text.strip() for q in docx.Document('files/%s.docx' % f[:-5]).paragraphs if q.text.strip()]
+              except Exception:
+                  print('SKIP no docx', f)
+                  continue
+              touched = []
+              for marker, kind in [('<!-- unified:dispute:v1 -->', 'dispute'),
+                                   ('<!-- unified:definitions:v1 -->', 'definitions')]:
+                  if marker not in html:
+                      continue
+                  sp = span_p(html, marker)
+                  sec = section(lines, kind)
+                  if not sp or not sec:
+                      continue
+                  if any(BAD.search(t) for t in sec):
+                      print('SKIP annex-merged', f, kind)
+                      continue
+                  new = ' '.join('<p>%s</p>' % re.sub(r'\s+', ' ', t).strip() for t in sec)
+                  html = html[:sp[0]] + new + html[sp[1]:]
+                  touched.append(kind)
+              if touched:
+                  open(f, 'w', encoding='utf-8').write(html)
+                  changed.append((f, touched))
+          print('changed %d files' % len(changed))
+          for f, t in changed:
+              print('  ', f, t)
+          PY
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "nothing to commit"
+            exit 0
+          fi
+          git commit -m "contract: restore dispute/definitions clauses verbatim from the Word file (20 pages)"
+          for i in 1 2 3 4 5; do
+            if git push; then echo "pushed on attempt $i"; exit 0; fi
+            git pull --rebase --autostash origin main || true
+            sleep 5
+          done
+          echo "push failed"; exit 1
