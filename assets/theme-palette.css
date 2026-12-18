@@ -87,3 +87,16 @@ html body :not(#cc):not(#cc).chip.on,html body :not(#cc):not(#cc) .chip.on,html 
   .pop-card,.card{min-width:0!important;overflow-wrap:anywhere!important}
   .pop-card b,.pop-card span,.pop-card em,.card h3,.card p{white-space:normal!important;overflow:visible!important}
 }
+/* حقول البحث بأولوية تغلب cc-buttons */
+html body :not(#cc):not(#cc) input[type="search"],html body :not(#cc):not(#cc) .search__field input,
+html body :not(#cc):not(#cc) #q,html body #topsearch input{background:var(--surface)!important;color:var(--text)!important;border:1px solid var(--border)!important}
+html body ::placeholder{color:var(--muted)!important;opacity:1!important}
+/* شريط الكوكيز ثابت تحت */
+.ccbar{position:fixed!important;bottom:0!important;left:0!important;right:0!important;width:100%!important;z-index:9999!important;background:var(--surface)!important;color:var(--text)!important;border-top:1px solid var(--border)!important;box-shadow:0 -6px 20px rgba(0,0,0,.35)!important}
+.ccbar a{color:var(--gold)!important}
+.ccbar button,.ccbar .cc-btn{background:var(--gold)!important;color:var(--on-gold)!important;border:1px solid var(--gold)!important}
+body{padding-bottom:88px!important}
+/* زر القلب ما يتراكبش مع زر التفاصيل */
+.pop-card .fav-btn,.card .fav-btn,.pop-card .fav,.card .fav{position:absolute!important;top:8px!important;inset-inline-start:8px!important;z-index:4!important}
+.pop-card,.card{position:relative!important}
+.card .row{gap:10px!important}
