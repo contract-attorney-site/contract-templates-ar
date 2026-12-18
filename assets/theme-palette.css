@@ -20,8 +20,8 @@ header.top a,header.top span,header.top small{color:var(--text)!important}
 footer,footer.f,.foot{background:var(--surface)!important;color:var(--text)!important;border-top:1px solid var(--border)!important}
 footer a,footer p,footer span{color:var(--muted)!important}
 h1,h2,h3,h4{color:var(--text)!important}
-a:not(.btn):not(.is-primary):not(.chip):not(.button):not(.cta){color:var(--gold-hover)!important}
-a.btn,a.is-primary,a.chip,a.button,a.cta{color:var(--on-gold)!important}
+a:not(.btn):not(.is-primary):not(.chip):not(.button):not(.cta):not(.dlink){color:var(--gold-hover)!important}
+a.btn,a.is-primary,a.chip,a.button,a.cta,a.dlink{color:var(--on-gold)!important}
 a:hover{color:var(--gold-hover)!important}
 .btn,.cta,button.btn,a.btn{background:var(--gold)!important;color:var(--on-gold)!important;border:1px solid var(--gold)!important}
 .btn:hover,.cta:hover,button.btn:hover,a.btn:hover{background:var(--gold-hover)!important;border-color:var(--gold-hover)!important;color:var(--on-gold)!important}
