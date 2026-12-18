@@ -19,10 +19,10 @@
   --ac-gold:#B08D57;       /* accent, links, borders, selection */
   --ac-gold-light:#D4B483; /* button gradient start, icons on navy */
   --ac-gold-dark:#8a6d3f;  /* logo gradient end */
-  --ac-bg:#F7F5F0;         /* page background */
-  --ac-card:#ffffff;
-  --ac-border:#e5e7eb;
-  --ac-muted:#5b6270;      /* gray-500 */
+  --ac-bg:#002018;         /* page background */
+  --ac-card:#04301F;
+  --ac-border:#0C5C42;
+  --ac-muted:#BFD3C8;      /* gray-500 */
   --ac-on-navy:#d1d5db;    /* gray-300 body on navy */
   --ac-font-body:"Tajawal","Noto Kufi Arabic",system-ui,sans-serif;
   --ac-font-head:"Noto Kufi Arabic","Tajawal",system-ui,sans-serif;

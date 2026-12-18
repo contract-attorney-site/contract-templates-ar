@@ -62,7 +62,7 @@
 .cl-copy:hover{border-color:var(--cl-gold);color:var(--gold)}
 
 /* جدول متى تستخدم */
-.cl-table{width:100%;border-collapse:collapse;font-size:15px;margin:14px 0;background:#fff;border:1px solid var(--cl-line);border-radius:12px;overflow:hidden}
+.cl-table{width:100%;border-collapse:collapse;font-size:15px;margin:14px 0;background:var(--surface);border:1px solid var(--cl-line);border-radius:12px;overflow:hidden}
 .cl-table th,.cl-table td{padding:12px 14px;text-align:right;vertical-align:top;line-height:1.85;border-bottom:1px solid #f0ece2}
 .cl-table th{background:#F7F3EA;color:var(--cl-navy);font-family:"Noto Kufi Arabic",sans-serif;font-size:13.5px;font-weight:600}
 .cl-table tr:last-child td{border-bottom:0}
@@ -93,7 +93,7 @@
 
 /* فهرس جانبي */
 /* top = ارتفاع الهيدر الثابت ٧٣px + ١٦px فراغ، وإلا دخل أول ٥٥px من الفهرس تحت الهيدر */
-.cl-aside{position:sticky;top:89px;background:#fff;border:1px solid var(--cl-line);border-radius:14px;padding:16px 16px 14px;font-size:14px}
+.cl-aside{position:sticky;top:89px;background:var(--surface);border:1px solid var(--cl-line);border-radius:14px;padding:16px 16px 14px;font-size:14px}
 .cl-aside h3{font-family:"Noto Kufi Arabic",sans-serif;font-size:14px;color:var(--cl-navy);margin:0 0 10px}
 .cl-aside ol{list-style:none;padding:0;margin:0;counter-reset:aside}
 .cl-aside li{counter-increment:aside;padding:7px 0;border-top:1px solid #f4f1ea}
