@@ -86,10 +86,10 @@
 .cl-box{border-radius:14px;padding:18px 20px;margin:18px 0;font-size:15.5px;line-height:1.95}
 .cl-box h3{margin:0 0 8px;font-family:"Noto Kufi Arabic",sans-serif;font-size:16px}
 .cl-box ul{margin:8px 0 0;padding-inline-start:20px;font-size:15.5px;line-height:1.95}
-.cl-box--warn{background:#FDF7EC;border:1px solid #EBDCBE;color:#4a3a1c}
-.cl-box--warn h3{color:#7a5a1e}
-.cl-box--tip{background:#F4F7FA;border:1px solid #d9e2ec;color:#24344a}
-.cl-box--tip h3{color:var(--cl-navy)}
+.cl-box--warn{background:#2E2410;border:1px solid #6B5320;color:var(--text)}
+.cl-box--warn h3{color:var(--gold)}
+.cl-box--tip{background:var(--surface);border:1px solid var(--border);color:var(--text)}
+.cl-box--tip h3{color:var(--gold)}
 
 /* فهرس جانبي */
 /* top = ارتفاع الهيدر الثابت ٧٣px + ١٦px فراغ، وإلا دخل أول ٥٥px من الفهرس تحت الهيدر */
