@@ -51,3 +51,8 @@ input,select,textarea{background:var(--surface-2)!important;color:var(--text)!im
 .pop-h,.pop-more span{color:var(--text)!important}
 .pop-chips{display:flex!important;flex-wrap:wrap!important;gap:8px!important;justify-content:center!important}
 .pop-chips a{background:var(--surface-2)!important;border:1px solid var(--border)!important;color:var(--text)!important;flex:0 0 auto!important}
+/* شرائح التصنيفات */
+.chips{display:flex!important;flex-wrap:wrap!important;gap:8px!important;background:transparent!important}
+.chip{background:var(--surface-2)!important;color:var(--text)!important;border:1px solid var(--border)!important;flex:0 0 auto!important}
+.chip.on{background:var(--gold)!important;color:var(--on-gold)!important;border-color:var(--gold)!important}
+.search input,.store input,#topsearch input{background:var(--surface-2)!important;color:var(--text)!important;border:1px solid var(--border)!important}
