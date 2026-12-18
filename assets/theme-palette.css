@@ -106,3 +106,8 @@ body{padding-bottom:88px!important}
   .adsterra-slot,.adsterra-auto{background:transparent!important;min-height:0!important}
 }
 .adsterra-slot:empty,.adsterra-auto:empty{display:none!important}
+/* فلتر «المحفوظة فقط» يتبع اللوحة */
+.favonly{background:var(--surface-2)!important;color:var(--text)!important;border:1px solid var(--border)!important;border-radius:999px!important;padding:6px 14px!important;display:inline-flex!important;align-items:center!important;gap:8px!important}
+.favonly input[type=checkbox]{appearance:none!important;-webkit-appearance:none!important;width:18px!important;height:18px!important;border-radius:5px!important;border:1px solid var(--border)!important;background:var(--surface)!important;position:relative!important;margin:0!important}
+.favonly input[type=checkbox]:checked{background:var(--gold)!important;border-color:var(--gold)!important}
+.favonly input[type=checkbox]:checked::after{content:"✓";position:absolute!important;inset:0!important;display:flex!important;align-items:center!important;justify-content:center!important;color:var(--on-gold)!important;font-size:13px!important;line-height:1!important}
