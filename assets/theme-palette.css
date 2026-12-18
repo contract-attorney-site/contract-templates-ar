@@ -61,3 +61,6 @@ body .chips .chip,html body .chips button.chip{background:var(--surface-2)!impor
 body .chips .chip.on,html body .chips button.chip.on{background:var(--gold)!important;color:var(--on-gold)!important;border-color:var(--gold)!important}
 html body input[type="search"],html body .search input,html body #q{background:var(--surface-2)!important;color:var(--text)!important;border:1px solid var(--border)!important}
 html body .libcount,html body .cnt,html body .count{color:var(--muted)!important}
+/* شرائح: أولوية قصوى */
+html body .chips > button.chip,html body .chips > a.chip,html body button.chip,html body a.chip{background:var(--surface-2)!important;color:var(--text)!important;border:1px solid var(--border)!important}
+html body .chips > button.chip.on,html body button.chip.on,html body .chips > a.chip.on{background:var(--gold)!important;color:var(--on-gold)!important;border-color:var(--gold)!important}
