@@ -18,7 +18,6 @@
   /* hostname -> keys. Fill from the Adsterra panel; "" reserves only. */
   var NETWORK = {
     "mobile-accessories-egypt.blogspot.com": { top: "", inpost: "", side1: "", side2: "", footer: "", sticky: "" },
-    "pawswhiskersguide-ar.blogspot.com":     { top: "", inpost: "", side1: "", side2: "", footer: "", sticky: "" },
     "baby-essentials-egypt.blogspot.com":    { top: "", inpost: "", side1: "", side2: "", footer: "", sticky: "" },
     "anaqat-alrajul.blogspot.com":           { top: "", inpost: "", side1: "", side2: "", footer: "", sticky: "" },
     "otor-w-tajmil.blogspot.com":            { top: "", inpost: "", side1: "", side2: "", footer: "", sticky: "" },
