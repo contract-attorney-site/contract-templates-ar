@@ -112,7 +112,7 @@
 :not(#cc):not(#cc).ccb{
   background:var(--cc-gold-fill) !important;
   background-image:none !important;
-  color:var(--cc-navy) !important;
+  color:var(--on-gold) !important;
   border:1px solid var(--cc-gold-fill) !important;
   box-shadow:none;
 }
