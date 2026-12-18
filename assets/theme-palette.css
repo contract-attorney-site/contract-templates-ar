@@ -29,3 +29,18 @@ a:hover{color:var(--gold-hover)!important}
 table th{background:var(--surface-2)!important;color:var(--text)!important}
 table td{border-color:var(--border)!important}
 input,select,textarea{background:var(--surface-2)!important;color:var(--text)!important;border-color:var(--border)!important}
+/* أسطح الأقسام والكروت في الرئيسية وباقي الصفحات */
+.banner,.hero,.jump,.jump__item,.ac-da,.sec,.store,.nmx-map,.nmx-map a,.sec__head,
+.cta-box,.about-box,.faq,.faq__item,.libcard,.lib-card,.tile,.tilebox,.item,.row{
+  background-color:var(--surface)!important;border-color:var(--border)!important;color:var(--text)!important
+}
+.banner__search,.search__field,input[type=search]{background:var(--surface-2)!important;color:var(--text)!important}
+.jump__item span,.jump__item b,.ac-da p,.ac-da h2,.sec__sub,.store__h{color:var(--text)!important}
+.banner h1,.banner p,.banner__quick a,.banner__cta a{color:var(--text)!important}
+.banner__cta .btn,.banner__cta .btn--ghost{color:var(--on-gold)!important}
+.banner__quick li,.banner__quick a{background:var(--surface-2)!important;border-color:var(--border)!important;color:var(--text)!important}
+.libcount,.sec__link{color:var(--gold)!important}
+.nmx-map{display:flex!important;flex-wrap:wrap!important;gap:8px 10px!important;align-items:center!important}
+.nmx-map a{flex:0 0 auto!important}
+.sec__head{position:relative!important;display:block!important}
+.sec__link{position:static!important;display:inline-block!important;margin-top:8px!important}
