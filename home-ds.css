@@ -1,5 +1,5 @@
 /* Home page, blog design system (DESIGN-SYSTEM-blog-cf6a3d25). Self-contained: replaces style.css on the home page only. */
-:root{--navy:#12263A;--navy2:#1c3a56;--gold:#B08D57;--gold-l:#D4B483;--gold-d:#8a6d3f;--gold-t:#C89830;--bg:#F7F5F0;--card:#fff;--bd:#e5e7eb;--mut:#5b6270;--onnavy:#d1d5db;--ctext:#4b5563;--meta:#6b7280;--r8:8px;--r12:12px;--max:72rem;--sh:0 1px 2px rgba(0,0,0,.05);--shh:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1)}
+:root{--navy:#12263A;--navy2:#1c3a56;--gold:#B08D57;--gold-l:#D4B483;--gold-d:#8a6d3f;--gold-t:#C89830;--bg:#F7F5F0;--card:#fff;--bd:#e5e7eb;--mut:#BFD3C8;--onnavy:#d1d5db;--ctext:#BFD3C8;--meta:#BFD3C8;--r8:8px;--r12:12px;--max:72rem;--sh:0 1px 2px rgba(0,0,0,.05);--shh:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1)}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:96px}
 body{margin:0;background:var(--bg);color:var(--navy);font-family:Tajawal,"Noto Kufi Arabic",system-ui,sans-serif;font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased}
