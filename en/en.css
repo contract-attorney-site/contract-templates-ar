@@ -368,3 +368,10 @@ html[lang="en"] .hero-dark .doc-toc{color:#12263A!important}
     order:-1!important;align-self:flex-start!important;margin:0 0 12px!important}
 }
 /* AC-EN-KIND-RETOKEN 2026-12-12: توكن جديد بعد ما مفتاح en.css?v=49bee528 اتخزن فى حافة Cloudflare قبل ما البناء يخلص — نفس المحتوى، مفتاح نضيف. */
+
+/* 1280: آخر عنصر في القائمة كان بيخرج بره الشاشة (nav.right = 1332) */
+@media (max-width:1400px){
+  html[lang="en"] header .nav{gap:14px!important}
+  html[lang="en"] header .nav a{font-size:14.5px!important;padding-left:8px!important;padding-right:8px!important;white-space:nowrap}
+  html[lang="en"] header .bar .brand small{font-size:11.5px!important}
+}

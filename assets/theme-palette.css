@@ -411,3 +411,13 @@ html[lang="en"] body main.wrap > .hero > .wrap{outline:0!important;box-shadow:no
 }
 .svc-panel b{font-family:'Reem Kufi',sans-serif;font-size:clamp(19px,2.6vw,26px);color:#fff!important}
 .svc-panel span{color:#C5D8E8!important;font-size:14.5px}
+
+/* فتح الصفحة على مرساة: الهيدر الثابت ميغطيش العنوان */
+html{scroll-padding-top:76px}
+[id]{scroll-margin-top:76px}
+
+/* /en على 1280: آخر عنصر في القائمة كان بره الشاشة (right=1332) — القائمة تلتف سطرين */
+@media (max-width:1400px){
+  html[lang="en"] header .nav{flex-wrap:wrap!important;justify-content:flex-end!important;row-gap:4px!important}
+  html[lang="en"] header .bar{flex-wrap:wrap!important}
+}

@@ -780,3 +780,9 @@ html body:has(#contract-fulltext) .hero > *:first-child h1:not(#zz){background:n
 .ac-annex{margin:16px 0 0}
 @media(max-width:560px){.ac-sign{grid-template-columns:1fr}.ac-ptab th,.ac-ptab td{font-size:12.5px;padding:6px}}
 #contract-fulltext .art h2,#contract-fulltext .art h3{line-height:1.7!important;padding-top:5px!important;overflow:visible!important}
+.ac-parties,.ac-sign{max-width:100%;box-sizing:border-box}
+@media(max-width:560px){
+  .ac-parties{padding:10px}
+  .ac-ptab{table-layout:auto!important;width:100%!important}
+  .ac-ptab th,.ac-ptab td{font-size:12px!important;padding:5px 4px!important;word-break:break-word;overflow-wrap:anywhere}
+}
