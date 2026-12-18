@@ -325,3 +325,10 @@ html body main.wrap > .hero .kind,html body main.wrap > .hero .kind *{color:var(
 span.kind,.kind,.kind.k-contract,.kind.k-form,.kind.k-bundle{background:var(--surface-2)!important;color:var(--gold-text)!important;border:1px solid var(--border)!important}
 .ac-pager-btn,.ac-pager a{background:var(--surface)!important;color:var(--link)!important;border:1px solid var(--border)!important}
 .ac-pager-pos,.ac-pager-pos b{color:var(--muted)!important}
+/* بقايا لوحة قديمة: نصوص فاتحة/ذهبية على أسطح فاتحة */
+.cv-ph,span.cv-ph{color:var(--muted)!important}
+div.note,.note{color:var(--text)!important}
+.note b,.note strong{color:var(--text)!important}
+.allpages .c,span.c{color:var(--gold-text)!important}
+
+html body .note,html body .note *,html body .note b,html body .note strong{color:var(--text)!important}
