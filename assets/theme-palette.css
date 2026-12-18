@@ -1,0 +1,53 @@
+/* لوحة ألوان الموقع — آخر ملف بيتحمّل في كل صفحة */
+/* ===== لوحة ألوان المالك (١٨ ديسمبر) — كل الألوان من هنا وبس ===== */
+:root{
+  --bg:#002018; --surface:#04301F; --surface-2:#085038; --border:#0C5C42;
+  --gold:#C89830; --gold-hover:#E0B84A; --on-gold:#001810;
+  --text:#F0F0F0; --muted:#BFD3C8;
+  /* ربط المتغيّرات القديمة باللوحة */
+  --navy:var(--bg); --navy2:var(--surface-2); --cream:var(--bg);
+  --ink:var(--text); --mut:var(--muted);
+  --gold3:var(--gold); --gold4:var(--gold-hover); --ac-gold-text:var(--gold);
+  --gmetal:linear-gradient(180deg,var(--gold-hover) 0%,var(--gold) 50%,var(--gold-hover) 100%);
+  color-scheme:dark;
+}
+body{background:var(--bg)!important;color:var(--text)}
+header,.top,.site-header,.navbar{background:var(--surface)!important;border-color:var(--border)!important}
+footer{background:var(--surface)!important;border-color:var(--border)!important}
+a{color:var(--gold)}
+a:hover{color:var(--gold-hover)}
+.btn,.button,button.btn,.cta,.cl-card,.card,.panel,.box{
+  background-color:var(--gold);color:var(--on-gold);border-color:var(--gold)
+}
+.cl-card,.card,.panel,.box{background-color:var(--surface);color:var(--text);border:1px solid var(--border)}
+.btn:hover,.button:hover,button.btn:hover,.cta:hover{background-color:var(--gold-hover);border-color:var(--gold-hover)}
+.muted,.meta,small,.legal-note{color:var(--muted)}
+input,select,textarea{background:var(--surface-2);color:var(--text);border-color:var(--border)}
+table th{background:var(--surface-2);color:var(--text)}
+table td{border-color:var(--border)}
+/* الوضع الفاتح */
+@media (prefers-color-scheme:light){
+  :root{--bg:#F7F4EC;--surface:#FFFFFF;--surface-2:#F1EDE2;--border:#D8D2C2;
+        --text:#10231A;--muted:#4A5C53;--gold:#8A6410;--gold-hover:#6E4F0C;--on-gold:#FFFFFF;
+        color-scheme:light}
+}
+html[data-theme="light"]{--bg:#F7F4EC;--surface:#FFFFFF;--surface-2:#F1EDE2;--border:#D8D2C2;
+  --text:#10231A;--muted:#4A5C53;--gold:#8A6410;--gold-hover:#6E4F0C;--on-gold:#FFFFFF}
+
+/* ===== ربط اللوحة بالعناصر الفعلية (سلكتورز أعلى أولوية) ===== */
+html,body{background:var(--bg)!important;color:var(--text)!important}
+header.top,header,.top,.site-header,.navbar{background:var(--surface)!important;color:var(--text)!important;border-bottom:1px solid var(--border)!important;box-shadow:0 8px 28px rgba(0,0,0,.35)!important}
+header.top::after{background:linear-gradient(90deg,transparent,var(--gold) 20%,var(--gold-hover) 50%,var(--gold) 80%,transparent)!important;box-shadow:none!important;animation:none!important}
+footer,footer.f,.foot{background:var(--surface)!important;color:var(--text)!important;border-top:1px solid var(--border)!important}
+h1,h2,h3,h4{color:var(--text)!important}
+p,li,td,span{color:inherit}
+a{color:var(--gold)!important}
+a:hover{color:var(--gold-hover)!important}
+.btn,.cta,button.btn,a.btn,.bn{background:var(--gold)!important;color:var(--on-gold)!important;border:1px solid var(--gold)!important}
+.btn:hover,.cta:hover,button.btn:hover,a.btn:hover{background:var(--gold-hover)!important;border-color:var(--gold-hover)!important;color:var(--on-gold)!important}
+.cl-card,.card,.lt-card,.panel,.box,.hero,.card-h{background:var(--surface)!important;border-color:var(--border)!important;color:var(--text)!important}
+.cl-card:hover,.card:hover,.lt-card:hover{border-color:var(--gold)!important}
+.muted,.meta,small,.legal-note,.crumbs{color:var(--muted)!important}
+table th{background:var(--surface-2)!important;color:var(--text)!important}
+table td{border-color:var(--border)!important}
+input,select,textarea{background:var(--surface-2)!important;color:var(--text)!important;border-color:var(--border)!important}
