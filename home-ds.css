@@ -115,7 +115,7 @@ main.wrap{padding-block:64px}
 #articles~ul a:hover{transform:translateY(-4px);box-shadow:var(--shh)}
 #articles~p>.btn{margin-top:24px}
 #faq{margin:64px 0 24px}
-details{margin-bottom:12px;background:var(--surface-2);border:1px solid var(--border);border-radius:var(--r12)}
+details{margin-bottom:12px;background:#fff;border:1px solid var(--bd);border-radius:var(--r12)}
 summary{padding:16px 24px;cursor:pointer;font-weight:700;color:var(--navy)}
 details p{padding:0 24px 16px;font-size:14px;color:var(--ctext)}
 .notice{margin-top:32px;padding:16px 24px;background:#fff;border:1px solid var(--bd);border-inline-start:4px solid var(--gold);border-radius:var(--r8);font-size:14px;color:var(--ctext)}
