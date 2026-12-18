@@ -124,3 +124,4 @@ a.is-primary small,a.is-primary small *{color:var(--on-gold)!important}
 html[lang="en"] details{background:var(--surface)!important;border-color:var(--border)!important;color:var(--text)!important}
 html[lang="en"] summary,html[lang="en"] details p,html[lang="en"] details b{color:var(--text)!important}
 html[lang="en"] .share b,html[lang="en"] .share b *{color:var(--text)!important}
+a.btn.gold,a.btn.gold *{color:var(--on-gold)!important}
