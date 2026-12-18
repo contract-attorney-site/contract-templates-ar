@@ -271,7 +271,7 @@
     if(empty){
       if(!z){
         z=document.createElement('div'); z.id='ac-zero';
-        z.setAttribute('style','margin:12px 0;padding:12px 14px;border:1px solid #DEDAD0;border-radius:10px;background:#FBF9F4;color:#0f1c33;font-size:15px;line-height:1.7');
+        z.setAttribute('style','margin:12px 0;padding:12px 14px;border:1px solid var(--border);border-radius:10px;background:var(--surface-2);color:var(--text);font-size:15px;line-height:1.7');
         var s=document.createElement('span');
         var a1=document.createElement('a'); a1.href='which-contract.html'; a1.textContent='\u0623\u0649 \u0639\u0642\u062F \u0623\u062D\u062A\u0627\u062C\u061F'; a1.setAttribute('style','color:#826536;font-weight:700');
         var a2=document.createElement('a'); a2.href='catalog.html'; a2.textContent='\u0634\u0648\u0641 \u0627\u0644\u0643\u062A\u0627\u0644\u0648\u062C \u0643\u0627\u0645\u0644'; a2.setAttribute('style','color:#826536;font-weight:700');
