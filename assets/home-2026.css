@@ -6,10 +6,10 @@
 :root{
   /* الهوية */
   --navy:#12263A; --navy-banner:#0B1F3A; --navy-2:#1C3A56;
-  --gold:#B08D57; --gold-l:#D4B483; --gold-t:#7A5E30; --gold-soft:rgba(176,141,87,.12);
-  --cream:#F7F5F0; --card:#FFFFFF;
-  --line:#E7E2D6; --line-hover:#D8CFB6;
-  --ink:#12263A; --text:#414B59; --muted:#5B6270; --on-navy:#DBE2EE;
+  --gold:#B08D57; --gold-l:#D4B483; --gold-t:#C89830; --gold-soft:rgba(176,141,87,.12);
+  --cream:#002018; --card:#04301F;
+  --line:#0C5C42; --line-hover:#14855F;
+  --ink:#F0F0F0; --text:#F0F0F0; --muted:#BFD3C8; --on-navy:#DBE2EE;
   /* مسافات 8px */
   --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:24px; --s6:32px; --s7:40px; --s8:48px;
   /* مقياس */
