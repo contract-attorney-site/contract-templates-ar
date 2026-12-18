@@ -26,11 +26,6 @@ input,select,textarea{background:var(--surface-2);color:var(--text);border-color
 table th{background:var(--surface-2);color:var(--text)}
 table td{border-color:var(--border)}
 /* الوضع الفاتح */
-@media (prefers-color-scheme:light){
-  :root{--bg:#F7F4EC;--surface:#FFFFFF;--surface-2:#F1EDE2;--border:#D8D2C2;
-        --text:#10231A;--muted:#4A5C53;--gold:#8A6410;--gold-hover:#6E4F0C;--on-gold:#FFFFFF;
-        color-scheme:light}
-}
 html[data-theme="light"]{--bg:#F7F4EC;--surface:#FFFFFF;--surface-2:#F1EDE2;--border:#D8D2C2;
   --text:#10231A;--muted:#4A5C53;--gold:#8A6410;--gold-hover:#6E4F0C;--on-gold:#FFFFFF}
 
