@@ -44,3 +44,10 @@ input,select,textarea{background:var(--surface-2)!important;color:var(--text)!im
 .nmx-map a{flex:0 0 auto!important}
 .sec__head{position:relative!important;display:block!important}
 .sec__link{position:static!important;display:inline-block!important;margin-top:8px!important}
+/* كروت الأكثر طلبًا وشرائحه */
+.pop-card{background-color:var(--surface)!important;border:1px solid var(--border)!important;color:var(--text)!important}
+.pop-card b,.pop-card span,.pop-card em{color:var(--text)!important}
+.pop-card em{color:var(--gold)!important}
+.pop-h,.pop-more span{color:var(--text)!important}
+.pop-chips{display:flex!important;flex-wrap:wrap!important;gap:8px!important;justify-content:center!important}
+.pop-chips a{background:var(--surface-2)!important;border:1px solid var(--border)!important;color:var(--text)!important;flex:0 0 auto!important}
