@@ -116,7 +116,7 @@
 .cl-links a:hover{border-color:var(--cl-gold);color:var(--gold)}
 .cl-cta-row{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 8px}
 .cl-btn{display:inline-flex;align-items:center;gap:8px;font-size:15px;text-decoration:none;border-radius:10px;padding:12px 20px;border:1px solid transparent}
-.cl-btn--primary{background:var(--gold);color:var(--on-gold)}
+.cl-btn--primary{background:var(--surface-2);color:var(--text);border:1px solid var(--border)}
 .cl-btn--primary:hover{background:#1b3554}
 .cl-btn--ghost{background:#fff;border-color:var(--cl-line);color:var(--cl-navy)}
 .cl-btn--ghost:hover{border-color:var(--cl-gold)}
