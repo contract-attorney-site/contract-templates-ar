@@ -763,3 +763,20 @@ html body:has(#contract-fulltext) .hero > *:first-child h1:not(#zz){background:n
   html body:has(#contract-fulltext) .hero .ac-dl .ac-btn small{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;font-size:11px!important;line-height:1.25!important}
   html body:has(#contract-fulltext) .hero .ac-dl .ac-btn{padding:6px 8px!important}
 }
+
+/* بلوكات بيانات الأطراف والتوقيعات (إضافة قبل/بعد نص العقد — من غير لمس النص) */
+.ac-parties{border:1px solid #D5E1EA;border-radius:12px;padding:14px 14px 12px;margin:0 0 16px;background:#fff}
+.ac-parties h3{margin:0 0 10px;font-size:16px}
+.ac-ptab{width:100%;border-collapse:collapse;table-layout:fixed}
+.ac-ptab th,.ac-ptab td{border:1px solid #D5E1EA;padding:7px 9px;font-size:13.5px;vertical-align:middle;text-align:right}
+.ac-ptab th{background:#EEF4F8;font-weight:700}
+.ac-ptab td.blank{height:30px}
+.ac-date-line{margin:10px 0 0;font-size:14.5px}
+.ac-sign{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0 6px}
+.ac-sign .box{border:1px solid #D5E1EA;border-radius:12px;padding:12px 14px;background:#fff}
+.ac-sign .box b{display:block;margin:0 0 6px;font-size:15px}
+.ac-sign .sigline{border-bottom:1.5px dashed #9FB3C6;height:34px;margin:6px 0 8px}
+.ac-sign .fld{font-size:13.5px;color:#51657A;margin:2px 0}
+.ac-annex{margin:16px 0 0}
+@media(max-width:560px){.ac-sign{grid-template-columns:1fr}.ac-ptab th,.ac-ptab td{font-size:12.5px;padding:6px}}
+#contract-fulltext .art h2,#contract-fulltext .art h3{line-height:1.7!important;padding-top:5px!important;overflow:visible!important}
