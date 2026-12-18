@@ -311,7 +311,7 @@ header.top nav a{min-height:44px;display:inline-flex;align-items:center}
 
 /*prem1*/header.top{background:linear-gradient(180deg,#0c2a5b,#08193a)!important;border-bottom:0!important;box-shadow:0 8px 28px rgba(5,15,40,.45)!important}
 header.top::after{content:"";display:block;height:3px;background:linear-gradient(90deg,transparent,#826536 15%,#f0d28a 50%,#826536 85%,transparent)}
-.logo i{background:radial-gradient(circle at 30% 25%,#1c3a56,#12263A)!important;border:2px solid #D4B483!important;color:#f0d28a!important;box-shadow:0 0 0 3px rgba(216,182,106,.18),0 4px 14px rgba(0,0,0,.4)}
+.logo i{background:radial-gradient(circle at 30% 25%,#1c3a56,#12263A)!important;border:2px solid #D4B483!important;color:var(--muted)!important;box-shadow:0 0 0 3px rgba(216,182,106,.18),0 4px 14px rgba(0,0,0,.4)}
 .hero .nw{background:linear-gradient(90deg,#f6dc98,#d2ad5f);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
 .hero h1{text-shadow:0 2px 18px rgba(0,0,0,.35)}
 .hero .search input{border:2px solid transparent;box-shadow:0 10px 30px rgba(0,0,0,.25);transition:.2s}.hero .search input:focus{border-color:#D4B483;outline:0}
@@ -1126,7 +1126,7 @@ footer p:has(#vc),footer #vc{color:#EADFC4!important}
 .trust-line svg{width:18px!important;height:18px!important;margin-inline-end:8px!important;vertical-align:-3px!important;display:inline-block!important;max-width:18px!important}
 .preview-col{min-width:0!important;max-width:100%!important}
 .preview{margin:0!important;padding:10px 10px 14px!important;border-radius:14px!important;overflow:hidden!important;box-sizing:border-box!important;max-width:100%!important}
-.preview .label{position:static!important;display:block!important;margin:0 0 8px!important;padding:0 2px!important;color:#f0d28a!important;background:transparent!important;font-size:.95rem!important;text-align:center!important}
+.preview .label{position:static!important;display:block!important;margin:0 0 8px!important;padding:0 2px!important;color:var(--muted)!important;background:transparent!important;font-size:.95rem!important;text-align:center!important}
 .preview .shots{display:block!important;max-width:100%!important}
 .preview .shots img{max-width:100%!important;height:auto!important;display:block!important;margin:0 auto 10px!important;border-radius:8px!important}
 

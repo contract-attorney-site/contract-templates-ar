@@ -308,3 +308,5 @@ span.kind,.kind.k-contract,.kind.k-form{color:var(--gold-text)!important}
 main.wrap a:not(.ac-btn):not(.btn):not(.cta):not(.dlink):not(.wa-head):not(.logo){color:var(--link)!important}
 main.wrap a:not(.ac-btn):not(.btn):not(.cta):not(.dlink):hover{color:var(--link-hover)!important}
 main .legal-note,main p.legal-note,.legal-note{color:var(--muted)!important}
+/* نص صغير جوه الأزرار الذهبية */
+.btn small,.ac-btn small,a.btn small,.cta small{color:var(--on-gold)!important;opacity:.85}
