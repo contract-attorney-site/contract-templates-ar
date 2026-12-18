@@ -1226,3 +1226,21 @@ table td{border-color:var(--border)}
 }
 html[data-theme="light"]{--bg:#F7F4EC;--surface:#FFFFFF;--surface-2:#F1EDE2;--border:#D8D2C2;
   --text:#10231A;--muted:#4A5C53;--gold:#8A6410;--gold-hover:#6E4F0C;--on-gold:#FFFFFF}
+
+/* ===== ربط اللوحة بالعناصر الفعلية (سلكتورز أعلى أولوية) ===== */
+html,body{background:var(--bg)!important;color:var(--text)!important}
+header.top,header,.top,.site-header,.navbar{background:var(--surface)!important;color:var(--text)!important;border-bottom:1px solid var(--border)!important;box-shadow:0 8px 28px rgba(0,0,0,.35)!important}
+header.top::after{background:linear-gradient(90deg,transparent,var(--gold) 20%,var(--gold-hover) 50%,var(--gold) 80%,transparent)!important;box-shadow:none!important;animation:none!important}
+footer,footer.f,.foot{background:var(--surface)!important;color:var(--text)!important;border-top:1px solid var(--border)!important}
+h1,h2,h3,h4{color:var(--text)!important}
+p,li,td,span{color:inherit}
+a{color:var(--gold)!important}
+a:hover{color:var(--gold-hover)!important}
+.btn,.cta,button.btn,a.btn,.bn{background:var(--gold)!important;color:var(--on-gold)!important;border:1px solid var(--gold)!important}
+.btn:hover,.cta:hover,button.btn:hover,a.btn:hover{background:var(--gold-hover)!important;border-color:var(--gold-hover)!important;color:var(--on-gold)!important}
+.cl-card,.card,.lt-card,.panel,.box,.hero,.card-h{background:var(--surface)!important;border-color:var(--border)!important;color:var(--text)!important}
+.cl-card:hover,.card:hover,.lt-card:hover{border-color:var(--gold)!important}
+.muted,.meta,small,.legal-note,.crumbs{color:var(--muted)!important}
+table th{background:var(--surface-2)!important;color:var(--text)!important}
+table td{border-color:var(--border)!important}
+input,select,textarea{background:var(--surface-2)!important;color:var(--text)!important;border-color:var(--border)!important}
