@@ -106,10 +106,10 @@ html body:has(main#main > article) .morearts li a:focus-visible{
 /* صف المشاركة */
 html body:has(main#main > article) .share a{
   display:inline-flex !important;align-items:center !important;
-  min-height:44px !important;color:#fff !important;
+  min-height:44px !important;color:var(--on-gold) !important;
 }
 html body:has(main#main > article) .share b{color:var(--text)}
-html body:has(main#main > article) .share a *{color:#fff !important}
+html body:has(main#main > article) .share a *{color:var(--on-gold) !important}
 
 /* سطر التنبيه */
 html body:has(main#main > article) .note{
