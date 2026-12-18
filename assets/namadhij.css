@@ -54,7 +54,7 @@ ul.nm-list > li.nm-hide{display:none}
 }
 .nm-search input:focus{outline:2px solid #C9A94E;outline-offset:1px}
 .nm-search svg{position:absolute;inset-inline-start:14px;top:50%;transform:translateY(-50%);width:18px;height:18px;fill:none;stroke:#8a8a8a;stroke-width:2}
-.nm-status{margin:8px 2px 0;font-size:.82rem;color:#6B6B6B;min-height:18px}
+.nm-status{margin:8px 2px 0;font-size:.82rem;color:var(--muted);min-height:18px}
 .nm-status b{color:#12263A}
 
 /* ---------- ٥) التصنيفات التانية ---------- */

@@ -46,7 +46,7 @@ html body[data-catalog-page] .ac-pager{margin:12px auto!important}
   html body[data-catalog-page] #grid .card{grid-template-columns:minmax(0,1fr) auto!important;grid-template-rows:auto auto auto!important;grid-template-areas:"title kind" "tag tag" "act act"!important;padding:12px!important;column-gap:10px!important}
   html body[data-catalog-page] #grid .card h3{margin:0 0 6px!important;align-self:center!important}
   html body[data-catalog-page] #grid .card .kind{align-self:start!important;margin-top:2px!important}
-  html body[data-catalog-page] #grid .card .tag{background:transparent!important;padding:0!important;margin:0 0 10px!important;color:#6B6B6B!important;font-weight:600!important}
+  html body[data-catalog-page] #grid .card .tag{background:transparent!important;padding:0!important;margin:0 0 10px!important;color:var(--muted)!important;font-weight:600!important}
   html body[data-catalog-page] #grid .card .cd{display:none!important}
   html body[data-catalog-page] #grid .card .thumb{display:none!important}
   html body[data-catalog-page] #grid .card .row{display:flex!important;flex-wrap:nowrap!important;gap:8px!important}
@@ -63,7 +63,7 @@ html body[data-catalog-page] .ac-pager{margin:12px auto!important}
 @media (min-width:761px){
   html body[data-catalog-page] .chips{display:flex!important;flex-wrap:wrap!important;align-items:center!important;height:auto!important;overflow:visible!important;padding:0!important;margin:0 0 10px!important}
   html body[data-catalog-page] .chips>.chip{flex:0 0 auto!important;width:auto!important;font-size:13.5px!important}
-  html body[data-catalog-page] .chips::before{font-size:13px;font-weight:700;color:#6B6B6B;margin-inline-end:6px;min-width:56px}
+  html body[data-catalog-page] .chips::before{font-size:13px;font-weight:700;color:var(--muted);margin-inline-end:6px;min-width:56px}
   html body[data-catalog-page] .chips[aria-label="تصفية بالنوع"]::before{content:"النوع"}
   html body[data-catalog-page] .chips[aria-label="تصفية بالموضوع"]::before{content:"الموضوع"}
 }
@@ -155,7 +155,7 @@ html body[data-catalog-page] .ac-pager-btn::after{inset:-2px 0!important}
 }
 
 /* P1 (الكتالوج): لينك `.ac-link` جوه بلوكات "نماذج مرتبطة" — الخلفية الغامقة var(--text) جايّة من `home-ds.css`:
-   `body > p[style]{background:var(--navy)}`، واللون من `ac-blocks.css` (`.ac-link{color:#826536}`) = 2.83 (فشل).
+   `body > p[style]{background:var(--navy)}`، واللون من `ac-blocks.css` (`.ac-link{color:var(--gold)}`) = 2.83 (فشل).
    الإصلاح هنا مش فى `ac-blocks.css` ولا `contract-design.css` (الصفحة دى مش بتحمّله). #D8B95C على var(--text) = 8.07. */
 html body[data-catalog-page]>p[style] a.ac-link,html body[data-catalog-page]>p[style] a.ac-link:visited{color:#D8B95C}
 

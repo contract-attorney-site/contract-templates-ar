@@ -96,8 +96,8 @@ html body :not(#z):not(#z):is(h1>.kind){font-size:13px!important;-webkit-text-fi
 @media (min-width:821px){html body :not(#z):not(#z):is(h1>.kind){font-size:14px!important}}
 
 /* -- a11y+palette: :visited بلون ثابت + كلاس لينكات بدل الأنماط المضمّنة -- */
-.popular a:visited,#grid a:visited,.ac-link:visited{color:#826536}
-.ac-link{color:#826536;font-weight:700;text-decoration:none}
+.popular a:visited,#grid a:visited,.ac-link:visited{color:var(--gold)}
+.ac-link{color:var(--gold);font-weight:700;text-decoration:none}
 .ac-link:hover,.ac-link:focus-visible{text-decoration:underline}
 /* -- chips: أعمدة مستوية (٦ ديسكتوب واسع / ٤ ديسكتوب / ٣ تابلت) — سكرول الموبايل زي ما هو -- */
 @media (min-width:1180px){.chips>.chip{flex:0 0 calc(16.666% - 6px)!important;min-width:0!important;justify-content:center!important;text-align:center!important}}
@@ -173,5 +173,5 @@ html body:has(.ccbar) .wafloat.wafloat{--wab:66px}
 .ac-da ul{margin:0;padding-inline-start:20px}
 .ac-da li{text-align:start;font-size:15px;line-height:1.95;color:#2C3A4E;margin:0 0 5px}
 .ac-da li b{color:#12203A}
-.ac-da a{color:#826536;text-decoration:underline;text-underline-offset:2px}
+.ac-da a{color:var(--gold);text-decoration:underline;text-underline-offset:2px}
 @media(max-width:700px){.ac-da{margin:14px 0 18px;padding:14px 15px}.ac-da h2{font-size:17px;line-height:1.5}.ac-da p{font-size:14.5px;line-height:1.85}.ac-da li{font-size:13.5px;line-height:1.85}}

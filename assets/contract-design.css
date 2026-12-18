@@ -12,7 +12,7 @@ html body:has(#contract-fulltext) .crumbs{
   padding:14px 0 0 !important;font-size:12.5px !important;color:#7A6A4F !important;
 }
 html body:has(#contract-fulltext) .crumbs a{
-  color:#826536 !important;text-decoration:none !important;
+  color:var(--gold) !important;text-decoration:none !important;
 }
 
 /* ---------- 2) كارت أول شاشة ---------- */
@@ -354,7 +354,7 @@ html body:has(#contract-fulltext) ul.clauses li::after{
    الأساس سلكتور عادى من غير :has (يشتغل على أى متصفح)، و:has زيادة للحالة المتداخلة بس. */
 body>p.seo-more:last-of-type{background:transparent!important;color:inherit!important;padding:0 16px!important;margin:26px auto 4px!important;font-size:15px!important;line-height:1.9!important;text-align:start!important}
 body>p:last-of-type:has(.seo-more){background:transparent!important;color:inherit!important;padding:0 16px!important;font-size:15px!important;text-align:start!important}
-@media (max-width:600px){.seo-more a.ac-link,.seo-more a.ac-link:visited{background:transparent;color:#826536;padding:0;border-radius:0}}
+@media (max-width:600px){.seo-more a.ac-link,.seo-more a.ac-link:visited{background:transparent;color:var(--gold);padding:0;border-radius:0}}
 
 /* D3 (mobile): the fixed clause tocbar (#ac-tocbar, top:56px) covered the heading after a TOC jump:
    the inline rule had scroll-margin-top:52px while the bar bottom is 92-109px. Measured max bar height = 53px.
