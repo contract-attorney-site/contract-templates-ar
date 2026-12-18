@@ -46,7 +46,7 @@ html[lang="en"] #contract-fulltext p{margin:0 0 13px;line-height:1.78}
 html[lang="en"] #contract-fulltext .art h3{font-size:1.12rem;margin:26px 0 10px;line-height:1.35}
 html[lang="en"] #contract-fulltext table.ft-table th,
 html[lang="en"] #contract-fulltext table.ft-table td{text-align:left}
-html[lang="en"] .ft-hint{font-size:12.5px;color:#5b6270;margin:6px 0 18px}
+html[lang="en"] .ft-hint{font-size:12.5px;color:var(--muted);margin:6px 0 18px}
 html[lang="en"] .note,html[lang="en"] .copy-note,html[lang="en"] #review-proof{text-align:left}
 html[lang="en"] #seo-depth h2{font-size:1.35rem;margin:30px 0 10px}
 html[lang="en"] #seo-depth p{line-height:1.75;max-width:74ch}
@@ -67,7 +67,7 @@ html[lang="en"] .azlist{padding-left:20px;columns:3;column-gap:32px;line-height:
 @media(max-width:900px){html[lang="en"] .azlist{columns:2}}
 @media(max-width:560px){html[lang="en"] .azlist{columns:1}}
 html[lang="en"] .azlist li{break-inside:avoid}
-html[lang="en"] .morenote{color:#5b6270;font-size:14px}
+html[lang="en"] .morenote{color:var(--muted);font-size:14px}
 html[lang="en"] .steps2 li p,html[lang="en"] .cc li{text-align:left}
 html[lang="en"] .cust2 .cgrid{text-align:left}
 html[lang="en"] .freebanner{max-width:64ch}
@@ -238,7 +238,7 @@ html[lang="en"] .hero-dark .doc-intro .ac-btn--ghost:hover{background:var(--surf
 html[lang="en"] .hero-dark .doc-intro .kind.k-contract{background:#B08D57!important;color:#12263A!important}
 html[lang="en"] .hero-dark{overflow:visible!important}
 html[lang="en"] .hero-dark .doc-body p,html[lang="en"] .hero-dark .doc-body li,html[lang="en"] .hero-dark .doc-body td,html[lang="en"] .hero-dark .doc-body th,html[lang="en"] .hero-dark .doc-toc a,html[lang="en"] .hero-dark .doc-toc li{color:inherit}
-html[lang="en"] .hero-dark .copy-note{color:#5b6270!important}
+html[lang="en"] .hero-dark .copy-note{color:var(--muted)!important}
 html[lang="en"] main.wrap > div.hero-dark,html[lang="en"] body div.hero-dark.hero{background:none!important;background-image:none!important;border:0!important;box-shadow:none!important}
 html[lang="en"] .hero-dark{outline:0!important}
 
