@@ -112,3 +112,5 @@ body{padding-bottom:88px!important}
 .favonly input[type=checkbox]{appearance:none!important;-webkit-appearance:none!important;width:18px!important;height:18px!important;border-radius:5px!important;border:1px solid var(--border)!important;background:var(--surface)!important;position:relative!important;margin:0!important}
 .favonly input[type=checkbox]:checked{background:var(--gold)!important;border-color:var(--gold)!important}
 .favonly input[type=checkbox]:checked::after{content:"✓";position:absolute!important;inset:0!important;display:flex!important;align-items:center!important;justify-content:center!important;color:var(--on-gold)!important;font-size:13px!important;line-height:1!important}
+.chip.on,.chip.on *{color:var(--on-gold)}
+.pop-chips a,.pop-chips a *{color:var(--text)}
