@@ -10,7 +10,7 @@
 .cl-hero .cl-lede{color:var(--text);font-size:clamp(15px,1.6vw,17.5px);line-height:1.95;max-width:52rem;margin:0}
 .cl-kicker{display:inline-block;background:var(--cl-navy);color:#F1E4C8;font-size:12.5px;letter-spacing:.4px;padding:5px 12px;border-radius:999px;margin-bottom:14px}
 .cl-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.cl-chip{font-size:13px;color:var(--cl-navy);background:#fff;border:1px solid var(--cl-line);border-radius:999px;padding:5px 12px}
+.cl-chip{font-size:13px;color:var(--text);background:var(--surface-2);border:1px solid var(--border);border-radius:999px;padding:5px 12px}
 .cl-chip b{color:var(--gold);font-weight:700}
 
 /* بحث وتصنيفات */
@@ -116,7 +116,7 @@
 .cl-links a:hover{border-color:var(--cl-gold);color:var(--gold)}
 .cl-cta-row{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 8px}
 .cl-btn{display:inline-flex;align-items:center;gap:8px;font-size:15px;text-decoration:none;border-radius:10px;padding:12px 20px;border:1px solid transparent}
-.cl-btn--primary{background:var(--cl-navy);color:#F6EBD4}
+.cl-btn--primary{background:var(--gold);color:var(--on-gold)}
 .cl-btn--primary:hover{background:#1b3554}
 .cl-btn--ghost{background:#fff;border-color:var(--cl-line);color:var(--cl-navy)}
 .cl-btn--ghost:hover{border-color:var(--cl-gold)}
