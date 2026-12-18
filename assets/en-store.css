@@ -22,7 +22,7 @@ html[dir="ltr"] .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax
 .en-thumb{background:#12203A;color:#E3BF55;border-radius:10px;padding:34px 18px;text-align:center;font-weight:700;font-size:17px;line-height:1.4}
 @media(max-width:520px){html[dir="ltr"] .grid{grid-template-columns:1fr}}
 /* hero text must stay light on the navy band (measured on the Arabic pages) */
-html[dir="ltr"] .hero p.lede,html[dir="ltr"] .hero p.assure,html[dir="ltr"] .hero p.trust-line{color:#DFE6F3!important}
+html[dir="ltr"] .hero p.lede,html[dir="ltr"] .hero p.assure,html[dir="ltr"] .hero p.trust-line{color:var(--muted)!important}
 html[dir="ltr"] .hero p.paynote{color:#E3BF55!important;font-weight:700}
 html[dir="ltr"] .hero h1{color:#E3BF55!important}
 html[dir="ltr"] .hero{padding:38px 0 34px!important;min-height:0!important}

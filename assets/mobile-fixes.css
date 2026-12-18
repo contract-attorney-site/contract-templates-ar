@@ -21,7 +21,7 @@
   --navy-2:#1c3a56;
   --bg:#F7F5F0;
   --ink:#12263A;
-  --muted:#BFD3C8;
+  --muted:var(--muted);
 }
 
 body{
@@ -79,7 +79,7 @@ header.top .bar,
 header .bar{padding-inline:16px}
 .brand-mark{
   flex:none;width:36px;height:36px;border:1px solid var(--gold);border-radius:50%;
-  display:grid;place-items:center;font-weight:700;font-size:15px;color:var(--gold);
+  display:grid;place-items:center;font-weight:700;font-size:15px;color:var(--gold-text);
   background:transparent;
 }
 
@@ -118,7 +118,7 @@ header .bar{padding-inline:16px}
    -------------------------------------------------------------------------- */
 .wafloat{
   width:56px;height:56px;min-height:56px;padding:0;justify-content:center;
-  border-radius:50%;background:var(--navy);border:1px solid var(--gold);color:var(--gold);
+  border-radius:50%;background:var(--navy);border:1px solid var(--gold);color:var(--gold-text);
   box-shadow:0 6px 18px rgba(18,38,58,.28);
 }
 .wafloat svg{width:26px;height:26px;fill:currentColor}
@@ -161,7 +161,7 @@ header .bar{padding-inline:16px}
   display:grid;place-items:center;aspect-ratio:88/124;
 }
 .card .thumb:empty::after{
-  content:attr(data-title);color:var(--gold);font-size:14px;line-height:1.6;
+  content:attr(data-title);color:var(--gold-text);font-size:14px;line-height:1.6;
   padding:10px;text-align:center;
 }
 

@@ -155,7 +155,7 @@ html body[data-catalog-page] .ac-pager-btn::after{inset:-2px 0!important}
 }
 
 /* P1 (الكتالوج): لينك `.ac-link` جوه بلوكات "نماذج مرتبطة" — الخلفية الغامقة var(--text) جايّة من `home-ds.css`:
-   `body > p[style]{background:var(--navy)}`، واللون من `ac-blocks.css` (`.ac-link{color:var(--gold)}`) = 2.83 (فشل).
+   `body > p[style]{background:var(--navy)}`، واللون من `ac-blocks.css` (`.ac-link{color:var(--gold-text)}`) = 2.83 (فشل).
    الإصلاح هنا مش فى `ac-blocks.css` ولا `contract-design.css` (الصفحة دى مش بتحمّله). #D8B95C على var(--text) = 8.07. */
 html body[data-catalog-page]>p[style] a.ac-link,html body[data-catalog-page]>p[style] a.ac-link:visited{color:#D8B95C}
 

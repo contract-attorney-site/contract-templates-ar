@@ -5,11 +5,11 @@
 
 :root{
   /* الهوية */
-  --navy:#12263A; --navy-banner:#0B1F3A; --navy-2:#1C3A56;
-  --gold:#B08D57; --gold-l:#D4B483; --gold-t:#C89830; --gold-soft:rgba(176,141,87,.12);
-  --cream:#002018; --card:#04301F;
-  --line:#0C5C42; --line-hover:#14855F;
-  --ink:#F0F0F0; --text:#F0F0F0; --muted:#BFD3C8; --on-navy:#DBE2EE;
+  --navy-banner:var(--navy); --navy-2:var(--surface-2);
+  --gold-l:var(--gold); --gold-t:var(--gold-text); --gold-soft:rgba(242,181,68,.14);
+  --cream:var(--bg); --card:var(--surface);
+  --line:var(--border); --line-hover:var(--teal);
+  --ink:var(--text); --on-navy:#C5D8E8;
   /* مسافات 8px */
   --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:24px; --s6:32px; --s7:40px; --s8:48px;
   /* مقياس */
@@ -56,7 +56,7 @@ a{color:var(--gold-t);text-underline-offset:3px}
 }
 .btn:hover{filter:brightness(1.05)}
 .btn--ghost{background:#fff;border-color:var(--line);color:var(--navy)}
-.btn--ghost:hover{border-color:var(--gold);color:var(--gold-t);filter:none}
+.btn--ghost:hover{border-color:var(--gold-text);color:var(--gold-t);filter:none}
 
 /* ---------- الهيدر: سطر واحد ---------- */
 header.top{position:sticky;top:0;z-index:60;background:var(--navy);border-bottom:1px solid rgba(176,141,87,.28)}
@@ -380,7 +380,7 @@ html.is-locked,html.is-locked body{overflow:hidden}
   padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:#fff;
   font-size:var(--fs-xs);color:var(--ink);cursor:pointer;
 }
-.favonly input{width:18px;height:18px;accent-color:var(--gold);margin:0}
+.favonly input{width:18px;height:18px;accent-color:var(--gold-text);margin:0}
 
 /* كروت المتجر */
 #grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap);align-items:stretch}
@@ -441,7 +441,7 @@ footer .wrap{display:block}
 footer .legal-note{max-width:52rem;margin:0 auto var(--s4);padding:0 var(--pad);font-size:var(--fs-xs);line-height:1.7;color:#B9C6D8;text-align:center}
 footer p{margin:0 0 var(--s2);font-size:var(--fs-xs);line-height:1.9;text-align:center}
 footer a{color:var(--on-navy);text-decoration:none;border-bottom:1px solid rgba(255,255,255,.18)}
-footer a:hover{color:var(--gold-l);border-bottom-color:var(--gold)}
+footer a:hover{color:var(--gold-l);border-bottom-color:var(--gold-text)}
 footer .rights{margin-top:var(--s4);color:#8FA0B8;font-size:var(--fs-xs)}
 footer .en-switch{margin-top:var(--s2)}
 @media (min-width:768px){footer{padding-top:var(--s7)}}
@@ -673,7 +673,7 @@ html body footer p.lh-links > *{
 }
 /* الهيرو: زر البحث ثانوى عشان الـCTA يفضل الأساسى، ونقط الفواصل تتشال لما السطر يتقسم */
 .banner__search .btn{background:#fff;border-color:var(--line);color:var(--navy);min-height:48px}
-.banner__search .btn:hover{border-color:var(--gold);color:var(--gold-t);filter:none}
+.banner__search .btn:hover{border-color:var(--gold-text);color:var(--gold-t);filter:none}
 @media(max-width:640px){
   .banner__promise{gap:6px 14px}
   .banner__promise>span:not(:last-child)::after{content:none!important;margin:0}

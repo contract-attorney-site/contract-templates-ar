@@ -12,7 +12,7 @@ html body:has(#contract-fulltext) .crumbs{
   padding:14px 0 0 !important;font-size:12.5px !important;color:var(--muted) !important;
 }
 html body:has(#contract-fulltext) .crumbs a{
-  color:var(--gold) !important;text-decoration:none !important;
+  color:var(--gold-text) !important;text-decoration:none !important;
 }
 
 /* ---------- 2) كارت أول شاشة ---------- */
@@ -47,7 +47,7 @@ html body:has(#contract-fulltext) .hero h1 .ac-count{
   display:inline-block !important;margin:0 !important;
   font-size:12px !important;font-weight:700 !important;line-height:1.8 !important;
   padding:1px 9px !important;border-radius:999px !important;
-  background:rgba(255,255,255,.12) !important;color:#E7EEF8 !important;
+  background:var(--surface-2) !important;color:var(--muted) !important;
   border:1px solid rgba(255,255,255,.22) !important;
 }
 
@@ -354,7 +354,7 @@ html body:has(#contract-fulltext) ul.clauses li::after{
    الأساس سلكتور عادى من غير :has (يشتغل على أى متصفح)، و:has زيادة للحالة المتداخلة بس. */
 body>p.seo-more:last-of-type{background:transparent!important;color:inherit!important;padding:0 16px!important;margin:26px auto 4px!important;font-size:15px!important;line-height:1.9!important;text-align:start!important}
 body>p:last-of-type:has(.seo-more){background:transparent!important;color:inherit!important;padding:0 16px!important;font-size:15px!important;text-align:start!important}
-@media (max-width:600px){.seo-more a.ac-link,.seo-more a.ac-link:visited{background:transparent;color:var(--gold);padding:0;border-radius:0}}
+@media (max-width:600px){.seo-more a.ac-link,.seo-more a.ac-link:visited{background:transparent;color:var(--gold-text);padding:0;border-radius:0}}
 
 /* D3 (mobile): the fixed clause tocbar (#ac-tocbar, top:56px) covered the heading after a TOC jump:
    the inline rule had scroll-margin-top:52px while the bar bottom is 92-109px. Measured max bar height = 53px.
@@ -697,3 +697,51 @@ html body:not(:has(.hero)):not(#cc):not(#cc) .ac-actions .ac-btn--secondary{colo
 html body:not(:has(.hero)):not(#cc):not(#cc) .ac-actions .ac-btn--ghost{color:#12263A!important;border-color:rgba(18,38,58,.28)!important;background:transparent!important}
 html body:not(:has(.hero)):not(#cc):not(#cc) .ac-actions .ac-btn--secondary:hover,html body:not(:has(.hero)):not(#cc):not(#cc) .ac-actions .ac-btn--secondary:focus-visible,
 html body:not(:has(.hero)):not(#cc):not(#cc) .ac-actions .ac-btn--ghost:hover,html body:not(:has(.hero)):not(#cc):not(#cc) .ac-actions .ac-btn--ghost:focus-visible{color:#12263A!important;border-color:rgba(18,38,58,.45)!important;background:rgba(18,38,58,.08)!important}
+
+/* ===== إعادة تصميم صفحة النموذج على اللوحة الفاتحة (نظام ٢٠٢٦) ===== */
+html body:has(#contract-fulltext) .hero > *:first-child{
+  background:var(--surface)!important;border:1px solid var(--border)!important;
+  box-shadow:0 10px 30px -22px rgba(6,31,58,.35)!important;color:var(--text)!important
+}
+html body:has(#contract-fulltext) .hero > *:first-child *{color:var(--text)!important;text-shadow:none!important}
+html body:has(#contract-fulltext) .hero > *:first-child h1,
+html body:has(#contract-fulltext) .hero > *:first-child h2,
+html body:has(#contract-fulltext) .hero > *:first-child h3{
+  color:var(--text)!important;-webkit-text-fill-color:var(--text)!important;
+  background:none!important;filter:none!important
+}
+html body:has(#contract-fulltext) .hero > *:first-child h1:after{display:none!important;content:none!important}
+html body:has(#contract-fulltext) .hero > *:first-child small,
+html body:has(#contract-fulltext) .hero > *:first-child .muted,
+html body:has(#contract-fulltext) .hero > *:first-child time{color:var(--muted)!important}
+html body:has(#contract-fulltext) .hero > *:first-child a:not(.ac-btn):not(.btn):not(.cta):not(.dlink){color:var(--link)!important;text-decoration:none!important}
+/* أزرار */
+html body:has(#contract-fulltext) .hero > *:first-child .ac-dl .ac-btn--primary{background:var(--gold)!important;color:var(--on-gold)!important;border:1px solid var(--gold)!important;border-radius:10px!important}
+html body:has(#contract-fulltext) .hero > *:first-child .ac-dl .ac-btn--primary small{color:var(--on-gold)!important;opacity:.85}
+html body:has(#contract-fulltext) .hero > *:first-child .ac-dl .ac-btn--secondary{background:var(--surface)!important;color:var(--link)!important;border:2px solid var(--teal)!important;border-radius:10px!important}
+html body:has(#contract-fulltext) .hero > *:first-child .ac-dl .ac-btn--secondary small{color:var(--muted)!important}
+html body:has(#contract-fulltext) .hero > *:first-child .ac-actions .ac-btn{background:var(--surface)!important;color:var(--text)!important;border:1px solid var(--border)!important;border-radius:10px!important;box-shadow:none!important}
+html body:has(#contract-fulltext) .hero > *:first-child .ac-actions .ac-btn:hover{border-color:var(--teal)!important;color:var(--link)!important}
+html body:has(#contract-fulltext) .hero > *:first-child .ac-actions .ac-btn--primary{background:var(--gold)!important;color:var(--on-gold)!important;border-color:var(--gold-text)!important}
+html body:has(#contract-fulltext) .hero > *:first-child .ac-actions .ac-btn--primary *{color:var(--on-gold)!important}
+/* الكروت والأقسام داخل الصفحة */
+html body:has(#contract-fulltext) .hero > *:first-child section,
+html body:has(#contract-fulltext) .hero > *:first-child .quick-answer,
+html body:has(#contract-fulltext) .hero > *:first-child details,
+html body:has(#contract-fulltext) .hero > *:first-child .note{
+  background:var(--surface-2)!important;border:1px solid var(--border)!important;border-radius:12px!important
+}
+html body:has(#contract-fulltext) .hero > *:first-child .quick-answer{border-top:4px solid var(--teal)!important}
+html body #contract-fulltext{background:var(--surface)!important;border:1px solid var(--border)!important;border-radius:12px!important;padding:24px 26px!important}
+html body #contract-fulltext .art b{color:var(--teal)!important}
+html body #contract-fulltext h2{border-bottom:2px solid var(--text)!important;padding-bottom:10px}
+html body #contract-fulltext table,html body #contract-fulltext th,html body #contract-fulltext td{color:var(--text)!important;border-color:var(--border)!important}
+html body #contract-fulltext table th{background:var(--surface-2)!important}
+/* شريط التحميل الثابت */
+html body #dlsticky{background:var(--surface)!important;border-top:1px solid var(--border)!important;box-shadow:0 -6px 18px rgba(6,31,58,.10)!important}
+/* تثبيت اللوحة الفاتحة على شريط التحميل اللاصق وعنوان الصفحة (أولوية أعلى من قواعد الشريط القديمة) */
+html body:has(#contract-fulltext) .hero > *:first-child .ac-dl:not(.ac-dl--end):not(#zz){background:var(--surface)!important;border:1px solid var(--border)!important;border-radius:14px!important;box-shadow:0 8px 24px -18px rgba(6,31,58,.4)!important}
+html body:has(#contract-fulltext) .hero > *:first-child .ac-dl--end .ac-btn--secondary:not(#zz){background:var(--surface)!important;color:var(--link)!important;border:2px solid var(--teal)!important}
+html body:has(#contract-fulltext) .hero > *:first-child .ac-dl--end .ac-btn--primary:not(#zz){background:var(--gold)!important;color:var(--on-gold)!important;border:1px solid var(--gold)!important}
+html body:has(#contract-fulltext) .hero > *:first-child h1:after:not(#zz){display:none!important;content:none!important;background:none!important;box-shadow:none!important;height:0!important;width:0!important}
+html body:has(#contract-fulltext) .hero > *:first-child h1:not(#zz){background:none!important;-webkit-text-fill-color:var(--text)!important;color:var(--text)!important;filter:none!important;text-shadow:none!important}
