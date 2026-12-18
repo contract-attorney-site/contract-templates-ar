@@ -117,3 +117,4 @@ body{padding-bottom:88px!important}
 .pop-chips a,.pop-chips a *{color:var(--text)}
 a.is-primary small,a.is-primary small *{color:var(--on-gold)!important}
 .share a,.share a *{color:var(--text)}
+.opt .dlink,.opt .dlink *{color:var(--gold-hover)!important}
