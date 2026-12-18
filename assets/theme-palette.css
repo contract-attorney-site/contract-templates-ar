@@ -119,3 +119,4 @@ a.is-primary small,a.is-primary small *{color:var(--on-gold)!important}
 .share a,.share a *{color:var(--text)}
 /* needed: general a:not(.btn) rule carries !important; no higher-specificity route exists */
 .opt .dlink,.opt .dlink *{color:var(--gold-hover)!important}
+.share a,.share a *{color:var(--on-gold)!important}
