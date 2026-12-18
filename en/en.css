@@ -220,16 +220,15 @@ html[lang="en"] .doc-body > .copy-note:first-child{margin-top:10px!important;pad
 html[lang="en"] .hero-dark{background:none!important;padding-top:0!important}
 html[lang="en"] .hero-dark:before{content:none!important;display:none!important}
 html[lang="en"] .hero-dark .doc-intro{
-  background:radial-gradient(900px 400px at 85% -10%,rgba(143,113,54,.28),transparent 60%),
-             radial-gradient(700px 400px at 0% 110%,rgba(80,130,220,.25),transparent 60%),
-             linear-gradient(135deg,#071a3a,#0f2f63 55%,#16396f);
+  background:var(--surface)!important;
+  border:1px solid var(--border)!important;
   color:var(--text)!important;
   margin-inline:calc(50% - 50vw)!important;
   padding-block:48px 44px!important;
   padding-inline:calc(50vw - 50% + 20px)!important;
   box-sizing:border-box;
 }
-html[lang="en"] .hero-dark .doc-intro h1{color:#fff!important;text-shadow:none!important}
+html[lang="en"] .hero-dark .doc-intro h1{color:var(--text)!important;text-shadow:none!important}
 html[lang="en"] .hero-dark .doc-intro h1:after{display:none!important}
 html[lang="en"] .hero-dark .doc-intro p{color:var(--text)!important}
 html[lang="en"] .hero-dark .doc-intro .license{color:var(--muted)!important}

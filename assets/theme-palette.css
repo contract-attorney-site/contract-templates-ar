@@ -84,8 +84,8 @@ html body .chips > button.chip,html body .chips > a.chip,html body button.chip,h
 html body .chips > button.chip.on,html body button.chip.on,html body .chips > a.chip.on{background:var(--gold)!important;color:var(--on-gold)!important;border-color:var(--gold-text)!important}
 /* cc-buttons.css بيستخدم :not(#cc):not(#cc) كحيلة أولوية — بنربط متغيّراته باللوحة وبنغلب أولويته */
 :root{
-  --cc-navy:var(--text); --cc-gold:var(--gold); --cc-gold-fill:var(--gold);
-  --cc-gold-fill-h:var(--gold-hover); --cc-gold-fill-a:var(--gold); --cc-gold-t:var(--gold);
+  --cc-navy:var(--text); --cc-gold:var(--gold-text); --cc-gold-fill:var(--gold);
+  --cc-gold-fill-h:var(--gold-hover); --cc-gold-fill-a:var(--gold); --cc-gold-t:var(--gold-text);
   --cc-gold-l:var(--gold-hover); --cc-bg:var(--bg); --cc-card:var(--surface);
   --cc-bd:var(--border); --cc-ink:var(--text); --cc-ctext:var(--muted);
 }
@@ -310,3 +310,18 @@ main.wrap a:not(.ac-btn):not(.btn):not(.cta):not(.dlink):hover{color:var(--link-
 main .legal-note,main p.legal-note,.legal-note{color:var(--muted)!important}
 /* نص صغير جوه الأزرار الذهبية */
 .btn small,.ac-btn small,a.btn small,.cta small{color:var(--on-gold)!important;opacity:.85}
+/* أزرار النموذج: أساسي ذهبي بنص غامق، ثانوي أبيض بإطار تيل */
+.ac-btn--primary,.ac-btn--primary *,.ac-btn--primary small{color:var(--on-gold)!important;fill:var(--on-gold)!important;stroke:var(--on-gold)!important}
+.ac-btn--secondary{background:var(--surface)!important;border:2px solid var(--teal)!important}
+.ac-btn--secondary,.ac-btn--secondary *,.ac-btn--secondary small{color:var(--link)!important;fill:var(--link)!important;stroke:var(--link)!important}
+.ac-btn--ghost{background:transparent!important;border:1.5px solid var(--border)!important}
+.ac-btn--ghost,.ac-btn--ghost *{color:var(--text)!important;fill:var(--text)!important;stroke:var(--text)!important}
+/* حاوية الهيرو في الصفحات الداخلية: شفافة، والنص غامق */
+html body main.wrap > .hero{background-image:none!important;background-color:transparent!important;color:var(--text)!important}
+html body main.wrap > .hero h1{color:var(--text)!important;-webkit-text-fill-color:var(--text)!important;background:none!important;filter:none!important;text-shadow:none!important}
+html body main.wrap > .hero p{color:var(--muted)!important}
+html body main.wrap > .hero .kind,html body main.wrap > .hero .kind *{color:var(--gold-text)!important}
+/* شريحة النوع وترقيم الصفحات */
+span.kind,.kind,.kind.k-contract,.kind.k-form,.kind.k-bundle{background:var(--surface-2)!important;color:var(--gold-text)!important;border:1px solid var(--border)!important}
+.ac-pager-btn,.ac-pager a{background:var(--surface)!important;color:var(--link)!important;border:1px solid var(--border)!important}
+.ac-pager-pos,.ac-pager-pos b{color:var(--muted)!important}

@@ -330,7 +330,7 @@ header .logo i{color:#D8B877!important;border-color:#B08D57!important}
 /* الهيرو الكحلي محصور في بلوك العنوان (الابن الأول) — مش على .hero كلها،
    عشان فهرس «بنود العقد» (<section> جوه نفس الجريد) يفضل على الخلفية الكريمية زي الأصل.
    أمر المالك ٨ ديسمبر: أي نص جوه الهيرو مقروء، وأي نص برّه يفضل كريمي. */
-.hero>*:first-child{background:linear-gradient(135deg,#12263A,#16396f);color:#fff;padding:26px 24px;border-radius:14px}
+.hero>*:first-child{background:var(--surface);border:1px solid var(--border);color:var(--text);padding:26px 24px;border-radius:14px}
 .hero>*:first-child h1{color:#fff}
 .hero>*:first-child p{color:var(--text)}
 /* فقرة «مجانًا — بدون حساب ولا بريد» عندها ستايل إنلاين color:#b9c8de (فاتح) من وقت الهيرو الكحلي،
