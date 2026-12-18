@@ -68,7 +68,7 @@ html body .chips > button.chip,html body .chips > a.chip,html body button.chip,h
 html body .chips > button.chip.on,html body button.chip.on,html body .chips > a.chip.on{background:var(--gold)!important;color:var(--on-gold)!important;border-color:var(--gold)!important}
 /* cc-buttons.css بيستخدم :not(#cc):not(#cc) كحيلة أولوية — بنربط متغيّراته باللوحة وبنغلب أولويته */
 :root{
-  --cc-navy:var(--surface-2); --cc-gold:var(--gold); --cc-gold-fill:var(--gold);
+  --cc-navy:var(--text); --cc-gold:var(--gold); --cc-gold-fill:var(--gold);
   --cc-gold-fill-h:var(--gold-hover); --cc-gold-fill-a:var(--gold); --cc-gold-t:var(--gold);
   --cc-gold-l:var(--gold-hover); --cc-bg:var(--bg); --cc-card:var(--surface);
   --cc-bd:var(--border); --cc-ink:var(--text); --cc-ctext:var(--muted);
