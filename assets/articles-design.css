@@ -22,7 +22,7 @@
 
 html body:has(main#main > article) .crumbs{
   font-size:13px !important;line-height:1.8 !important;
-  margin:14px 0 8px !important;color:#7a6a4f !important;
+  margin:14px 0 8px !important;color:var(--muted) !important;
 }
 html body:has(main#main > article) .crumbs a{color:var(--muted) !important;text-decoration:none !important}
 

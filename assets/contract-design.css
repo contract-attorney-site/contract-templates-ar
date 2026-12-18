@@ -9,7 +9,7 @@
 
 /* ---------- 1) سطر العنوان (الفتات) ---------- */
 html body:has(#contract-fulltext) .crumbs{
-  padding:14px 0 0 !important;font-size:12.5px !important;color:#7A6A4F !important;
+  padding:14px 0 0 !important;font-size:12.5px !important;color:var(--muted) !important;
 }
 html body:has(#contract-fulltext) .crumbs a{
   color:var(--gold) !important;text-decoration:none !important;
