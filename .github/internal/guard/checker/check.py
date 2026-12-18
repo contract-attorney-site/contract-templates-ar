@@ -156,7 +156,13 @@ def checks(url, h, kind=None):
     for pat, name in (PLACEHOLDER if TEXT_RULES else []):
         hits = re.findall(pat, t_ph)
         if name == 'brackets':
-            hard = [x for x in hits if not re.fullmatch(r'[.\s/\-]*|[A-Za-z][A-Za-z /\-]{0,39}', x[1:-1])]
+            def _fillin(body):
+                # فراغ تعبئة: نقط/شرطات/فراغات، أو كلمة إنجليزية قصيرة، أو وصف عربي، أو محدّد CSS
+                if re.fullmatch(r'[.\s/\-]*|[A-Za-z][A-Za-z /\-]{0,39}', body): return True
+                if re.fullmatch(r'[.\s/\-\u0600-\u06FF0-9:،؛()«»"\']*', body): return True
+                if re.search(r'[="\'\^]', body): return True
+                return False
+            hard = [x for x in hits if not _fillin(x[1:-1])]
             soft = len(hits) - len(hard)
             if soft:
                 add('WARN', 'BLANK_BRACKETS_CHOICE', '%d قوس اختيار/نقاط (مش فراغ)' % soft)
