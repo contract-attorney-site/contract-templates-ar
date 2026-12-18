@@ -68,7 +68,7 @@ header.top .bar{
 .logo i{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;border:1px solid var(--gold);color:var(--gold-l);font-style:normal;font-weight:800;font-size:14px;flex:none}
 .logo .bn{display:flex;flex-direction:column;line-height:1.2;min-width:0}
 .logo b{font-family:"Noto Kufi Arabic",Tajawal,sans-serif;font-size:var(--fs-xs);color:#fff;font-weight:700;white-space:nowrap}
-.logo small{font-size:12px;color:#AEBACD;white-space:nowrap}
+.logo small{font-size:12px;color:var(--muted);white-space:nowrap}
 .wa-head{display:grid;place-items:center;width:44px;height:44px;min-width:44px;min-height:44px;border-radius:50%;background:#25D366;flex:none}
 .wa-head svg{width:24px;height:24px;fill:#fff}
 header.top nav{display:flex;align-items:center;gap:20px}

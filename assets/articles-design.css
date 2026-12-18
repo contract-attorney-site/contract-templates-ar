@@ -42,7 +42,7 @@ html body:has(main#main > article) .intro{
 }
 html body:has(main#main > article) .intro p{
   font-size:16px !important;line-height:1.9 !important;
-  margin:0 0 10px !important;color:#2b3648 !important;
+  margin:0 0 10px !important;color:var(--text) !important;
 }
 html body:has(main#main > article) .intro p:last-child{margin-bottom:0 !important}
 
@@ -106,8 +106,10 @@ html body:has(main#main > article) .morearts li a:focus-visible{
 /* صف المشاركة */
 html body:has(main#main > article) .share a{
   display:inline-flex !important;align-items:center !important;
-  min-height:44px !important;
+  min-height:44px !important;color:#fff !important;
 }
+html body:has(main#main > article) .share b{color:var(--text)}
+html body:has(main#main > article) .share a *{color:#fff !important}
 
 /* سطر التنبيه */
 html body:has(main#main > article) .note{

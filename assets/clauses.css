@@ -43,8 +43,8 @@
 .cl-body h2{font-family:"Noto Kufi Arabic",system-ui,sans-serif;font-size:clamp(20px,2.6vw,24px);color:var(--cl-navy);margin:38px 0 0;line-height:1.5}
 .cl-body h2::after{content:"";display:block;width:64px;height:3px;background:var(--cl-gold);border-radius:2px;margin:9px 0 0}
 .cl-body h2:first-child{margin-top:0}
-.cl-body p{font-size:16px;line-height:2;color:#2b3648;margin:14px 0}
-.cl-body ul,.cl-body ol.cl-plain{font-size:16px;line-height:2;color:#2b3648;padding-inline-start:22px;margin:12px 0}
+.cl-body p{font-size:16px;line-height:2;color:var(--text);margin:14px 0}
+.cl-body ul,.cl-body ol.cl-plain{font-size:16px;line-height:2;color:var(--text);padding-inline-start:22px;margin:12px 0}
 .cl-body li{margin:6px 0}
 
 /* الصيغتان */
