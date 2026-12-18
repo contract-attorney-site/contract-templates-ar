@@ -304,3 +304,7 @@ span.ac-count,.ac-count{color:var(--muted)!important}
 #hero b,#hero .ac-count b{color:#fff!important}
 #homecount,.catdesc,.libcount{color:var(--muted)!important}
 span.kind,.kind.k-contract,.kind.k-form{color:var(--gold-text)!important}
+/* روابط ونصوص داخل المحتوى على السطح الفاتح */
+main.wrap a:not(.ac-btn):not(.btn):not(.cta):not(.dlink):not(.wa-head):not(.logo){color:var(--link)!important}
+main.wrap a:not(.ac-btn):not(.btn):not(.cta):not(.dlink):hover{color:var(--link-hover)!important}
+main .legal-note,main p.legal-note,.legal-note{color:var(--muted)!important}
