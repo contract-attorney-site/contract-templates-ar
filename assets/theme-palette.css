@@ -73,3 +73,17 @@ html body .chips > button.chip.on,html body button.chip.on,html body .chips > a.
 }
 html body :not(#cc):not(#cc).chip,html body :not(#cc):not(#cc) .chip{background:var(--surface-2)!important;color:var(--text)!important;border:1px solid var(--border)!important}
 html body :not(#cc):not(#cc).chip.on,html body :not(#cc):not(#cc) .chip.on,html body :not(#cc):not(#cc).chip[aria-pressed="true"]{background:var(--gold)!important;color:var(--on-gold)!important;border-color:var(--gold)!important}
+/* الموبايل: كارت واحد بالعرض الكامل تحت ٤٨٠، واتنين بالكتير لحد ٧٦٨ */
+@media (max-width:480px){
+  .pop-cards,.cards,.grid,.store-grid,.cards-grid,.nmx-grid{grid-template-columns:1fr!important;display:grid!important;gap:12px!important}
+  .pop-card,.card,.store-card{width:auto!important;max-width:100%!important;min-width:0!important;overflow-wrap:anywhere!important;word-break:normal!important}
+  .pop-card b,.pop-card span,.pop-card em,.card h3,.card p{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;line-height:1.6!important}
+  .pop-card img,.card img{max-width:100%!important;height:auto!important}
+  .pop-card em,.card .cta,.card a.more{display:inline-block!important;margin-top:8px!important;white-space:normal!important}
+  .chips>.chip{flex:1 1 auto!important;min-width:0!important}
+}
+@media (min-width:481px) and (max-width:768px){
+  .pop-cards,.cards,.grid,.store-grid,.cards-grid,.nmx-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px!important}
+  .pop-card,.card{min-width:0!important;overflow-wrap:anywhere!important}
+  .pop-card b,.pop-card span,.pop-card em,.card h3,.card p{white-space:normal!important;overflow:visible!important}
+}
