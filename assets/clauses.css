@@ -7,7 +7,7 @@
 .cl-wrap{max-width:72rem;margin:0 auto;padding:0 16px}
 .cl-hero{background:linear-gradient(180deg,#FBF9F4 0%,#F7F5F0 100%);border-bottom:1px solid var(--cl-line);padding:34px 0 26px;margin-bottom:26px}
 .cl-hero h1{font-family:"Noto Kufi Arabic",system-ui,sans-serif;color:var(--cl-navy);font-size:clamp(26px,4.2vw,40px);line-height:1.35;margin:0 0 10px}
-.cl-hero .cl-lede{color:#33405a;font-size:clamp(15px,1.6vw,17.5px);line-height:1.95;max-width:52rem;margin:0}
+.cl-hero .cl-lede{color:var(--text);font-size:clamp(15px,1.6vw,17.5px);line-height:1.95;max-width:52rem;margin:0}
 .cl-kicker{display:inline-block;background:var(--cl-navy);color:#F1E4C8;font-size:12.5px;letter-spacing:.4px;padding:5px 12px;border-radius:999px;margin-bottom:14px}
 .cl-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 .cl-chip{font-size:13px;color:var(--cl-navy);background:#fff;border:1px solid var(--cl-line);border-radius:999px;padding:5px 12px}
@@ -98,7 +98,7 @@
 .cl-aside ol{list-style:none;padding:0;margin:0;counter-reset:aside}
 .cl-aside li{counter-increment:aside;padding:7px 0;border-top:1px solid #f4f1ea}
 .cl-aside li:first-child{border-top:0}
-.cl-aside a{color:#33405a;text-decoration:none;display:block;line-height:1.6}
+.cl-aside a{color:var(--text);text-decoration:none;display:block;line-height:1.6}
 .cl-aside a::before{content:counter(aside,arabic-indic) ". ";color:var(--cl-gold);font-size:12px}
 .cl-aside a:hover{color:var(--gold)}
 .cl-aside .cl-cta{display:block;margin-top:12px;text-align:center;background:var(--cl-navy);color:#F5EAD2;border-radius:10px;padding:10px;text-decoration:none;font-size:14px}
