@@ -3,16 +3,16 @@
    Append AFTER the existing rules (end of assets/ac-blocks.css). Every rule is !important
    with a body[data-catalog-page] prefix because home-ds.css / mobile-fixes-v2.css /
    the inline <style> blocks in catalog.html already stack !important overrides on .card.
-   Palette used (already on the site): navy #12263A / #0A234C, gold #D8B95C-#C9A94E,
-   paper #F6F3EC, border #E4E0D6. */
+   Palette used (already on the site): navy var(--text) / #0A234C, gold #D8B95C-#C9A94E,
+   paper var(--surface-2), border var(--border). */
 
 /* --- card: header row (tag + kind), title, 2-line description, actions --- */
-html body[data-catalog-page] #grid .card{display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;grid-template-rows:auto auto auto 1fr auto!important;grid-template-areas:"thumb thumb" "tag kind" "title title" "desc desc" "act act"!important;column-gap:8px!important;row-gap:0!important;align-items:start!important;height:100%!important;padding:14px!important;background:#fff!important;border:1px solid #E4E0D6!important;border-radius:14px!important;box-shadow:0 1px 2px rgba(18,38,58,.05)!important;overflow:hidden!important;transition:border-color .2s,box-shadow .2s!important}
+html body[data-catalog-page] #grid .card{display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;grid-template-rows:auto auto auto 1fr auto!important;grid-template-areas:"thumb thumb" "tag kind" "title title" "desc desc" "act act"!important;column-gap:8px!important;row-gap:0!important;align-items:start!important;height:100%!important;padding:14px!important;background:var(--surface)!important;border:1px solid var(--border)!important;border-radius:14px!important;box-shadow:0 1px 2px rgba(18,38,58,.05)!important;overflow:hidden!important;transition:border-color .2s,box-shadow .2s!important}
 html body[data-catalog-page] #grid .card:hover{transform:none!important;border-color:#D8B95C!important;box-shadow:0 4px 14px rgba(18,38,58,.10)!important}
-html body[data-catalog-page] #grid .card .tag{grid-area:tag!important;justify-self:start!important;align-self:center!important;position:static!important;display:block!important;max-width:100%!important;margin:0!important;padding:3px 10px!important;background:#F1EDE3!important;color:#12263A!important;font-size:12px!important;font-weight:700!important;line-height:1.5!important;border-radius:999px!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important}
+html body[data-catalog-page] #grid .card .tag{grid-area:tag!important;justify-self:start!important;align-self:center!important;position:static!important;display:block!important;max-width:100%!important;margin:0!important;padding:3px 10px!important;background:var(--surface-2)!important;color:var(--text)!important;font-size:12px!important;font-weight:700!important;line-height:1.5!important;border-radius:999px!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important}
 html body[data-catalog-page] #grid .card .kind{grid-area:kind!important;justify-self:end!important;align-self:center!important;display:block!important;width:auto!important;margin:0!important;padding:3px 10px!important;font-size:12px!important;font-weight:700!important;line-height:1.5!important;border-radius:999px!important}
-html body[data-catalog-page] #grid .card .kind.k-form{background:#fff!important;color:#4B5563!important;border:1px solid #D9D5C9!important;padding:2px 9px!important}
-html body[data-catalog-page] #grid .card h3{grid-area:title!important;position:static!important;width:auto!important;height:auto!important;clip:auto!important;margin:12px 0 6px!important;padding:0!important;border:0!important;font-size:16px!important;line-height:1.5!important;font-weight:700!important;color:#12263A!important;text-align:start!important;display:-webkit-box!important;-webkit-box-orient:vertical!important;-webkit-line-clamp:2!important;overflow:hidden!important;white-space:normal!important}
+html body[data-catalog-page] #grid .card .kind.k-form{background:var(--surface)!important;color:var(--muted)!important;border:1px solid var(--border)!important;padding:2px 9px!important}
+html body[data-catalog-page] #grid .card h3{grid-area:title!important;position:static!important;width:auto!important;height:auto!important;clip:auto!important;margin:12px 0 6px!important;padding:0!important;border:0!important;font-size:16px!important;line-height:1.5!important;font-weight:700!important;color:var(--text)!important;text-align:start!important;display:-webkit-box!important;-webkit-box-orient:vertical!important;-webkit-line-clamp:2!important;overflow:hidden!important;white-space:normal!important}
 html body[data-catalog-page] #grid .card .cd{grid-area:desc!important;margin:0 0 12px!important;padding:0!important;font-size:13px!important;line-height:1.7!important;color:#5A5A5A!important;text-align:start!important;display:-webkit-box!important;-webkit-box-orient:vertical!important;-webkit-line-clamp:2!important;overflow:hidden!important;min-height:0!important}
 html body[data-catalog-page] #grid .card .row{grid-area:act!important;display:grid!important;grid-template-columns:1fr 1fr!important;gap:8px!important;width:100%!important;margin:0!important;padding:0!important;align-self:end!important;align-items:stretch!important}
 html body[data-catalog-page] #grid .card .row .dlink{order:1!important;grid-column:1/-1!important;min-width:0!important;width:100%!important;min-height:44px!important;font-size:14.5px!important;border-radius:10px!important}
@@ -20,19 +20,19 @@ html body[data-catalog-page] #grid .card .row .fav-btn{order:2!important;flex:no
 html body[data-catalog-page] #grid .card .row .dl-mini{order:3!important;flex:none!important;width:100%!important;min-width:0!important;min-height:40px!important;padding:0 8px!important;font-size:13px!important;border-radius:10px!important;align-self:stretch!important}
 
 /* --- form cards carry a page preview (<a class="thumb">): show it as a 3:2 strip on top --- */
-html body[data-catalog-page] #grid .card .thumb{grid-area:thumb!important;display:block!important;margin:0 0 10px!important;height:auto!important;max-height:none!important;aspect-ratio:3/2!important;overflow:hidden!important;border-radius:10px!important;background:#F6F3EC!important;border:1px solid #E4E0D6!important}
+html body[data-catalog-page] #grid .card .thumb{grid-area:thumb!important;display:block!important;margin:0 0 10px!important;height:auto!important;max-height:none!important;aspect-ratio:3/2!important;overflow:hidden!important;border-radius:10px!important;background:var(--surface-2)!important;border:1px solid var(--border)!important}
 html body[data-catalog-page] #grid .card .thumb img{width:100%!important;height:100%!important;max-height:none!important;object-fit:cover!important;object-position:top center!important;display:block!important}
 
 /* --- filter chips --- */
 html body[data-catalog-page] .chips{gap:8px!important}
 html body[data-catalog-page] .chips>.chip{min-height:38px!important;padding:0 14px!important;font-size:13px!important;line-height:1.2!important;display:inline-flex!important;align-items:center!important}
-html body[data-catalog-page] .chips>.chip.on{background:#12263A!important;border-color:#12263A!important;color:#fff!important}
+html body[data-catalog-page] .chips>.chip.on{background:var(--text)!important;border-color:var(--text)!important;color:var(--surface)!important}
 
 /* --- sort bar: styled select + saved-only toggle --- */
-html body[data-catalog-page] .sortbar{display:flex!important;align-items:center!important;flex-wrap:wrap!important;gap:10px 12px!important;margin:8px 0 12px!important;padding:10px 12px!important;background:#fff!important;border:1px solid #E4E0D6!important;border-radius:12px!important}
-html body[data-catalog-page] .sortbar>label[for=sort]{margin:0!important;font-size:13px!important;font-weight:700!important;color:#12263A!important}
-html body[data-catalog-page] .sortbar select{-webkit-appearance:none!important;appearance:none!important;height:40px!important;min-width:132px!important;padding:0 14px 0 34px!important;border:1px solid #D9D5C9!important;border-radius:10px!important;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%2312263A' stroke-width='2'/%3E%3C/svg%3E") no-repeat left 12px center!important;font:inherit!important;font-size:14px!important;color:#12263A!important}
-html body[data-catalog-page] .sortbar .favonly{margin-inline-start:auto!important;display:inline-flex!important;align-items:center!important;gap:8px!important;min-height:40px!important;padding:0 12px!important;background:#fff!important;border:1px solid #D9D5C9!important;border-radius:10px!important;font-size:13px!important;font-weight:700!important;color:#12263A!important;cursor:pointer!important}
+html body[data-catalog-page] .sortbar{display:flex!important;align-items:center!important;flex-wrap:wrap!important;gap:10px 12px!important;margin:8px 0 12px!important;padding:10px 12px!important;background:var(--surface)!important;border:1px solid var(--border)!important;border-radius:12px!important}
+html body[data-catalog-page] .sortbar>label[for=sort]{margin:0!important;font-size:13px!important;font-weight:700!important;color:var(--text)!important}
+html body[data-catalog-page] .sortbar select{-webkit-appearance:none!important;appearance:none!important;height:40px!important;min-width:132px!important;padding:0 14px 0 34px!important;border:1px solid var(--border)!important;border-radius:10px!important;background:var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%2312263A' stroke-width='2'/%3E%3C/svg%3E") no-repeat left 12px center!important;font:inherit!important;font-size:14px!important;color:var(--text)!important}
+html body[data-catalog-page] .sortbar .favonly{margin-inline-start:auto!important;display:inline-flex!important;align-items:center!important;gap:8px!important;min-height:40px!important;padding:0 12px!important;background:var(--surface)!important;border:1px solid var(--border)!important;border-radius:10px!important;font-size:13px!important;font-weight:700!important;color:var(--text)!important;cursor:pointer!important}
 html body[data-catalog-page] .sortbar .favonly input{width:18px!important;height:18px!important;margin:0!important;accent-color:#C9A94E!important}
 
 /* --- pager --- */
@@ -154,9 +154,9 @@ html body[data-catalog-page] .ac-pager-btn::after{inset:-2px 0!important}
   }
 }
 
-/* P1 (الكتالوج): لينك `.ac-link` جوه بلوكات "نماذج مرتبطة" — الخلفية الغامقة #12263A جايّة من `home-ds.css`:
+/* P1 (الكتالوج): لينك `.ac-link` جوه بلوكات "نماذج مرتبطة" — الخلفية الغامقة var(--text) جايّة من `home-ds.css`:
    `body > p[style]{background:var(--navy)}`، واللون من `ac-blocks.css` (`.ac-link{color:#826536}`) = 2.83 (فشل).
-   الإصلاح هنا مش فى `ac-blocks.css` ولا `contract-design.css` (الصفحة دى مش بتحمّله). #D8B95C على #12263A = 8.07. */
+   الإصلاح هنا مش فى `ac-blocks.css` ولا `contract-design.css` (الصفحة دى مش بتحمّله). #D8B95C على var(--text) = 8.07. */
 html body[data-catalog-page]>p[style] a.ac-link,html body[data-catalog-page]>p[style] a.ac-link:visited{color:#D8B95C}
 
 /* --- v17: صندوق .ac-bbar على الموبايل — التفاف بدل السكرول الأفقى ---
