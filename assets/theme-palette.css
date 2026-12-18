@@ -26,7 +26,7 @@ a:hover{color:var(--gold-hover)!important}
 .btn,.cta,button.btn,a.btn{background:var(--gold)!important;color:var(--on-gold)!important;border:1px solid var(--gold)!important}
 .btn:hover,.cta:hover,button.btn:hover,a.btn:hover{background:var(--gold-hover)!important;border-color:var(--gold-hover)!important;color:var(--on-gold)!important}
 .cl-card,.card,.lt-card,.panel,.box{background:var(--surface)!important;border-color:var(--border)!important;color:var(--text)!important}
-.muted,.meta,.legal-note,.crumbs{color:var(--muted)!important}
+.muted,.meta,small,.legal-note,.crumbs{color:var(--muted)!important}
 table th{background:var(--surface-2)!important;color:var(--text)!important}
 table td{border-color:var(--border)!important}
 input,select,textarea{background:var(--surface-2)!important;color:var(--text)!important;border-color:var(--border)!important}
