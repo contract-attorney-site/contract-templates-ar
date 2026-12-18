@@ -1,8 +1,8 @@
 /* ===== بنك البنود وشرح العقود — أنماط مكمّلة لأسلوب المتجر ===== */
 :root{
   --cl-navy:#12263A; --cl-gold:#B08D57; --cl-gold-l:#D4B483;
-  --cl-cream:#F7F5F0; --cl-ink:#1c2534; --cl-muted:#5b6270;
-  --cl-line:#e5e0d6; --cl-white:#fff;
+  --cl-cream:#002018; --cl-ink:#F0F0F0; --cl-muted:#BFD3C8;
+  --cl-line:#0C5C42; --cl-white:#04301F;
 }
 .cl-wrap{max-width:72rem;margin:0 auto;padding:0 16px}
 .cl-hero{background:linear-gradient(180deg,#FBF9F4 0%,#F7F5F0 100%);border-bottom:1px solid var(--cl-line);padding:34px 0 26px;margin-bottom:26px}
