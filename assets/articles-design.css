@@ -275,4 +275,4 @@ html body main#main>article h2:not(#z):not(#z){font-size:24px!important;line-hei
 html body main#main>article h3:not(#z):not(#z){font-size:20px!important;line-height:1.6!important}
 html body main#main>article p:not(#z):not(#z){font-size:17px!important;line-height:1.85!important;margin:0 0 20px!important}
 html body main#main>article li:not(#z):not(#z){line-height:1.85!important}
-html body main#main>article p.upd:not(#z):not(#z){font-size:12px!important;line-height:1.7!important;color:#5A6470!important;margin:0 0 16px!important}
+html body main#main>article p.upd:not(#z):not(#z){font-size:12px!important;line-height:1.7!important;color:var(--muted)!important;margin:0 0 16px!important}
