@@ -100,3 +100,9 @@ body{padding-bottom:88px!important}
 .pop-card .fav-btn,.card .fav-btn,.pop-card .fav,.card .fav{position:absolute!important;top:8px!important;inset-inline-start:8px!important;z-index:4!important}
 .pop-card,.card{position:relative!important}
 .card .row{gap:10px!important}
+/* إخفاء فتحات الإعلانات الفاضية على الموبايل بدل ما تبان صندوق أبيض */
+@media (max-width:768px){
+  .adsterra-slot:empty,.adsterra-auto:empty,.ad-slot:empty{display:none!important}
+  .adsterra-slot,.adsterra-auto{background:transparent!important;min-height:0!important}
+}
+.adsterra-slot:empty,.adsterra-auto:empty{display:none!important}
