@@ -76,7 +76,7 @@
 .cl-law article{background:#fff;border:1px solid var(--cl-line);border-radius:14px;padding:18px 18px 16px}
 .cl-law h3{font-family:"Noto Kufi Arabic",system-ui,sans-serif;font-size:16px;color:var(--cl-navy);margin:0 0 4px}
 .cl-law .cl-statute{font-size:13px;color:var(--gold);margin:0 0 12px}
-.cl-law ul{list-style:none;padding:0;margin:0;font-size:14.5px;line-height:1.9;color:#2b3648}
+.cl-law ul{list-style:none;padding:0;margin:0;font-size:14.5px;line-height:1.9;color:var(--text)}
 .cl-law li{padding:10px 0;border-top:1px dashed #ece6d8}
 .cl-law li:first-child{border-top:0;padding-top:0}
 .cl-law .cl-art{display:inline-block;font-size:12.5px;color:var(--cl-navy);background:#F3EEE2;border-radius:6px;padding:2px 8px;margin-bottom:5px}
