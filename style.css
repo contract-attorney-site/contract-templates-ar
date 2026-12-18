@@ -1088,9 +1088,9 @@ html:lang(ar) body :not(#z):not(#z):not(#z):not(svg):not(svg *):is(h1, html:lang
 #grid>.card .row{flex-wrap:wrap!important;gap:6px!important}
 #grid>.card .row .cta,#grid>.card .row .dlink,#grid>.card .row .btn{flex:1 1 auto!important;min-width:0!important;font-size:.8rem!important;padding:8px 6px!important;white-space:normal!important;text-align:center}
 
-/* تباين عدّاد المشاهدات — واعى بالخلفية: الفوتر الكحلي #EADFC4 (11.6:1)، وأي أرضية فاتحة #3d4453 (8.96:1) */
-p:has(#vc){opacity:1!important;color:#3d4453!important}
-#vc{opacity:1!important;color:#3d4453!important}
+/* تباين عدّاد المشاهدات — واعى بالخلفية: الفوتر الكحلي #EADFC4 (11.6:1)، وأي أرضية فاتحة var(--muted) (8.96:1) */
+p:has(#vc){opacity:1!important;color:var(--muted)!important}
+#vc{opacity:1!important;color:var(--muted)!important}
 footer p:has(#vc),footer #vc{color:#EADFC4!important}
 /* ≤600px: العدّاد بيقف شريط غامق — الخلفية هنا صريحة مع اللون، مش موروثة من قاعدة تانية */
 @media (max-width:600px){
