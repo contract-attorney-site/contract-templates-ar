@@ -391,3 +391,23 @@ html[lang="en"] body main.wrap > .hero > .wrap p,html[lang="en"] body main.wrap 
 html[lang="en"] body main.wrap > .hero{background:none!important;border:0!important;box-shadow:none!important;padding:0!important}
 
 html[lang="en"] body main.wrap > .hero{outline:0!important}
+
+/* عناوين بـid: مساحة كافية للحروف (line-height الأدق بيغلب قاعدة الصفحة) */
+#cathead h1,#cathead h2,#hero h1,.cl-hero h1,.hero h1,.hero2 h1{line-height:1.6!important;padding-top:8px!important;overflow:visible!important}
+/* /en/: إطار أبيض زايد حوالين كارت الهيرو */
+html[lang="en"] body main.wrap > .hero > .wrap{outline:0!important;box-shadow:none!important;border:0!important}
+/* صف أدوات النموذج على الموبايل: شبكة ٢×٢ بأيقونة + كلمة */
+@media (max-width:560px){
+  .ac-actions{display:grid!important;grid-template-columns:1fr 1fr!important;gap:8px!important;width:100%!important}
+  .ac-actions .ac-btn{width:100%!important;min-width:0!important;min-height:46px!important;padding:8px 6px!important;gap:6px!important;justify-content:center!important}
+  .ac-actions .ac-txt{position:static!important;width:auto!important;height:auto!important;overflow:visible!important;clip:auto!important;white-space:nowrap!important;font-size:13px!important}
+  .ac-actions .ac-ic{width:17px!important;height:17px!important;flex:none!important}
+}
+/* بانل بديل صورة الخدمات (لحد ما المالك يدّي صورة) */
+.svc-panel{
+  display:grid;place-items:center;gap:6px;text-align:center;margin:18px 0;padding:34px 22px;
+  border-radius:14px;border:1px solid rgba(242,181,68,.5);color:#fff;
+  background:radial-gradient(500px 240px at 15% 0,rgba(242,181,68,.18),transparent 70%),linear-gradient(150deg,#061F3A,#0A3A5A 60%,#0F7C7C 140%)
+}
+.svc-panel b{font-family:'Reem Kufi',sans-serif;font-size:clamp(19px,2.6vw,26px);color:#fff!important}
+.svc-panel span{color:#C5D8E8!important;font-size:14.5px}
