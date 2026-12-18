@@ -332,3 +332,7 @@ div.note,.note{color:var(--text)!important}
 .allpages .c,span.c{color:var(--gold-text)!important}
 
 html body .note,html body .note *,html body .note b,html body .note strong{color:var(--text)!important}
+
+html body .note,html body .note *,html body .note b,html body .note strong{color:var(--text)!important;-webkit-text-fill-color:var(--text)!important}
+
+html body .hero .note,html body .hero .note p,html body .hero .note span,html body .hero .note a,html body .hero .note b{color:var(--text)!important;-webkit-text-fill-color:currentColor!important}
