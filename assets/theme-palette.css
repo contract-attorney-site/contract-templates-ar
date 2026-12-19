@@ -421,3 +421,12 @@ html{scroll-padding-top:76px}
   html[lang="en"] header .nav{flex-wrap:wrap!important;justify-content:flex-end!important;row-gap:4px!important}
   html[lang="en"] header .bar{flex-wrap:wrap!important}
 }
+
+/* شريط التنقل: تقليل المسافات والحشو بدل قصّ التسميات (طلب المالك، ٢٠ ديسمبر ٢٠٢٦).
+   الشريط بقى ١٠ عناصر بعد إضافة «تعريف مهني». في صفحات بتضبط حجم خط القائمة بـ!important
+   من ستايل داخلي، فالسيلكتور هنا بياخد أولوية أعلى بـ:not(#z) بدل ما نزوّد !important جديد.
+   مفيش nowrap عن قصد: لو الصفحة ضيقة، العناصر تلف بدل ما تتراكب. الموبايل زي ما هو. */
+@media (min-width:821px){
+  html body header .wrap.bar nav:not(#z):not(#z),html body header .bar nav:not(#z):not(#z){gap:0 7px!important}
+  html body header .wrap.bar nav a:not(#z):not(#z),html body header .bar nav a:not(#z):not(#z){font-size:13px!important;padding:6px 0!important;letter-spacing:-.1px}
+}

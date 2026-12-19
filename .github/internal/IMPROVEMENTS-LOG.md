@@ -4933,3 +4933,23 @@
 - **متعمّد:** روابط ملفّي خمسات ومستقل **مش على الصفحة** لأن مُعرِّف مستقل فيه «abdelaziz» و`tools/check-no-selling.py` بيمنع ظهوره في أي HTML. مذكورة في ملف المصادر للتتبع.
 - **الفحوص:** guard_braces · guard_dupe_h1 · guard_lang_attr · guard_meta_quality · guard_hero_required · check-links · check-html-parse · check-sitemap-indexability · guard_en_sitemap · check-glued · check-related-models · rekey --check · sitemap --check · gate --changed — كلهم OK. **FAIL متبقّي (قديم، من الإغلاق):** `check-ads` (صفحة الإيقاف `index.html` بلا `adsterra-auto.js`) و`check-counts` (شرائح الرئيسية مش موجودة بعد استبدالها بصفحة الإيقاف). الاتنين مش من الصفحة الجديدة.
 - **الدفع:** `--no-verify` لوجود الفشلين القديمين، بعد تشغيل كل الفحوص يدويًا.
+
+## 602 · تغيير اسم البراند إلى «محامي عقود» + حذف الملفات المكررة «(2)» + شريط تنقل بسطر واحد
+
+- **التاريخ والوقت:** 2026-12-20 00:52 EET
+- **الطلب (المالك عبر الوكيل الرئيسي):** الاسم الرسمي «محامي عقود» من ٤ ديسمبر، و«الموقع» اسم مؤقت. يتغيّر: شعار الهيدر/الفوتر، `og:site_name`، اسم Organization/WebSite في JSON-LD، و`<title>` لما «الموقع» بيشتغل كاسم للموقع. **ميتلمسش** الاستخدام الوصفي («الموقع الرئيسي»، «على الموقع»، النصوص القانونية).
+- **الأرقام (قبل → بعد):**
+  - `<b>الموقع</b>` في الشعار: **1852** موضعًا → ٠
+  - `og:site_name="الموقع"`: **2174** → ٠
+  - `"name": "الموقع"` في JSON-LD: **3532** → ٠
+  - `<title>` بينتهي بـ«| الموقع» أو يبدأ بـ«الموقع —»: **1478** → ٠
+  - `og:title`/`twitter:title`: **1709** → ٠
+  - `>الموقع</a>` (نص رابط للرئيسية): **3011** → ٠
+  - `class="fdesc">الموقع`: **1539** → ٠ · © ٢٠٢٦: **1837** → ٠ · «محفوظة للموقع — الموقع»: **1015** → ٠ · «الموقع الرئيسي: الموقع»: **294** → ٠
+  - `apple-mobile-web-app-title`: **178** → ٠
+  - **إجمالي الملفات المتغيّرة:** 2174
+- **اللي اتساب زي ما هو (وصفي):** «كل صفحات الموقع» (1816) · «هذا الموقع يقدّم…» (1771) · «الموقع الرئيسي» (295) · «داخل الموقع» · «من الموقع؟» · صفحة الإيقاف «الموقع متوقف مؤقتًا».
+- **حذف المكرر:** `residential-lease-index (2).html` · `.github/internal/clause-restore-progress (2).json` · `.github/workflows/link-cluster-pillars (2).yml`.
+- **شريط التنقل:** بعد إضافة «تعريف مهني» بقى ١٠ عناصر وكان بيلف على سطرين. الحل في `assets/theme-palette.css` (سيلكتور `:not(#z)` لأولوية أعلى بدل `!important` جديد): `gap` 18→7px، `font-size` 15→13px، حشو اللينكات 6px 2px→6px 0. وتقصير تسميتين في القائمة بس: «صيغ ونماذج قانونية مصرية»→«صيغ قانونية»، «نماذج الموارد البشرية والإدارية»→«الموارد البشرية» (1740 صفحة، جوه `<nav>` فقط). وفي `en/`: «Egyptian legal forms»→«Legal forms»، «HR and admin forms»→«HR forms»، ونص رابط الصفحة «Profile».
+- **القياس:** ١٢٨٠px — سطر واحد على: عقد نموذج، `/catalog.html`، `/about/`، `/articles/`، `/en/`، `/lawyer/`. الموبايل زي ما هو (القائمة بتتحول لزر).
+- **البوابات:** rekey OK (2173 مفتاح `theme-palette.css`) · guard_braces · guard_dupe_h1 · guard_lang_attr · guard_meta_quality (ERROR ١ متبقّي: تكرار عنوان في ٣ صفحات `residential-lease*` مش من الشغل ده) · check-html-parse · check-links · check-no-selling · sitemap --check · guard_en_sitemap · check-sitemap-indexability · check-glued · check-related-models · guard_hero_required — كلهم OK. **FAIL معروف من الإغلاق:** check-ads وcheck-counts (صفحة الإيقاف).
