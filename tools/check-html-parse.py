@@ -59,9 +59,12 @@ def close_offenders():
 
 
 def main():
-    changed = [l[3:] for l in subprocess.run(['git', '-C', ROOT, 'status', '--porcelain'],
-                                             capture_output=True, text=True).stdout.splitlines()
-               if l.endswith('.html')]
+    rows = [l for l in subprocess.run(['git', '-C', ROOT, 'status', '--porcelain'],
+                                      capture_output=True, text=True).stdout.splitlines()
+            if l.endswith('.html')]
+    # الصفحات المحذوفة مش موجودة على الديسك: تتخطى بدل ما الفحص يقع بـFileNotFoundError
+    changed = [l[3:] for l in rows
+               if not l.startswith('D') and os.path.exists(os.path.join(ROOT, l[3:]))]
     if not changed:
         print('مفيش صفحات متغيّرة — البوابة مالهاش شغل')
         return 0

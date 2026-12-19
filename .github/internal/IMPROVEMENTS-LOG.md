@@ -4953,3 +4953,12 @@
 - **شريط التنقل:** بعد إضافة «تعريف مهني» بقى ١٠ عناصر وكان بيلف على سطرين. الحل في `assets/theme-palette.css` (سيلكتور `:not(#z)` لأولوية أعلى بدل `!important` جديد): `gap` 18→7px، `font-size` 15→13px، حشو اللينكات 6px 2px→6px 0. وتقصير تسميتين في القائمة بس: «صيغ ونماذج قانونية مصرية»→«صيغ قانونية»، «نماذج الموارد البشرية والإدارية»→«الموارد البشرية» (1740 صفحة، جوه `<nav>` فقط). وفي `en/`: «Egyptian legal forms»→«Legal forms»، «HR and admin forms»→«HR forms»، ونص رابط الصفحة «Profile».
 - **القياس:** ١٢٨٠px — سطر واحد على: عقد نموذج، `/catalog.html`، `/about/`، `/articles/`، `/en/`، `/lawyer/`. الموبايل زي ما هو (القائمة بتتحول لزر).
 - **البوابات:** rekey OK (2173 مفتاح `theme-palette.css`) · guard_braces · guard_dupe_h1 · guard_lang_attr · guard_meta_quality (ERROR ١ متبقّي: تكرار عنوان في ٣ صفحات `residential-lease*` مش من الشغل ده) · check-html-parse · check-links · check-no-selling · sitemap --check · guard_en_sitemap · check-sitemap-indexability · check-glued · check-related-models · guard_hero_required — كلهم OK. **FAIL معروف من الإغلاق:** check-ads وcheck-counts (صفحة الإيقاف).
+
+## 603 · حذف نسخة `residential-lease/residential-lease/` المتداخلة + إصلاح `check-html-parse` مع الملفات المحذوفة
+
+- **الطلب (المالك عبر الوكيل الرئيسي):** امسح المسار المتداخل بعد التأكد إن الأصلية شغالة.
+- **التحقق قبل المسح:** `residential-lease/index.html` موجودة و**200** لايف و`canonical` على `https://arabiccontracts.com/residential-lease/`؛ والنسخة المتداخلة **أقدم** (آخر مراجعة 2026-12-18 مقابل 2026-12-19، وناقصها `<thead>` وصف «عدد الحقول») — يعني مش فيها أي حاجة مش موجودة في الأصلية.
+- **اللينكات:** **صفر** ملف بيشاور على المسار المتداخل (`grep -rl` على كل HTML)، فمفيش تحويل مطلوب.
+- **اتمسح:** `residential-lease/residential-lease/index.html` (67,709 بايت). السايت ماب أُعيد توليده → **2109**.
+- **النتيجة:** `check_meta_quality` بقى **نظيف (٠ ERROR)** — كان ERROR ١ (عنوان مكرر في ٣ صفحات).
+- **إصلاح أداة:** `tools/check-html-parse.py` كان بيقع بـ`FileNotFoundError` على أي صفحة محذوفة (بيقرا قائمة `git status` ويفتح كل ملف). بقى بيتخطى المحذوف.
