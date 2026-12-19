@@ -1,6 +1,6 @@
 {
  "_note": "خريطة التحويلات — مرجع الحقيقة. file_redirects: صفحات meta-refresh (ملفها موجود ومطابق). path_redirects: قواعد مسار بلا ملف. host_redirects: ملف حقيقى لكن الحافة بتحوّله (قاعدة Cloudflare) — المحتوى فى الريبو مش بيوصل للزائر.",
- "_count": 752,
+ "_count": 804,
  "file_redirects": {},
  "path_redirects": {
   "/affiliate-marketing.html": "/commission.html",
@@ -774,7 +774,9 @@
   "/unilateral-nda-agreement/index.html": "/confidentiality-acknowledgment.html",
   "/vehicle-lease-contract.html": "/transport-vehicle-lease.html",
   "/web-development": "/software-development.html",
-  "/web-development.html": "/software-development.html"
+  "/web-development.html": "/software-development.html",
+  "/residential-lease/residential-lease/": "/residential-lease/",
+  "/residential-lease/residential-lease/index.html": "/residential-lease/"
  },
  "host_redirects": {
   "/civil-code-131-1948/article-127.html": "/civil-code-131-1948/chapter-01.html",

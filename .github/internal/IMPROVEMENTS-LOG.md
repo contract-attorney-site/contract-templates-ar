@@ -4962,3 +4962,14 @@
 - **اتمسح:** `residential-lease/residential-lease/index.html` (67,709 بايت). السايت ماب أُعيد توليده → **2109**.
 - **النتيجة:** `check_meta_quality` بقى **نظيف (٠ ERROR)** — كان ERROR ١ (عنوان مكرر في ٣ صفحات).
 - **إصلاح أداة:** `tools/check-html-parse.py` كان بيقع بـ`FileNotFoundError` على أي صفحة محذوفة (بيقرا قائمة `git status` ويفتح كل ملف). بقى بيتخطى المحذوف.
+
+## 604 · 301 من المسار المتداخل إلى الأصلية (Cloudflare Bulk Redirects)
+
+- **الطلب (المالك عبر الوكيل الرئيسي):** تحويل 301 من `/residential-lease/residential-lease/` للأصلية عشان الـ404 ميفضلش في الفهرس.
+- **اللي اتعمل:** اتضاف مدخلان في قائمة **`requested_path_redirects`** على Cloudflare (Bulk Redirects → قاعدة `requested_path_redirects_301`):
+  - `https://arabiccontracts.com/residential-lease/residential-lease/` → `https://arabiccontracts.com/residential-lease/`
+  - `https://arabiccontracts.com/residential-lease/residential-lease/index.html` → نفس الهدف
+  - الحالة 301، و«Preserve query string» مفعّل زي باقي مدخلات القائمة.
+- **في الريبو:** المدخلان مسجّلان في `.github/internal/guard/redirects.json` → `path_redirects` (بلا ملف، تحويل حافة). `check-redirects.py` (offline): **٨٠٤ تحويل، ٠ مشكلة**.
+- **التحقق اللايف (curl بـUser-Agent عادي، 2026-12-20 01:00 القاهرة):** الاتنين **301 → /residential-lease/**، والهدف بيرجع 404 حاليًا لأن الموقع نفسه مقفول.
+- **ملاحظة:** قواعد Redirect Rules العادية على الخطة المجانية **مكتملة (10/10)**، فالتحويل اتعمل في Bulk Redirects مش في Redirect Rules.
