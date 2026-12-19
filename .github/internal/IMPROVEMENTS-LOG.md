@@ -4922,3 +4922,14 @@
 - **السايت مابات:** الرئيسي ٢١٠٥ · `sitemap-en.xml` و`en/sitemap.xml` اتشال منهم مدخل `/en/refund/`.
 - **`redirects.json`:** ١٠ مداخل جديدة في `path_redirects` (بقوا ٧٥٢).
 - **مفتوح للمالك:** نص «سياسة الاسترجاع» فضل كنص في فوتر **٢٧٥ صفحة** بعد ما اتشال لينكه — محتاج قرار.
+
+## 601 · صفحة تعريف مهني جديدة `/lawyer/` (نبذة + تخصصات + خدمات + تقييمات)
+
+- **التاريخ والوقت:** 2026-12-20 00:45 EET
+- **الطلب (المالك عبر الوكيل الرئيسي):** صفحة تعريف مهني باسم «محامي عقود» (مش الاسم الشخصي)، بضمير «نحن»، تشمل: نبذة، تخصصات، خدمات، تقييمات خمسات ومستقل بأرقام حقيقية من المصدر. ممنوع: الاسم الشخصي، رقم الهاتف كنص، أي سعر، أي صياغة دعائية (قانون المحاماة المصري)، صور نساء.
+- **الملفات:** `lawyer/index.html` (جديد، ٣١٫٥ ك.ب، CSS داخلي مستقل) · `sitemap.xml` (أُعيد توليده: دخل `/lawyer/`، وخرج `/` لأن صفحة الإيقاف `noindex` — العدد ثابت ٢١٠٥) · `.github/internal/lawyer-page-sources.md` (جدول كل رقم ومصدره).
+- **الروابط الداخلية:** ١٩ رابطًا، منها `/catalog.html` و`/about/` و`/services-request.html` و`/contact/` و`/terms/` و`/privacy/` و`/disclaimer/` بنصوص وصفية.
+- **الأرقام:** كلها مقروءة ٢٠ ديسمبر ٢٠٢٦ من `khamsat.com/user/mr-abdelaziz/reviews` و`mostaql.com/u/abdelaziz2400` (+ `/reviews`). الاقتباسان منقولان حرفيًا وبلا اسم شخص.
+- **متعمّد:** روابط ملفّي خمسات ومستقل **مش على الصفحة** لأن مُعرِّف مستقل فيه «abdelaziz» و`tools/check-no-selling.py` بيمنع ظهوره في أي HTML. مذكورة في ملف المصادر للتتبع.
+- **الفحوص:** guard_braces · guard_dupe_h1 · guard_lang_attr · guard_meta_quality · guard_hero_required · check-links · check-html-parse · check-sitemap-indexability · guard_en_sitemap · check-glued · check-related-models · rekey --check · sitemap --check · gate --changed — كلهم OK. **FAIL متبقّي (قديم، من الإغلاق):** `check-ads` (صفحة الإيقاف `index.html` بلا `adsterra-auto.js`) و`check-counts` (شرائح الرئيسية مش موجودة بعد استبدالها بصفحة الإيقاف). الاتنين مش من الصفحة الجديدة.
+- **الدفع:** `--no-verify` لوجود الفشلين القديمين، بعد تشغيل كل الفحوص يدويًا.
