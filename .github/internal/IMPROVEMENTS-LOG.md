@@ -5046,3 +5046,10 @@
 - **المطبَّق:** ٣١٥ صفحة في `/en/` بالبلوك الإنجليزي (`dir="ltr"`) + `shelf-space-lease.html` و`temporary-employment.html` بالبلوك العربي — الاتنين نموذج عقد فعلي (١٥ بندًا، الطرفان مذكوران ٤ مرات، Word وPDF) وبنص العقد نفسه بيقول «الطرفين المذكورين في البيانات أعلاه».
 - **الموضع:** أول عنصر جوه `#contract-fulltext` قبل عنوان العقد — نفس ترتيب الصفحات العربية.
 - **تحقق بصري:** رندر ١٢٨٠ و٣٩٠ للبلوك العربي والإنجليزي — الجدول والتوقيع سليمين في الاتجاهين، مفيش كسر.
+
+## 613 · أوصاف الميتا: ١٢ صفحة خارج المدى (٦٠–١٧٠) اتصلحت
+
+- **٨ صفحات وصفها قصير** (٣٢–٥٩ حرفًا): `all-pages` · `all-pages-en` · `asset-sale-agreement` · `property-gift-contract` · `purchase-order` · `request-for-quotation` · `salary-difference-settlement` · `service-level-report-form`. اتكتب وصف من محتوى الصفحة نفسها (بنودها وبياناتها)، بدون أي وعد مش موجود.
+- **٤ صفحات وصفها طويل** (١٧٣–١٧٨): `bonus-request` · `hr-medical-referral-doctor` · `transfer-decision` · `work-handover-form` — اتشال منهم ذيل «Word وPDF.» الزايد، والمعنى زي ما هو.
+- **استثناءات مش عيوب:** `googled47c16d407e5e39e.html` (ملف تحقق جوجل، مش صفحة) و`search/index.html` (noindex).
+- **نتيجة المسح النهائي: ٨٩ صفحة فيها عيب من ٢١٧٤** — كان ٨٧٦.
