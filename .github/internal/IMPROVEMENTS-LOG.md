@@ -5053,3 +5053,12 @@
 - **٤ صفحات وصفها طويل** (١٧٣–١٧٨): `bonus-request` · `hr-medical-referral-doctor` · `transfer-decision` · `work-handover-form` — اتشال منهم ذيل «Word وPDF.» الزايد، والمعنى زي ما هو.
 - **استثناءات مش عيوب:** `googled47c16d407e5e39e.html` (ملف تحقق جوجل، مش صفحة) و`search/index.html` (noindex).
 - **نتيجة المسح النهائي: ٨٩ صفحة فيها عيب من ٢١٧٤** — كان ٨٧٦.
+
+## 614 · إغلاق `<div class="hero">` المفتوح في ٢٠ صفحة إنجليزية (نص غامق على خلفية غامقة)
+
+- **العَرَض:** ٢٠ صفحة في `/en/` كان النص فيها غامق على خلفية غامقة — قسم «Contract clauses» والبنود غير مقروءة. الصفحة كانت كلها جوه الهيرو الغامق.
+- **السبب:** `<div class="hero"><div class="wrap">` مفتوحين ومتقفلوش، فكل محتوى الصفحة بقى داخل الهيرو. القياس: رصيد `<div>` كان **٢** في الصفحات دي، وبقى **صفر** بعد الإصلاح.
+- **الإصلاح:** إقفال `</div></div>` بعد صندوق الترخيص مباشرة — **بدون أي تغيير في اللون أو التصميم**، بس رجوع البنية الصح. المحتوى بقى على الخلفية الفاتحة زي باقي الصفحات، والهيرو فضل كارت غامق في الأعلى.
+- **الصفحات (٢٠):** warehousing · solar-epc · software-license · software-development · transport-vehicle-lease · settlement-release · security-systems-supply · private-tutoring · overdue-payment-notice · manpower-recruitment · internal-audit-services · influencer-disclosure · hotel-management · employee-secondment · direct-marketing-services · debt-acknowledgment · content-licence · cloud-security-addendum · building-management · breach-notice · approved-supplier.
+- **تحقق بصري:** warehousing · solar-epc · hotel-management على ١٢٨٠ و٣٩٠ — النص مقروء، والشكل زي باقي الصفحات.
+- **ملاحظة مفتوحة:** زرار «Back to the list» (`.ac-btn--ghost`) جوّه الهيرو الغامق لسه نصه غامق على غامق على الديسكتوب — ده تعديل لون (تصميم)، مش بنية، ومحتاج قرار المالك.
