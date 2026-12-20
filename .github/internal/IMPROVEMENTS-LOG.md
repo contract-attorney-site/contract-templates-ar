@@ -4989,3 +4989,13 @@
 - **السبب:** طول ما `index.html` صفحة إيقاف، الدومين مفتوح بيوصل لصفحة «متوقف» — يعني الإغلاق مستمر بصريًا. الرجوع بوش واحد هو اللي متسجل في خطة الفتح.
 - **sitemap:** رجع فيه الجذر `https://arabiccontracts.com/` (2110 صفحة).
 - **بلا أي تغيير في نص أي عقد أو بند.**
+
+## 607 · Cloudflare: إيقاف قاعدة WAF اللي كانت بتحجب curl/HeadlessChrome
+
+- **العَرَض:** `arabiccontracts.com` بيرجع 403 «Attention Required» لكل طلب بـ`curl` الافتراضي، بينما المتصفحات وجوجل 200.
+- **السبب:** قاعدة أمان مخصصة في Cloudflare، اسمها **Block bot user-agent signatures**، معرّفها `0ead63e82e0e496ea666205238f76474`، الفعل Block. تعبيرها الحرفي:
+  `(http.user_agent eq "Mozilla/5.0") or (http.user_agent contains "audit") or (http.user_agent contains "HeadlessChrome") or (http.user_agent contains "(scan") or (http.user_agent contains "(verify") or (http.user_agent contains "curl/") or (http.user_agent contains "python-stdlib")`
+  مطابقات آخر ٣٠ يوم: 790.93 ألف طلب = 50.3% من الترافيك.
+- **اللي اتعمل:** اتحولت لـ**Disabled** (متشالتش). القاعدتين التانيتين فضلت شغالة: «Allow Instinct verifiers» (هيدر `x-instinct-verify`) و«Allow search/AdSense crawlers and Instinct infrastructure».
+- **بعد الإغلاق:** `/` · `/lawyer/` · `/residential-lease/` · `/en/` · `/catalog.html` كلهم 200 بـ`curl/8.5.0`، وHeadlessChrome بقى يقدر يصوّر اللايف.
+- **الرجوع (لو محتاج):** إعادة القاعدة لـActive من نفس الشاشة؛ التعبير محفوظ حرفيًا فوق.
