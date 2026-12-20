@@ -4999,3 +4999,16 @@
 - **اللي اتعمل:** اتحولت لـ**Disabled** (متشالتش). القاعدتين التانيتين فضلت شغالة: «Allow Instinct verifiers» (هيدر `x-instinct-verify`) و«Allow search/AdSense crawlers and Instinct infrastructure».
 - **بعد الإغلاق:** `/` · `/lawyer/` · `/residential-lease/` · `/en/` · `/catalog.html` كلهم 200 بـ`curl/8.5.0`، وHeadlessChrome بقى يقدر يصوّر اللايف.
 - **الرجوع (لو محتاج):** إعادة القاعدة لـActive من نفس الشاشة؛ التعبير محفوظ حرفيًا فوق.
+
+## 608 · نقل index.full.html + إصلاح canonical مكسور + نقل سطر المادة ٤٣٠
+
+**١) `index.full.html` اتشال من الويب.** اتنقل بـ`git mv` لـ`.github/internal/index.full.html` (متمسحش، التاريخ محفوظ). السبب: كان نسخة مطابقة ١٠٠٪ للرئيسية بعد إعادة فتح الدومين، وبيعمل H1 مكرر على مسارين. مفيش أي صفحة كانت بتشاور عليه (فحص `grep` على كل الملفات: صفر). المجلد `.github` مش بيتخدم ومستثنى من الـsitemap.
+
+**٢) الـ٣٠ صفحة canonical — التصنيف:**
+- **٢٦ دمج مقصود** (canonical بيشاور على نسخة حيّة من نفس المستند، تشابه ٨٣–١٠٠٪، زي `exit-interview.html` → `hr-exit-interview.html`). الـcanonical فيها **صح** ومش غلط — الغلط كان في تصنيفها في المسح الأول.
+- **٢ غلط حقيقي** والاتنين اتصلحوا: `hr-personnel-file-completion.html` كان بيشاور على `hr-employee-file-completion.html` **المش موجود**، و`vendor-evaluation.html` كان بيشاور على `supplier-performance-evaluation.html` **المش موجود**. الاتنين بقى canonical على نفسهم. (صفحة `hr-personnel-file-completion` رجعت للـsitemap.)
+- **١ صفحة بحث** (`search/index.html`) — canonical للرئيسية مقصود.
+- **١ `index.full.html`** — اتحل بالنقل في البند ١.
+
+**٣) سطر المادة ٤٣٠ انتقل لصفحة الفصل.** اتشال من `civil-code-131-1948/article-430.html` (الصفحة اللي بتحوّل 301) واتحط في `civil-code-131-1948/chapter-18.html` تحت الـH1 مباشرة. الـ301 فضل زي ما هو.
+- **تحذير مسجّل:** عنوان `article-430` لسه بيوعد بـ«النص الكامل والشرح»، وصفحة الفصل فيها **النصوص بس بدون أي شرح**. السطر الجديد بيوصف اللي موجود فعلًا (النصوص كاملة + إشارة للمادتين ٤٣٠ و٤٥٧) ومش بيوعد بشرح. لو المطلوب شرح فعلي، ده شغل محتوى قانوني منفصل.
