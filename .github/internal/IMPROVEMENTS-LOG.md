@@ -5062,3 +5062,9 @@
 - **الصفحات (٢٠):** warehousing · solar-epc · software-license · software-development · transport-vehicle-lease · settlement-release · security-systems-supply · private-tutoring · overdue-payment-notice · manpower-recruitment · internal-audit-services · influencer-disclosure · hotel-management · employee-secondment · direct-marketing-services · debt-acknowledgment · content-licence · cloud-security-addendum · building-management · breach-notice · approved-supplier.
 - **تحقق بصري:** warehousing · solar-epc · hotel-management على ١٢٨٠ و٣٩٠ — النص مقروء، والشكل زي باقي الصفحات.
 - **ملاحظة مفتوحة:** زرار «Back to the list» (`.ac-btn--ghost`) جوّه الهيرو الغامق لسه نصه غامق على غامق على الديسكتوب — ده تعديل لون (تصميم)، مش بنية، ومحتاج قرار المالك.
+
+## 615 · تباين زرار «Back to the list» جوّه الهيرو الغامق (٢٠ صفحة إنجليزية)
+
+- **المشكلة:** `.ac-btn--ghost` بياخد لون نص غامق، وجوّه الهيرو الغامق بقى غير مقروء (تباين تحت الحد).
+- **الإصلاح:** لون النص بس — قاعدة واحدة `.hero .ac-btn--ghost{color:#fff!important}` في الصفحات العشرين. **مفيش تغيير في المكان ولا الحجم ولا الحدود ولا الشكل.**
+- **تحقق بصري:** ١٢٨٠ — «Back to the list» بقى أبيض على غامق ومقروء.
