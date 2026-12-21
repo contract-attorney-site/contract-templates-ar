@@ -59,3 +59,7 @@
 ## دفعة ٤ — ١٥ صفحة /explained/ (٢١ ديسمبر ٢٠٢٦)
 ٤٩ بلوك من ٤٩: internal-audit-services · photo-video · delivery-rider · office-lease · car-rental · government-transactions · angel-investor · sponsorship · warehouse-lease · equipment-rental · safe-agreement · manpower-recruitment · freight-logistics · interest-free-loan · founders-agreement.
 مقدمة مخصصة · «النموذج الكامل» · «إيه اللي بيتغير حسب حالتك» بعد «أخطاء شائعة» · استبدال السؤال الآلي في ٤ صفحات. صفر فشل · الجيتات خضراء.
+
+## دفعة ٥ — ١٥ صفحة /explained/ (٢١ ديسمبر ٢٠٢٦)
+٥٣ بلوك من ٥٣: graphic-design-branding · car-workshop · real-estate-brokerage-contract · seed-round · notary-lease · maintenance · service-level · shelf-space · website-design · murabaha · cafe-management · used-car-sale · digital-campaigns · private-tutoring · data-processing.
+صفر فشل · الجداول والعقود ما اتلمستش · الجيتات الـ١٤ خضراء.
