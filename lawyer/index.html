@@ -156,7 +156,7 @@ section{padding-block:var(--s7)}
 
 /* التقييمات */
 .revs{display:grid;gap:var(--s4);margin-top:var(--s5);grid-template-columns:1fr}
-@media(min-width:820px){.revs{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:820px){.revs{grid-template-columns:repeat(2,1fr)}.revs>.rev:last-child{grid-column:1/-1}}
 .rev{background:var(--card);border:1px solid var(--line);border-radius:var(--r-md);padding:var(--s5);box-shadow:var(--sh-1);display:flex;flex-direction:column;gap:var(--s4)}
 .rev .top{display:flex;align-items:center;justify-content:space-between;gap:var(--s3);flex-wrap:wrap}
 .score{font-family:var(--head);font-size:var(--fs-xl);color:var(--navy)}
@@ -414,6 +414,37 @@ footer .rt{margin:0 auto;padding-inline:var(--s4);max-width:var(--wrap);font-siz
         <figure>
           <blockquote><p>«… ملتزم في الأداء مع الوقت بشكل مثالي ولديه الخبرة والقدرة على تنفيذ المهام القانونية بشكل محترف …»</p></blockquote>
           <figcaption>تقييم على خمسات — خدمة: صياغة العقود القانونية ومذكرات التفاهم — منذ ٧ أيام</figcaption>
+        </figure>
+      </article>
+
+      <article class="rev">
+        <div class="top">
+          <span class="score">٤٫٩ <small>من ٥</small></span>
+          <span class="plat">مستقل · ٢٢٦ تقييمًا</span>
+        </div>
+        <figure>
+          <blockquote><p>«اعجبني التعامل معه انسان متفاني وسريع التعامل معه»</p></blockquote>
+          <figcaption>تقييم على مستقل — مشروع: محامي للعمل على عقدين — منذ ١٠ أشهر</figcaption>
+        </figure>
+      </article>
+      <article class="rev">
+        <div class="top">
+          <span class="score">٤٫٩ <small>من ٥</small></span>
+          <span class="plat">خمسات · ٤٩٦ تقييمًا</span>
+        </div>
+        <figure>
+          <blockquote><p>«خبره وتعامل ممتاز شكرا لك»</p></blockquote>
+          <figcaption>تقييم على خمسات — خدمة: كتابة وصياغة العقود وفق قوانين المملكة العربية السعودية — منذ سنة</figcaption>
+        </figure>
+      </article>
+      <article class="rev">
+        <div class="top">
+          <span class="score">٤٫٩ <small>من ٥</small></span>
+          <span class="plat">مستقل · ٢٢٦ تقييمًا</span>
+        </div>
+        <figure>
+          <blockquote><p>«يعطيك العافية ما قصرت»</p></blockquote>
+          <figcaption>تقييم على مستقل — مشروع: محامي متخصص في صياغة العقود التجارية — منذ ٧ أشهر</figcaption>
         </figure>
       </article>
     </div>
