@@ -46,6 +46,33 @@ def changed_html(base=None):
                   if f.endswith('.html') and os.path.exists(os.path.join(ROOT, f)))
 
 
+
+
+# ---- فحص متن العقد كله (مش البلوك الموحّد بس) ----
+EXEMPT = {'commercial-arbitration-agreement.html'}   # نموذج التحكيم نفسه — قرار المالك
+NON_CONTRACT = ('articles/', 'clauses/', 'explained/', 'books/', 'packs/', 'legal/',
+                'namadhij/', 'labor-law-14-2025/', 'civil-code-131-1948/', 'en/')
+
+
+def body_arbitration():
+    bad = []
+    for f in sorted(glob.glob(os.path.join(ROOT, '*.html'))):
+        rel = os.path.basename(f)
+        if rel in EXEMPT:
+            continue
+        t = open(f, encoding='utf-8', errors='replace').read()
+        i = t.find('id="contract-fulltext"')
+        if i < 0:
+            continue
+        ends = [t.find(x, i) for x in ('id="related-contracts"', '<!--related-contracts:start-->',
+                                       '<h2>نماذج مرتبطة', '<h2>عقود ذات صلة', '<h2>نماذج مشابهة')]
+        ends = [e for e in ends if e > 0]
+        seg = t[i:min(ends) if ends else len(t)]
+        if 'تحكيم' in seg:
+            bad.append(rel)
+    return bad
+
+
 def main():
     scoped = '--changed' in sys.argv
     files = changed_html() if scoped else sorted(glob.glob(os.path.join(ROOT, '**', '*.html'), recursive=True))
@@ -62,11 +89,15 @@ def main():
                     bad.append((os.path.relpath(f, ROOT).replace(os.sep, '/'),
                                 'clause' if 'dispute' in marker else 'definitions',
                                 re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', p))[:60]))
-    print('صفحات فيها بلوك موحّد: %d | فقرات فيها «تحكيم»: %d' % (checked, len(bad)))
+    body = body_arbitration()
+    print('صفحات فيها بلوك موحّد: %d | فقرات فيها «تحكيم»: %d | عقود فيها «تحكيم» في المتن: %d'
+          % (checked, len(bad), len(body)))
+    for b in body[:10]:
+        print('   متن:', b)
     for b in bad[:10]:
         print('  ', b)
-    if bad:
-        print('FAIL: ممنوع أى إشارة للتحكيم جوه بند المنازعات أو بلوك التعريفات')
+    if bad or body:
+        print('FAIL: ممنوع أى إشارة للتحكيم جوه بند المنازعات أو بلوك التعريفات أو متن أى عقد')
         return 1
     print('OK: صفر «تحكيم» فى بنود المنازعات وبلوكات التعريفات')
     return 0
