@@ -50,3 +50,8 @@
 | hr-payroll-calculator-tool.html | ٢ (٤ أسئلة عن الأداة بدل السؤال الآلي + «أخطاء شائعة في حساب الرواتب») | ٦٧٥ | ٨٤٧ |
 | explained/commercial-lease.html | ٣ (مدخل الجدول + «النموذج الكامل» + ٤ أسئلة) | ١٢٨١ | ١٣٦٢ |
 مفيش بند عقد اتلمس · الجداول زي ما هي · الجيتات الـ١٤ خضراء.
+
+## دفعة ٣ — ١٥ صفحة /explained/ (٢١ ديسمبر ٢٠٢٦)
+٤٧ بلوك (٣ لكل صفحة + سؤال آلي مستبدل في sale · subcontracting): مقدمة مخصصة بدل الموحدة · «النموذج الكامل» مخصصة · بلوك «إيه اللي بيتغير حسب حالتك» · استبدال سؤال «هل النموذج منشور كاملًا؟».
+الصفحات: sale · individual-employment · subcontracting · furniture-lease · building-management · food-truck-sale · sales-rep-commission · investment · home-care · hotel-management · security-systems · fitout-contract · company-incorporation · stable-unit-lease · delay-compensation.
+صفر فشل · الجداول والعقود ما اتلمستش · الجيتات الـ١٤ خضراء.
