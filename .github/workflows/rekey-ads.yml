@@ -1,0 +1,58 @@
+name: rekey-ads
+
+# Build step for the ad loader's cache-buster.
+#
+# Every page loads the Adsterra loader as `adsterra-auto.js?v=<key>`. The key is
+# the first 8 hex of the file's sha256, and it is what makes a returning visitor
+# pick up a changed script instead of the copy in their own browser cache.
+# Editing the script without rekeying leaves every page pointing at the old key,
+# so the old script keeps running (this bit us on 2026-12-15 and again on
+# 2026-12-21, when a removed zone kept serving from cache).
+#
+# This workflow runs on every change to the ad assets: it rewrites the keys in
+# every page to the current hashes and commits the result as site-bot.
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'adsterra-auto.js'
+      - 'assets/adsterra-fix.css'
+      - '.github/workflows/rekey-ads.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rekey-ads
+  cancel-in-progress: false
+
+jobs:
+  rekey:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Rekey every ?v= cache-buster to the current asset hashes
+        run: python3 .github/internal/guard/rekey.py
+
+      - name: Commit the rekeyed pages
+        run: |
+          git config user.name "site-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "no page needed rekeying"
+            exit 0
+          fi
+          git commit -m "chore(ads): rekey ?v= cache-busters to current asset hashes"
+          git push
+
+      - name: Verify no key is still stale
+        run: python3 .github/internal/guard/rekey.py --check
+
+      - name: Ads gate
+        run: python3 tools/check-ads.py
