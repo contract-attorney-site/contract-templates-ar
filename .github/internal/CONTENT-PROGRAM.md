@@ -16,3 +16,17 @@
 - دفعة = ٢٥ صفحة، تنشر وتتحقق قبل اللي بعدها.
 - النص الجديد من بنود العقد نفسه (عناوين البنود + محتواها)، مش كوبي عام.
 - سجل لكل صفحة: الكلمات قبل/بعد + البوابة + تحقق حيّ.
+
+
+## المرجع الرسمي: `low-value-pages-2026-12-21.csv` (٩٣٠ صفحة)
+
+الملف هو الأساس، مش قياسي. الأعمدة: `url · section · body_words · unique_words · shared_text_share · thin_lt300 · near_duplicate · aggregation · boilerplate_ge35 · thin_and_linked`.
+
+**أرقام الملف:**
+- **٤٣ صفحة تجميعية** (`aggregation=1`): `/all-templates` · `/articles/` · ٧ فصول من القانون المدني · `/clauses/` · `/collections/` · `/de/all-templates` · `/egyptian-legal-forms` · `/en/all-templates` · `/explained/` · `/legal/` + ٤ فروع · ١٤ تصنيف `/namadhij/` · ١٠ نماذج جذرية (customer-visit-report · fault-report · hiring-approval · maintenance-request · reference-check-form · training-nomination · trip-report · vacancy-announcement · vehicle-periodic-maintenance · development-plan).
+- **١٧ صفحة رقيقة ومربوطة** (`thin_and_linked=1`): all-pages · all-templates · /articles/ · /clauses/ · /explained/ · explained/commercial-lease · hr-payroll-calculator-tool · ٩ تصنيفات namadhij (admin-minutes-tech · companies-trade · custody-notices · employee-file · insurance-travel-training · mortgage-guarantee · sale-gifts · services-consulting · wills-estates) · which-contract.
+- **٤٨٠ صفحة نصها المشترك ≥ ٣٥٪** (الجذر ٢٩٣ · explained ١٤١ · en ٣٨ · collections ٦ · legal ٢) · **١٣٨ صفحة قريبة من التكرار** · **٥٨٩ صفحة تحت ٣٠٠ كلمة** · متوسط نسبة النص المشترك **٠٫٣٣**.
+
+## دفعة ١ (مقترحة، ٢٥ صفحة)
+١٧ صفحة `thin_and_linked` + ٨ تصنيفات `/namadhij/` المتبقية (rental · powers-of-attorney · requests-certificates · wages-leave) — كل صفحة تتقرا أولاً، والكوبي يتكتب من محتواها الفعلي (قايمة النماذج بأسمائها وأعدادها) مش من قالب واحد.
+**اتجرب واتشال:** أول محاولة ولّدت بلوك موحّد «إيه اللي في التصنيف» بالقايمة والأعداد — طلع نص شبه متطابق على ٩ صفحات (نفس المشكلة اللي بنصلحها) وفيه أسماء لينكات مش نماذج. **اترجع بالكامل** (`git checkout`) ومتنشرش.
