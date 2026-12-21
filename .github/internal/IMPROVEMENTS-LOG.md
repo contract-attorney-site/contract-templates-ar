@@ -5103,3 +5103,38 @@
 **٤) المصادر:** التفاصيل والجدول الكامل في `.github/internal/lawyer-page-sources.md` (دفعة التقييمات الثالثة). **الاقتباسات المتاحة على المنصتين استُنفدت** — أي زيادة تانية محتاجة قراءة جديدة للمنصتين، ومفيش أي اقتباس هيتخلق من عندنا.
 
 **٥) البوابة:** html-parse · links · braces · meta_quality · dupe_h1 · lang_attr · hero_required · rekey --check · sitemap --check · no-selling · counts · check-redirects · check-ads — كلهم OK. مفيش لمس لأي نص عقد ولا لتنسيقات المتجر.
+
+## 618 · التاب الميت (١٢٠ لينك / ١٠ صفحات) + أرقام البنود + إصلاحات تنسيق + بوابة «ممنوع ترجع»
+
+**المصدر:** حزمة الفحص المستقلة (٢١ ديسمبر ٢٠٢٦) — الأقسام ١ و٢ و٣. القسم ٤ (التحكيم + البند الموحّد لعقد إيجار المكتب) **ما اتنفذش**: مستني كلمة المالك.
+
+**١) التاب الميت — ١٢٠ لينك في ١٠ صفحات، بقى صفر:**
+السبب إن لينكات الفهرس كانت بتشاور على `#sec-N` / `#clause-N` مش موجودة. الإصلاح مش واحد لكل الصفحات — على حسب الصفحة:
+- **٨ صفحات** العناصر فيها كانت شايلة `id="clause-N"` واللينكات بتشاور على `#sec-N` (أو العكس) → **اللينك هو اللى اتصلح** للـid الموجود، مش اتضاف id تانى (مفيش ids مكررة ولا أسماء مكسورة).
+- **h1** في الصفحات اللى كان ناقصه id → اتركب `id="sec-1"`.
+- **بلوك التوقيعات** (`#clause-11`) في affiliate · app-terms · architectural-design-contract → اتركب id على الـ`section.ac-sign` نفسه (بلوك مش عنوان).
+- العدد النهائي: partnership-contract ١٧ · agricultural-land-lease ١٥ · full-time ١٥ · fixed-term-employment ١٥ · legal-fees-contract ١٤ · affiliate ١١ · app-terms ١١ · architectural-design-contract ١١ · resignation-request ٦ · agency-marketing-approval-request ٥ = **١٢٠**.
+- **التحقق:** كل `href="#X"` في العشر صفحات ليه `id="X"` مطابق — صفر لينك ميت.
+
+**٢) أرقام البنود — عدّ من الصفحة نفسها مش من الذاكرة:**
+`tools/fix-clause-counts.py` بيعدّ عناوين «البند …» جوه `#contract-fulltext` وبعدها بيطابق كل ذكر للعدد (h1 · h2 · JSON-LD · نص) بنفس شكل الأرقام.
+| الصفحة | العنوان كان | الفعلي | اتصلح |
+|---|---|---|---|
+| fixed-term-employment | ١٥ | ١٦ | ١٦ |
+| full-time | ١٥ | ١٦ | ١٦ |
+| angel-investor | ١٥ | ١٦ | ١٦ |
+| legal-fees-contract | ١٤ | ١٥ | ١٥ |
+| agency-contract | ١٥ | ١٤ | ١٤ |
+| free-work | ١٥ | ١٤ | ١٤ |
+٢٤ ذكر للعدد اتصلح في الست صفحات (عناوين + أسئلة + بيانات منظمة).
+
+**٣) إصلاحات تنسيق/نصوص:**
+- `mutual-termination-agreement`: كان فيه **جدولين ملاحق** — واحد جوه البند ٥ «المرفقات» (الرقم المسلسل/المرفق/عدد الصفحات/ملاحظات) وواحد في بلوك `ac-annex` تحت «ملاحق العقد» (رقم الملحق/موضوعه/عدد صفحاته). **اتشال البلوك الخارجى**، والجدول اللى جوه العقد فضل — جدول واحد.
+- نفس الصفحة: سطر مصدر «قانون العمل ١٤ لسنة ٢٠٢٥» كان مكتوب مرتين في قايمة المصادر — التكرار اتشال.
+- `/civil-code-131-1948/article-148.html`: الصفحة **موجودة** في الريبو، وكان في `redirects.json` قاعدة بتحوّلها لـ`chapter-01` (301). القاعدة اتشالت → الصفحة بترد 200، واتضافت للـsitemap (٢١١١ → ٢١١٢).
+- جملة «مكتوب بواسطة الموقع بخبرة تزيد عن 20 عامًا، على معايير صياغة عربية.» اتشالت من `residential-lease-contract` · `full-time-employment-contract` · `mutual-nda-agreement` · `marketing-ads-contract` (الـ`<p class="trust-line">` كان كله الجملة دي).
+- «عشرين عامًا» اتشالت من: `index.html` · `about/index.html` · `catalog.html` · `catalog-2…21` (٢٠ صفحة بنفس جملة «من نحن») · `lawyer/index.html` (٣ مواضع: الـlede + وصفين meta) · `legal/about/index.html` (موضعين). النص اتحوّل لوصف مهني بدون رقم.
+
+**٤) بوابة جديدة: `tools/check-banned-phrases.py`** — قايمة «ممنوع ترجع» بأمر المالك وتاريخه، بتفشل لو الجملة رجعت في أى HTML. اتسجل فيها: «خبرة تزيد عن ٢٠ عامًا» و«عشرين عامًا» (أمر ٦ ديسمبر ٢٠٢٦).
+
+**٥) البوابة:** html-parse · links · braces · meta_quality · dupe_h1 · lang_attr · hero_required · rekey · sitemap · no-selling · counts · check-redirects · check-ads · check-no-arbitration · **check-banned-phrases (جديد)** — كلهم OK. `check-clause-anchors` فاشل من قبل الشغل (٣٤٨ لينك #clause قديم + ٤ صفحات ترقيم) — مش من التعديل ده، واتحسن ٩١ → ٧٠ في بند «صياغة المحاكم القديمة».
