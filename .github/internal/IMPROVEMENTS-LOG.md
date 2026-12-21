@@ -5174,3 +5174,14 @@
 **٥) أرقام البنود:** التعديل ده ما غيّرش عدد البنود في أي صفحة. أثناء المراجعة اتكشف إن **١٦ صفحة** عندها البند الموحّد من الدفعة القديمة (٤١١ صفحة) ورقم البنود في عنوانها لسه قديم — اتصلح من الصفحة نفسها (مثال: employee-secondment ١٥ → ١٦ · cafe-management ١٢ → ١٣ · shop-partnership-contract ١٩ → ١٣). **صفحة واحدة معلمة ومش متعدلة آليًا:** `vacant-land-sale-contract` فيها متن مكرر (٤٦ عنوان، ٢٣ فريد) — محتاجة قرار قبل اللمس.
 
 **٦) البوابة:** html-parse · links · braces · meta_quality · dupe_h1 · lang_attr · hero_required · rekey · sitemap · no-selling · counts · check-redirects · check-ads · check-banned-phrases · check-no-arbitration — كلهم OK.
+
+## 621 — إزالة بلوك «تعريفات» المحقون (٢١ ديسمبر ٢٠٢٦)
+البلوك (٢٦٢ كلمة) كان يحقنه `tools/unified-clauses.py` بعلامة `<!-- unified:definitions:v1 -->`
+فى ١١٩ صفحة، ولا وجود له فى ملف الوورد المرفق بالصفحة.
+
+**التحقق (٣ عقود):** purchase-order · quotation · commercial-lease — كلمة «تعريفات» غائبة عن `files/*.docx`
+وحاضرة كبلوك محقون فى الصفحة. (استثناء: cleaning-services-contract و vacant-land-sale-contract عندهم تعريفات فى الوورد.)
+
+**التنفيذ:** `tools/remove-injected-definitions.py` أزال البلوك من ١١٩ صفحة (١٠٤ غلاف div · ٩ بلا غلاف · ٦ صفحات collections فيها ٤ بلوكات لكل صفحة).
+**تعطيل المصدر:** قسم definitions فى `tools/unified-clauses.py` بقى `definitions:disabled` — مش بيحقن تانى.
+**الجيتات:** parse · links · braces · meta · dupe_h1 · lang · hero · rekey · sitemap · selling · counts · ads · arbitration · banned — كلها خضراء.

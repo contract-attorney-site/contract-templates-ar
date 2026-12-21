@@ -157,25 +157,10 @@ def process(f):
             new = '<h3>%s %s</h3>\n%s\n' % (label, DISPUTE_TITLE, body_html(DISPUTE_BODY, M_DISPUTE))
             seg = seg[:at] + new + seg[at:]
             acts.append('dispute:inserted')
-    # ---- definitions
-    if M_DEFS in seg:
-        acts.append('definitions:already')
-    else:
-        exist = next((c for c in a['hs'] if pure_defs(c['text'])), None)
-        items = [DEFS_INTRO] + ['• %s: %s' % (x, y) for x, y in DEFS]
-        if exist:
-            end = block_end(a, exist)
-            keep = re.sub(r'<p\b[^>]*>.*?</p>', '', seg[exist['end']:end], flags=re.S)
-            seg = seg[:exist['end']] + '\n' + body_html(items, M_DEFS) + '\n' + keep + seg[end:]
-            acts.append('definitions:replaced')
-        elif re.search(r'يُقصد\s*بـ|يُقصد\s+بال|لأغراض هذا العقد', re.sub(r'<[^>]+>', ' ', seg[a['clauses'][0]['start']:a['region_end']])):
-            acts.append('definitions:exists-inline')
-        else:
-            anchor = next((c for c in a['clauses'] if 'التمهيد' in c['text']), a['clauses'][0])
-            at = block_end(a, anchor)
-            new = '<h3>%s</h3>\n%s\n' % (DEFS_TITLE, body_html(items, M_DEFS))
-            seg = seg[:at] + new + seg[at:]
-            acts.append('definitions:inserted')
+    # ---- definitions: معطّل بقرار المالك (٢١ ديسمبر ٢٠٢٦)
+    # بلوك «تعريفات» الموحّد كان يُحقن فى الصفحة ولا وجود له فى ملف الوورد المرفق،
+    # فالصفحة كانت تعلن بنودًا غائبة عن الملف الذى ينزّله العميل. أُزيل من ١١٩ صفحة.
+    acts.append('definitions:disabled')
     newt = head + seg
     return newt, acts, newt != t
 
