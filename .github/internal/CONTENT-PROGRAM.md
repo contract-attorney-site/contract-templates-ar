@@ -55,3 +55,7 @@
 ٤٧ بلوك (٣ لكل صفحة + سؤال آلي مستبدل في sale · subcontracting): مقدمة مخصصة بدل الموحدة · «النموذج الكامل» مخصصة · بلوك «إيه اللي بيتغير حسب حالتك» · استبدال سؤال «هل النموذج منشور كاملًا؟».
 الصفحات: sale · individual-employment · subcontracting · furniture-lease · building-management · food-truck-sale · sales-rep-commission · investment · home-care · hotel-management · security-systems · fitout-contract · company-incorporation · stable-unit-lease · delay-compensation.
 صفر فشل · الجداول والعقود ما اتلمستش · الجيتات الـ١٤ خضراء.
+
+## دفعة ٤ — ١٥ صفحة /explained/ (٢١ ديسمبر ٢٠٢٦)
+٤٩ بلوك من ٤٩: internal-audit-services · photo-video · delivery-rider · office-lease · car-rental · government-transactions · angel-investor · sponsorship · warehouse-lease · equipment-rental · safe-agreement · manpower-recruitment · freight-logistics · interest-free-loan · founders-agreement.
+مقدمة مخصصة · «النموذج الكامل» · «إيه اللي بيتغير حسب حالتك» بعد «أخطاء شائعة» · استبدال السؤال الآلي في ٤ صفحات. صفر فشل · الجيتات خضراء.
