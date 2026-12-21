@@ -143,7 +143,10 @@ def main():
     pages = 0
     tot = {'removed': 0, 'renum': 0, 'left': 0}
     leftovers = []
-    for f in sorted(glob.glob(os.path.join(ROOT, '*.html'))):
+    only = [a for a in sys.argv[1:] if a.endswith('.html')]
+    files = ([os.path.join(ROOT, a) for a in only] if only
+             else sorted(glob.glob(os.path.join(ROOT, '*.html'))))
+    for f in files:
         if os.path.basename(f) in EXCLUDE:
             continue
         r = process(f)
