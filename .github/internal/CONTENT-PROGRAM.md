@@ -63,3 +63,7 @@
 ## دفعة ٥ — ١٥ صفحة /explained/ (٢١ ديسمبر ٢٠٢٦)
 ٥٣ بلوك من ٥٣: graphic-design-branding · car-workshop · real-estate-brokerage-contract · seed-round · notary-lease · maintenance · service-level · shelf-space · website-design · murabaha · cafe-management · used-car-sale · digital-campaigns · private-tutoring · data-processing.
 صفر فشل · الجداول والعقود ما اتلمستش · الجيتات الـ١٤ خضراء.
+
+## دفعة ٦ — ٢٥ صفحة /explained/ (٢١ ديسمبر ٢٠٢٦)
+٦٠ بلوك من ٦٠: residential-lease · mutual-termination · vacant-land-sale · manpower-supply · restaurant-management · software-development · freelance · construction-supervision · contracting · event-supplies · travel-agency · yacht-charter · residential-compound · parking-operation · commercial-complex-management · engineering-consultancy · elevator-maintenance · usufruct-investment · transport-vehicle-lease · real-estate-partnership · software-license · employee-secondment · distribution · food-truck · partnership.
+صفر فشل · الجيتات الـ١٤ خضراء.
