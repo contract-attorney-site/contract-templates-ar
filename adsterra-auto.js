@@ -8,7 +8,8 @@
   if (window.__adsterraLoaded) return;
   window.__adsterraLoaded = true;
 
-  var ZONES = {
+  /* 2026-12-21 owner order: the arabiccontracts.com zone was removed the same day — Adsterra served a misleading "browser notification" creative there. Do not re-add it without a panel-level category block. */
+   var ZONES = {
     /* store host disabled 2026-12-15: violating creative (digital-network-hub) served on /en/ */
     "en.arabiccontracts.com":       { top: "5201539f0fca853be6ea7b7c861737c9", mid: "83e57ae2fe9e026693c67dbef10a6c67", foot: "91ccfacb86a07d1cec19dd6ed7909053" },
     "articles.arabiccontracts.com": { top: "b639f5c7a700f998bf0cff548fbc6a79", mid: "4ca1443b981ec6d9164446962dc410c9", foot: "c63001fa4aecde0b86c29c7f35ba5f45" },
