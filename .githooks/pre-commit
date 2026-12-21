@@ -1,0 +1,18 @@
+#!/bin/sh
+# Pre-commit gate: rekey local asset `?v=` cache-busters.
+# Install once per clone:  git config core.hooksPath .githooks
+#
+# Any commit that changes an ad asset (adsterra-auto.js, adsterra-fix.css, a
+# downloadable file) must carry the new hash into every page that loads it.
+# Without this a returning visitor keeps the old script from their own cache and
+# the change never reaches them.
+set -u
+cd "$(git rev-parse --show-toplevel)" || exit 1
+
+python3 .github/internal/guard/rekey.py || {
+  echo "pre-commit: rekey failed" >&2
+  exit 1
+}
+
+# stage whatever the rekey rewrote, so the commit carries fresh keys
+git add -u
