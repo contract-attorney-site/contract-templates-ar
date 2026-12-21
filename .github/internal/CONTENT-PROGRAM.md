@@ -67,3 +67,7 @@
 ## دفعة ٦ — ٢٥ صفحة /explained/ (٢١ ديسمبر ٢٠٢٦)
 ٦٠ بلوك من ٦٠: residential-lease · mutual-termination · vacant-land-sale · manpower-supply · restaurant-management · software-development · freelance · construction-supervision · contracting · event-supplies · travel-agency · yacht-charter · residential-compound · parking-operation · commercial-complex-management · engineering-consultancy · elevator-maintenance · usufruct-investment · transport-vehicle-lease · real-estate-partnership · software-license · employee-secondment · distribution · food-truck · partnership.
 صفر فشل · الجيتات الـ١٤ خضراء.
+
+## دفعة ٧ — ٢٥ صفحة /explained/ (٢١ ديسمبر ٢٠٢٦)
+٦٤ بلوك من ٦٤ (مقدمة مخصصة + «النموذج الكامل» + السؤال الآلي حيث وُجد). البنود مذكورة بأسمائها لا بأرقامها.
+صفر فشل · صفر نص موحّد متبقٍ · الجيتات الـ١٤ خضراء.
