@@ -1,7 +1,21 @@
 {
  "_note": "خريطة التحويلات — مرجع الحقيقة. file_redirects: صفحات meta-refresh (ملفها موجود ومطابق). path_redirects: قواعد مسار بلا ملف. host_redirects: ملف حقيقى لكن الحافة بتحوّله (قاعدة Cloudflare) — المحتوى فى الريبو مش بيوصل للزائر.",
- "_count": 804,
- "file_redirects": {},
+ "_count": 829,
+ "file_redirects": {
+  "/namadhij/employee-file/index.html": "/namadhij/work/",
+  "/namadhij/wages-leave/index.html": "/namadhij/work/",
+  "/namadhij/admin-minutes-tech/index.html": "/namadhij/work/",
+  "/namadhij/requests-certificates/index.html": "/namadhij/work/",
+  "/namadhij/custody-notices/index.html": "/namadhij/work/",
+  "/namadhij/insurance-travel-training/index.html": "/namadhij/work/",
+  "/namadhij/rental/index.html": "/namadhij/property/",
+  "/namadhij/mortgage-guarantee/index.html": "/namadhij/property/",
+  "/namadhij/companies-trade/index.html": "/namadhij/commercial/",
+  "/namadhij/services-consulting/index.html": "/namadhij/commercial/",
+  "/namadhij/powers-of-attorney/index.html": "/namadhij/personal/",
+  "/namadhij/wills-estates/index.html": "/namadhij/personal/",
+  "/namadhij/sale-gifts/index.html": "/namadhij/personal/"
+ },
  "path_redirects": {
   "/affiliate-marketing.html": "/commission.html",
   "/arbitration-agreement.html": "/commercial-arbitration-agreement.html",
@@ -776,7 +790,20 @@
   "/web-development": "/software-development.html",
   "/web-development.html": "/software-development.html",
   "/residential-lease/residential-lease/": "/residential-lease/",
-  "/residential-lease/residential-lease/index.html": "/residential-lease/"
+  "/residential-lease/residential-lease/index.html": "/residential-lease/",
+  "/namadhij/employee-file/": "/namadhij/work/",
+  "/namadhij/wages-leave/": "/namadhij/work/",
+  "/namadhij/admin-minutes-tech/": "/namadhij/work/",
+  "/namadhij/requests-certificates/": "/namadhij/work/",
+  "/namadhij/custody-notices/": "/namadhij/work/",
+  "/namadhij/insurance-travel-training/": "/namadhij/work/",
+  "/namadhij/rental/": "/namadhij/property/",
+  "/namadhij/mortgage-guarantee/": "/namadhij/property/",
+  "/namadhij/companies-trade/": "/namadhij/commercial/",
+  "/namadhij/services-consulting/": "/namadhij/commercial/",
+  "/namadhij/powers-of-attorney/": "/namadhij/personal/",
+  "/namadhij/wills-estates/": "/namadhij/personal/",
+  "/namadhij/sale-gifts/": "/namadhij/personal/"
  },
  "host_redirects": {
   "/civil-code-131-1948/article-127.html": "/civil-code-131-1948/chapter-01.html",
