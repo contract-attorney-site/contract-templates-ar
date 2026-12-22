@@ -5382,3 +5382,25 @@ and not (path in {"/about" "/archive" "/articles" "/assets" "/books" "/build" "/
 **التحقق:** صفر ملف HTML في المتجر فيه `articles.arabiccontracts.com` بعد التعديل. `https://store.arabiccontracts.com/articles/` = ٢٠٠.
 
 **ملاحظة:** الاسم لسه موجود في ملفين JavaScript لإعدادات الإعلانات (`adsterra-auto.js` و`blog-ads.js`) كمفتاح نطاق مش لينك — مش صفحات، وما اتلمسوش. وكذلك في `docs/live-gate.md` (توثيق).
+
+## 631 — ٢٢ ديسمبر ٢٠٢٦ ١٩:٤٥ (EET) · إصلاح ١١ لينك داخلي ميّت في صفحات العقود + لينك الإيميل المحجوب
+
+**١) ١١ صفحة عقد كان فيها لينك لمقال بلوجر قديم (`/articles/2026/12/blog-post_NNN.html`) بيروح ٤٠٤.** اتغيّر كل واحد لمقال حيّ في `/articles/` قريب من موضوعه، والنص الظاهر بقى عنوان المقال الجديد:
+
+| الصفحة | راح على |
+|---|---|
+| business-sale | business-sale-contract-essentials |
+| full-time | full-time-employment-contract-clauses |
+| part-time-employment | flexible-work-contract-essentials |
+| partnership-contract | partnership-agreement-basics |
+| residential-lease | residential-lease-contract-essentials |
+| lease-to-own | lease-to-own-contract-essentials |
+| interest-free-loan | qard-hasan-contract-essentials |
+| company-incorporation | founders-agreement-basics |
+| debt-assignment | debt-acknowledgment-essentials |
+| asset-pledge | debt-acknowledgment-and-promissory-notes |
+| usufruct-investment-contract | commercial-lease-contract-essentials |
+
+**٢) لينك `/cdn-cgi/l/email-protection` (٤٠٤):** سببه إن Cloudflare (Email Obfuscation) بيحوّل أي `mailto:` في الصفحة للينك `/cdn-cgi/l/email-protection#...` على الحافة، والمسار ده مش موجود على GitHub Pages. الحل: **مفيش `mailto:` في الـHTML خالص** — الإيميل اتقسم على `data-u`/`data-d` وسكربت صغير بيركّب الـ`mailto:` بعد تحميل الصفحة. ١٦ لينك في ١٤ ملف.
+
+**٣) التحقق:** الـ١١ مقال كلهم ٢٠٠. صفر `mailto:contractstore2027` في الـHTML. صفر `cdn-cgi/l/email-protection` في صفحات المتجر بعد النشر.
