@@ -5404,3 +5404,27 @@ and not (path in {"/about" "/archive" "/articles" "/assets" "/books" "/build" "/
 **٢) لينك `/cdn-cgi/l/email-protection` (٤٠٤):** سببه إن Cloudflare (Email Obfuscation) بيحوّل أي `mailto:` في الصفحة للينك `/cdn-cgi/l/email-protection#...` على الحافة، والمسار ده مش موجود على GitHub Pages. الحل: **مفيش `mailto:` في الـHTML خالص** — الإيميل اتقسم على `data-u`/`data-d` وسكربت صغير بيركّب الـ`mailto:` بعد تحميل الصفحة. ١٦ لينك في ١٤ ملف.
 
 **٣) التحقق:** الـ١١ مقال كلهم ٢٠٠. صفر `mailto:contractstore2027` في الـHTML. صفر `cdn-cgi/l/email-protection` في صفحات المتجر بعد النشر.
+
+## 632 — ٢٢ ديسمبر ٢٠٢٦ ٢٠:٤٢ (EET) · إخفاء المتجر عن الفهرسة بأمر المالك (إخفاء مش حذف)
+
+**أمر المالك:** «المتجر يبقى غير ظاهر لأنه مليء بالأخطاء، ونرجع له بعدين». التنفيذ إخفاء فقط: الملفات ما اتشالتش، والصفحات لسه ٢٠٠.
+
+**اللي اتعمل:**
+1. `robots.txt`: بقى `User-agent: *` + `Disallow: /` (شال كل قواعد `Allow` والاستثناءات). سطور الـ`Sitemap` اتسابت زي ما هي.
+2. `<meta name="robots" content="noindex, nofollow">` في **٢١٨٣ صفحة** (٢١٣٨ اتضافت، ٤٥ اتستبدلت، و٥ صفحات كان فيهم ميتا مكررة اتشالت). صفر صفحة من غير الميتا دي.
+
+**خطوات الرجوع (٣ خطوات معروفة):**
+1. `robots.txt`: رجّع
+   ```
+   User-agent: *
+   Allow: /
+   Disallow: /templates/
+   Disallow: /en/src/
+   Disallow: /files/
+   Disallow: /og/
+   Disallow: /*.docx
+   Disallow: /cdn-cgi/
+   ```
+   (سطور الـSitemap تفضل زي ما هي).
+2. شيل `<meta name="robots" content="noindex, nofollow">` من كل الصفحات (أو رجّع `index,follow` مكانها) — سطر واحد في `<head>` لكل صفحة.
+3. رجّع لينكات المتجر في موقع الخدمات (كروت المعاينات في الرئيسية + لينكات «المتجر») — التفاصيل في إدخال ٦٣٣.
