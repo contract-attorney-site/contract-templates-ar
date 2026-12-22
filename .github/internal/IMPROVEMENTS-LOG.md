@@ -5301,3 +5301,21 @@ and not (path in {"/about" "/archive" "/articles" "/assets" "/books" "/build" "/
 **تحديث على 625 (٢٢ ديسمبر ١٦:٥٢):** القاعدة التانية `en files: -en.pdf to /en/files/*.pdf` — هدفها كان الدومين الرئيسي برضه. بقى `https://store.arabiccontracts.com/en/files/${1}.pdf`. **قبل:** ٣ ملفات = ٤٠٤. **بعد:** ٣/٣ = ٢٠٠ (اختُبرت `access-revocation-request` · `accounting-services-contract` · `agency-contract`). حالة `nda-en.pdf` لسه ٤٠٤ لأن الملف في المتجر اسمه `nda-mutual.pdf` — التحويل نفسه صح، الهدف مش موجود.
 
 **جرد التحويلات (٢٢ ديسمبر ١٦:٥٤):** ١٠ قواعد Redirect Rules — كل أهدافها **٢٠٠** بعد تصليحات النهاردة (r6/r7/r8 على store · legal على store/legal · explained على store/explained · en على /en/ · lawyer على / · والقاعدتين بتوع ملفات en على store/en/files). **قوائم Bulk Redirects:** ١٢٨٠ صف — ٣٣٩ على store (سليمة) و**٩٤١ على الدومين الرئيسي، منهم ٩٣٦ صف (٧٢ هدف مختلف) بيروحوا ٤٠٤**. **٧١ هدف من الـ٧٢ ليهم مقابل ٢٠٠ على store** (٩٣٠ صف) — التصحيح مجرد تغيير الهوست. الاستثناء: `/packs.html` (٦ صفوف) ٤٠٤ على المتجر كمان. الجرد الكامل في `bulk-redirect-targets-audit.csv` المرفق بتقرير الوكيل.
+
+## 626 — ٢٢ ديسمبر ٢٠٢٦ ١٧:٣٧ (EET) · صور حقيقية على ١٨ صفحة خدمة + ربط صور og (ريبو الخدمات)
+
+**الأمر:** «حاول تضيف صور» — صورة حقيقية واحدة على الأقل في كل صفحة من صفحات الخدمات الرئيسية، من Pexels/Unsplash بترخيص مجاني، رجال بس لو فيها أشخاص، بدون اسم ولا رقم ولا سعر، بدون صور نساء، WebP تحت ٢٠٠ كيلو، `width`/`height` صريحين، و`alt` عربي وصفي.
+
+**١) اللي كان:** من ١٠٦ صفحة في خريطة الموقع، ٧ صفحات بس فيها صورة نقطية حقيقية، و٩٩ رسم SVG. كل الـ١٠٦ عندها `og:image` أصلًا، بس ٨٥ منها على الصورة العامة `og-og-cover-new.png`، و٢١ على صور مخصصة في `assets/img/og/` — **مفيش ولا صورة og مخصصة مربوطة غلط**، الربط كان سليم قبل التعديل.
+
+**٢) اللي اتعمل:** ١٨ صورة جديدة في `assets/img/svc/<slug>.webp` على ١٨ صفحة خدمة. المصدر Pexels (ترخيص مجاني، بدون نسبة إلزامية). كل صورة ١٦٠٠×٩٠٠، WebP بجودة ٨٤، `-strip`، والحجم الأقصى **١٩٤٫٦ كيلو** (`websites-apps-contracts`)، والمتوسط ٨٧ كيلو. كلها رجال أو أيدي/مكاتب، بدون نساء، وبدون وجوه قريبة (اتعمل crop لبعضها عشان الوش يخرج من الكادر).
+
+**٣) مكان الصورة:** `<figure class="photo-banner photo-banner-hero">` بعد رأس الصفحة — نفس مكوّن صورة الهيرو في الرئيسية بالظبط، بنفس الـCSS الموجود، من غير أي CSS جديد. `width="1600" height="900"` صريحين، `loading="lazy"`, `decoding="async"`، و`alt` عربي وصفي لكل صورة.
+
+**٤) الـ١٨ صفحة:** brokerage-contracts · contract-drafting · contract-review · cooperation-agreement · drafting-commercial-contracts · employment-contracts · legal-consultation · legal-correspondence · maintenance-contracts · management-contracts · marketing-contracts · mou · nda · services-contracts · social-media-management · supply-contracts · website-programming-contract · websites-apps-contracts.
+
+**٥) القياس بعد النشر (لايف، ١٧:٣٦):** ١٨/١٨ صورة = **٢٠٠** `image/webp` · ١٨/١٨ صفحة فيها `<img>` واحد للصورة الصح · HTML الصفحة زاد ~١٥٠ بايت بس (الصورة مش inline). **صفحات الخدمات اللي فيها صورة حقيقية: من ١ → ١٩** (١٨ + supply القائمة). **إجمالي صفحات الموقع اللي فيها صورة حقيقية: من ٧ → ٢٥ من ١٠٦.**
+
+**٦) صفر لمس لنصوص العقود أو البنود القانونية.** الدفعة patch واحدة (`svc-images.patch`) اتطبقت بالـworkflow، والكوميت `460b3a3` واتشال بعدها بكوميت التنظيف المعتاد.
+
+**ملاحظة للمالك:** صورة صفحة `nda` فيها دفتر ملاحظات بخط يد غير مقروء ككلام — مش اسم ولا سعر ولا شعار، لكن لو القاعدة «مفيش أي كتابة في الصورة» تتحسب بالحرف، تتغير في دقيقة.
