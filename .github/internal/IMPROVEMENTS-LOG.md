@@ -5372,3 +5372,13 @@ and not (path in {"/about" "/archive" "/articles" "/assets" "/books" "/build" "/
 **٢) `404.html`:** كان طريق مسدود. اتضاف **زر واتساب واحد** (أخضر، بنفس شكل أزرار الموقع، `style` مضمّن لأن صفحة 404 ملهاش ملف CSS للموقع) + **لينك «العودة إلى الصفحة الرئيسية»** كان موجود أصلًا واتساب معاه لينك المتجر. القياس على موبايل ٣٩٠: الزر على **٢٢٩px**، عرض ٢٤٧px، ورابط واتساب واحد.
 
 **٣) التحقق:** لقطتين موبايل من اللايف (`contact` و`404`) + قياس DOM للـ`getBoundingClientRect`. صفر لمس لنصوص العقود. كوميتات الريبو: `4fbe35e` (contact + 404) و`df80c6c` (تنسيق زر 404) + التنظيف.
+
+## 630 — ٢٢ ديسمبر ٢٠٢٦ ١٨:٠٤ (EET) · إزالة النطاق الميّت `articles.arabiccontracts.com` من كل صفحات المتجر
+
+**العيب:** فوتر الصفحات كان فيه لينك «المدونة القانونية» بيروح `https://articles.arabiccontracts.com/` — نطاق ميّت (SSL بيفشل، كود ٠٠٠). المدونة اتشالت بأمر المالك، والمقالات الحيّة على `store.arabiccontracts.com/articles/`.
+
+**التنفيذ:** استبدال `https://articles.arabiccontracts.com/` → `https://store.arabiccontracts.com/articles/` في **٨٢٨ ملف HTML** (٨٥٦ استبدال). منهم **١١ لينك قديم** لمسار `2026/12/word_*.html` (٢٣ رابط مختلف) مالهموش وجود في المتجر — اتوجّهوا كلهم لفهرس المقالات الحيّ `/articles/`.
+
+**التحقق:** صفر ملف HTML في المتجر فيه `articles.arabiccontracts.com` بعد التعديل. `https://store.arabiccontracts.com/articles/` = ٢٠٠.
+
+**ملاحظة:** الاسم لسه موجود في ملفين JavaScript لإعدادات الإعلانات (`adsterra-auto.js` و`blog-ads.js`) كمفتاح نطاق مش لينك — مش صفحات، وما اتلمسوش. وكذلك في `docs/live-gate.md` (توثيق).
