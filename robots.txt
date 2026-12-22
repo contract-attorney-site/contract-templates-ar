@@ -1,11 +1,6 @@
 User-agent: *
-Allow: /
-Disallow: /templates/
-Disallow: /en/src/
-Disallow: /files/
-Disallow: /og/
-Disallow: /*.docx
-Disallow: /cdn-cgi/
+Disallow: /
+
 Sitemap: https://store.arabiccontracts.com/sitemap.xml
 Sitemap: https://store.arabiccontracts.com/sitemap-images.xml
 Sitemap: https://store.arabiccontracts.com/en/sitemap.xml
