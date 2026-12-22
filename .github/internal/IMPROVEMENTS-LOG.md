@@ -5264,3 +5264,36 @@ and not ends_with(path,".html") and not ends_with(path,"/")
 **٤) خريطة `articles.arabiccontracts.com`:** المالك قرر يسيبها. واجهة Search Console الحالية مش بتوفّر «إزالة خريطة الموقع» (كل صف بيدّي «الاطّلاع على فهرسة الصفحات» بس)، والصف غير مؤثر.
 
 **مفتوح:** قسم العقود (١١٦٣ صفحة) — التعميم عليه مؤجّل بقرار المالك.
+
+## 625 — ٢٢ ديسمبر ٢٠٢٦ ١٦:٤٨ (EET) · تعميم ٣٠١ «من غير امتداد» على عقود الجذر + إصلاح هدف PDF الإنجليزي
+
+**الأمر:** المالك — تعميم على العقود بشروط: جذر فقط، استثناء المجلدات، ٢٠ عقد + كل جذور المجلدات + ١٠ روابط من الخريطة قبل النشر، وزحف ٥٠ صفحة بعده، وأي فشل ⇒ مسح القاعدة فورًا. + «لو ملف `social-media-management.pdf` موجود صحّح الهدف».
+
+**١) القاعدة (نفس القاعدة الواحدة، متعدّلة — لسه ١٠/١٠ قواعد):**
+```
+http.host eq "store.arabiccontracts.com"
+and not ends_with(path,".html") and not ends_with(path,"/") and not (path contains ".")
+and ( not (substring(path,1) contains "/")           ← جذر فقط
+      or starts_with(path,"/clauses/") or starts_with(path,"/explained/") or starts_with(path,"/articles/") )
+and not (path in {"/about" "/archive" "/articles" "/assets" "/books" "/build" "/civil-code-131-1948"
+  "/clauses" "/collections" "/contact" "/cookies" "/covers" "/de" "/disclaimer" "/docs" "/downloads"
+  "/en" "/encyclopedia" "/explained" "/faq" "/favorites" "/files" "/fonts" "/gen" "/labor-law-14-2025"
+  "/lawyer" "/legal-img" "/legal" "/namadhij" "/og" "/packs" "/privacy" "/residential-lease"
+  "/search" "/terms" "/tests" "/tools" "/images" "/cdn-cgi"})
+→ 301 → concat("https://store.arabiccontracts.com", path, ".html")
+```
+`not (path contains ".")` بيحمي ملفات زي `/ads.txt` و`/robots.txt` و`/sitemap.xml`. محاولة أولى بـ`len(split(path,"/")) eq 2` **اترفضت من Cloudflare** (الحفظ ما اتنفذش) فاستُبدلت بـ`substring`.
+
+**٢) نتائج الاختبار (كلها على اللايف بعد النشر):**
+| الاختبار | النتيجة |
+|---|---|
+| ٢٠ عقد عشوائي من الجذر | **٢٠/٢٠ = ٣٠١ → ٢٠٠** |
+| ٣٨ جذر مجلد (about, en, files, legal, assets…) | **صفر غير ٢٠٠/٣٠١** · صفر 5xx |
+| ١٠ روابط من `sitemap.xml` | **١٠/١٠ = ٢٠٠** |
+| زحف ٥٠ صفحة عشوائية من المتجر | **٥٠/٥٠ = ٢٠٠** |
+| `clauses` · `explained` · `articles` (من غير امتداد) | **٣٠١ → ٢٠٠** (ما اتغيّرتش) |
+| `/about` · `/en` · `/ads.txt` | **٢٠٠** (ما اتلمسوش) |
+
+**٣) هدف PDF الإنجليزي:** ملف `en/files/social-media-management.pdf` **موجود في المتجر** (٣١٥ PDF في `en/files/`، وصفر في ريبو الخدمات). قاعدة `en files: /files/en/*.pdf to /en/files/*.pdf` كان هدفها الدومين الرئيسي = ٤٠٤ دايمًا. الهدف بقى `https://store.arabiccontracts.com/en/files/${1}.pdf`. **قبل:** ٣٠١ → ٤٠٤ · **بعد:** ٣٠١ → **٢٠٠** (اختُبر على الملف وعلى `agency-contract.pdf`).
+
+**ملاحظة:** القاعدة التانية `en files: -en.pdf to /en/files/*.pdf` (رقم ٢) لسه هدفها الدومين الرئيسي — نفس العيب، ما اتلمستش لأن الأمر كان على الملف ده.
