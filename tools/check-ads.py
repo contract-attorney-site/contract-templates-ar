@@ -69,6 +69,8 @@ def main(argv):
     problems = []
     checked = 0
     for path in pages(root):
+        if 'http-equiv="refresh"' in open(path,encoding='utf-8',errors='ignore').read():
+            continue  # صفحة تحويل — مفيش إعلانات فيها
         with open(path, encoding='utf-8', errors='replace') as fh:
             html = fh.read()
         if '<html' not in html:

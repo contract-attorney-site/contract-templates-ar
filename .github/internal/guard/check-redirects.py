@@ -28,7 +28,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.a
 MAP = os.path.join(ROOT, '.github', 'internal', 'guard', 'redirects.json')
 REF = re.compile(r'http-equiv="refresh"[^>]*url=([^"\'>]+)', re.I)
 CANON = re.compile(r'<link[^>]*rel="canonical"[^>]*href="([^"]+)"', re.I)
-BASE = 'https://arabiccontracts.com'
+BASE = 'https://store.arabiccontracts.com'
 
 
 def pages():

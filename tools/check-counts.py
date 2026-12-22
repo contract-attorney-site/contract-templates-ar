@@ -25,6 +25,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 # namadhij folder -> catalog data-cat value
 CAT_MAP = {
+    'work': None,
+    'property': None,
+    'commercial': None,
+    'personal': None,
     'rental': 'عقارات وإيجارات',
     'employment': 'عمل وتوظيف',
     'powers-of-attorney': 'توثيق ووكالات وإقرارات',

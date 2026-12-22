@@ -14,7 +14,7 @@
 import os, re, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BASE = 'https://arabiccontracts.com'
+BASE = 'https://store.arabiccontracts.com'
 OUT = os.path.join(ROOT, 'sitemap.xml')
 
 
