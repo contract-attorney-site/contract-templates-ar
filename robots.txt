@@ -1,6 +1,4 @@
 User-agent: *
-Disallow: /
+Allow: /
 
-Sitemap: https://store.arabiccontracts.com/sitemap.xml
-Sitemap: https://store.arabiccontracts.com/sitemap-images.xml
-Sitemap: https://store.arabiccontracts.com/en/sitemap.xml
+Sitemap: https://arabiccontracts.com/sitemap.xml
